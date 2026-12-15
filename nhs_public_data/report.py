@@ -1,0 +1,368 @@
+"""Manifest, state, change detection and run reports."""
+
+from __future__ import annotations
+
+import json
+from collections import defaultdict
+from pathlib import Path
+
+from .core import DatasetStat
+from .normalize import SCHEMA_COLUMNS
+
+STATE_VERSION = 1
+
+
+def state_key(stat: DatasetStat) -> str:
+    return f"{stat.source}|{stat.area}|{stat.dataset}|{stat.period}"
+
+
+def build_state(
+    datasets: list[DatasetStat],
+    source_reports: list[dict[str, object]],
+    *,
+    updated_at: str,
+) -> dict[str, object]:
+    state_datasets: dict[str, object] = {}
+    for stat in sorted(datasets, key=lambda item: state_key(item)):
+        state_datasets[state_key(stat)] = {
+            "source": stat.source,
+            "area": stat.area,
+            "dataset": stat.dataset,
+            "period": stat.period,
+            "status": stat.status,
+            "rows": stat.rows,
+            "rows_in": stat.rows_in,
+            "files": {url: sha for url, sha in zip(stat.source_urls, stat.file_sha256)},
+            "source_urls": stat.source_urls,
+            "file_sha256": stat.file_sha256,
+            "note": stat.note,
+        }
+    sources: dict[str, object] = {}
+    for report in source_reports:
+        source = str(report.get("source"))
+        sources[source] = {
+            "status": report.get("status"),
+            "rows": report.get("rows", 0),
+            "datasets": sum(1 for stat in datasets if stat.source == source),
+        }
+    return {
+        "version": STATE_VERSION,
+        "updated_at": updated_at,
+        "sources": sources,
+        "datasets": state_datasets,
+    }
+
+
+def compare_state(previous: dict, current: dict) -> dict[str, object]:
+    """Describe changes since the last run and list regressions."""
+    previous_datasets: dict = previous.get("datasets") or {}
+    current_datasets: dict = current.get("datasets") or {}
+    new_datasets = sorted(set(current_datasets) - set(previous_datasets))
+    disappeared = sorted(set(previous_datasets) - set(current_datasets))
+    changed_files: list[dict[str, str]] = []
+    row_changes: list[dict[str, object]] = []
+    status_changes: list[dict[str, object]] = []
+    regressions: list[dict[str, object]] = []
+
+    for key in sorted(set(previous_datasets) & set(current_datasets)):
+        before = previous_datasets[key]
+        now = current_datasets[key]
+        before_files = before.get("files") or {}
+        now_files = now.get("files") or {}
+        for url in sorted(set(before_files) | set(now_files)):
+            if before_files.get(url) != now_files.get(url):
+                changed_files.append(
+                    {
+                        "dataset": key,
+                        "url": url,
+                        "previous_sha256": str(before_files.get(url) or ""),
+                        "current_sha256": str(now_files.get(url) or ""),
+                    }
+                )
+        before_rows = int(before.get("rows") or 0)
+        now_rows = int(now.get("rows") or 0)
+        if before_rows != now_rows:
+            row_changes.append(
+                {"dataset": key, "previous_rows": before_rows, "current_rows": now_rows}
+            )
+        if before.get("status") != now.get("status"):
+            status_changes.append(
+                {
+                    "dataset": key,
+                    "previous_status": before.get("status"),
+                    "current_status": now.get("status"),
+                }
+            )
+        previously_ok = before.get("status") == "ok" and before_rows > 0
+        now_ok = now.get("status") == "ok" and now_rows > 0
+        if previously_ok and not now_ok:
+            regressions.append(
+                {
+                    "dataset": key,
+                    "reason": f"was ok with {before_rows} rows, now {now.get('status')} with {now_rows} rows",
+                    "previous_rows": before_rows,
+                    "current_rows": now_rows,
+                }
+            )
+        elif previously_ok and now_ok and before_rows >= 100 and now_rows < before_rows * 0.5:
+            regressions.append(
+                {
+                    "dataset": key,
+                    "reason": f"row count dropped from {before_rows} to {now_rows} (more than half)",
+                    "previous_rows": before_rows,
+                    "current_rows": now_rows,
+                }
+            )
+
+    for key in disappeared:
+        before = previous_datasets[key]
+        before_rows = int(before.get("rows") or 0)
+        if before.get("status") == "ok" and before_rows > 0:
+            regressions.append(
+                {
+                    "dataset": key,
+                    "reason": f"disappeared from the output (previously {before_rows} rows)",
+                    "previous_rows": before_rows,
+                    "current_rows": 0,
+                }
+            )
+
+    previous_sources: dict = previous.get("sources") or {}
+    current_sources: dict = current.get("sources") or {}
+    source_regressions: list[dict[str, object]] = []
+    for source, before in previous_sources.items():
+        now = current_sources.get(source)
+        if before.get("status") == "ok" and (
+            now is None or now.get("status") not in ("ok", "unsourceable")
+        ):
+            source_regressions.append(
+                {
+                    "source": source,
+                    "reason": f"source was ok, now {now.get('status') if now else 'missing'}",
+                }
+            )
+    regressions.extend(source_regressions)
+
+    return {
+        "new_datasets": new_datasets,
+        "disappeared_datasets": disappeared,
+        "changed_files": changed_files,
+        "row_changes": row_changes,
+        "status_changes": status_changes,
+        "regressions": regressions,
+        "previous_run_present": bool(previous),
+    }
+
+
+def build_manifest(
+    *,
+    run_date: str,
+    dataset_path: str,
+    dataset_sha256: str,
+    dataset_bytes: int,
+    dataset_files: list[dict[str, object]] | None = None,
+    rows: int,
+    datasets: list[DatasetStat],
+    source_reports: list[dict[str, object]],
+) -> dict[str, object]:
+    dataset_entries = []
+    for stat in sorted(datasets, key=lambda item: (item.source, item.area, item.dataset, item.period)):
+        entry = stat.as_manifest()
+        entry["area_url"] = stat.area_url
+        dataset_entries.append(entry)
+    sources: dict[str, object] = {}
+    for report in source_reports:
+        source = str(report.get("source"))
+        entries = [item for item in datasets if item.source == source]
+        periods = sorted({item.period for item in entries if item.period})
+        urls = sorted({url for item in entries for url in item.source_urls})
+        sources[source] = {
+            "status": report.get("status"),
+            "rows": report.get("rows", 0),
+            "datasets": len(entries),
+            "periods": periods,
+            "source_urls": urls,
+            "notes": report.get("notes") or [],
+        }
+        if report.get("error"):
+            sources[source]["error"] = report.get("error")  # type: ignore[index]
+    return {
+        "name": "nhs-public-data",
+        "version": 1,
+        "run_date": run_date,
+        "license": "MIT",
+        "dataset_path": dataset_path,
+        "dataset_format": "Parquet (zstd), one tidy long dataset partitioned by source and area",
+        "dataset_sha256": dataset_sha256,
+        "dataset_bytes": dataset_bytes,
+        "dataset_file_count": len(dataset_files or []),
+        "dataset_files": dataset_files or [],
+        "rows": rows,
+        "schema": list(SCHEMA_COLUMNS),
+        "schema_types": {column: ("double" if column == "value" else "string") for column in SCHEMA_COLUMNS},
+        "source_count": len(sources),
+        "sources": sources,
+        "periods": sorted({item.period for item in datasets if item.period}),
+        "unsourceable": [
+            {
+                "source": item.get("source"),
+                "url": item.get("url"),
+                "error": item.get("error"),
+                "notes": item.get("notes") or [],
+            }
+            for item in source_reports
+            if item.get("status") in ("unsourceable", "reachable_not_collected")
+        ],
+        "datasets": dataset_entries,
+        "state_path": "data/state.json",
+        "report_paths": {"json": "data/report.json", "markdown": "data/report.md"},
+    }
+
+
+def _fmt(value: object) -> str:
+    try:
+        return f"{int(value):,}"
+    except (TypeError, ValueError):
+        return str(value)
+
+
+def markdown_report(report: dict[str, object]) -> str:
+    summary = report.get("summary") or {}
+    lines: list[str] = []
+    lines.append("# NHS public data run report")
+    lines.append("")
+    lines.append(f"- Run started: {report.get('run_started_at')}")
+    lines.append(f"- Run finished: {report.get('run_finished_at')}")
+    lines.append(f"- Duration: {report.get('duration_seconds')} seconds")
+    lines.append(f"- Mode: {'dry run (no files written)' if report.get('dry_run') else 'collection'}")
+    lines.append(f"- Rows in tidy dataset: {_fmt(report.get('rows', 0))}")
+    lines.append("")
+    lines.append("## Sources")
+    lines.append("")
+    lines.append("| Source | Status | Datasets | Files | Rows | Notes |")
+    lines.append("| --- | --- | ---: | ---: | ---: | --- |")
+    for source in report.get("sources") or []:
+        files = sum(1 for item in (report.get("files") or []) if item.get("source") == source.get("source"))
+        note = source.get("error") or "; ".join(str(item) for item in (source.get("notes") or [])[:2])
+        dataset_count = source.get("datasets_recorded", "")
+        lines.append(
+            f"| {source.get('source')} | {source.get('status')} | {dataset_count} | "
+            f"{_fmt(files)} | {_fmt(source.get('rows', 0))} | {str(note or '').replace('|', '/')} |"
+        )
+    lines.append("")
+    for item in report.get("sources") or []:
+        for key in ("notes",):
+            for note in item.get(key) or []:
+                lines.append(f"- `{item.get('source')}`: {note}")
+    if any(item.get("notes") for item in report.get("sources") or []):
+        lines.append("")
+    lines.append("")
+    if report.get("summary", {}).get("unsourceable"):
+        lines.append("## Unsourceable / not collected")
+        lines.append("")
+        for item in report.get("unsourceable") or []:
+            lines.append(f"- `{item.get('source')}`: {item.get('error')} ({item.get('url')})")
+        lines.append("")
+
+    nhse = next((item for item in report.get("sources") or [] if item.get("source") == "nhs-england"), None)
+    if nhse:
+        lines.append("## NHS England statistical work areas")
+        lines.append("")
+        lines.append(f"- Discovery method: {nhse.get('discovery')}")
+        lines.append(
+            f"- Areas: {nhse.get('areas_total')} total, {nhse.get('areas_ok')} with rows, "
+            f"{nhse.get('areas_empty')} empty, {nhse.get('areas_failed')} failed, "
+            f"{nhse.get('areas_skipped')} skipped"
+        )
+        if nhse.get("index_error"):
+            lines.append(f"- JSON index error: {nhse.get('index_error')}")
+        for note in nhse.get("notes") or []:
+            lines.append(f"- Note: {note}")
+        lines.append("")
+        lines.append("| Area | Status | Period | Rows | Files | Notes |")
+        lines.append("| --- | --- | --- | ---: | ---: | --- |")
+        for area in nhse.get("areas") or []:
+            period = (area.get("period") or {}).get("label") if area.get("period") else ""
+            note = area.get("error") or "; ".join(str(item) for item in (area.get("notes") or [])[:4])
+            lines.append(
+                f"| `{area.get('slug')}` | {area.get('status')} | {period or ''} | "
+                f"{_fmt(area.get('rows', 0))} | {len(area.get('files') or [])} | {str(note or '').replace('|', '/')} |"
+            )
+        lines.append("")
+
+    lines.append("## What was empty, skipped or failed")
+    lines.append("")
+    lines.append(f"- Empty or skipped datasets: {_fmt(summary.get('datasets_not_ok', 0))}")
+    lines.append(f"- Failed files: {_fmt(summary.get('files_failed', 0))}")
+    lines.append(f"- Files over the size guard: {_fmt(summary.get('files_skipped_oversize', 0))}")
+    lines.append(f"- Files without a published period: {_fmt(summary.get('files_skipped_no_period', 0))}")
+    lines.append(f"- Reported gaps (cells left out, not zero): {_fmt(summary.get('gaps_total', 0))}")
+    top_gaps = summary.get("gaps_top") or []
+    if top_gaps:
+        lines.append("")
+        lines.append("| Gap reason | Count |")
+        lines.append("| --- | ---: |")
+        for item in top_gaps:
+            lines.append(f"| {item.get('reason')} | {_fmt(item.get('count', 0))} |")
+    lines.append("")
+
+    more_notes: list[str] = []
+    for report_item in report.get("sources") or []:
+        source = report_item.get("source")
+        if source == "nhs-england":
+            for area in report_item.get("areas") or []:
+                for file in area.get("files") or []:
+                    if file.get("status") in ("skipped_oversize", "skipped_unsupported", "failed", "partial") or (
+                        file.get("status") == "ok" and int(file.get("rows") or 0) == 0
+                    ):
+                        more_notes.append(
+                            f"- `nhs-england/{area.get('slug')}` file {file.get('file_name')}: "
+                            f"{file.get('status')} {file.get('error') or file.get('note') or ''}"
+                        )
+        elif source == "cqc":
+            for file in report_item.get("files") or []:
+                if file.get("status") != "ok" or int(file.get("rows") or 0) == 0:
+                    more_notes.append(
+                        f"- `cqc` file {file.get('file_name')}: {file.get('status')} {file.get('error') or file.get('note') or ''}"
+                    )
+        elif source == "nhsbsa":
+            for package in report_item.get("packages") or []:
+                if package.get("status") != "ok":
+                    more_notes.append(
+                        f"- `nhsbsa/{package.get('package')}`: {package.get('status')} "
+                        f"{package.get('error') or '; '.join(str(n) for n in (package.get('notes') or [])[:2])}"
+                    )
+        elif source == "ons":
+            for dataset in report_item.get("datasets") or []:
+                if dataset.get("status") != "ok":
+                    more_notes.append(
+                        f"- `ons/{dataset.get('dataset')}`: {dataset.get('status')} "
+                        f"{dataset.get('error') or '; '.join(str(n) for n in (dataset.get('notes') or [])[:2])}"
+                    )
+    if more_notes:
+        lines.append("### Area, package and dataset notes")
+        lines.append("")
+        lines.extend(more_notes[:200])
+        if len(more_notes) > 200:
+            lines.append(f"- ... and {len(more_notes) - 200} more (see report.json)")
+        lines.append("")
+
+    changes = report.get("changes") or {}
+    lines.append("## Changes since the previous run")
+    lines.append("")
+    lines.append(f"- New datasets: {len(changes.get('new_datasets') or [])}")
+    lines.append(f"- Datasets that disappeared: {len(changes.get('disappeared_datasets') or [])}")
+    lines.append(f"- Files with a new checksum: {len(changes.get('changed_files') or [])}")
+    lines.append(f"- Datasets with a row-count change: {len(changes.get('row_changes') or [])}")
+    lines.append(f"- Regressions: {len(changes.get('regressions') or [])}")
+    for item in (changes.get("regressions") or [])[:50]:
+        lines.append(f"  - `{item.get('dataset') or item.get('source')}`: {item.get('reason')}")
+    lines.append("")
+    lines.append("## How another repo reads this")
+    lines.append("")
+    lines.append("- Data: `data/tidy/` (Parquet zstd parts, partitioned by source and area).")
+    lines.append("- Index: `data/manifest.json` (`dataset_files`, rows, periods, source URLs, checksums, run date).")
+    lines.append("- State: `data/state.json`. Report: `data/report.json` and `data/report.md`.")
+    lines.append(f"- Tidy rows: {_fmt(report.get('rows', 0))}")
+    lines.append("")
+    return "\n".join(lines)

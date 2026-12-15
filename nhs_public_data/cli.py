@@ -1,0 +1,292 @@
+"""Command line entry point: one command runs the full collection."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import time
+from collections import Counter
+from pathlib import Path
+
+from .core import PROJECT_ROOT, Collector, DatasetWriter, Options
+from .http import sha256_bytes as sha256_file_bytes, utc_now
+from .normalize import SCHEMA_COLUMNS
+from .report import build_manifest, build_state, compare_state, markdown_report
+from .sources import cqc, nhs_digital, nhsbsa, nhse, ons
+
+SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons")
+ALL_REPORT_SOURCES = SOURCE_ORDER + ("nhs-digital",)
+
+
+def _run_source(collector: Collector, source: str) -> dict[str, object]:
+    if source == "nhs-england":
+        return nhse.collect(collector)
+    if source == "cqc":
+        return cqc.collect(collector)
+    if source == "nhsbsa":
+        return nhsbsa.collect(collector)
+    if source == "ons":
+        return ons.collect(collector)
+    if source == "nhs-digital":
+        return nhs_digital.collect(collector)
+    raise ValueError(f"unknown source {source}")
+
+
+def run(options: Options) -> dict[str, object]:
+    started_at = utc_now()
+    started = time.time()
+    out_dir = Path(options.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    selected = options.sources or SOURCE_ORDER
+    log = collector_print = lambda message: print(message, flush=True)
+
+    state_path = out_dir / "state.json"
+    previous_state: dict = {}
+    if state_path.exists():
+        try:
+            previous_state = json.loads(state_path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            previous_state = {}
+
+    writer = None if options.dry_run else DatasetWriter(out_dir)
+    collector = Collector(options, writer=writer, log=log)
+    source_reports: list[dict[str, object]] = []
+    collector.log(
+        f"Starting collection: sources={','.join(selected)}, max_file_mb={options.max_file_mb}, "
+        f"dry_run={options.dry_run}"
+    )
+    for source in selected:
+        source_started = time.time()
+        try:
+            report = _run_source(collector, source)
+        except Exception as error:  # noqa: BLE001 - one source must not stop the rest
+            report = {
+                "source": source,
+                "status": "failed",
+                "rows": 0,
+                "error": f"{type(error).__name__}: {error}",
+                "notes": ["Unexpected error; the other sources still ran."],
+            }
+            collector.log(f"{source}: FAILED {report['error']}")
+        report["seconds"] = round(time.time() - source_started, 1)
+        source_reports.append(report)
+
+    # Always probe the blocked NHS Digital source when running the full set.
+    if options.sources is None:
+        source_started = time.time()
+        digital_report = nhs_digital.collect(collector)
+        digital_report["seconds"] = round(time.time() - source_started, 1)
+        source_reports.append(digital_report)
+
+    dataset_files: list[dict[str, object]] = []
+    if writer is not None:
+        parts = writer.close()
+        dataset_files = [
+            {
+                "path": "data/" + str(part["path"]),
+                "source": part["source"],
+                "area": part["area"],
+                "rows": part["rows"],
+                "bytes": part["bytes"],
+                "sha256": part["sha256"],
+            }
+            for part in parts
+        ]
+        fingerprint = "\n".join(
+            f"{item['path']}:{item['sha256']}" for item in sorted(dataset_files, key=lambda item: str(item["path"]))
+        )
+        dataset_sha256 = sha256_file_bytes(fingerprint.encode("utf-8")) if dataset_files else ""
+        dataset_bytes = sum(int(item["bytes"]) for item in dataset_files)
+    else:
+        dataset_sha256 = ""
+        dataset_bytes = 0
+
+    datasets = list(collector.datasets.values())
+    for report in source_reports:
+        report["datasets_recorded"] = sum(1 for stat in datasets if stat.source == report.get("source"))
+    nhse_report = next((item for item in source_reports if item.get("source") == "nhs-england"), None)
+    skipped_no_period = 0
+    if nhse_report:
+        for area in nhse_report.get("areas") or []:
+            skipped_no_period += sum(
+                1 for item in area.get("skipped_files") or [] if item.get("note") == "no published period"
+            )
+    run_date = utc_now()
+    current_state = build_state(datasets, source_reports, updated_at=run_date)
+    changes = compare_state(previous_state, current_state)
+
+    # Summary and gap counts.
+    gaps = Counter()
+    for stat in datasets:
+        for reason, count in stat.gaps.items():
+            gaps[reason] += count
+    files = []
+    for report in source_reports:
+        source = report.get("source")
+        if source == "nhs-england":
+            for area in report.get("areas") or []:
+                files.extend(area.get("files") or [])
+        elif source in ("cqc", "nhsbsa", "ons"):
+            if source == "nhsbsa":
+                for package in report.get("packages") or []:
+                    files.extend(package.get("files") or [])
+            elif source == "ons":
+                for dataset in report.get("datasets") or []:
+                    files.extend(dataset.get("files") or [])
+            else:
+                files.extend(report.get("files") or [])
+    file_statuses = Counter(str(item.get("status")) for item in files)
+    files_failed = sum(1 for item in files if item.get("status") == "failed")
+    summary = {
+        "sources_total": len(source_reports),
+        "sources_ok": sum(1 for item in source_reports if item.get("status") == "ok"),
+        "sources_failed": sum(1 for item in source_reports if item.get("status") == "failed"),
+        "sources_empty": sum(1 for item in source_reports if item.get("status") == "empty"),
+        "sources_unsourceable": sum(
+            1 for item in source_reports if item.get("status") == "unsourceable"
+        ),
+        "datasets_total": len(datasets),
+        "datasets_ok": sum(1 for item in datasets if item.status == "ok" and item.rows > 0),
+        "datasets_not_ok": sum(
+            1 for item in datasets if not (item.status == "ok" and item.rows > 0)
+        ),
+        "files_total": len(files),
+        "files_downloaded": collector.files_downloaded,
+        "files_cached": collector.files_cached,
+        "files_failed": files_failed,
+        "files_skipped_oversize": file_statuses.get("skipped_oversize", 0),
+        "files_skipped_no_period": skipped_no_period,
+        "requests_made": collector.fetcher.requests_made,
+        "gaps_total": sum(gaps.values()),
+        "gaps_top": [
+            {"reason": reason, "count": count}
+            for reason, count in gaps.most_common(15)
+        ],
+    }
+    regressions = changes.get("regressions") or []
+    report: dict[str, object] = {
+        "run_started_at": started_at,
+        "run_finished_at": utc_now(),
+        "duration_seconds": round(time.time() - started, 1),
+        "command": "python -m nhs_public_data collect",
+        "dry_run": options.dry_run,
+        "rows": collector.rows if not options.dry_run else 0,
+        "schema": list(SCHEMA_COLUMNS),
+        "dataset_path": "data/tidy",
+        "dataset_sha256": dataset_sha256,
+        "dataset_bytes": dataset_bytes,
+        "dataset_files": dataset_files,
+        "summary": summary,
+        "sources": source_reports,
+        "unsourceable": [
+            {
+                "source": item.get("source"),
+                "url": item.get("url"),
+                "error": item.get("error"),
+                "notes": item.get("notes") or [],
+            }
+            for item in source_reports
+            if item.get("status") in ("unsourceable", "reachable_not_collected")
+        ],
+        "changes": changes,
+        "gaps": [
+            {"source": stat.source, "area": stat.area, "dataset": stat.dataset, "period": stat.period, "gaps": stat.gaps}
+            for stat in datasets
+            if stat.gaps
+        ],
+        "files": [
+            {
+                "source": item.get("source"),
+                "url": item.get("url"),
+                "sha256": item.get("sha256"),
+                "status": item.get("status"),
+                "rows": item.get("rows", 0),
+                "note": item.get("note") or item.get("error") or "",
+            }
+            for item in files
+        ],
+        "exit_code": 2 if regressions else 0,
+    }
+
+    if not options.dry_run:
+        manifest = build_manifest(
+            run_date=run_date,
+            dataset_path="data/tidy",
+            dataset_sha256=dataset_sha256,
+            dataset_bytes=dataset_bytes,
+            dataset_files=dataset_files,
+            rows=collector.rows,
+            datasets=datasets,
+            source_reports=source_reports,
+        )
+        (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+        state_path.write_text(json.dumps(current_state, indent=2), encoding="utf-8")
+    (out_dir / "report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    (out_dir / "report.md").write_text(markdown_report(report), encoding="utf-8")
+
+    collector.log(
+        f"Finished in {report['duration_seconds']}s: {collector.rows:,} rows, "
+        f"{len(datasets)} datasets, {summary['files_downloaded']} downloaded, "
+        f"{summary['files_cached']} from cache, {len(regressions)} regression(s)"
+    )
+    for regression in regressions:
+        collector.log(
+            f"REGRESSION: {regression.get('dataset') or regression.get('source')}: {regression.get('reason')}"
+        )
+    return report
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="python -m nhs_public_data",
+        description="Collect public NHS and health data into one tidy dataset with source links.",
+    )
+    subparsers = parser.add_subparsers(dest="command")
+    for name in ("collect", "run"):
+        sub = subparsers.add_parser(name, help="run the collection (default)")
+        sub.add_argument("--out-dir", default=str(PROJECT_ROOT / "data"), help="output folder")
+        sub.add_argument("--cache-dir", default=str(PROJECT_ROOT / ".cache" / "downloads"), help="download cache folder")
+        sub.add_argument("--max-file-mb", type=float, default=50.0, help="skip files above this size and report them (0 = no guard)")
+        sub.add_argument("--refresh", action="store_true", help="ignore the cache and fetch every file again")
+        sub.add_argument("--no-revalidate", action="store_true", help="trust cached URLs without a conditional GET")
+        sub.add_argument("--delay", type=float, default=0.5, help="seconds between HTTP requests")
+        sub.add_argument("--timeout", type=int, default=60, help="HTTP timeout in seconds")
+        sub.add_argument("--attempts", type=int, default=4, help="HTTP attempts per request")
+        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons")
+        sub.add_argument("--area-filter", default=None, help="only NHS England areas whose slug contains this text")
+        sub.add_argument("--dry-run", action="store_true", help="discover only; do not write the dataset or state")
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv[0].startswith("-"):
+        argv = ["collect", *argv]
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    sources = None
+    if args.sources:
+        sources = tuple(item.strip() for item in args.sources.split(",") if item.strip())
+        unknown = [item for item in sources if item not in SOURCE_ORDER]
+        if unknown:
+            parser.error(f"unknown source(s): {', '.join(unknown)}")
+    options = Options(
+        out_dir=Path(args.out_dir),
+        cache_dir=Path(args.cache_dir),
+        max_file_mb=args.max_file_mb,
+        refresh=args.refresh,
+        revalidate=not args.no_revalidate,
+        delay=args.delay,
+        timeout=args.timeout,
+        attempts=args.attempts,
+        dry_run=args.dry_run,
+        sources=sources,
+        area_filter=args.area_filter,
+    )
+    report = run(options)
+    return int(report.get("exit_code") or 0)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
