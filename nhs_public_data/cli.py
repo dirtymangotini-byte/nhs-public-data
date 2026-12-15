@@ -84,7 +84,7 @@ def run(options: Options) -> dict[str, object]:
         parts = writer.close()
         dataset_files = [
             {
-                "path": "data/" + str(part["path"]),
+                "path": "data/tidy/" + str(part["path"]),
                 "source": part["source"],
                 "area": part["area"],
                 "rows": part["rows"],
