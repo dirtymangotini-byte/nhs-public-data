@@ -1,0 +1,80 @@
+name: Collect NHS public data
+
+on:
+  schedule:
+    # 05:17 UTC every day (early morning UK time, after the previous day's
+    # NHS England / CQC / NHSBSA / ONS publications).
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      max_file_mb:
+        description: "Skip files larger than this size (MB); 0 = no guard"
+        required: false
+        default: "50"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nhs-public-data-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore download cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/downloads
+          key: nhs-public-data-downloads-${{ github.run_id }}
+          restore-keys: |
+            nhs-public-data-downloads-
+
+      - name: Run collection
+        env:
+          MAX_FILE_MB: ${{ inputs.max_file_mb || '50' }}
+        run: |
+          python -m nhs_public_data collect \
+            --out-dir data \
+            --cache-dir .cache/downloads \
+            --max-file-mb "$MAX_FILE_MB"
+
+      - name: Run tests
+        run: python -m pytest -q
+
+      - name: Commit updated outputs when they change
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+          else
+            git commit -m "Update NHS public data snapshot ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Upload run report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-report-${{ github.run_id }}
+          path: |
+            data/report.json
+            data/report.md
+          if-no-files-found: ignore
