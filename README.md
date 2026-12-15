@@ -58,7 +58,7 @@ Do not hard-code cell positions or scrape the source again. Read the manifest an
 
 1. Fetch `data/manifest.json` (raw URL `https://raw.githubusercontent.com/dirtymangotini-byte/nhs-public-data/main/data/manifest.json`).
 2. Use `dataset_files` (or the `datasets` map) to choose parts. Each entry has `path`, `source`, `area`, `rows`, `bytes` and `sha256`.
-3. Download the part paths from `data/<path>` or read `data/tidy/` directly when the repo is cloned.
+3. Use each `path` relative to the repo root (for example `data/tidy/source=.../part-000.parquet`), fetch it from `https://raw.githubusercontent.com/dirtymangotini-byte/nhs-public-data/main/<path>`, or read it directly when the repo is cloned.
 4. Read the Parquet parts and filter on `source`, `area`, `dataset`, `period`, `metric`, `org_code` or `geography_level`.
 
 ```python
@@ -126,7 +126,20 @@ Tests cover period parsing, value normalisation (zeros, null markers, numeric pa
 
 ## Current snapshot
 
-<!--SNAPSHOT-->
+Snapshot from **15 December 2026** (run date `2026-12-15T22:49:53Z`, built by GitHub Actions run 49664749193):
+
+- **26,325,784 rows** across **183 datasets** in **112 Parquet files** (51,910,073 bytes, about 49.5 MiB), with **0 regressions**.
+- Every row has its source URL, source file SHA-256 and fetch timestamp.
+
+| Source | Status | Rows | Coverage |
+| --- | --- | ---: | --- |
+| NHS England | ok | 17,368,583 | 63 work areas: 50 with data, 13 empty; 103 datasets |
+| CQC | ok | 396,140 | 2 datasets: locations directory and latest ratings |
+| NHSBSA | ok | 8,465,465 | 20 curated packages: 17 with data, 3 empty; 67 datasets |
+| ONS | ok | 95,596 | 11 health-related datasets, all with data |
+| NHS England Digital / NHS Digital | unsourceable | 0 | HTTP 403 browser challenge; listed in `unsourceable` |
+
+Gap accounting for the same snapshot: **6,679,301 cells** were left out rather than invented. The largest reasons were blank cell (6,484,217), not a number (135,741), source marker `-` (40,110), source marker `*` (13,082), blank or placeholder CQC rating (4,709), and source marker `[x]` (800). Legacy `.xls` files, 272 files with no published period, three NHSBSA packages with no eligible CSV under the size guard, and one unreadable CYPED workbook are listed in `data/report.json` / `data/report.md`.
 
 ## Limitations and gaps
 
