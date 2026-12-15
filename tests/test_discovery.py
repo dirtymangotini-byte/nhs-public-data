@@ -308,6 +308,31 @@ def test_ons_health_filter_and_aliases():
     assert aliases == {"v4_2": "Percentage", "time": "Time", "yyyy-qq": "Period"}
 
 
+def test_ons_latest_skips_placeholder_rows(tmp_path):
+    path = tmp_path / "weekly-deaths-region.csv"
+    path.write_text(
+        "v4_1,Data Marking,calendar-years,Time,administrative-geography,Geography,week-number,Week,cause-of-death,CauseOfDeath\n"
+        "18,,2025,2025,E92000001,England,week-52,Week 52,deaths-due-to-covid-19,Deaths due to COVID-19\n"
+        ",x,2026,2026,E92000001,England,week-52,Week 52,deaths-due-to-covid-19,Deaths due to COVID-19\n",
+        encoding="utf-8",
+    )
+    aliases = ons.csvw_aliases(
+        {
+            "tableSchema": {
+                "columns": [
+                    {"name": "Value", "titles": "v4_1"},
+                    {"name": "Calendar years", "titles": "calendar-years"},
+                    {"name": "Week number", "titles": "week-number"},
+                ]
+            }
+        }
+    )
+    latest, _ = ons.find_latest_period(path, aliases)
+    assert latest is not None and latest.label == "2025-W52"
+    rows = list(ons.filtered_rows(path, aliases, latest))
+    assert len(rows) == 2  # header plus the published row, not the placeholder
+
+
 def test_nhs_digital_unsourceable_is_reported():
     class BlockedFetcher:
         def get_text(self, url, **kwargs):

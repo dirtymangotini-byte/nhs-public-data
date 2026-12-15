@@ -16,7 +16,7 @@ from urllib.parse import urlparse
 
 from ..core import Collector
 from ..http import FetchError
-from ..normalize import FileResult, RowContext, clean, compact, process_table
+from ..normalize import FileResult, RowContext, clean, compact, parse_number, process_table
 from ..periods import Period, latest_period, parse_period
 
 API_BASE = "https://api.beta.ons.gov.uk/v1"
@@ -181,6 +181,21 @@ def _open_ons_csv(path: Path):
     return handle, reader, header
 
 
+def _has_numeric_value(row: list[str], skip_indexes: set[int]) -> bool:
+    """True when a row carries at least one published number.
+
+    ONS weekly-deaths files include placeholder rows for future weeks with a
+    blank value and a data marking of ``x``. Those rows must not win latest
+    period selection over the newest week that actually has figures. Time and
+    week columns are skipped so a year or week number does not count as a value.
+    """
+    return any(
+        parse_number(cell) is not None
+        for index, cell in enumerate(row)
+        if index not in skip_indexes
+    )
+
+
 def find_latest_period(
     path: Path, aliases: dict[str, str] | None = None
 ) -> tuple[Period | None, int]:
@@ -194,9 +209,10 @@ def find_latest_period(
         if not time_cols and not week_cols:
             return None, 0
         periods: list[Period] = []
+        skip_indexes = set(time_cols) | set(week_cols)
         for row in reader:
             period = _row_period(row, time_cols, week_cols)
-            if period is not None:
+            if period is not None and _has_numeric_value(row, skip_indexes):
                 periods.append(period)
         return latest_period(periods), len(time_cols) + len(week_cols)
     finally:
@@ -275,7 +291,7 @@ def collect(collector: Collector, *, api_base: str = API_BASE) -> dict[str, obje
     try:
         matches = discover_datasets(collector.fetcher, api_base=api_base)
     except FetchError as error:
-        report["error"] = f"OMS dataset index could not be read: {error}"
+        report["error"] = f"ONS dataset index could not be read: {error}"
         return report
     report["datasets_found"] = len(matches)
     max_bytes = int(collector.options.max_file_mb * 1024 * 1024) if collector.options.max_file_mb > 0 else None
