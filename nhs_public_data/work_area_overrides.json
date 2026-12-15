@@ -1,0 +1,24 @@
+{
+  "$comment": "Overrides for NHS England statistical work areas. Keys are slugs from the statistical work areas index. Available fields: skip (true drops the area), reason (shown in the report), file_pattern (regular expression on the file name), dataset (name to use instead of the file name).",
+  "$seed_comment": "Seed areas used only when the JSON index cannot be read. This list is deliberately small: it is insurance, not a second copy of the areas.",
+  "seeds": [
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/bed-availability-and-occupancy/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/cancer-waiting-times/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostic-waiting-times-and-activity/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/critical-care-capacity/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/discharge-delays/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/cancelled-elective-operations/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/community-health-services-waiting-lists/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostic-imaging-dataset/",
+    "https://www.england.nhs.uk/statistics/statistical-work-areas/patient-safety/"
+  ],
+  "areas": {
+    "rtt-waiting-times": {
+      "reason": "The latest month publishes a full CSV ZIP that holds all RTT tables. The separate provider and commissioner extracts repeat those rows, so the complete CSV file is preferred and the extracts are reported as skipped duplicates.",
+      "file_pattern": "(?i)^Full[-_ ]?CSV"
+    }
+  }
+}
