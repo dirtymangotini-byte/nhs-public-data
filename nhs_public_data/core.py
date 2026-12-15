@@ -1,0 +1,452 @@
+"""Shared collection state, output writer and helpers for all sources."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import shutil
+import time
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Callable
+from urllib.parse import urlparse
+
+from .http import CachedFile, FetchError, Fetcher, FileCache, FileTooLarge, FetchPolicy, utc_now
+from .normalize import SCHEMA_COLUMNS, FileResult, RowContext, process_file
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+
+@dataclass
+class Options:
+    out_dir: Path = PROJECT_ROOT / "data"
+    cache_dir: Path = PROJECT_ROOT / ".cache" / "downloads"
+    max_file_mb: float = 50.0
+    refresh: bool = False
+    revalidate: bool = True
+    delay: float = 0.5
+    timeout: int = 60
+    attempts: int = 4
+    dry_run: bool = False
+    sources: tuple[str, ...] | None = None
+    area_filter: str | None = None
+
+
+@dataclass
+class DatasetStat:
+    source: str
+    area: str
+    dataset: str
+    period: str
+    rows: int = 0
+    rows_in: int = 0
+    metrics: set[str] = field(default_factory=set)
+    source_urls: list[str] = field(default_factory=list)
+    file_sha256: list[str] = field(default_factory=list)
+    gaps: dict[str, int] = field(default_factory=dict)
+    status: str = "ok"
+    note: str = ""
+    area_url: str = ""
+
+    def as_manifest(self) -> dict[str, object]:
+        return {
+            "source": self.source,
+            "area": self.area,
+            "dataset": self.dataset,
+            "period": self.period,
+            "rows": self.rows,
+            "rows_in": self.rows_in,
+            "metrics": len(self.metrics),
+            "source_urls": self.source_urls,
+            "file_sha256": self.file_sha256,
+            "status": self.status,
+            "note": self.note,
+        }
+
+
+def _parquet_schema():
+    import pyarrow as pa
+
+    fields = []
+    for column in SCHEMA_COLUMNS:
+        if column == "value":
+            fields.append((column, pa.float64()))
+        else:
+            fields.append((column, pa.string()))
+    return pa.schema(fields)
+
+
+class _PartWriter:
+    def __init__(self, path: Path, source: str, area: str, part_index: int, *, row_group_size: int, rows_per_part: int) -> None:
+        import pyarrow.parquet as pq
+
+        self.path = path
+        self.source = source
+        self.area = area
+        self.part_index = part_index
+        self.row_group_size = row_group_size
+        self.rows_per_part = rows_per_part
+        self.schema = _parquet_schema()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        self.writer = pq.ParquetWriter(str(path), self.schema, compression="zstd", compression_level=3)
+        self.columns: dict[str, list[object]] = {column: [] for column in SCHEMA_COLUMNS}
+        self.buffered = 0
+        self.rows = 0
+        self.closed = False
+
+    def append(self, row: dict[str, object]) -> None:
+        for column in SCHEMA_COLUMNS:
+            value = row.get(column, "")
+            if column == "value":
+                self.columns[column].append(float(value) if value not in ("", None) else None)
+            else:
+                self.columns[column].append(None if value in ("", None) else str(value))
+        self.buffered += 1
+        self.rows += 1
+        if self.buffered >= self.row_group_size:
+            self.flush()
+
+    def flush(self) -> None:
+        if not self.buffered:
+            return
+        import pyarrow as pa
+
+        arrays = [pa.array(self.columns[column], type=self.schema.field(column).type) for column in SCHEMA_COLUMNS]
+        table = pa.Table.from_arrays(arrays, schema=self.schema)
+        self.writer.write_table(table)
+        for column in SCHEMA_COLUMNS:
+            self.columns[column].clear()
+        self.buffered = 0
+
+    def close(self) -> dict[str, object]:
+        if self.closed:
+            return self.info()
+        self.flush()
+        self.writer.close()
+        self.closed = True
+        return self.info()
+
+    def info(self) -> dict[str, object]:
+        digest = hashlib.sha256(self.path.read_bytes()).hexdigest() if self.path.exists() else ""
+        return {
+            "path": str(self.path),
+            "source": self.source,
+            "area": self.area,
+            "part": self.part_index,
+            "rows": self.rows,
+            "bytes": self.path.stat().st_size if self.path.exists() else 0,
+            "sha256": digest,
+        }
+
+
+class DatasetWriter:
+    """Stream tidy rows into Parquet parts under data/tidy.
+
+    One dataset, partitioned by source and area. Every part holds a row group
+    stream so large tables never sit in memory. The old tidy folder is only
+    replaced after a clean finish.
+    """
+
+    def __init__(
+        self,
+        out_dir: Path,
+        *,
+        row_group_size: int = 50_000,
+        rows_per_part: int = 500_000,
+    ) -> None:
+        self.out_dir = Path(out_dir)
+        self.final_dir = self.out_dir / "tidy"
+        self.tmp_dir = self.out_dir / "tidy.part"
+        if self.tmp_dir.exists():
+            shutil.rmtree(self.tmp_dir)
+        self.tmp_dir.mkdir(parents=True, exist_ok=True)
+        self.row_group_size = row_group_size
+        self.rows_per_part = rows_per_part
+        self.parts: dict[tuple[str, str], _PartWriter] = {}
+        self.finished_parts: list[dict[str, object]] = []
+        self.next_index: dict[tuple[str, str], int] = {}
+        self.rows = 0
+        self.closed = False
+
+    def _start_part(self, source: str, area: str) -> _PartWriter:
+        key = (source, area)
+        index = self.next_index.get(key, 0)
+        self.next_index[key] = index + 1
+        source_dir = re.sub(r"[^a-z0-9-]+", "-", source.lower()).strip("-") or "source"
+        area_dir = re.sub(r"[^a-z0-9-]+", "-", area.lower()).strip("-") or "area"
+        path = self.tmp_dir / f"source={source_dir}" / f"area={area_dir}" / f"part-{index:03d}.parquet"
+        writer = _PartWriter(
+            path,
+            source,
+            area,
+            index,
+            row_group_size=self.row_group_size,
+            rows_per_part=self.rows_per_part,
+        )
+        self.parts[key] = writer
+        return writer
+
+    def write(self, row: dict[str, object]) -> None:
+        source = str(row.get("source") or "unknown")
+        area = str(row.get("area") or "unknown")
+        key = (source, area)
+        writer = self.parts.get(key)
+        if writer is None:
+            writer = self._start_part(source, area)
+        writer.append(row)
+        self.rows += 1
+        if writer.rows >= self.rows_per_part:
+            info = writer.close()
+            self.finished_parts.append(info)
+            self.parts.pop(key, None)
+
+    def close(self) -> list[dict[str, object]]:
+        if self.closed:
+            return self.finished_parts
+        for key in list(self.parts):
+            info = self.parts[key].close()
+            self.finished_parts.append(info)
+        self.parts.clear()
+        if self.final_dir.exists():
+            shutil.rmtree(self.final_dir)
+        self.tmp_dir.replace(self.final_dir)
+        # Rewrite paths relative to the output folder, using forward slashes.
+        parts: list[dict[str, object]] = []
+        for info in sorted(self.finished_parts, key=lambda item: (str(item["source"]), str(item["area"]), int(item["part"]))):
+            relative = Path(str(info["path"])).relative_to(self.tmp_dir).as_posix()
+            parts.append(
+                {
+                    "path": relative,
+                    "source": info["source"],
+                    "area": info["area"],
+                    "rows": info["rows"],
+                    "bytes": info["bytes"],
+                    "sha256": info["sha256"],
+                }
+            )
+        self.finished_parts = parts
+        self.closed = True
+        return parts
+
+
+def dataset_name_from_url(url: str, area: str) -> str:
+    name = Path(urlparse(url).path).stem
+    name = re.sub(r"(?i)(^|[-_ ])(csv|xlsx|xls|ods|zip|final|finalised|revised|provisional|update|updated|data)(?=$|[-_ ])", " ", name)
+    name = re.sub(r"(?i)\b\d+(\.\d+)?\s?(kb|mb|gb)\b", " ", name)
+    name = re.sub(r"[-_ ]+", " ", name).strip()
+    return name or area
+
+
+class Collector:
+    """Runs sources, streams rows and records every result and gap."""
+
+    def __init__(
+        self,
+        options: Options,
+        *,
+        writer: DatasetWriter | None = None,
+        log: Callable[[str], None] | None = None,
+        sleep=time.sleep,
+    ) -> None:
+        self.options = options
+        self.log = log or (lambda message: print(message, flush=True))
+        self.fetcher = Fetcher(
+            FetchPolicy(
+                delay=options.delay,
+                timeout=options.timeout,
+                attempts=options.attempts,
+            ),
+            sleep=sleep,
+            log=self.log,
+        )
+        self.cache = FileCache(options.cache_dir, revalidate=options.revalidate)
+        self.writer = writer
+        self.datasets: dict[tuple[str, str, str, str], DatasetStat] = {}
+        self.source_reports: dict[str, dict[str, object]] = {}
+        self.rows = 0
+        self.files_downloaded = 0
+        self.files_cached = 0
+        self.dry_run = options.dry_run
+
+    def emit(self, row: dict[str, object]) -> None:
+        if self.writer is not None:
+            self.writer.write(row)
+        self.rows += 1
+
+    def download(self, source: str, url: str) -> CachedFile:
+        max_bytes = int(self.options.max_file_mb * 1024 * 1024) if self.options.max_file_mb > 0 else None
+        cached = self.cache.fetch(
+            self.fetcher,
+            source=source,
+            url=url,
+            refresh=self.options.refresh,
+            max_bytes=max_bytes,
+        )
+        if cached.from_cache:
+            self.files_cached += 1
+        else:
+            self.files_downloaded += 1
+        return cached
+
+    def record_file(
+        self,
+        *,
+        source: str,
+        area: str,
+        dataset: str,
+        period_label: str,
+        url: str,
+        area_url: str = "",
+        cached: CachedFile | None = None,
+        result: FileResult | None = None,
+        status: str | None = None,
+        note: str = "",
+        sha256: str = "",
+    ) -> DatasetStat:
+        key = (source, area, dataset, period_label)
+        stat = self.datasets.get(key)
+        if stat is None:
+            stat = DatasetStat(
+                source=source,
+                area=area,
+                dataset=dataset,
+                period=period_label,
+                area_url=area_url,
+                status="ok",
+            )
+            self.datasets[key] = stat
+        if url and url not in stat.source_urls:
+            stat.source_urls.append(url)
+        checksum = (cached.sha256 if cached else "") or sha256
+        if checksum and checksum not in stat.file_sha256:
+            stat.file_sha256.append(checksum)
+        if result is not None:
+            stat.rows += result.rows_out
+            stat.rows_in += result.rows_in
+            stat.metrics.update(result.metrics)
+            for reason, count in result.gaps.items():
+                stat.gaps[reason] = stat.gaps.get(reason, 0) + count
+            if result.error:
+                stat.status = "partial" if stat.rows else "failed"
+                stat.note = result.error
+            elif result.rows_out == 0 and status is None:
+                if stat.status == "ok":
+                    stat.status = "empty"
+                stat.note = "; ".join(result.notes[:3]) or "no numeric metric rows"
+        if status and status != "ok":
+            if status == "failed":
+                stat.status = "failed"
+            elif status in ("empty", "skipped_oversize", "skipped_no_period", "skipped_unsupported", "skipped_duplicate") and stat.status == "ok":
+                stat.status = status
+        if note:
+            stat.note = f"{stat.note}; {note}" if stat.note and note not in stat.note else note
+        return stat
+
+    def process_download(
+        self,
+        *,
+        source: str,
+        area: str,
+        dataset: str,
+        period_label: str,
+        url: str,
+        period,
+        area_url: str = "",
+        column_aliases: dict[str, str] | None = None,
+    ) -> dict[str, object]:
+        """Download (or reuse) and parse one file. Returns a file report dict."""
+        entry: dict[str, object] = {
+            "url": url,
+            "file_name": Path(urlparse(url).path).name,
+            "format": Path(urlparse(url).path).suffix.lower().lstrip("."),
+            "status": "ok",
+            "sha256": "",
+            "bytes": 0,
+            "from_cache": False,
+            "rows": 0,
+            "rows_in": 0,
+            "gaps": {},
+            "metrics": 0,
+            "note": "",
+            "error": None,
+        }
+        if self.dry_run:
+            entry["status"] = "discovered"
+            return entry
+
+        try:
+            cached = self.download(source, url)
+        except FileTooLarge as error:
+            entry["status"] = "skipped_oversize"
+            entry["error"] = str(error)
+            entry["note"] = f"over the {self.options.max_file_mb:g} MB file guard; listed as a gap"
+            self.record_file(
+                source=source,
+                area=area,
+                dataset=dataset,
+                period_label=period_label,
+                url=url,
+                area_url=area_url,
+                status="skipped_oversize",
+                note=entry["note"],
+            )
+            return entry
+        except (FetchError, OSError) as error:
+            entry["status"] = "failed"
+            entry["error"] = str(error)
+            self.record_file(
+                source=source,
+                area=area,
+                dataset=dataset,
+                period_label=period_label,
+                url=url,
+                area_url=area_url,
+                status="failed",
+                note=str(error),
+            )
+            return entry
+        entry.update(
+            {
+                "sha256": cached.sha256,
+                "bytes": cached.bytes,
+                "from_cache": cached.from_cache,
+                "fetched_at": cached.fetched_at,
+                "changed": cached.changed,
+            }
+        )
+        context = RowContext(
+            source=source,
+            area=area,
+            dataset=dataset,
+            period=period,
+            source_url=url,
+            sha256=cached.sha256,
+            fetched_at=cached.fetched_at,
+            column_aliases=column_aliases or {},
+        )
+        result = process_file(cached.path, context, self.emit)
+        entry.update(
+            {
+                "status": "ok" if not result.error else ("partial" if result.rows_out else "failed"),
+                "rows": result.rows_out,
+                "rows_in": result.rows_in,
+                "gaps": result.gaps,
+                "metrics": len(result.metrics),
+                "note": "; ".join(result.notes),
+                "error": result.error,
+            }
+        )
+        self.record_file(
+            source=source,
+            area=area,
+            dataset=dataset,
+            period_label=period_label,
+            url=url,
+            area_url=area_url,
+            cached=cached,
+            result=result,
+            status=entry["status"] if entry["status"] != "ok" else None,
+            note="; ".join(result.notes),
+        )
+        return entry
