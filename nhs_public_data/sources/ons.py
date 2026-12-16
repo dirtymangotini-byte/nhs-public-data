@@ -15,15 +15,16 @@ from typing import Iterator
 from urllib.parse import urlparse
 
 from ..core import Collector
-from ..http import FetchError
-from ..normalize import FileResult, RowContext, clean, compact, parse_number, process_table
+from ..http import FetchError, url_filename
+from ..normalize import FileResult, RowContext, clean, compact, parse_number, process_file, process_table
 from ..periods import Period, latest_period, parse_period
 
 API_BASE = "https://api.beta.ons.gov.uk/v1"
 HEALTH_RE = re.compile(
     r"health|death|mortality|wellbeing|well-being|mental|cancer|disab|"
     r"\bcare\b|hospital|sickness|life expectancy|drug|alcohol|smoking|"
-    r"obes|vaccin|infect|disease|suicide|dementia|unpaid care",
+    r"obes|vaccin|infect|disease|suicide|dementia|unpaid care|"
+    r"population estimate|population estimates|ageing population",
     re.I,
 )
 # Census topic summaries (TS/RM/ST ids) are population census tables, not
@@ -33,6 +34,53 @@ MAX_PAGES = 10
 VALUE_CODE_RE = re.compile(r"^v\d+_\d+$", re.I)
 WEEK_VALUE_RE = re.compile(r"week[-\s]?(\d{1,2})", re.I)
 YEAR_RE = re.compile(r"\b(20\d{2})\b")
+
+# A small set of ONS releases that are not exposed as a beta-API dataset, or
+# whose CSV/API shape is simpler than the API download. Each keeps its own
+# source URL and licence in the manifest.
+CURATED_CSV: tuple[dict[str, object], ...] = (
+    {
+        "dataset": "healthy-life-expectancy-male",
+        "title": "Healthy life expectancy at birth, male",
+        "url": "https://ons.gov.uk/explore-local-statistics/api/v1/data/healthy-life-expectancy-male.csv?time=all",
+        "aliases": {
+            "areacd": "Area Code",
+            "areanm": "Area Name",
+            "period": "Period",
+            "value": "Value",
+            "lci_95": "Lower CI 95",
+            "uci_95": "Upper CI 95",
+        },
+    },
+    {
+        "dataset": "healthy-life-expectancy-female",
+        "title": "Healthy life expectancy at birth, female",
+        "url": "https://ons.gov.uk/explore-local-statistics/api/v1/data/healthy-life-expectancy-female.csv?time=all",
+        "aliases": {
+            "areacd": "Area Code",
+            "areanm": "Area Name",
+            "period": "Period",
+            "value": "Value",
+            "lci_95": "Lower CI 95",
+            "uci_95": "Upper CI 95",
+        },
+    },
+    {
+        "dataset": "population-estimates-timeseries",
+        "title": "Population estimates time series",
+        "url": "https://ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatestimeseriesdataset/current/pop.csv",
+        "aliases": {"Title": "Period"},
+    },
+)
+
+CURATED_FILES: tuple[dict[str, object], ...] = (
+    {
+        "dataset": "avoidable-mortality",
+        "title": "Avoidable mortality in the UK: 2025",
+        "url": "https://ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityintheuk/2025/avoidablemortality2025.xlsx",
+        "period": "2025",
+    },
+)
 
 
 def is_health_dataset(dataset_id: str, title: str) -> bool:
@@ -293,7 +341,7 @@ def collect(collector: Collector, *, api_base: str = API_BASE) -> dict[str, obje
     except FetchError as error:
         report["error"] = f"ONS dataset index could not be read: {error}"
         return report
-    report["datasets_found"] = len(matches)
+    report["datasets_found"] = len(matches) + len(CURATED_CSV) + len(CURATED_FILES)
     max_bytes = int(collector.options.max_file_mb * 1024 * 1024) if collector.options.max_file_mb > 0 else None
     rows_total = 0
     ok_count = 0
@@ -394,7 +442,7 @@ def collect(collector: Collector, *, api_base: str = API_BASE) -> dict[str, obje
         period_label = latest.label if latest else (release_period.label if release_period else "")
         file_entry = {
             "url": url,
-            "file_name": Path(urlparse(url).path).name,
+            "file_name": url_filename(url),
             "format": "csv",
             "status": "ok" if not result.error else ("partial" if result.rows_out else "failed"),
             "sha256": cached.sha256,
@@ -423,6 +471,154 @@ def collect(collector: Collector, *, api_base: str = API_BASE) -> dict[str, obje
             period_label=period_label,
             url=url,
             area_url=str(entry["api_url"]),
+            cached=cached,
+            result=result,
+            status=file_entry["status"] if file_entry["status"] != "ok" else None,
+            note="; ".join(result.notes),
+        )
+        collector.log(f"ons {dataset_id}: {entry['status']} {result.rows_out:,} rows ({period_label})")
+        report["datasets"].append(entry)  # type: ignore[union-attr]
+
+    # Curated ONS releases that are not in the beta-API dataset index.
+    for spec in CURATED_CSV:
+        dataset_id = str(spec["dataset"])
+        url = str(spec["url"])
+        entry = {
+            "dataset": dataset_id,
+            "title": str(spec["title"]),
+            "status": "ok",
+            "api_url": url,
+            "files": [],
+            "notes": ["curated ONS CSV/API release"],
+            "error": None,
+        }
+        try:
+            cached = collector.download("ons", url)
+        except FetchError as error:
+            entry["status"] = "failed"
+            entry["error"] = str(error)
+            failed_count += 1
+            report["datasets"].append(entry)  # type: ignore[union-attr]
+            collector.log(f"ons {dataset_id}: FAILED {error}")
+            continue
+        aliases = dict(spec.get("aliases") or {})
+        context = RowContext(
+            source="ons",
+            area="ons",
+            dataset=dataset_id,
+            period=None,
+            source_url=url,
+            sha256=cached.sha256,
+            fetched_at=cached.fetched_at,
+            column_aliases=aliases,
+        )
+        result, latest = process_ons_csv(cached.path, context, aliases=aliases, emit=collector.emit)
+        rows_total += result.rows_out
+        period_label = latest.label if latest else ""
+        file_entry = {
+            "url": url,
+            "file_name": url_filename(url),
+            "format": "csv",
+            "status": "ok" if not result.error else ("partial" if result.rows_out else "failed"),
+            "sha256": cached.sha256,
+            "bytes": cached.bytes,
+            "from_cache": cached.from_cache,
+            "rows": result.rows_out,
+            "rows_in": result.rows_in,
+            "gaps": result.gaps,
+            "metrics": len(result.metrics),
+            "note": "; ".join(result.notes),
+            "error": result.error,
+        }
+        entry["files"].append(file_entry)  # type: ignore[union-attr]
+        if result.rows_out > 0:
+            entry["status"] = "ok"
+            ok_count += 1
+        elif result.error:
+            entry["status"] = "failed"
+            failed_count += 1
+        else:
+            entry["status"] = "empty"
+        collector.record_file(
+            source="ons",
+            area="ons",
+            dataset=dataset_id,
+            period_label=period_label,
+            url=url,
+            area_url=url,
+            cached=cached,
+            result=result,
+            status=file_entry["status"] if file_entry["status"] != "ok" else None,
+            note="; ".join(result.notes),
+        )
+        collector.log(f"ons {dataset_id}: {entry['status']} {result.rows_out:,} rows ({period_label})")
+        report["datasets"].append(entry)  # type: ignore[union-attr]
+
+    for spec in CURATED_FILES:
+        dataset_id = str(spec["dataset"])
+        url = str(spec["url"])
+        entry = {
+            "dataset": dataset_id,
+            "title": str(spec["title"]),
+            "status": "ok",
+            "api_url": url,
+            "files": [],
+            "notes": ["curated ONS file release"],
+            "error": None,
+        }
+        try:
+            cached = collector.download("ons", url)
+        except FetchError as error:
+            entry["status"] = "failed"
+            entry["error"] = str(error)
+            failed_count += 1
+            report["datasets"].append(entry)  # type: ignore[union-attr]
+            collector.log(f"ons {dataset_id}: FAILED {error}")
+            continue
+        period = parse_period(spec.get("period"))
+        context = RowContext(
+            source="ons",
+            area="ons",
+            dataset=dataset_id,
+            period=period,
+            source_url=url,
+            sha256=cached.sha256,
+            fetched_at=cached.fetched_at,
+        )
+        result = process_file(cached.path, context, collector.emit)
+        rows_total += result.rows_out
+        period_label = period.label if period else ""
+        file_entry = {
+            "url": url,
+            "file_name": url_filename(url),
+            "format": Path(url_filename(url)).suffix.lower().lstrip("."),
+            "status": "ok" if not result.error else ("partial" if result.rows_out else "failed"),
+            "sha256": cached.sha256,
+            "bytes": cached.bytes,
+            "from_cache": cached.from_cache,
+            "rows": result.rows_out,
+            "rows_in": result.rows_in,
+            "gaps": result.gaps,
+            "metrics": len(result.metrics),
+            "note": "; ".join(result.notes),
+            "error": result.error,
+        }
+        entry["files"].append(file_entry)  # type: ignore[union-attr]
+        if result.rows_out > 0:
+            entry["status"] = "ok"
+            ok_count += 1
+        elif result.error:
+            entry["status"] = "failed"
+            failed_count += 1
+        else:
+            entry["status"] = "empty"
+        collector.record_file(
+            source="ons",
+            area="ons",
+            dataset=dataset_id,
+            period_label=period_label,
+            url=url,
+            area_url=url,
             cached=cached,
             result=result,
             status=file_entry["status"] if file_entry["status"] != "ok" else None,

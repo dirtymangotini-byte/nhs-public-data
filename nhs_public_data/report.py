@@ -164,6 +164,8 @@ def build_manifest(
     rows: int,
     datasets: list[DatasetStat],
     source_reports: list[dict[str, object]],
+    raw_files: list[dict[str, object]] | None = None,
+    raw_summary: dict[str, object] | None = None,
 ) -> dict[str, object]:
     dataset_entries = []
     for stat in sorted(datasets, key=lambda item: (item.source, item.area, item.dataset, item.period)):
@@ -192,11 +194,17 @@ def build_manifest(
         "run_date": run_date,
         "license": "MIT",
         "dataset_path": dataset_path,
+        "raw_path": (raw_summary or {}).get("raw_path", "data/raw"),
+        "raw_index_path": (raw_summary or {}).get("raw_index_path", "data/raw/index.json"),
         "dataset_format": "Parquet (zstd), one tidy long dataset partitioned by source and area",
+        "raw_format": "Original downloaded files, one folder per source and period, with a .source.json sidecar",
+        "raw_summary": raw_summary or {},
+        "raw_files": raw_files or [],
         "dataset_sha256": dataset_sha256,
         "dataset_bytes": dataset_bytes,
         "dataset_file_count": len(dataset_files or []),
         "dataset_files": dataset_files or [],
+        "raw_file_count": len(raw_files or []),
         "rows": rows,
         "schema": list(SCHEMA_COLUMNS),
         "schema_types": {column: ("double" if column == "value" else "string") for column in SCHEMA_COLUMNS},
@@ -236,6 +244,12 @@ def markdown_report(report: dict[str, object]) -> str:
     lines.append(f"- Duration: {report.get('duration_seconds')} seconds")
     lines.append(f"- Mode: {'dry run (no files written)' if report.get('dry_run') else 'collection'}")
     lines.append(f"- Rows in tidy dataset: {_fmt(report.get('rows', 0))}")
+    raw = report.get("raw") or {}
+    if raw:
+        lines.append(f"- Raw files recorded: {_fmt(raw.get('raw_files_total', 0))} "
+                     f"({_fmt(raw.get('raw_originals', 0))} full, {_fmt(raw.get('raw_samples', 0))} samples, "
+                     f"{_fmt(raw.get('raw_metadata_only', 0))} metadata only)")
+        lines.append(f"- Raw committed bytes: {_fmt(raw.get('raw_committed_bytes', 0))}")
     lines.append("")
     lines.append("## Sources")
     lines.append("")
@@ -245,6 +259,9 @@ def markdown_report(report: dict[str, object]) -> str:
         files = sum(1 for item in (report.get("files") or []) if item.get("source") == source.get("source"))
         note = source.get("error") or "; ".join(str(item) for item in (source.get("notes") or [])[:2])
         dataset_count = source.get("datasets_recorded", "")
+        cap = source.get("row_cap")
+        if cap is not None:
+            note = f"cap {_fmt(cap)}; capped rows {_fmt(source.get('rows_capped', 0))}. {note or ''}"
         lines.append(
             f"| {source.get('source')} | {source.get('status')} | {dataset_count} | "
             f"{_fmt(files)} | {_fmt(source.get('rows', 0))} | {str(note or '').replace('|', '/')} |"
@@ -339,6 +356,13 @@ def markdown_report(report: dict[str, object]) -> str:
                         f"- `ons/{dataset.get('dataset')}`: {dataset.get('status')} "
                         f"{dataset.get('error') or '; '.join(str(n) for n in (dataset.get('notes') or [])[:2])}"
                     )
+        elif source in ("ukhsa", "ohid-fingertips"):
+            for file in report_item.get("files") or []:
+                if file.get("status") != "ok" or int(file.get("rows") or 0) == 0:
+                    more_notes.append(
+                        f"- `{source}` file {file.get('file_name')}: {file.get('status')} "
+                        f"{file.get('error') or file.get('note') or ''}"
+                    )
     if more_notes:
         lines.append("### Area, package and dataset notes")
         lines.append("")
@@ -360,9 +384,10 @@ def markdown_report(report: dict[str, object]) -> str:
     lines.append("")
     lines.append("## How another repo reads this")
     lines.append("")
-    lines.append("- Data: `data/tidy/` (Parquet zstd parts, partitioned by source and area).")
-    lines.append("- Index: `data/manifest.json` (`dataset_files`, rows, periods, source URLs, checksums, run date).")
-    lines.append("- State: `data/state.json`. Report: `data/report.json` and `data/report.md`.")
+    lines.append("- Raw: `data/raw/` (original files, one folder per source and period, with `.source.json` sidecars).")
+    lines.append("- Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).")
+    lines.append("- Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).")
+    lines.append("- Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.")
     lines.append(f"- Tidy rows: {_fmt(report.get('rows', 0))}")
     lines.append("")
     return "\n".join(lines)

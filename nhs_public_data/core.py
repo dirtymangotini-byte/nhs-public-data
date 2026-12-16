@@ -7,15 +7,28 @@ import json
 import re
 import shutil
 import time
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable
 from urllib.parse import urlparse
 
-from .http import CachedFile, FetchError, Fetcher, FileCache, FileTooLarge, FetchPolicy, utc_now
+from .http import CachedFile, FetchError, Fetcher, FileCache, FileTooLarge, FetchPolicy, url_filename, utc_now
 from .normalize import SCHEMA_COLUMNS, FileResult, RowContext, process_file
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+# A cap per source keeps one very large source from crowding out the rest of
+# the run. The existing sources sit below their caps; the new API sources are
+# capped at a level that keeps the snapshot useful and the run bounded.
+DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
+    "nhs-england": 20_000_000,
+    "cqc": 1_000_000,
+    "nhsbsa": 10_000_000,
+    "ons": 1_000_000,
+    "ukhsa": 1_500_000,
+    "ohid-fingertips": 1_500_000,
+}
 
 
 @dataclass
@@ -31,6 +44,11 @@ class Options:
     dry_run: bool = False
     sources: tuple[str, ...] | None = None
     area_filter: str | None = None
+    source_row_caps: dict[str, int] | None = None
+    raw_full_max_mb: float = 1.0
+    raw_total_mb: float = 24.0
+    raw_sample_kb: int = 32
+    raw_sample_total_mb: float = 12.0
 
 
 @dataclass
@@ -268,11 +286,129 @@ class Collector:
         self.files_downloaded = 0
         self.files_cached = 0
         self.dry_run = options.dry_run
+        self.source_caps = dict(DEFAULT_SOURCE_ROW_CAPS)
+        if options.source_row_caps:
+            self.source_caps.update(options.source_row_caps)
+        self.rows_by_source: Counter[str] = Counter()
+        self.capped_rows: Counter[str] = Counter()
+        self.raw_files: dict[str, dict[str, object]] = {}
 
-    def emit(self, row: dict[str, object]) -> None:
+    def emit(self, row: dict[str, object]) -> bool:
+        source = str(row.get("source") or "")
+        cap = self.source_caps.get(source)
+        if cap is not None and self.rows_by_source[source] >= cap:
+            self.capped_rows[source] += 1
+            return False
         if self.writer is not None:
             self.writer.write(row)
         self.rows += 1
+        self.rows_by_source[source] += 1
+        return True
+
+    def cap_reached(self, source: str) -> bool:
+        cap = self.source_caps.get(source)
+        return cap is not None and self.rows_by_source[source] >= cap
+
+    def _register_raw(
+        self,
+        *,
+        source: str,
+        url: str,
+        path: Path,
+        sha256: str,
+        bytes: int,
+        fetched_at: str,
+        area: str = "",
+        period: str = "",
+        filename: str = "",
+    ) -> None:
+        entry = self.raw_files.get(url)
+        if entry is None:
+            entry = {
+                "source": source,
+                "url": url,
+                "cache_path": str(path),
+                "sha256": sha256,
+                "bytes": bytes,
+                "fetched_at": fetched_at,
+                "area": area,
+                "period": period,
+                "filename": filename,
+            }
+            self.raw_files[url] = entry
+        else:
+            entry.update(
+                {
+                    "cache_path": str(path),
+                    "sha256": sha256,
+                    "bytes": bytes,
+                    "fetched_at": fetched_at,
+                }
+            )
+        if area and not entry.get("area"):
+            entry["area"] = area
+        if period and not entry.get("period"):
+            entry["period"] = period
+        if filename and not entry.get("filename"):
+            entry["filename"] = filename
+
+    def store_raw_bytes(
+        self,
+        *,
+        source: str,
+        url: str,
+        payload: bytes,
+        filename: str,
+        area: str = "",
+        period: str = "",
+    ) -> dict[str, object]:
+        """Keep an API response as a raw file with a checksum sidecar."""
+        safe_name = re.sub(r"[^A-Za-z0-9._-]+", "-", filename).strip("-._") or "response.json"
+        folder = self.cache.root / re.sub(r"[^a-z0-9-]+", "-", source.lower()) / hashlib.sha1(
+            url.encode("utf-8")
+        ).hexdigest()[:12]
+        folder.mkdir(parents=True, exist_ok=True)
+        path = folder / safe_name
+        path.write_bytes(payload)
+        digest = hashlib.sha256(payload).hexdigest()
+        fetched_at = utc_now()
+        meta = {
+            "url": url,
+            "sha256": digest,
+            "bytes": len(payload),
+            "fetched_at": fetched_at,
+            "source": source,
+        }
+        path.with_name(path.name + ".meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+        self._register_raw(
+            source=source,
+            url=url,
+            path=path,
+            sha256=digest,
+            bytes=len(payload),
+            fetched_at=fetched_at,
+            area=area,
+            period=period,
+            filename=safe_name,
+        )
+        return {"path": path, "sha256": digest, "bytes": len(payload), "fetched_at": fetched_at}
+
+    def raw_entries(self) -> list[dict[str, object]]:
+        """Attach area/period from the dataset records, then return raw entries."""
+        by_url: dict[str, DatasetStat] = {}
+        for stat in self.datasets.values():
+            for url in stat.source_urls:
+                by_url.setdefault(url, stat)
+        entries: list[dict[str, object]] = []
+        for url, entry in self.raw_files.items():
+            stat = by_url.get(url)
+            if stat is not None:
+                if not entry.get("area"):
+                    entry["area"] = stat.area
+                if not entry.get("period"):
+                    entry["period"] = stat.period
+            entries.append(dict(entry))
+        return sorted(entries, key=lambda item: (str(item.get("source")), str(item.get("period")), str(item.get("url"))))
 
     def download(self, source: str, url: str) -> CachedFile:
         max_bytes = int(self.options.max_file_mb * 1024 * 1024) if self.options.max_file_mb > 0 else None
@@ -287,6 +423,15 @@ class Collector:
             self.files_cached += 1
         else:
             self.files_downloaded += 1
+        self._register_raw(
+            source=source,
+            url=url,
+            path=cached.path,
+            sha256=cached.sha256,
+            bytes=cached.bytes,
+            fetched_at=cached.fetched_at,
+            filename=url_filename(url),
+        )
         return cached
 
     def record_file(
@@ -358,8 +503,8 @@ class Collector:
         """Download (or reuse) and parse one file. Returns a file report dict."""
         entry: dict[str, object] = {
             "url": url,
-            "file_name": Path(urlparse(url).path).name,
-            "format": Path(urlparse(url).path).suffix.lower().lstrip("."),
+            "file_name": url_filename(url),
+            "format": Path(url_filename(url)).suffix.lower().lstrip("."),
             "status": "ok",
             "sha256": "",
             "bytes": 0,

@@ -10,7 +10,7 @@ import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 import requests
 
@@ -54,6 +54,18 @@ def sha256_file(path: Path) -> str:
 
 def sha256_bytes(payload: bytes) -> str:
     return hashlib.sha256(payload).hexdigest()
+
+
+def url_filename(url: str) -> str:
+    """A usable file name, including ONS /file?uri=... URLs."""
+    parsed = urlparse(url)
+    name = Path(parsed.path).name
+    if "." not in name:
+        uri = (parse_qs(parsed.query).get("uri") or [""])[0]
+        candidate = Path(uri).name
+        if "." in candidate:
+            name = candidate
+    return name or "file"
 
 
 @dataclass
@@ -271,7 +283,7 @@ class FileCache:
         self.revalidate = revalidate
 
     def path_for(self, source: str, url: str) -> Path:
-        name = Path(urlparse(url).path).name or "file"
+        name = url_filename(url)
         name = re.sub(r"[^A-Za-z0-9._-]+", "-", name)[-120:] or "file"
         folder = self.root / re.sub(r"[^a-z0-9-]+", "-", source.lower()) / hashlib.sha1(
             url.encode("utf-8")

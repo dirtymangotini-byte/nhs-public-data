@@ -154,6 +154,7 @@ UNIT_MARKERS: tuple[tuple[str, str], ...] = (
     ("%", "percent"),
     ("(days)", "days"),
     ("(weeks)", "weeks"),
+    ("(years)", "years"),
     ("(hours)", "hours"),
     ("(minutes)", "minutes"),
 )
@@ -802,7 +803,34 @@ def process_file(
                 table = process_table(sheet, rows(), context, emit, include_sheet=include_sheet)
                 result.merge(table)
         elif suffix == ".xls":
-            result.notes.append("legacy .xls format is not supported; listed as a gap")
+            try:
+                import xlrd
+            except ImportError:
+                result.notes.append("legacy .xls needs xlrd; listed as a gap")
+            else:
+                workbook = xlrd.open_workbook(filename=str(path), on_demand=True)
+                try:
+                    sheets = workbook.sheets()
+                    include_sheet = len(sheets) > 1
+                    for sheet in sheets:
+                        def rows(sheet=sheet):
+                            for row_index in range(sheet.nrows):
+                                values: list[object] = []
+                                for column_index in range(sheet.ncols):
+                                    cell = sheet.cell(row_index, column_index)
+                                    value = cell.value
+                                    if cell.ctype == xlrd.XL_CELL_DATE:
+                                        try:
+                                            value = xlrd.xldate_as_datetime(value, workbook.datemode).isoformat()
+                                        except (ValueError, OverflowError):
+                                            pass
+                                    values.append(value)
+                                yield values
+
+                        table = process_table(sheet.name, rows(), context, emit, include_sheet=include_sheet)
+                        result.merge(table)
+                finally:
+                    workbook.release_resources()
         else:
             result.notes.append(f"unsupported file format: {suffix or 'none'}")
     except Exception as error:  # noqa: BLE001 - report per-file parse errors

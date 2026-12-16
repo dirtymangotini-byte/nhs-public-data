@@ -24,7 +24,8 @@ pipeline bypasses a login, a paywall or a browser challenge.
   cover the same table. ZIP files that hold CSV are read. XLSX is read when no
   CSV covers the table; sheets whose XML declares a broken `A1` dimension are
   reset before read-only streaming so rows are not missed. ODS is read with a
-  streaming reader. Legacy `.xls` is not parsed and is listed as a gap.
+  streaming reader. Legacy `.xls` is read with `xlrd`; a file that still cannot
+  be read is listed as a gap.
 - **Non-data files:** guidance and technical-note workbooks are skipped as a
   class (listed in the report) so a newer note cannot win latest-period
   selection over the actual data table.
@@ -76,17 +77,81 @@ pipeline bypasses a login, a paywall or a browser challenge.
 
 - **What:** health-related ONS datasets with a CSV download: weekly deaths
   (region, local authority, health board, age and sex), personal well-being,
-  life expectancy by local authority, suicides, UK health accounts, children's
-  well-being and care-worker earnings.
+  life expectancy by local authority, healthy life expectancy (male and
+  female), avoidable mortality, suicides, population estimates, UK health
+  accounts, children's well-being and care-worker earnings.
 - **Access:** ONS beta API <https://api.beta.ons.gov.uk/v1/datasets> (paged,
   offset based). For each matching dataset the latest version link is followed
   and the CSV (`downloads.csv`) plus CSVW metadata (`downloads.csvw`) are read.
-  The CSVW column names are mapped to readable column titles.
+  The CSVW column names are mapped to readable column titles. A small curated
+  set is read directly: Explore Local Statistics healthy life expectancy CSVs,
+  the avoidable mortality XLSX, and the population estimates time-series CSV.
 - **Selection:** only the newest published period in each CSV is kept (for
   example the latest week in weekly deaths) so the dataset is a current
-  snapshot. Census topic summaries (`TS*`, `RM*`, `ST*` ids) are population
-  census tables and are excluded from the health release set.
+  snapshot. Three-year healthy life expectancy periods such as
+  `2022-01-01/P3Y` are parsed as a range. Census topic summaries (`TS*`, `RM*`,
+  `ST*` ids) are population census tables and are excluded from the health
+  release set; population estimates are included on purpose.
 - **Update rhythm:** weekly, quarterly and annual depending on the release.
+
+## UK Health Security Agency (UKHSA) on GOV.UK
+
+- **What:** healthcare-associated infections (C. difficile, E. coli, MRSA,
+  MSSA, Klebsiella and P. aeruginosa bacteraemia), notifiable diseases last 52
+  weeks, HPV / Td-IPV / meningococcal ACWY vaccine coverage, NHS population
+  screening KPI reports, breastfeeding at 6 to 8 weeks, child development
+  outcomes at 2 to 2.5 years, oral health surveys, and health visitor service
+  delivery metrics.
+- **Discovery:** the public GOV.UK search API
+  <https://www.gov.uk/api/search.json> finds candidate statistics and
+  publications; the content API <https://www.gov.uk/api/content> supplies the
+  attachment list. Only file attachments with a CSV, XLSX, XLS, ODS or ZIP
+  extension are parsed. HTML attachments are ignored.
+- **Selection:** the newest matching publication with a data attachment is
+  used. HCAI keeps the newest monthly table for each of the six organisms;
+  the other topics keep files from the newest year named in the file or title.
+  Older editions and months are listed as skipped, never mixed into the latest
+  snapshot.
+- **Update rhythm:** monthly for HCAI, breastfeeding, child development and
+  health visitor metrics; annual or quarterly for vaccine coverage, screening
+  KPIs and oral health surveys.
+- **Gaps:** a publication with no data attachment is reported empty. A file
+  with no stated period is skipped rather than given a made-up date.
+
+## OHID Fingertips profiles
+
+- **What:** five Fingertips profiles: Mortality Profile, Obesity / physical
+  activity / nutrition, Sexual and Reproductive Health, Wider Determinants of
+  Health, and National General Practice Profiles.
+- **Access:** the public Fingertips API <https://fingertips.phe.org.uk/api>.
+  The collector reads `/api/profile` for the group list, `/api/areas/by_area_type`
+  for area names, `/api/grouproot_summaries/by_profile_id` for indicator names,
+  units and value types, and
+  `/api/latest_data/all_indicators_in_profile_group_for_child_areas` for values.
+- **Geography:** area type 502 (local authorities) for mortality, obesity,
+  sexual health and wider determinants; area type 221 (ICBs) for National GP
+  Profiles. This keeps the volume bounded and the geography consistent.
+- **Selection:** the latest data point for each indicator, sex, age, category
+  and area. Older points remain on the API and are not in the snapshot. The
+  API JSON response is kept as a raw file for each profile group.
+- **Update rhythm:** varies by indicator; Fingertips refreshes indicators on
+  their own publication cycles.
+- **Gaps:** blank or non-numeric values, missing periods and duplicate
+  indicator/area/period rows are counted as gaps, never filled in.
+
+## Raw layer
+
+- **What:** the original downloaded files, one folder per source and period,
+  untouched and unparsed, with a `.source.json` sidecar for each file. The
+  sidecar records the source URL, fetch date and SHA-256. `data/raw/index.json`
+  lists every raw file.
+- **Policy:** files up to 1 MiB are committed in full within a 24 MiB budget.
+  Larger files are committed as the first 32 KiB within a 12 MiB sample budget.
+  The full original always stays in the run cache, and the manifest records
+  every raw file's URL, SHA-256, byte count and published path.
+- **Why:** the raw layer is the untouched record; the tidy layer is the
+  consistent schema built from it. Keeping both lets another project re-parse
+  a source without re-downloading it.
 
 ## NHS England Digital / NHS Digital statistical publications
 
@@ -111,3 +176,6 @@ pipeline bypasses a login, a paywall or a browser challenge.
 - All source data is published under the Open Government Licence v3.0 (or the
   publisher's stated licence). Keep the source URL and attribution when reusing
   the data.
+- The raw layer is written before the manifest. If a raw file is a sample, the
+  manifest still records the full original's URL, SHA-256 and byte count; the
+  full file is in `.cache/downloads` for that run.

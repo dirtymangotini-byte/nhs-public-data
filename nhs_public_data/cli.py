@@ -12,10 +12,11 @@ from pathlib import Path
 from .core import PROJECT_ROOT, Collector, DatasetWriter, Options
 from .http import sha256_bytes as sha256_file_bytes, utc_now
 from .normalize import SCHEMA_COLUMNS
+from .raw import publish_raw
 from .report import build_manifest, build_state, compare_state, markdown_report
-from .sources import cqc, nhs_digital, nhsbsa, nhse, ons
+from .sources import cqc, nhs_digital, nhsbsa, nhse, ohid, ons, ukhsa
 
-SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons")
+SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips")
 ALL_REPORT_SOURCES = SOURCE_ORDER + ("nhs-digital",)
 
 
@@ -28,6 +29,10 @@ def _run_source(collector: Collector, source: str) -> dict[str, object]:
         return nhsbsa.collect(collector)
     if source == "ons":
         return ons.collect(collector)
+    if source == "ukhsa":
+        return ukhsa.collect(collector)
+    if source == "ohid-fingertips":
+        return ohid.collect(collector)
     if source == "nhs-digital":
         return nhs_digital.collect(collector)
     raise ValueError(f"unknown source {source}")
@@ -102,9 +107,24 @@ def run(options: Options) -> dict[str, object]:
         dataset_sha256 = ""
         dataset_bytes = 0
 
+    raw_files: list[dict[str, object]] = []
+    raw_summary: dict[str, object] = {}
+    if not options.dry_run:
+        raw_files, raw_summary = publish_raw(
+            out_dir,
+            collector.raw_entries(),
+            full_max_bytes=int(options.raw_full_max_mb * 1024 * 1024),
+            total_bytes=int(options.raw_total_mb * 1024 * 1024),
+            sample_bytes=int(options.raw_sample_kb * 1024),
+            sample_total_bytes=int(options.raw_sample_total_mb * 1024 * 1024),
+        )
+
     datasets = list(collector.datasets.values())
     for report in source_reports:
-        report["datasets_recorded"] = sum(1 for stat in datasets if stat.source == report.get("source"))
+        source = str(report.get("source"))
+        report["datasets_recorded"] = sum(1 for stat in datasets if stat.source == source)
+        report["row_cap"] = collector.source_caps.get(source)
+        report["rows_capped"] = collector.capped_rows.get(source, 0)
     nhse_report = next((item for item in source_reports if item.get("source") == "nhs-england"), None)
     skipped_no_period = 0
     if nhse_report:
@@ -127,7 +147,7 @@ def run(options: Options) -> dict[str, object]:
         if source == "nhs-england":
             for area in report.get("areas") or []:
                 files.extend(area.get("files") or [])
-        elif source in ("cqc", "nhsbsa", "ons"):
+        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips"):
             if source == "nhsbsa":
                 for package in report.get("packages") or []:
                     files.extend(package.get("files") or [])
@@ -163,6 +183,12 @@ def run(options: Options) -> dict[str, object]:
             {"reason": reason, "count": count}
             for reason, count in gaps.most_common(15)
         ],
+        "sources_capped": sum(1 for item in source_reports if int(item.get("rows_capped") or 0) > 0),
+        "raw_files_total": raw_summary.get("raw_files_total", 0),
+        "raw_originals": raw_summary.get("raw_originals", 0),
+        "raw_samples": raw_summary.get("raw_samples", 0),
+        "raw_metadata_only": raw_summary.get("raw_metadata_only", 0),
+        "raw_committed_bytes": raw_summary.get("raw_committed_bytes", 0),
     }
     regressions = changes.get("regressions") or []
     report: dict[str, object] = {
@@ -174,9 +200,12 @@ def run(options: Options) -> dict[str, object]:
         "rows": collector.rows if not options.dry_run else 0,
         "schema": list(SCHEMA_COLUMNS),
         "dataset_path": "data/tidy",
+        "raw_path": raw_summary.get("raw_path", "data/raw"),
         "dataset_sha256": dataset_sha256,
         "dataset_bytes": dataset_bytes,
         "dataset_files": dataset_files,
+        "raw": raw_summary,
+        "raw_files": raw_files,
         "summary": summary,
         "sources": source_reports,
         "unsourceable": [
@@ -219,6 +248,8 @@ def run(options: Options) -> dict[str, object]:
             rows=collector.rows,
             datasets=datasets,
             source_reports=source_reports,
+            raw_files=raw_files,
+            raw_summary=raw_summary,
         )
         (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
         state_path.write_text(json.dumps(current_state, indent=2), encoding="utf-8")
@@ -253,8 +284,13 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--delay", type=float, default=0.5, help="seconds between HTTP requests")
         sub.add_argument("--timeout", type=int, default=60, help="HTTP timeout in seconds")
         sub.add_argument("--attempts", type=int, default=4, help="HTTP attempts per request")
-        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons")
+        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips")
         sub.add_argument("--area-filter", default=None, help="only NHS England areas whose slug contains this text")
+        sub.add_argument("--source-row-cap", action="append", default=None, metavar="SOURCE=ROWS", help="override a per-source row cap; repeat for more sources")
+        sub.add_argument("--raw-full-mb", type=float, default=1.0, help="commit raw files up to this size in full")
+        sub.add_argument("--raw-total-mb", type=float, default=24.0, help="total budget for full raw files")
+        sub.add_argument("--raw-sample-kb", type=int, default=32, help="prefix sample size for larger raw files")
+        sub.add_argument("--raw-sample-total-mb", type=float, default=12.0, help="total budget for raw samples")
         sub.add_argument("--dry-run", action="store_true", help="discover only; do not write the dataset or state")
     return parser
 
@@ -271,6 +307,15 @@ def main(argv: list[str] | None = None) -> int:
         unknown = [item for item in sources if item not in SOURCE_ORDER]
         if unknown:
             parser.error(f"unknown source(s): {', '.join(unknown)}")
+    source_row_caps: dict[str, int] = {}
+    for item in args.source_row_cap or []:
+        if "=" not in item:
+            parser.error(f"--source-row-cap must be SOURCE=ROWS, got {item!r}")
+        source, value = item.split("=", 1)
+        try:
+            source_row_caps[source.strip()] = int(value)
+        except ValueError:
+            parser.error(f"--source-row-cap rows must be an integer, got {value!r}")
     options = Options(
         out_dir=Path(args.out_dir),
         cache_dir=Path(args.cache_dir),
@@ -283,6 +328,11 @@ def main(argv: list[str] | None = None) -> int:
         dry_run=args.dry_run,
         sources=sources,
         area_filter=args.area_filter,
+        source_row_caps=source_row_caps or None,
+        raw_full_max_mb=args.raw_full_mb,
+        raw_total_mb=args.raw_total_mb,
+        raw_sample_kb=args.raw_sample_kb,
+        raw_sample_total_mb=args.raw_sample_total_mb,
     )
     report = run(options)
     return int(report.get("exit_code") or 0)

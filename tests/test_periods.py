@@ -70,6 +70,15 @@ def test_filename_prefers_reference_month_over_publication_date():
     assert period is not None and period.label == "2026-10"
 
 
+def test_iso_interval_for_healthy_life_expectancy():
+    period = parse_period("2022-01-01/P3Y")
+    assert period is not None
+    assert period.kind == "range"
+    assert period.start == date(2022, 1, 1)
+    assert period.end == date(2024, 12, 31)
+    assert period.label == "2022-01-01/2024-12-31"
+
+
 def test_no_period_is_none_not_invented():
     assert parse_period("latest-data.csv") is None
     assert parse_period("") is None
