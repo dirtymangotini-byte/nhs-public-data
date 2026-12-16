@@ -19,27 +19,34 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Playwright
+      - name: Install Playwright and Xvfb
         run: |
           pip install playwright
           python -m playwright install --with-deps chromium
+          sudo apt-get install -y xvfb
 
-      - name: Probe NHS Digital
+      - name: Check plain HTTP hosts
         run: |
-          python - <<'PY'
+          curl -sS -o /dev/null -w 'digital status=%{http_code} type=%{content_type}\n' https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice || true
+          curl -sS -I -o /dev/null -w 'files status=%{http_code} type=%{content_type}\n' https://files.digital.nhs.uk/2D/896A7A/National_Overview.csv || true
+
+      - name: Probe NHS Digital headed Chromium
+        run: |
+          xvfb-run -a python - <<'PY'
           import time
           from playwright.sync_api import sync_playwright
 
           URL = "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice"
-          UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
 
-          def probe(name, launch_kwargs, context_kwargs=None, wait_s=40):
+          def probe(name, launch_kwargs, context_kwargs=None, wait_s=45):
               print("=== PROBE", name, flush=True)
               try:
                   with sync_playwright() as p:
                       browser = p.chromium.launch(**launch_kwargs)
                       context = browser.new_context(**(context_kwargs or {"locale": "en-GB", "viewport": {"width": 1366, "height": 768}}))
                       page = context.new_page()
+                      page.on("console", lambda msg: print(name, "CONSOLE", msg.type, msg.text[:200], flush=True) if msg.type == "error" else None)
+                      page.on("requestfailed", lambda req: print(name, "REQFAIL", req.url[:160], req.failure, flush=True))
                       t0 = time.time()
                       try:
                           resp = page.goto(URL, wait_until="domcontentloaded", timeout=60000)
@@ -53,11 +60,12 @@ jobs:
                       while True:
                           try:
                               title = page.title()
+                              href = page.url
                               anchors = page.locator("a[href]").count()
-                              text = page.locator("body").inner_text()[:100].replace("\n", " ")
-                              state = (title, anchors, text)
+                              text = page.locator("body").inner_text()[:160].replace("\n", " ")
+                              state = (title, href, anchors, text)
                               if state != last:
-                                  print(f"{name} t={time.time()-t0:.1f}s status={status} title={title!r} anchors={anchors} text={text!r}", flush=True)
+                                  print(f"{name} t={time.time()-t0:.1f}s status={status} url={href} title={title!r} anchors={anchors} text={text!r}", flush=True)
                                   last = state
                           except Exception as exc:
                               print(name, "eval error", repr(exc), flush=True)
@@ -66,33 +74,28 @@ jobs:
                               break
                           if time.time() >= deadline:
                               print(name, "RESULT STILL_CHALLENGED", flush=True)
+                              try:
+                                  print(name, "HTML", page.content()[:3000].replace("\n", " "), flush=True)
+                              except Exception:
+                                  pass
                               break
                           page.wait_for_timeout(1500)
                       print(name, "cookies", [(c["name"], c["domain"]) for c in context.cookies()][:8], flush=True)
+                      if "just a moment" not in title.lower() and anchors > 20:
+                          req = context.request.get("https://files.digital.nhs.uk/2D/896A7A/National_Overview.csv", timeout=60000)
+                          print(name, "FILE", req.status, len(req.body()), flush=True)
                       browser.close()
               except Exception as exc:
                   print(name, "FAILED", repr(exc), flush=True)
 
-          probe("headless_shell", {"headless": True})
-          probe("channel_chromium", {"headless": True, "channel": "chromium"})
+          probe("headed_chromium", {"headless": False, "channel": "chromium", "args": ["--no-sandbox", "--disable-dev-shm-usage"]})
           probe(
-              "channel_chromium_stealth",
+              "headed_chromium_noautomation",
               {
-                  "headless": True,
+                  "headless": False,
                   "channel": "chromium",
                   "args": ["--no-sandbox", "--disable-dev-shm-usage", "--disable-blink-features=AutomationControlled"],
                   "ignore_default_args": ["--enable-automation"],
               },
-              {"locale": "en-GB", "viewport": {"width": 1366, "height": 768}, "user_agent": UA},
-          )
-          probe(
-              "channel_chrome",
-              {
-                  "headless": True,
-                  "channel": "chrome",
-                  "args": ["--no-sandbox", "--disable-dev-shm-usage", "--disable-blink-features=AutomationControlled"],
-                  "ignore_default_args": ["--enable-automation"],
-              },
-              {"locale": "en-GB", "viewport": {"width": 1366, "height": 768}, "user_agent": UA},
           )
           PY
