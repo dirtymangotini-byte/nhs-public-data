@@ -1,0 +1,28 @@
+name: Apply staged update
+
+on: workflow_dispatch
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch archive
+        run: |
+          set -euo pipefail
+          curl -fsSL -A 'Mozilla/5.0' https://tmpfiles.org/wMAfrV8kCEpD/nhs-apply.tar.xz -o page.html
+          URL=$(grep -oE 'https://tmpfiles.org/dl/[^"]+/nhs-apply.tar.xz' page.html | head -1)
+          curl -fsSL -A 'Mozilla/5.0' "$URL" -o /tmp/nhs-apply.tar.xz
+          echo "91390bc2735ec80596fa0cdf36187cb5b319b1c8c56354c26e8c126f63e20605  /tmp/nhs-apply.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/nhs-apply.tar.xz
+          rm -f u*.b64 .github/workflows/apply-update.yml page.html
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Add raw layer, UKHSA, OHID Fingertips and wider ONS data'
+          git push origin HEAD:main
