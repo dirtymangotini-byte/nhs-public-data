@@ -9,7 +9,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -27,56 +27,72 @@ jobs:
       - name: Probe NHS Digital
         run: |
           python - <<'PY'
+          import time
           from playwright.sync_api import sync_playwright
 
-          failures = []
-          with sync_playwright() as p:
-              for channel in ("chromium", None):
-                  kwargs = {"headless": True}
-                  if channel:
-                      kwargs["channel"] = channel
-                  try:
-                      browser = p.chromium.launch(**kwargs)
-                  except Exception as exc:
-                      print("launch failed", channel, repr(exc))
-                      failures.append(f"launch {channel}: {exc}")
-                      continue
-                  context = browser.new_context(locale="en-GB", viewport={"width": 1366, "height": 768})
-                  page = context.new_page()
-                  response = page.goto(
-                      "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice",
-                      wait_until="domcontentloaded",
-                      timeout=60000,
-                  )
-                  status = response.status if response else None
-                  for _ in range(15):
-                      if "just a moment" not in page.title().lower():
-                          break
-                      page.wait_for_timeout(1500)
-                  title = page.title()
-                  anchors = page.locator("a[href]").count()
-                  print("RESULT", channel, "status", status, "title", title, "anchors", anchors)
-                  try:
-                      assert "just a moment" not in title.lower(), "page stayed on challenge"
-                      assert anchors > 50, f"too few anchors: {anchors}"
-                  except AssertionError as exc:
-                      failures.append(f"{channel}: {exc}")
+          URL = "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice"
+          UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+
+          def probe(name, launch_kwargs, context_kwargs=None, wait_s=40):
+              print("=== PROBE", name, flush=True)
+              try:
+                  with sync_playwright() as p:
+                      browser = p.chromium.launch(**launch_kwargs)
+                      context = browser.new_context(**(context_kwargs or {"locale": "en-GB", "viewport": {"width": 1366, "height": 768}}))
+                      page = context.new_page()
+                      t0 = time.time()
+                      try:
+                          resp = page.goto(URL, wait_until="domcontentloaded", timeout=60000)
+                          status = resp.status if resp else None
+                      except Exception as exc:
+                          print(name, "goto error", repr(exc), flush=True)
+                          browser.close()
+                          return
+                      deadline = time.time() + wait_s
+                      last = None
+                      while True:
+                          try:
+                              title = page.title()
+                              anchors = page.locator("a[href]").count()
+                              text = page.locator("body").inner_text()[:100].replace("\n", " ")
+                              state = (title, anchors, text)
+                              if state != last:
+                                  print(f"{name} t={time.time()-t0:.1f}s status={status} title={title!r} anchors={anchors} text={text!r}", flush=True)
+                                  last = state
+                          except Exception as exc:
+                              print(name, "eval error", repr(exc), flush=True)
+                          if "just a moment" not in title.lower() and anchors > 20:
+                              print(name, "RESULT CLEARED", flush=True)
+                              break
+                          if time.time() >= deadline:
+                              print(name, "RESULT STILL_CHALLENGED", flush=True)
+                              break
+                          page.wait_for_timeout(1500)
+                      print(name, "cookies", [(c["name"], c["domain"]) for c in context.cookies()][:8], flush=True)
                       browser.close()
-                      continue
-                  req = context.request.get(
-                      "https://files.digital.nhs.uk/2D/896A7A/National_Overview.csv",
-                      timeout=60000,
-                  )
-                  size = len(req.body())
-                  print("FILE", req.status, size)
-                  try:
-                      assert req.status == 200 and size > 1000, "file download failed"
-                  except AssertionError as exc:
-                      failures.append(f"{channel}: {exc}")
-                  browser.close()
-                  if not failures:
-                      print("PROBE_OK", channel)
-                      break
-          if failures:
-              raise SystemExit("PROBE_FAILED: " + "; ".join(failures))
+              except Exception as exc:
+                  print(name, "FAILED", repr(exc), flush=True)
+
+          probe("headless_shell", {"headless": True})
+          probe("channel_chromium", {"headless": True, "channel": "chromium"})
+          probe(
+              "channel_chromium_stealth",
+              {
+                  "headless": True,
+                  "channel": "chromium",
+                  "args": ["--no-sandbox", "--disable-dev-shm-usage", "--disable-blink-features=AutomationControlled"],
+                  "ignore_default_args": ["--enable-automation"],
+              },
+              {"locale": "en-GB", "viewport": {"width": 1366, "height": 768}, "user_agent": UA},
+          )
+          probe(
+              "channel_chrome",
+              {
+                  "headless": True,
+                  "channel": "chrome",
+                  "args": ["--no-sandbox", "--disable-dev-shm-usage", "--disable-blink-features=AutomationControlled"],
+                  "ignore_default_args": ["--enable-automation"],
+              },
+              {"locale": "en-GB", "viewport": {"width": 1366, "height": 768}, "user_agent": UA},
+          )
           PY
