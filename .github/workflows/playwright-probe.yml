@@ -24,7 +24,7 @@ jobs:
           pip install playwright
           python -m playwright install --with-deps chromium
 
-      - name: Probe challenge network
+      - name: Probe headless with mapped challenge host
         run: |
           python - <<'PY'
           import time
@@ -38,35 +38,44 @@ jobs:
                   args=[
                       "--no-sandbox",
                       "--disable-dev-shm-usage",
+                      "--disable-blink-features=AutomationControlled",
                       "--host-resolver-rules=MAP brunhild.challenges.cloudflare.com 104.18.94.41",
                   ],
+                  ignore_default_args=["--enable-automation"],
               )
-              context = browser.new_context(locale="en-GB", viewport={"width": 1366, "height": 768}, timezone_id="Europe/London")
+              ua = f"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/{browser.version.split('-')[0]} Safari/537.36"
+              print("browser_version", browser.version, "ua", ua, flush=True)
+              context = browser.new_context(
+                  locale="en-GB",
+                  viewport={"width": 1366, "height": 768},
+                  timezone_id="Europe/London",
+                  user_agent=ua,
+              )
               page = context.new_page()
-              page.on("console", lambda m: print("CONSOLE", m.type, m.text[:300], flush=True))
-              page.on("pageerror", lambda e: print("PAGEERROR", str(e)[:300], flush=True))
               page.on("requestfailed", lambda req: print("REQFAIL", req.url[:180], req.failure, flush=True))
-              def on_resp(resp):
-                  if "cloudflare" in resp.url or "challenge" in resp.url:
-                      print("RESP", resp.status, resp.url[:220], flush=True)
-              page.on("response", on_resp)
+              t0 = time.time()
               resp = page.goto(URL, wait_until="domcontentloaded", timeout=60000)
               print("status", resp.status if resp else None, flush=True)
-              page.wait_for_timeout(20000)
-              print("title", page.title(), "anchors", page.locator("a[href]").count(), "url", page.url[:150], flush=True)
-              print("BODY", page.locator("body").inner_text()[:2000].replace("\n", " | "), flush=True)
-              frames = page.frames
-              print("frames", [(f.url[:160]) for f in frames], flush=True)
-              for f in frames:
-                  try:
-                      if f != page.main_frame:
-                          print("FRAME", f.url[:160], "text=", f.locator("body").inner_text()[:500].replace("\n", " | "), flush=True)
-                  except Exception as exc:
-                      print("frame err", repr(exc), flush=True)
-              html = page.content()
-              for marker in ("challenge-error", "turnstile", "cf-error", "error-code", "Ray ID"):
-                  idx = html.lower().find(marker.lower())
-                  print("HTML_MARK", marker, idx, html[max(0, idx-150):idx+350].replace("\n", " ") if idx >= 0 else "", flush=True)
+              print("js", page.evaluate("() => ({ua: navigator.userAgent, webdriver: navigator.webdriver, platform: navigator.platform, languages: navigator.languages})"), flush=True)
+              cleared = False
+              deadline = time.time() + 45
+              last = None
+              while time.time() < deadline:
+                  title = page.title()
+                  anchors = page.locator("a[href]").count()
+                  state = (title, anchors, page.url)
+                  if state != last:
+                      print(f"t={time.time()-t0:.1f}s title={title!r} anchors={anchors} url={page.url[:120]}", flush=True)
+                      last = state
+                  if "just a moment" not in title.lower() and anchors > 20:
+                      cleared = True
+                      break
+                  page.wait_for_timeout(1500)
+              print("CLEARED" if cleared else "STILL_CHALLENGED", flush=True)
               print("cookies", [(c["name"], c["domain"]) for c in context.cookies()][:8], flush=True)
+              if cleared:
+                  print("h1", page.locator("h1").first.inner_text(), flush=True)
+                  req = context.request.get("https://files.digital.nhs.uk/2D/896A7A/National_Overview.csv", timeout=60000)
+                  print("FILE", req.status, len(req.body()), flush=True)
               browser.close()
           PY
