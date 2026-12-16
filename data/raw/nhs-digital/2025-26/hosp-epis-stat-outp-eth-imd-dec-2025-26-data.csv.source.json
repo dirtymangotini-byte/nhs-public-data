@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "hospital-outpatient-activity",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/41/3F7E90/hosp-epis-stat-outp-eth-imd-dec-2025-26-data.csv",
+  "fetched_at": "2026-12-16T02:37:32Z",
+  "sha256": "cba53e509779fd4f47018dcc775cd4f6b40ace835ac42055dde00e65d10edd72",
+  "bytes": 19170,
+  "published_sha256": "cba53e509779fd4f47018dcc775cd4f6b40ace835ac42055dde00e65d10edd72",
+  "published_bytes": 19170,
+  "kind": "original",
+  "note": "full original file"
+}

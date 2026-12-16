@@ -1,0 +1,257 @@
+REPORTING_PERIOD_START,REPORTING_PERIOD_END,GROUP_TYPE,ORG_CODE1,ORG_NAME1,ORG_CODE2,ORG_NAME2,MEASURE_ID,MEASURE_NAME,MEASURE_VALUE
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M001,Count_ReferralsReceived,164279
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M031,Count_AccessingServices,102164
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,88.6
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,97.8
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M056,Count_EndedReferrals,155125
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M076,Count_FinishedCourseTreatment,59124
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M1010,Percentage_ReliableDeterioration,5.8
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M186,Percentage_ReliableImprovement,67.8
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M189,Count_ReliableDeterioration,3457
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M192,Percentage_Recovery,49.8
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M195,Percentage_ReliableRecovery,47.0
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M001,Count_ReferralsReceived,130
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M031,Count_AccessingServices,65
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,91
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,96
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M056,Count_EndedReferrals,120
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M076,Count_FinishedCourseTreatment,55
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M186,Percentage_ReliableImprovement,60
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M192,Percentage_Recovery,42
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M195,Percentage_ReliableRecovery,42
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,27645
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,15630
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,91
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,98
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,26115
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,9560
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,69
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,580
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,49
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,46
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,13975
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,8610
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,91
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,13430
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,5380
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,68
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,315
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,51
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,48
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,22245
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,15180
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,93
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,21585
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,9820
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,66
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,605
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,49
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,47
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,29855
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,18330
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,83
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,96
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,27305
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,11035
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,68
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,630
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,49
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,46
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,19005
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,12445
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,89
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,98
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,17815
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,7025
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,67
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,390
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,51
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,48
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,27205
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,15295
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,83
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,96
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,25555
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,7460
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,67
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,455
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,48
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,45
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,24210
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,16610
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,92
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,23195
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,8780
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,5
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,69
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,475
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,52
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,50
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M001,Count_ReferralsReceived,25
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M031,Count_AccessingServices,15
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M056,Count_EndedReferrals,15
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M076,Count_FinishedCourseTreatment,10
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M186,Percentage_ReliableImprovement,83
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M192,Percentage_Recovery,73
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8HX13,AFRICAN AND CARIBBEAN MENTAL HEALTH SERVICES,M195,Percentage_ReliableRecovery,73
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M001,Count_ReferralsReceived,70
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M031,Count_AccessingServices,40
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M056,Count_EndedReferrals,40
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M076,Count_FinishedCourseTreatment,5
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M186,Percentage_ReliableImprovement,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M192,Percentage_Recovery,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8J724,LGBT FOUNDATION,M195,Percentage_ReliableRecovery,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M001,Count_ReferralsReceived,180
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M031,Count_AccessingServices,65
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,73
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M056,Count_EndedReferrals,190
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M076,Count_FinishedCourseTreatment,20
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M186,Percentage_ReliableImprovement,27
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M192,Percentage_Recovery,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JJ53,"TAMESIDE, OLDHAM AND GLOSSOP MIND",M195,Percentage_ReliableRecovery,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M001,Count_ReferralsReceived,85
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M031,Count_AccessingServices,70
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,29
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,85
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M056,Count_EndedReferrals,80
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M076,Count_FinishedCourseTreatment,35
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M186,Percentage_ReliableImprovement,53
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M192,Percentage_Recovery,47
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8JX60,MIND IN ENFIELD,M195,Percentage_ReliableRecovery,38
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M001,Count_ReferralsReceived,95
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M031,Count_AccessingServices,35
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,73
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M056,Count_EndedReferrals,70
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M076,Count_FinishedCourseTreatment,20
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M186,Percentage_ReliableImprovement,59
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M192,Percentage_Recovery,45
+2025-10-01,2025-10-31,Provider,all,all SubICBs,8KJ43,PURE INNOVATIONS LIMITED,M195,Percentage_ReliableRecovery,40
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M001,Count_ReferralsReceived,275
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M031,Count_AccessingServices,190
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,84
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,88
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M056,Count_EndedReferrals,305
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M076,Count_FinishedCourseTreatment,100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M186,Percentage_ReliableImprovement,70
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M189,Count_ReliableDeterioration,5
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M192,Percentage_Recovery,49
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AKR01,LANCASHIRE WOMEN (ELTT),M195,Percentage_ReliableRecovery,48
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M001,Count_ReferralsReceived,1495
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M031,Count_AccessingServices,830
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,81
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,97
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M056,Count_EndedReferrals,920
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M076,Count_FinishedCourseTreatment,515
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M1010,Percentage_ReliableDeterioration,4
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M186,Percentage_ReliableImprovement,70
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M189,Count_ReliableDeterioration,25
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M192,Percentage_Recovery,50
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR01,LIVING WELL CONSORTIUM (HERBERT ROAD),M195,Percentage_ReliableRecovery,50
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M001,Count_ReferralsReceived,520
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M031,Count_AccessingServices,345
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,81
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M056,Count_EndedReferrals,415
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M076,Count_FinishedCourseTreatment,235
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M1010,Percentage_ReliableDeterioration,5
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M186,Percentage_ReliableImprovement,70
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M192,Percentage_Recovery,52
+2025-10-01,2025-10-31,Provider,all,all SubICBs,ALR02,BMHC-FTB,M195,Percentage_ReliableRecovery,50
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M001,Count_ReferralsReceived,610
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M031,Count_AccessingServices,425
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M056,Count_EndedReferrals,530
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M076,Count_FinishedCourseTreatment,290
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M1010,Percentage_ReliableDeterioration,3
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M186,Percentage_ReliableImprovement,63
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M192,Percentage_Recovery,52
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM601,IESO DIGITAL HEALTH (UK),M195,Percentage_ReliableRecovery,49
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M001,Count_ReferralsReceived,65
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M031,Count_AccessingServices,15
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,80
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,87
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M056,Count_EndedReferrals,60
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M076,Count_FinishedCourseTreatment,15
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M186,Percentage_ReliableImprovement,87
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M192,Percentage_Recovery,67
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AM7,SIGN HEALTH (HQ),M195,Percentage_ReliableRecovery,67
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M001,Count_ReferralsReceived,420
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M031,Count_AccessingServices,320
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,64
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,98
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M056,Count_EndedReferrals,410
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M076,Count_FinishedCourseTreatment,175
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M1010,Percentage_ReliableDeterioration,3
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M186,Percentage_ReliableImprovement,72
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M189,Count_ReliableDeterioration,5
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M192,Percentage_Recovery,48
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC03,NHS EAST CHESHIRE TALKING THERAPIES,M195,Percentage_ReliableRecovery,46
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M001,Count_ReferralsReceived,615
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M031,Count_AccessingServices,365
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,60
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,97
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M056,Count_EndedReferrals,630
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M076,Count_FinishedCourseTreatment,130
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M1010,Percentage_ReliableDeterioration,8
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M186,Percentage_ReliableImprovement,63
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M192,Percentage_Recovery,40
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC04,"NHS HEYWOOD, MIDDLETON AND ROCHDALE TALKING THERAPIES",M195,Percentage_ReliableRecovery,39
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M001,Count_ReferralsReceived,2625
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M031,Count_AccessingServices,1100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,81
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M056,Count_EndedReferrals,2530
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M076,Count_FinishedCourseTreatment,165
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M186,Percentage_ReliableImprovement,70
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M192,Percentage_Recovery,61
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMC05,SELF HELP SERVICES (MANCHESTER),M195,Percentage_ReliableRecovery,55
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M001,Count_ReferralsReceived,515
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M031,Count_AccessingServices,300
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,92
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M056,Count_EndedReferrals,535
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M076,Count_FinishedCourseTreatment,180
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M1010,Percentage_ReliableDeterioration,3
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M186,Percentage_ReliableImprovement,76
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M189,Count_ReliableDeterioration,5
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M192,Percentage_Recovery,55
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AME01,MIND IN BEXLEY (HQ),M195,Percentage_ReliableRecovery,52
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMJ,LEA VALE MEDICAL GROUP (HQ),M001,Count_ReferralsReceived,295
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMJ,LEA VALE MEDICAL GROUP (HQ),M031,Count_AccessingServices,170
+2025-10-01,2025-10-31,Provider,all,all SubICBs,AMJ,LEA VALE MEDICAL GROUP (HQ),M053,Percentage_AccessingServices6WeeksFinishedCour

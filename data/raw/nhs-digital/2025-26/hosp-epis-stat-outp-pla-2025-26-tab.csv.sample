@@ -1,0 +1,291 @@
+REPORTING_PERIOD,GEOGRAPHY_LEVEL,ORGANISATION_CODE,ORGANISATION_DESCRIPTION,MEASURE_TYPE,MEASURE,MEASURE_VALUE
+2526,01.National,ENG,England,Attendance Summary by Gender,01.Attended-Female,67868745
+2526,01.National,ENG,England,Attendance Summary by Gender,02.Attended-Male,48051337
+2526,01.National,ENG,England,Attendance Summary by Gender,03.Attended-Unknown Gender,971264
+2526,01.National,ENG,England,Attendance Summary by Gender,04.DNA-Female,4408501
+2526,01.National,ENG,England,Attendance Summary by Gender,05.DNA-Male,3636521
+2526,01.National,ENG,England,Attendance Summary by Gender,06.DNA-Unknown Gender,106064
+2526,01.National,ENG,England,Attendance Summary by Gender,07.Patient Cancelled-Female,6450814
+2526,01.National,ENG,England,Attendance Summary by Gender,08.Patient Cancelled-Male,4185818
+2526,01.National,ENG,England,Attendance Summary by Gender,09.Patient Cancelled-Unknown Gender,85293
+2526,01.National,ENG,England,Attendance Summary by Gender,10.Hospital Cancelled-Female,8124829
+2526,01.National,ENG,England,Attendance Summary by Gender,11.Hospital Cancelled-Male,5664958
+2526,01.National,ENG,England,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,132648
+2526,01.National,ENG,England,Attendance Summary by Gender,13.Unknown Outcome-Female,365937
+2526,01.National,ENG,England,Attendance Summary by Gender,14.Unknown Outcome-Male,256313
+2526,01.National,ENG,England,Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,8779
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,01.Attended-Female,4065
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,02.Attended-Male,2515
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,03.Attended-Unknown Gender,*
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,04.DNA-Female,380
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,05.DNA-Male,265
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,07.Patient Cancelled-Female,125
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,08.Patient Cancelled-Male,60
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,10.Hospital Cancelled-Female,265
+2526,02.Commissioning Region,Q99,Wales,Attendance Summary by Gender,11.Hospital Cancelled-Male,140
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,01.Attended-Female,1030
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,02.Attended-Male,960
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,03.Attended-Unknown Gender,*
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,04.DNA-Female,40
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,05.DNA-Male,25
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,07.Patient Cancelled-Female,20
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,08.Patient Cancelled-Male,15
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,10.Hospital Cancelled-Female,50
+2526,02.Commissioning Region,Y,Unknown,Attendance Summary by Gender,11.Hospital Cancelled-Male,35
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,01.Attended-Female,14425130
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,02.Attended-Male,9553535
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,03.Attended-Unknown Gender,215615
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,04.DNA-Female,1168750
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,05.DNA-Male,937080
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,06.DNA-Unknown Gender,18815
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,07.Patient Cancelled-Female,1461615
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,08.Patient Cancelled-Male,859095
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,09.Patient Cancelled-Unknown Gender,450
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,10.Hospital Cancelled-Female,2795515
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,11.Hospital Cancelled-Male,1866645
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,840
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,13.Unknown Outcome-Female,115995
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,14.Unknown Outcome-Male,75775
+2526,02.Commissioning Region,Y56,LONDON COMMISSIONING REGION,Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,80
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,01.Attended-Female,6513940
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,02.Attended-Male,4891020
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,03.Attended-Unknown Gender,41890
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,04.DNA-Female,340880
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,05.DNA-Male,266255
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,06.DNA-Unknown Gender,120
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,07.Patient Cancelled-Female,681625
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,08.Patient Cancelled-Male,451325
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,09.Patient Cancelled-Unknown Gender,125
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,10.Hospital Cancelled-Female,455035
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,11.Hospital Cancelled-Male,332110
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,60
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,13.Unknown Outcome-Female,74245
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,14.Unknown Outcome-Male,47770
+2526,02.Commissioning Region,Y58,SOUTH WEST COMMISSIONING REGION,Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,20
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,01.Attended-Female,10540025
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,02.Attended-Male,7708785
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,03.Attended-Unknown Gender,117865
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,04.DNA-Female,560315
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,05.DNA-Male,464660
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,06.DNA-Unknown Gender,6430
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,07.Patient Cancelled-Female,1070985
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,08.Patient Cancelled-Male,696010
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,09.Patient Cancelled-Unknown Gender,12565
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,10.Hospital Cancelled-Female,1108230
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,11.Hospital Cancelled-Male,815255
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,10680
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,13.Unknown Outcome-Female,29230
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,14.Unknown Outcome-Male,26770
+2526,02.Commissioning Region,Y59,SOUTH EAST COMMISSIONING REGION,Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,15
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,01.Attended-Female,11959510
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,02.Attended-Male,8338700
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,03.Attended-Unknown Gender,576710
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,04.DNA-Female,758440
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,05.DNA-Male,638760
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,06.DNA-Unknown Gender,79155
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,07.Patient Cancelled-Female,890330
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,08.Patient Cancelled-Male,600445
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,09.Patient Cancelled-Unknown Gender,71030
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,10.Hospital Cancelled-Female,1198800
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,11.Hospital Cancelled-Male,856815
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,120430
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,13.Unknown Outcome-Female,18230
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,14.Unknown Outcome-Male,13110
+2526,02.Commissioning Region,Y60,MIDLANDS COMMISSIONING REGION,Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,3055
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,01.Attended-Female,6717465
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,02.Attended-Male,4621780
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,03.Attended-Unknown Gender,4970
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,04.DNA-Female,378155
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,05.DNA-Male,298655
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,06.DNA-Unknown Gender,790
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,07.Patient Cancelled-Female,651210
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,08.Patient Cancelled-Male,433625
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,09.Patient Cancelled-Unknown Gender,540
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,10.Hospital Cancelled-Female,804500
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,11.Hospital Cancelled-Male,557855
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,130
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,13.Unknown Outcome-Female,63945
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,14.Unknown Outcome-Male,44525
+2526,02.Commissioning Region,Y61,EAST OF ENGLAND COMMISSIONING REGION,Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,120
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,01.Attended-Female,8712415
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,02.Attended-Male,6308255
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,03.Attended-Unknown Gender,8325
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,04.DNA-Female,660535
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,05.DNA-Male,550580
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,06.DNA-Unknown Gender,590
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,07.Patient Cancelled-Female,870930
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,08.Patient Cancelled-Male,559640
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,09.Patient Cancelled-Unknown Gender,425
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,10.Hospital Cancelled-Female,778390
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,11.Hospital Cancelled-Male,542215
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,260
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,13.Unknown Outcome-Female,49875
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,14.Unknown Outcome-Male,40025
+2526,02.Commissioning Region,Y62,NORTH WEST COMMISSIONING REGION,Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,5485
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,01.Attended-Female,8995170
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,02.Attended-Male,6625785
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,03.Attended-Unknown Gender,5885
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,04.DNA-Female,541000
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,05.DNA-Male,480245
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,06.DNA-Unknown Gender,160
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,07.Patient Cancelled-Female,823970
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,08.Patient Cancelled-Male,585600
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,09.Patient Cancelled-Unknown Gender,155
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,10.Hospital Cancelled-Female,984040
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,11.Hospital Cancelled-Male,693885
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,240
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,13.Unknown Outcome-Female,14410
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,14.Unknown Outcome-Male,8335
+2526,02.Commissioning Region,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,*
+2526,03.Provider,8HP46,3VH LTD,Attendance Summary by Gender,01.Attended-Female,4550
+2526,03.Provider,8HP46,3VH LTD,Attendance Summary by Gender,02.Attended-Male,2615
+2526,03.Provider,8HP46,3VH LTD,Attendance Summary by Gender,04.DNA-Female,175
+2526,03.Provider,8HP46,3VH LTD,Attendance Summary by Gender,05.DNA-Male,105
+2526,03.Provider,8HP46,3VH LTD,Attendance Summary by Gender,07.Patient Cancelled-Female,*
+2526,03.Provider,8HP46,3VH LTD,Attendance Summary by Gender,08.Patient Cancelled-Male,*
+2526,03.Provider,8J025,FDS CONSULTANTS,Attendance Summary by Gender,01.Attended-Female,20
+2526,03.Provider,8J025,FDS CONSULTANTS,Attendance Summary by Gender,02.Attended-Male,*
+2526,03.Provider,8JE35,OVIVA UK LTD,Attendance Summary by Gender,01.Attended-Female,28565
+2526,03.Provider,8JE35,OVIVA UK LTD,Attendance Summary by Gender,02.Attended-Male,7865
+2526,03.Provider,8JE35,OVIVA UK LTD,Attendance Summary by Gender,04.DNA-Female,6900
+2526,03.Provider,8JE35,OVIVA UK LTD,Attendance Summary by Gender,05.DNA-Male,1920
+2526,03.Provider,A0C5S,SPAMEDICA GLOUCESTER,Attendance Summary by Gender,01.Attended-Female,1820
+2526,03.Provider,A0C5S,SPAMEDICA GLOUCESTER,Attendance Summary by Gender,02.Attended-Male,1375
+2526,03.Provider,A0C5S,SPAMEDICA GLOUCESTER,Attendance Summary by Gender,10.Hospital Cancelled-Female,435
+2526,03.Provider,A0C5S,SPAMEDICA GLOUCESTER,Attendance Summary by Gender,11.Hospital Cancelled-Male,315
+2526,03.Provider,A0Q5S,THE PINN MEDICAL CENTRE,Attendance Summary by Gender,02.Attended-Male,*
+2526,03.Provider,A1D1B,SPAMEDICA WEMBLEY,Attendance Summary by Gender,01.Attended-Female,2125
+2526,03.Provider,A1D1B,SPAMEDICA WEMBLEY,Attendance Summary by Gender,02.Attended-Male,1595
+2526,03.Provider,A1D1B,SPAMEDICA WEMBLEY,Attendance Summary by Gender,03.Attended-Unknown Gender,*
+2526,03.Provider,A1D1B,SPAMEDICA WEMBLEY,Attendance Summary by Gender,10.Hospital Cancelled-Female,860
+2526,03.Provider,A1D1B,SPAMEDICA WEMBLEY,Attendance Summary by Gender,11.Hospital Cancelled-Male,580
+2526,03.Provider,A1D1B,SPAMEDICA WEMBLEY,Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,*
+2526,03.Provider,A1S9E,OPTEGRA EYE HOSPITAL YORK,Attendance Summary by Gender,01.Attended-Female,3140
+2526,03.Provider,A1S9E,OPTEGRA EYE HOSPITAL YORK,Attendance Summary by Gender,02.Attended-Male,2195
+2526,03.Provider,A1U4J,SPAMEDICA PORTSMOUTH,Attendance Summary by Gender,01.Attended-Female,1310
+2526,03.Provider,A1U4J,SPAMEDICA PORTSMOUTH,Attendance Summary by Gender,02.Attended-Male,915
+2526,03.Provider,A1U4J,SPAMEDICA PORTSMOUTH,Attendance Summary by Gender,10.Hospital Cancelled-Female,440
+2526,03.Provider,A1U4J,SPAMEDICA PORTSMOUTH,Attendance Summary by Gender,11.Hospital Cancelled-Male,290
+2526,03.Provider,A2J9S,SPECSAVERS HEARCARE - BLACK COUNTRY - ALDRIDGE STORE,Attendance Summary by Gender,01.Attended-Female,1410
+2526,03.Provider,A2J9S,SPECSAVERS HEARCARE - BLACK COUNTRY - ALDRIDGE STORE,Attendance Summary by Gender,02.Attended-Male,1155
+2526,03.Provider,A2J9S,SPECSAVERS HEARCARE - BLACK COUNTRY - ALDRIDGE STORE,Attendance Summary by Gender,03.Attended-Unknown Gender,35
+2526,03.Provider,A2J9S,SPECSAVERS HEARCARE - BLACK COUNTRY - ALDRIDGE STORE,Attendance Summary by Gender,04.DNA-Female,50
+2526,03.Provider,A2J9S,SPECSAVERS HEARCARE - BLACK COUNTRY - ALDRIDGE STORE,Attendance Summary by Gender,05.DNA-Male,25
+2526,03.Provider,A2J9S,SPECSAVERS HEARCARE - BLACK COUNTRY - ALDRIDGE STORE,Attendance Summary by Gender,06.DNA-Unknown Gender,*
+2526,03.Provider,A2V1T,VILLAGE COMMUNITY MEDICAL CENTRE,Attendance Summary by Gender,13.Unknown Outcome-Female,15
+2526,03.Provider,A2V1T,VILLAGE COMMUNITY MEDICAL CENTRE,Attendance Summary by Gender,14.Unknown Outcome-Male,15
+2526,03.Provider,A2W2P,CHILTERN HOUSE MEDICAL CENTRE,Attendance Summary by Gender,13.Unknown Outcome-Female,30
+2526,03.Provider,A2W2P,CHILTERN HOUSE MEDICAL CENTRE,Attendance Summary by Gender,14.Unknown Outcome-Male,40
+2526,03.Provider,A2X4I,CHEC CHESTERFIELD,Attendance Summary by Gender,01.Attended-Female,800
+2526,03.Provider,A2X4I,CHEC CHESTERFIELD,Attendance Summary by Gender,02.Attended-Male,650
+2526,03.Provider,A2X4I,CHEC CHESTERFIELD,Attendance Summary by Gender,04.DNA-Female,20
+2526,03.Provider,A2X4I,CHEC CHESTERFIELD,Attendance Summary by Gender,05.DNA-Male,*
+2526,03.Provider,A2X4I,CHEC CHESTERFIELD,Attendance Summary by Gender,07.Patient Cancelled-Female,75
+2526,03.Provider,A2X4I,CHEC CHESTERFIELD,Attendance Summary by Gender,08.Patient Cancelled-Male,40
+2526,03.Provider,A3Q5W,INHEALTH - SOUTHEAST MANCHESTER DIAGNOSTIC CENTRE,Attendance Summary by Gender,01.Attended-Female,30
+2526,03.Provider,A3Q5W,INHEALTH - SOUTHEAST MANCHESTER DIAGNOSTIC CENTRE,Attendance Summary by Gender,02.Attended-Male,25
+2526,03.Provider,A3Q5W,INHEALTH - SOUTHEAST MANCHESTER DIAGNOSTIC CENTRE,Attendance Summary by Gender,04.DNA-Female,*
+2526,03.Provider,A3Q5W,INHEALTH - SOUTHEAST MANCHESTER DIAGNOSTIC CENTRE,Attendance Summary by Gender,05.DNA-Male,*
+2526,03.Provider,A3S8J,MSI REPRODUCTIVE CHOICES OXFORD REGIONAL TREATMENT CENTRE,Attendance Summary by Gender,01.Attended-Female,25
+2526,03.Provider,A3S8J,MSI REPRODUCTIVE CHOICES OXFORD REGIONAL TREATMENT CENTRE,Attendance Summary by Gender,02.Attended-Male,15
+2526,03.Provider,A3S8J,MSI REPRODUCTIVE CHOICES OXFORD REGIONAL TREATMENT CENTRE,Attendance Summary by Gender,03.Attended-Unknown Gender,140
+2526,03.Provider,A3Y4I,SG RADIOLOGY AND ASSOCIATES LIMITED,Attendance Summary by Gender,01.Attended-Female,575
+2526,03.Provider,A3Y4I,SG RADIOLOGY AND ASSOCIATES LIMITED,Attendance Summary by Gender,02.Attended-Male,330
+2526,03.Provider,A3Y4I,SG RADIOLOGY AND ASSOCIATES LIMITED,Attendance Summary by Gender,03.Attended-Unknown Gender,15
+2526,03.Provider,A4M8P,BUCKSHAW HOSPITAL,Attendance Summary by Gender,01.Attended-Female,18405
+2526,03.Provider,A4M8P,BUCKSHAW HOSPITAL,Attendance Summary by Gender,02.Attended-Male,13230
+2526,03.Provider,A4M8P,BUCKSHAW HOSPITAL,Attendance Summary by Gender,04.DNA-Female,810
+2526,03.Provider,A4M8P,BUCKSHAW HOSPITAL,Attendance Summary by Gender,05.DNA-Male,565
+2526,03.Provider,A4M8P,BUCKSHAW HOSPITAL,Attendance Summary by Gender,07.Patient Cancelled-Female,10
+2526,03.Provider,A4M8P,BUCKSHAW HOSPITAL,Attendance Summary by Gender,08.Patient Cancelled-Male,*
+2526,03.Provider,A4M8P,BUCKSHAW HOSPITAL,Attendance Summary by Gender,10.Hospital Cancelled-Female,30
+2526,03.Provider,A4M8P,BUCKSHAW HOSPITAL,Attendance Summary by Gender,11.Hospital Cancelled-Male,25
+2526,03.Provider,A4Q9X,NEWMEDICA LEICESTER,Attendance Summary by Gender,01.Attended-Female,2350
+2526,03.Provider,A4Q9X,NEWMEDICA LEICESTER,Attendance Summary by Gender,02.Attended-Male,1530
+2526,03.Provider,A4Y8X,ACES NOTTINGHAM,Attendance Summary by Gender,01.Attended-Female,190
+2526,03.Provider,A4Y8X,ACES NOTTINGHAM,Attendance Summary by Gender,02.Attended-Male,125
+2526,03.Provider,A5D5X,SPECSAVERS HEARCARE - LINCOLNSHIRE - WRAGBY MEDICAL PRACTICE,Attendance Summary by Gender,01.Attended-Female,105
+2526,03.Provider,A5D5X,SPECSAVERS HEARCARE - LINCOLNSHIRE - WRAGBY MEDICAL PRACTICE,Attendance Summary by Gender,02.Attended-Male,90
+2526,03.Provider,A5D5X,SPECSAVERS HEARCARE - LINCOLNSHIRE - WRAGBY MEDICAL PRACTICE,Attendance Summary by Gender,03.Attended-Unknown Gender,*
+2526,03.Provider,A5D5X,SPECSAVERS HEARCARE - LINCOLNSHIRE - WRAGBY MEDICAL PRACTICE,Attendance Summary by Gender,04.DNA-Female,*
+2526,03.Provider,A5D5X,SPECSAVERS HEARCARE - LINCOLNSHIRE - WRAGBY MEDICAL PRACTICE,Attendance Summary by Gender,05.DNA-Male,*
+2526,03.Provider,A5E1F,OPTEGRA EYE HOSPITAL PRESTON,Attendance Summary by Gender,01.Attended-Female,925
+2526,03.Provider,A5E1F,OPTEGRA EYE HOSPITAL PRESTON,Attendance Summary by Gender,02.Attended-Male,800
+2526,03.Provider,A6U7U,OPTEGRA EYE HOSPITAL NOTTINGHAM,Attendance Summary by Gender,01.Attended-Female,625
+2526,03.Provider,A6U7U,OPTEGRA EYE HOSPITAL NOTTINGHAM,Attendance Summary by Gender,02.Attended-Male,405
+2526,03.Provider,A8L1O,OPTEGRA EYE HOSPITAL LEICESTER,Attendance Summary by Gender,01.Attended-Female,340
+2526,03.Provider,A8L1O,OPTEGRA EYE HOSPITAL LEICESTER,Attendance Summary by Gender,02.Attended-Male,285
+2526,03.Provider,A9P5F,ACES WHITE CITY,Attendance Summary by Gender,01.Attended-Female,315
+2526,03.Provider,A9P5F,ACES WHITE CITY,Attendance Summary by Gender,02.Attended-Male,190
+2526,03.Provider,A9S0M,LAMBETH COMMUNITY ENT SERVICE,Attendance Summary by Gender,01.Attended-Female,4655
+2526,03.Provider,A9S0M,LAMBETH COMMUNITY ENT SERVICE,Attendance Summary by Gender,02.Attended-Male,3050
+2526,03.Provider,A9U3B,MEDEFER (GREAT YARMOUTH),Attendance Summary by Gender,01.Attended-Female,65
+2526,03.Provider,A9U3B,MEDEFER (GREAT YARMOUTH),Attendance Summary by Gender,02.Attended-Male,35
+2526,03.Provider,AAH01,TETBURY HOSPITAL TRUST,Attendance Summary by Gender,01.Attended-Female,7370
+2526,03.Provider,AAH01,TETBURY HOSPITAL TRUST,Attendance Summary by Gender,02.Attended-Male,6205
+2526,03.Provider,AAH01,TETBURY HOSPITAL TRUST,Attendance Summary by Gender,04.DNA-Female,335
+2526,03.Provider,AAH01,TETBURY HOSPITAL TRUST,Attendance Summary by Gender,05.DNA-Male,255
+2526,03.Provider,AAH01,TETBURY HOSPITAL TRUST,Attendance Summary by Gender,07.Patient Cancelled-Female,1295
+2526,03.Provider,AAH01,TETBURY HOSPITAL TRUST,Attendance Summary by Gender,08.Patient Cancelled-Male,900
+2526,03.Provider,AAH01,TETBURY HOSPITAL TRUST,Attendance Summary by Gender,10.Hospital Cancelled-Female,995
+2526,03.Provider,AAH01,TETBURY HOSPITAL TRUST,Attendance Summary by Gender,11.Hospital Cancelled-Male,835
+2526,03.Provider,AAV22,WATERS GREEN MEDICAL CENTRE,Attendance Summary by Gender,01.Attended-Female,15
+2526,03.Provider,AAV22,WATERS GREEN MEDICAL CENTRE,Attendance Summary by Gender,02.Attended-Male,10
+2526,03.Provider,AAV22,WATERS GREEN MEDICAL CENTRE,Attendance Summary by Gender,04.DNA-Female,*
+2526,03.Provider,AAV22,WATERS GREEN MEDICAL CENTRE,Attendance Summary by Gender,05.DNA-Male,*
+2526,03.Provider,AAV22,WATERS GREEN MEDICAL CENTRE,Attendance Summary by Gender,07.Patient Cancelled-Female,*
+2526,03.Provider,AAX01,SYDENHAM HOUSE,Attendance Summary by Gender,01.Attended-Female,3305
+2526,03.Provider,AAX01,SYDENHAM HOUSE,Attendance Summary by Gender,02.Attended-Male,2230
+2526,03.Provider,AAX01,SYDENHAM HOUSE,Attendance Summary by Gender,04.DNA-Female,275
+2526,03.Provider,AAX01,SYDENHAM HOUSE,Attendance Summary by Gender,05.DNA-Male,190
+2526,03.Provider,ACG08,NEWMEDICA OPHTHALMOLOGY - NUNEATON - CAMP HILL - GP LED HEALTH CENTRE,Attendance Summary by Gender,01.Attended-Female,2540
+2526,03.Provider,ACG08,NEWMEDICA OPHTHALMOLOGY - NUNEATON - CAMP HILL - GP LED HEALTH CENTRE,Attendance Summary by Gender,02.Attended-Male,1975
+2526,03.Provider,ACG12,NEWMEDICA COMMUNITY OPHTHALMOLOGY - NORTH EAST LINCOLNSHIRE - GRIMSBY,Attendance Summary by Gender,01.Attended-Female,7180
+2526,03.Provider,ACG12,NEWMEDICA COMMUNITY OPHTHALMOLOGY - NORTH EAST LINCOLNSHIRE - GRIMSBY,Attendance Summary by Gender,02.Attended-Male,5690
+2526,03.Provider,ACG13,NEWMEDICA - GLOUCESTER (ASPEN MEDICAL CENTRE),Attendance Summary by Gender,01.Attended-Female,3055
+2526,03.Provider,ACG13,NEWMEDICA - GLOUCESTER (ASPEN MEDICAL CENTRE),Attendance Summary by Gender,02.Attended-Male,2705
+2526,03.Provider,ACG19,NEWMEDICA COMMUNITY OPHTHALMOLOGY - LEEDS,Attendance Summary by Gender,01.Attended-Female,4365
+2526,03.Provider,ACG19,NEWMEDICA COMMUNITY OPHTHALMOLOGY - LEEDS,Attendance Summary by Gender,02.Attended-Male,3420
+2526,03.Provider,ACG20,NEWMEDICA - BRISTOL - LITFIELD HOUSE,Attendance Summary by Gender,01.Attended-Female,1950
+2526,03.Provider,ACG20,NEWMEDICA - BRISTOL - LITFIELD HOUSE,Attendance Summary by Gender,02.Attended-Male,1400
+2526,03.Provider,ACG22,NEWMEDICA - BRIGG - RIVERSIDE SURGERY,Attendance Summary by Gender,01.Attended-Female,3965
+2526,03.Provider,ACG22,NEWMEDICA - BRIGG - RIVERSIDE SURGERY,Attendance Summary by Gender,02.Attended-Male,3340
+2526,03.Provider,ACG24,NEWMEDICA - TEESSIDE - NORTH ORMESBY,Attendance Summary by Gender,01.Attended-Female,8395
+2526,03.Provider,ACG24,NEWMEDICA - TEESSIDE - NORTH ORMESBY,Attendance Summary by Gender,02.Attended-Male,5980
+2526,03.Provider,ACG26,NEWMEDICA - NORTH DERBYSHIRE - MIDLAND COURT,Attendance Summary by Gender,01.Attended-Female,8515
+2526,03.Provider,ACG26,NEWMEDICA - NORTH DERBYSHIRE - MIDLAND COURT,Attendance Summary by Gender,02.Attended-Male,6150
+2526,03.Provider,ACG30,NEWMEDICA - WORKSOP - DUKERIES,Attendance Summary by Gender,01.Attended-Female,1245
+2526,03.Provider,ACG30,NEWMEDICA - WORKSOP - DUKERIES,Attendance Summary by Gender,02.Attended-Male,1135
+2526,03.Provider,ACG31,NEWMEDICA - WORCESTER,Attendance Summary by Gender,01.Attended-Female,4860
+2526,03.Provider,ACG31,NEWMEDICA - WORCESTER,Attendance Summary by Gender,02.Attended-Male,3635
+2526,03.Provider,ACG36,NEWMEDICA - EXETER - GLEN HOUSE,Attendance Summary by Gender,01.Attended-Female,2215
+2526,03.Provider,ACG36,NEWMEDICA - EXETER - GLEN HOUSE,Attendance Summary by Gender,02.Attended-Male,1595
+2526,03.Provider,ACG37,NEWMEDICA - IPSWICH,Attendance Summary by Gender,01.Attended-Female,3615
+2526,03.Provider,ACG37,NEWMEDICA - IPSWICH,Attendance Summary by Gender,02.Attended-Male,2525
+2526,03.Provider,ACG38,NEWMEDICA - LANGFORD,Attendance Summary by Gender,01.Attended-Female,2285
+2526,03.Provider,ACG38,NEWMEDICA - LANGFORD,Attendance Summary by Gender,02.Attended-Male,1920
+2526,03.Provider,ACG39,NEWMEDICA - SWINDON,Attendance Summary by Gender,01.Attended-Female,695
+2526,03.Provider,ACG39,NEWMEDICA - SWINDON,Attendance Summary by Gender,02.Attended-Male,640
+2526,03.Provider,ACG40,NEWMEDICA - WAKEFIELD,Attendance Summary by Gender,01.Attended-Female,2140
+2526,03.Provider,ACG40,NEWMEDICA - WAKEFIELD,Attendance Summary by Gender,02.Attended-Male,1660
+2526,03.Provider,ACH01,WHITSTABLE MEDICAL PRACTICE,Attendance Summary by Gender,01.Attended-Female,29545
+2526,03.Provider,ACH01,WHITSTABLE MEDICAL PRACTICE,Attendance Summary by Gender,02.Attended-Male,18900
+2526,03.Provider,ACH01,WHITSTABLE MEDICAL PRACTICE,Attendance Summary by Gender,03.Attended-Unknown Gender,10
+2526,03.Provider,ACH01,WHITSTABLE MEDICAL PRACTICE,Attendance Summary by Gender,04.DNA-Female,440
+2526,03.Provider,ACH01,WHITSTABLE MEDICAL PRACTICE,Attendance Summary by Gender,05.DNA-Male,375
+2526,03.Provider,ACH01,WHITSTABLE MEDICAL PRACTICE,Attendance Summary by Gender,06.DNA-Unknown Gender,*
+2526,03.Provider,ACM01,EYE CARE MEDICAL (MACCLESFIELD),Attendance Summary by Gender,15.Unknown Outcome-Unknown Gender,2270
+2526,03.Provider,ADP02,KIMS HOSPITAL (NEWNHAM COURT),Attendance Summary by Gender,01.Attended-Female,14465
+2526,03.Provider,ADP02,KIMS HOSPITAL (NEWNHAM COURT),Attendance Summary by Gender,02.Attended-Male,9270
+2526,03.Provider,ADP02,KIMS HOSPITAL (NEWNHAM COURT),Attendance Summary by Gender,03.Attended-Unknown Gender,10
+2526,03.Provider,ADP02,KIMS HOSPITAL (NEWNHAM COURT),Attendance Summary by Gender,10.Hospital Cancelled-Female,3690
+2526,03.Provider,ADP02,KIMS HOSPITAL (NEWNHAM COURT),Attendance Summary by Gender,11.Hospital Cancelled-Male,2215
+2526,03.Provider,ADP02,KIMS HOSPITAL (NEWNHAM COURT),Attendance Summary by Gender,12.Hospital Cancelled-Unknown Gender,*
+2526,03.Provider,ADP03,KIMS OUTREACH - ESTUARY VIEW,Attendance Summary by Gender,01.Attended-Female,710
+2526,03.Provider,ADP03,KIMS OUTREACH - ESTUARY VIEW,Attendance Summary by Gender,02.Attended-Male,600
+2526,03.Provider,ADP03,KIMS OUTREACH - ESTUARY VIEW,Attendance Summary by Gender,10.Hospital Cancelled-Female,185
+2526,03.Provider,ADP03,KIMS OUTREACH - ESTUARY VIEW,Attendance Summary by Gender,11.Hospital Cancelled-Male,165
+2526,03.Provider,ADP04,KIMS OUTREACH - KINGSNORTH,Attendance Summary by Gender,01.Attended-Female,65
+2526,03.Provider,ADP04,KIMS OUTREACH - KINGSNORTH,Attendance Summary by Gender,02.Attended-Male,55
+2526,03.Provider,ADP04,KIMS OUTREACH - KINGSNORTH,Attendance Summary by Gender,10.Hospital Cancelled-Female,25
+2526,03.Provider,ADP04,KIMS OUTREACH - KINGSNORTH,Attendance Summ

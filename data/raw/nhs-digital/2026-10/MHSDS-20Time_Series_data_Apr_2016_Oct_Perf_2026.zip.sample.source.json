@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "mental-health-services-monthly-statistics",
+  "period": "2026-10",
+  "url": "https://files.digital.nhs.uk/99/9DFB5B/MHSDS%20Time_Series_data_Apr_2016_Oct_Perf_2026.zip",
+  "fetched_at": "2026-12-16T02:44:06Z",
+  "sha256": "b5ee31ffb7e4c9e8e49be9a708a9018729916f0ad6de96bb08a4c7d97120b762",
+  "bytes": 31370407,
+  "published_sha256": "18b76fc5cf3415b84ed0fcbdec947046896a4533738fb853236544e67864b78f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 31370407 bytes and stays in the run cache"
+}

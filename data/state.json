@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:51:40Z",
+  "updated_at": "2026-12-16T02:44:41Z",
   "sources": {
     "nhs-england": {
       "status": "ok",
@@ -33,9 +33,9 @@
       "datasets": 108
     },
     "nhs-digital": {
-      "status": "unsourceable",
-      "rows": 0,
-      "datasets": 0
+      "status": "ok",
+      "rows": 4000000,
+      "datasets": 137
     }
   },
   "datasets": {
@@ -76,6 +76,2581 @@
         "a65f34bcf77f41fb79b37be989359aa601dc44a4ca1162e8d184f556a53cfacb"
       ],
       "note": ""
+    },
+    "nhs-digital|adult-social-care-activity-and-finance-report|ascfr-and-salt-data-tables-2023-24|2023-24": {
+      "source": "nhs-digital",
+      "area": "adult-social-care-activity-and-finance-report",
+      "dataset": "ascfr-and-salt-data-tables-2023-24",
+      "period": "2023-24",
+      "status": "ok",
+      "rows": 39602,
+      "rows_in": 3515,
+      "files": {
+        "https://files.digital.nhs.uk/21/38468F/ASCFR%20and%20SALT%20Data%20Tables%202023-24.xlsx": "96d18b9b46eb7cce947ec627bf1e79d212b2e9b096b6512b51cb47e15345176d"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/21/38468F/ASCFR%20and%20SALT%20Data%20Tables%202023-24.xlsx"
+      ],
+      "file_sha256": [
+        "96d18b9b46eb7cce947ec627bf1e79d212b2e9b096b6512b51cb47e15345176d"
+      ],
+      "note": "Title: no numeric metric columns; Contents: no numeric metric columns; Notes and Definitions: no numeric metric columns"
+    },
+    "nhs-digital|adult-social-care-activity-and-finance-report|ascfr-nce-data-tables-2023-24|2023-24": {
+      "source": "nhs-digital",
+      "area": "adult-social-care-activity-and-finance-report",
+      "dataset": "ascfr-nce-data-tables-2023-24",
+      "period": "2023-24",
+      "status": "ok",
+      "rows": 11083,
+      "rows_in": 1193,
+      "files": {
+        "https://files.digital.nhs.uk/9A/7B417A/ASCFR%20%28NCE%29%20Data%20Tables%202023-24.xlsx": "ee4e2c04a993c9994a00248b2047603969cf13b02d6acb16e91aba7e4d3a295e"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/9A/7B417A/ASCFR%20%28NCE%29%20Data%20Tables%202023-24.xlsx"
+      ],
+      "file_sha256": [
+        "ee4e2c04a993c9994a00248b2047603969cf13b02d6acb16e91aba7e4d3a295e"
+      ],
+      "note": "Title: no numeric metric columns; Contents: no numeric metric columns"
+    },
+    "nhs-digital|adult-social-care-activity-and-finance-report|csv-data-pack-2023-24-v2|2023-24": {
+      "source": "nhs-digital",
+      "area": "adult-social-care-activity-and-finance-report",
+      "dataset": "csv-data-pack-2023-24-v2",
+      "period": "2023-24",
+      "status": "failed",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {},
+      "source_urls": [
+        "https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip"
+      ],
+      "file_sha256": [],
+      "note": "HTTP 503 browser challenge or access block for https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip"
+    },
+    "nhs-digital|adult-social-care-activity-and-finance-report|data-quality-summary-2023-24|2023-24": {
+      "source": "nhs-digital",
+      "area": "adult-social-care-activity-and-finance-report",
+      "dataset": "data-quality-summary-2023-24",
+      "period": "2023-24",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/D9/4B05F6/Data%20Quality%20Summary%202023-24.xlsx": "5f488f3c68fa31f7bb68e739edc6aa9fc422fb4bea936b29c01bb2bc1b1b9acb"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D9/4B05F6/Data%20Quality%20Summary%202023-24.xlsx"
+      ],
+      "file_sha256": [
+        "5f488f3c68fa31f7bb68e739edc6aa9fc422fb4bea936b29c01bb2bc1b1b9acb"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|adult-social-care-activity-and-finance-report|user-numbers-time-series-2023-24|2023-24": {
+      "source": "nhs-digital",
+      "area": "adult-social-care-activity-and-finance-report",
+      "dataset": "user-numbers-time-series-2023-24",
+      "period": "2023-24",
+      "status": "ok",
+      "rows": 296,
+      "rows_in": 18,
+      "files": {
+        "https://files.digital.nhs.uk/36/70A1DF/User%20Numbers%20Time%20series%202023-24.xlsx": "320f2a5f9dae5fc6b79aba80fea3fa5144b8459f4f3e8e0d334162a7a713d8c5"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/36/70A1DF/User%20Numbers%20Time%20series%202023-24.xlsx"
+      ],
+      "file_sha256": [
+        "320f2a5f9dae5fc6b79aba80fea3fa5144b8459f4f3e8e0d334162a7a713d8c5"
+      ],
+      "note": "Contents: no numeric metric columns; Information: no header row found"
+    },
+    "nhs-digital|appointments-in-general-practice|appointments-gp-actual-duration-csv-oct-26|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "appointments-gp-actual-duration-csv-oct-26",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 330892,
+      "rows_in": 591097,
+      "files": {
+        "https://files.digital.nhs.uk/1D/E45919/Appointments_GP_Actual_Duration_CSV_Oct_26.zip": "d7b27611dddfceb406c5e8d2a009e00e9582021ead999482d007b88b988ef3d1"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/1D/E45919/Appointments_GP_Actual_Duration_CSV_Oct_26.zip"
+      ],
+      "file_sha256": [
+        "d7b27611dddfceb406c5e8d2a009e00e9582021ead999482d007b88b988ef3d1"
+      ],
+      "note": ""
+    },
+    "nhs-digital|appointments-in-general-practice|appointments-gp-daily-csv-oct-26|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "appointments-gp-daily-csv-oct-26",
+      "period": "2026-10",
+      "status": "skipped_oversize",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {},
+      "source_urls": [
+        "https://files.digital.nhs.uk/ED/E0EA85/Appointments_GP_Daily_CSV_Oct_26.zip"
+      ],
+      "file_sha256": [],
+      "note": "over the 50 MB file guard; listed as a gap (file is 55401449 bytes, over the 52428800 byte limit)"
+    },
+    "nhs-digital|appointments-in-general-practice|appointments-gp-national-categories-csv-oct-26|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "appointments-gp-national-categories-csv-oct-26",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/3A/5C65B7/Appointments_GP_National_Categories_CSV_Oct_26.zip": "256d48f47bba1f1242eb8ccbd3863e70dc5f8aacf17a4fd1e30ed09ba8da9684"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/3A/5C65B7/Appointments_GP_National_Categories_CSV_Oct_26.zip"
+      ],
+      "file_sha256": [
+        "256d48f47bba1f1242eb8ccbd3863e70dc5f8aacf17a4fd1e30ed09ba8da9684"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|appointments-in-general-practice|appointments-gp-regional-csv-oct-26|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "appointments-gp-regional-csv-oct-26",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/50/D19C9C/Appointments_GP_Regional_CSV_Oct_26.zip": "0472a1c5a574a9137f65739b3d3f61c3d517fc7d224f634c236324f04f297afe"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/50/D19C9C/Appointments_GP_Regional_CSV_Oct_26.zip"
+      ],
+      "file_sha256": [
+        "0472a1c5a574a9137f65739b3d3f61c3d517fc7d224f634c236324f04f297afe"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|appointments-in-general-practice|appointments-gp-sds-role-csv-oct-26|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "appointments-gp-sds-role-csv-oct-26",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 408015,
+      "rows_in": 408015,
+      "files": {
+        "https://files.digital.nhs.uk/DF/5F4B14/Appointments_GP_SDS_Role_CSV_Oct_26.zip": "71c38daf6fad958cb2ca4e7634f022776a6a04fd7810516bdf9fab5c25d95d0b"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/DF/5F4B14/Appointments_GP_SDS_Role_CSV_Oct_26.zip"
+      ],
+      "file_sha256": [
+        "71c38daf6fad958cb2ca4e7634f022776a6a04fd7810516bdf9fab5c25d95d0b"
+      ],
+      "note": ""
+    },
+    "nhs-digital|appointments-in-general-practice|gp-appointment-publication-summary-october-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "gp-appointment-publication-summary-october-2026",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 27262,
+      "rows_in": 2309,
+      "files": {
+        "https://files.digital.nhs.uk/D0/5E2685/GP_Appointment_Publication_Summary_October_2026.xlsx": "7112ea9e43fa5b65be970b075e661d91a914764ef27ab789ad02b819e1373a99"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D0/5E2685/GP_Appointment_Publication_Summary_October_2026.xlsx"
+      ],
+      "file_sha256": [
+        "7112ea9e43fa5b65be970b075e661d91a914764ef27ab789ad02b819e1373a99"
+      ],
+      "note": "Title sheet: no header row found; Official Statistics in Developm: no numeric metric columns; PCN Information: no numeric metric columns; Data Quality: no numeric metric columns"
+    },
+    "nhs-digital|appointments-in-general-practice|gpad-annex1-practice-level-breakdown-summary-october-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "gpad-annex1-practice-level-breakdown-summary-october-2026",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/E5/1B793E/GPAD_Annex1_Practice_Level_Breakdown_Summary_October_2026.xlsx": "79e6471f37c4730251340037d8d569978eaebd81099f6818e34a2b377885470c"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/E5/1B793E/GPAD_Annex1_Practice_Level_Breakdown_Summary_October_2026.xlsx"
+      ],
+      "file_sha256": [
+        "79e6471f37c4730251340037d8d569978eaebd81099f6818e34a2b377885470c"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|appointments-in-general-practice|national-overview|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "national-overview",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/C6/20B72B/National_Overview.csv": "111e62cbf7e45d15be5195945f04b6dcd2db4688360a8f9b5e36c173b345cb55"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/C6/20B72B/National_Overview.csv"
+      ],
+      "file_sha256": [
+        "111e62cbf7e45d15be5195945f04b6dcd2db4688360a8f9b5e36c173b345cb55"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|appointments-in-general-practice|nims-covid-vaccine-counts-oct-26|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "nims-covid-vaccine-counts-oct-26",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 2371,
+      "rows_in": 2371,
+      "files": {
+        "https://files.digital.nhs.uk/D3/BC6710/NIMS%20Covid%20Vaccine%20counts_Oct_26.csv": "0f01bc1537c03d24c9cc9aa993ff079bbb0075ca2d4c874f06b196dd0f893571"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D3/BC6710/NIMS%20Covid%20Vaccine%20counts_Oct_26.csv"
+      ],
+      "file_sha256": [
+        "0f01bc1537c03d24c9cc9aa993ff079bbb0075ca2d4c874f06b196dd0f893571"
+      ],
+      "note": ""
+    },
+    "nhs-digital|appointments-in-general-practice|pcn-granular|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "pcn-granular",
+      "period": "2026-10",
+      "status": "skipped_oversize",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {},
+      "source_urls": [
+        "https://files.digital.nhs.uk/31/50E15C/PCN_GRANULAR.csv"
+      ],
+      "file_sha256": [],
+      "note": "over the 50 MB file guard; listed as a gap (file is 64505577 bytes, over the 52428800 byte limit)"
+    },
+    "nhs-digital|appointments-in-general-practice|practice-level-crosstab-oct-26|2026-10": {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "dataset": "practice-level-crosstab-oct-26",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/83/F0D40D/Practice_Level_Crosstab_Oct_26.zip": "7e610953459eb63106a4f2656463ae037f5e60a3089299553c48fff2380d9882"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/83/F0D40D/Practice_Level_Crosstab_Oct_26.zip"
+      ],
+      "file_sha256": [
+        "7e610953459eb63106a4f2656463ae037f5e60a3089299553c48fff2380d9882"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|community-services-statistics-for-children-young-people-and-adults|csds-exp-metadata-v3-2|2026-09": {
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "dataset": "csds-exp-metadata-v3-2",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/0C/7E779B/csds-exp-metadata-v3-2.xlsx": "1b181ed8ba7fed221d9bee760870515a8dd865974ce6247fc69f7b24e1b4b4f7"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/0C/7E779B/csds-exp-metadata-v3-2.xlsx"
+      ],
+      "file_sha256": [
+        "1b181ed8ba7fed221d9bee760870515a8dd865974ce6247fc69f7b24e1b4b4f7"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|community-services-statistics-for-children-young-people-and-adults|csds-oct26-exp-prov-data|2026-09": {
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "dataset": "csds-oct26-exp-prov-data",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/38/BA0840/csds-oct26-exp-prov-data.zip": "a6a50d3e104c7e09ec1b0303631a566cf74a0d5e00be0040916db371d47e7116"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/38/BA0840/csds-oct26-exp-prov-data.zip"
+      ],
+      "file_sha256": [
+        "a6a50d3e104c7e09ec1b0303631a566cf74a0d5e00be0040916db371d47e7116"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|community-services-statistics-for-children-young-people-and-adults|csds-sep26-exp-core-data|2026-09": {
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "dataset": "csds-sep26-exp-core-data",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/5B/94EA24/csds-sep26-exp-core-data.zip": "b6b0bf57b9fe0a4f66f17cfa50548591766d4606bb9d775db851629981ad03fb"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/5B/94EA24/csds-sep26-exp-core-data.zip"
+      ],
+      "file_sha256": [
+        "b6b0bf57b9fe0a4f66f17cfa50548591766d4606bb9d775db851629981ad03fb"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|community-services-statistics-for-children-young-people-and-adults|csds-sep26-exp-dq|2026-09": {
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "dataset": "csds-sep26-exp-dq",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/76/4B97AB/csds-sep26-exp-dq.csv": "e9720a66e733958853248de3a29bb196f837977b5a992b4e0b9b3bcb9aa0fcd9"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/76/4B97AB/csds-sep26-exp-dq.csv"
+      ],
+      "file_sha256": [
+        "e9720a66e733958853248de3a29bb196f837977b5a992b4e0b9b3bcb9aa0fcd9"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|community-services-statistics-for-children-young-people-and-adults|csds-sep26-exp-hv-data|2026-09": {
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "dataset": "csds-sep26-exp-hv-data",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/1D/98B480/csds-sep26-exp-hv-data.csv": "074b7f600c4ad19e8180a4edafb1f983b0180db974d743dbb35a1c5888c190dd"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/1D/98B480/csds-sep26-exp-hv-data.csv"
+      ],
+      "file_sha256": [
+        "074b7f600c4ad19e8180a4edafb1f983b0180db974d743dbb35a1c5888c190dd"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|general-and-personal-medical-services|gpw-bulletin-tables-october-2026|2026-10-31": {
+      "source": "nhs-digital",
+      "area": "general-and-personal-medical-services",
+      "dataset": "gpw-bulletin-tables-october-2026",
+      "period": "2026-10-31",
+      "status": "ok",
+      "rows": 105184,
+      "rows_in": 1743,
+      "files": {
+        "https://files.digital.nhs.uk/6D/D106A3/GPW%20Bulletin%20Tables%20-%20October%202026.xlsx": "3f368a13ca241ee4307e9a3e0240bdac190b85696fe3b15b34c379b72139736b"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/6D/D106A3/GPW%20Bulletin%20Tables%20-%20October%202026.xlsx"
+      ],
+      "file_sha256": [
+        "3f368a13ca241ee4307e9a3e0240bdac190b85696fe3b15b34c379b72139736b"
+      ],
+      "note": "Title and Contents: no numeric metric columns"
+    },
+    "nhs-digital|general-and-personal-medical-services|gpwindividualcsv-102026|2026-10-31": {
+      "source": "nhs-digital",
+      "area": "general-and-personal-medical-services",
+      "dataset": "gpwindividualcsv-102026",
+      "period": "2026-10-31",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/D1/49505A/GPWIndividualCSV.102026.zip": "a7294acb7c94a2468e55acb6c080f17a0719ab68e9cb432ac69c0761c14f3eaf"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D1/49505A/GPWIndividualCSV.102026.zip"
+      ],
+      "file_sha256": [
+        "a7294acb7c94a2468e55acb6c080f17a0719ab68e9cb432ac69c0761c14f3eaf"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|general-and-personal-medical-services|gpwpracticecsv-102026|2026-10-31": {
+      "source": "nhs-digital",
+      "area": "general-and-personal-medical-services",
+      "dataset": "gpwpracticecsv-102026",
+      "period": "2026-10-31",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/4E/5C99DF/GPWPracticeCSV.102026.zip": "f35673ea9fb6b3a4e4cab7be90d1577f2c856977266bb26a9847ce1a866102cc"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/4E/5C99DF/GPWPracticeCSV.102026.zip"
+      ],
+      "file_sha256": [
+        "f35673ea9fb6b3a4e4cab7be90d1577f2c856977266bb26a9847ce1a866102cc"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|general-ophthalmic-services-activity-statistics|gene-opht-serv-acti-eng-year-eng-mar-20-ann-a|2020-03-31": {
+      "source": "nhs-digital",
+      "area": "general-ophthalmic-services-activity-statistics",
+      "dataset": "gene-opht-serv-acti-eng-year-eng-mar-20-ann-a",
+      "period": "2020-03-31",
+      "status": "ok",
+      "rows": 696,
+      "rows_in": 153,
+      "files": {
+        "https://files.digital.nhs.uk/DA/D976DD/gene-opht-serv-acti-eng-year-eng-mar-20-ann-a.xlsx": "7a7cd696cc24a7c5c7a16eb1e28ad9b6140f16c50d02d49a6764f43852de9a7f"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/DA/D976DD/gene-opht-serv-acti-eng-year-eng-mar-20-ann-a.xlsx"
+      ],
+      "file_sha256": [
+        "7a7cd696cc24a7c5c7a16eb1e28ad9b6140f16c50d02d49a6764f43852de9a7f"
+      ],
+      "note": "Title sheet: no header row found; Data Quality: no header row found; Figure 1.1: no header row found; Figure 2.1: no header row found; Figure 3.1: no header row found"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae-2526-acci-emer-workforce-data|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae-2526-acci-emer-workforce-data",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 3077,
+      "rows_in": 655,
+      "files": {
+        "https://files.digital.nhs.uk/B7/0D0AA5/AE_2526%20acci-emer-workforce-data.xlsx": "a7aa5850c5486415587838eaf3995bb0fdf5c7a4a80f5e73474296ab5d73e63d"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/B7/0D0AA5/AE_2526%20acci-emer-workforce-data.xlsx"
+      ],
+      "file_sha256": [
+        "a7aa5850c5486415587838eaf3995bb0fdf5c7a4a80f5e73474296ab5d73e63d"
+      ],
+      "note": "Title Sheet: no numeric metric columns"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae-2526-ecds-open-data-csv|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae-2526-ecds-open-data-csv",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/C0/04ACD8/AE_2526_ECDS_open_data_csv.csv": "2292658eb43f11672c87f06e06a4a21fc8b69c0d5b5101469501bb7ae344b432"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/C0/04ACD8/AE_2526_ECDS_open_data_csv.csv"
+      ],
+      "file_sha256": [
+        "2292658eb43f11672c87f06e06a4a21fc8b69c0d5b5101469501bb7ae344b432"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae-2526-ecds-pla-output|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae-2526-ecds-pla-output",
+      "period": "2025-26",
+      "status": "skipped_oversize",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {},
+      "source_urls": [
+        "https://files.digital.nhs.uk/A4/F3A6CF/AE_2526_ECDS_pla_output.csv"
+      ],
+      "file_sha256": [],
+      "note": "over the 50 MB file guard; listed as a gap (file is 60846489 bytes, over the 52428800 byte limit)"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae-2526-metadata|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae-2526-metadata",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/D2/087EB2/AE_2526_Metadata.xlsx": "192f5522f2b7a0a98c5895a1790cb1a52b139e1e018dd325e8a57e063a8bbddf"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D2/087EB2/AE_2526_Metadata.xlsx"
+      ],
+      "file_sha256": [
+        "192f5522f2b7a0a98c5895a1790cb1a52b139e1e018dd325e8a57e063a8bbddf"
+      ],
+      "note": "Front Sheet: no header row found; Version History: no numeric metric columns; Table Descriptions: no numeric metric columns; Technical Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns; Measure Descriptions-PLA: no numeric metric columns; CQI Descriptions: no numeric metric columns"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae2526-cqi-open-data-ar|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae2526-cqi-open-data-ar",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/96/785BF6/AE2526_CQI_Open_Data_AR.csv": "fd14ae027dd6392bb947e741b6d06d3be4edf012c92cd7b7e51aaac2a379d217"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/96/785BF6/AE2526_CQI_Open_Data_AR.csv"
+      ],
+      "file_sha256": [
+        "fd14ae027dd6392bb947e741b6d06d3be4edf012c92cd7b7e51aaac2a379d217"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae2526-ecds-msitae-tables|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae2526-ecds-msitae-tables",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 3666,
+      "rows_in": 735,
+      "files": {
+        "https://files.digital.nhs.uk/08/D5507A/AE2526_ECDS_MSitAE_Tables.xlsx": "79a5d6158fc25492e70c2ad2744226a31a7145327f393363f573add60eeeee1b"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/08/D5507A/AE2526_ECDS_MSitAE_Tables.xlsx"
+      ],
+      "file_sha256": [
+        "79a5d6158fc25492e70c2ad2744226a31a7145327f393363f573add60eeeee1b"
+      ],
+      "note": "Title Page: no numeric metric columns; Table 7: no numeric metric columns; Notes: no numeric metric columns"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae2526-ecds-national-data-tables|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae2526-ecds-national-data-tables",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/70/666D19/AE2526_ECDS_National_Data_Tables.xlsx": "40251b4d03436ccccddde597b16c6e4fe11abfd9307834cfc0ef726a74d5f279"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/70/666D19/AE2526_ECDS_National_Data_Tables.xlsx"
+      ],
+      "file_sha256": [
+        "40251b4d03436ccccddde597b16c6e4fe11abfd9307834cfc0ef726a74d5f279"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae2526-ecds-summary-report-tables|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae2526-ecds-summary-report-tables",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 426,
+      "rows_in": 180,
+      "files": {
+        "https://files.digital.nhs.uk/36/B35E68/AE2526_ECDS_Summary_Report_Tables.xlsx": "9bb16f578a11d2ebd50bd195c3ab4cad807afc0a1d2ff677fff66068055064bc"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/36/B35E68/AE2526_ECDS_Summary_Report_Tables.xlsx"
+      ],
+      "file_sha256": [
+        "9bb16f578a11d2ebd50bd195c3ab4cad807afc0a1d2ff677fff66068055064bc"
+      ],
+      "note": "Title Page: no numeric metric columns"
+    },
+    "nhs-digital|hospital-accident--emergency-activity|ae2526-home-nations-comparison|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "dataset": "ae2526-home-nations-comparison",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 28,
+      "rows_in": 68,
+      "files": {
+        "https://files.digital.nhs.uk/D8/B72BED/AE2526_Home_Nations_Comparison.xlsx": "d31fefee9549f3275ce45b23d524eb2bf676e36f0d3e5e5db512f7a995842dcf"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D8/B72BED/AE2526_Home_Nations_Comparison.xlsx"
+      ],
+      "file_sha256": [
+        "d31fefee9549f3275ce45b23d524eb2bf676e36f0d3e5e5db512f7a995842dcf"
+      ],
+      "note": "Title sheet: no header row found"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-acc-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-acc-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 2587,
+      "rows_in": 413,
+      "files": {
+        "https://files.digital.nhs.uk/76/9F1338/hosp-epis-stat-admi-acc-2025-26-tab.xlsx": "ca79df900efbe8ba37cb9fe1a3c5c7f2944b28a159ab54dab0e75fc1cc230ae8"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/76/9F1338/hosp-epis-stat-admi-acc-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "ca79df900efbe8ba37cb9fe1a3c5c7f2944b28a159ab54dab0e75fc1cc230ae8"
+      ],
+      "note": "Title Sheet: no header row found; Contents: no header row found"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-demog-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-demog-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 1290,
+      "rows_in": 32,
+      "files": {
+        "https://files.digital.nhs.uk/FE/D3D518/hosp-epis-stat-admi-demog-2025-26-tab.xlsx": "5ef2731e8dc30177f4de4d8c17bfd4c23b7afae2fb8fefd05d1c68e45c5a52b4"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/FE/D3D518/hosp-epis-stat-admi-demog-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "5ef2731e8dc30177f4de4d8c17bfd4c23b7afae2fb8fefd05d1c68e45c5a52b4"
+      ],
+      "note": "Demographic Introduction: no numeric metric columns"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-diag-2025-26|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-diag-2025-26",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/8B/C76110/hosp-epis-stat-admi-diag-2025-26.csv": "18d993d31a99205c7642087964d19641379ec6879d6e5f609a7286e5e9e7426a"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/8B/C76110/hosp-epis-stat-admi-diag-2025-26.csv"
+      ],
+      "file_sha256": [
+        "18d993d31a99205c7642087964d19641379ec6879d6e5f609a7286e5e9e7426a"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-diag-imd-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-diag-imd-2025-26-tab",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/93/0AF1FC/hosp-epis-stat-admi-diag-imd-2025-26-tab.xlsx": "bac11bdad87fc3f229c3eecfe1cbf49d66ec84a64d6fa3386377f38396836812"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/93/0AF1FC/hosp-epis-stat-admi-diag-imd-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "bac11bdad87fc3f229c3eecfe1cbf49d66ec84a64d6fa3386377f38396836812"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-ext-cause-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-ext-cause-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 15836,
+      "rows_in": 373,
+      "files": {
+        "https://files.digital.nhs.uk/7C/C66AF4/hosp-epis-stat-admi-ext-cause-2025-26-tab.xlsx": "03a3fb888b919c3c15fe35b26de94ed34a91e491e7e86a37192850ebfd731a98"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/7C/C66AF4/hosp-epis-stat-admi-ext-cause-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "03a3fb888b919c3c15fe35b26de94ed34a91e491e7e86a37192850ebfd731a98"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-hosp-prov-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-hosp-prov-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 23635,
+      "rows_in": 618,
+      "files": {
+        "https://files.digital.nhs.uk/65/079AF5/hosp-epis-stat-admi-hosp-prov-2025-26-tab.xlsx": "3ba8ced56333d992ab2278ac2de04da0cca33923a8c70abab792e95fb4956671"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/65/079AF5/hosp-epis-stat-admi-hosp-prov-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "3ba8ced56333d992ab2278ac2de04da0cca33923a8c70abab792e95fb4956671"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-icb-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-icb-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 6946,
+      "rows_in": 86,
+      "files": {
+        "https://files.digital.nhs.uk/F6/E2DEA4/hosp-epis-stat-admi-icb-2025-26-tab.xlsx": "21391ba73c6e9ad1f5ac3569cb7e67bcd394f0a20cab399b4a6546a3d227c0ad"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/F6/E2DEA4/hosp-epis-stat-admi-icb-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "21391ba73c6e9ad1f5ac3569cb7e67bcd394f0a20cab399b4a6546a3d227c0ad"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-metadata-2025-26|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-metadata-2025-26",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 88,
+      "rows_in": 182,
+      "files": {
+        "https://files.digital.nhs.uk/75/F4E659/hosp-epis-stat-admi-metadata-2025-26.xlsx": "7b9c356a02483e1ea378d026705c1f77b4e0b99dd75a918e46942bbdd3b2b056"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/75/F4E659/hosp-epis-stat-admi-metadata-2025-26.xlsx"
+      ],
+      "file_sha256": [
+        "7b9c356a02483e1ea378d026705c1f77b4e0b99dd75a918e46942bbdd3b2b056"
+      ],
+      "note": "Front Sheet: no header row found; Table Descriptions: no numeric metric columns; Column Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-oth-2025-26|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-oth-2025-26",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 31590,
+      "rows_in": 31820,
+      "files": {
+        "https://files.digital.nhs.uk/23/3E51F8/hosp-epis-stat-admi-oth-2025-26.csv": "5f801195e62ecc7dc13112624a627eaa54db887d55c1c1fa229094666e547a74"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/23/3E51F8/hosp-epis-stat-admi-oth-2025-26.csv"
+      ],
+      "file_sha256": [
+        "5f801195e62ecc7dc13112624a627eaa54db887d55c1c1fa229094666e547a74"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-pla-2025-26|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-pla-2025-26",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/59/6F78FA/hosp-epis-stat-admi-pla-2025-26.csv": "4ce17f22159058d6226a740546b60c677c6f354325802c7a8252e9663b26f466"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/59/6F78FA/hosp-epis-stat-admi-pla-2025-26.csv"
+      ],
+      "file_sha256": [
+        "4ce17f22159058d6226a740546b60c677c6f354325802c7a8252e9663b26f466"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-proc-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-proc-2025-26-tab",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/42/F2F800/hosp-epis-stat-admi-proc-2025-26-tab.xlsx": "f277f947067f88ab06efec5a20ce22e468568b895c8ccb3b981e5ec5b2be2f32"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/42/F2F800/hosp-epis-stat-admi-proc-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "f277f947067f88ab06efec5a20ce22e468568b895c8ccb3b981e5ec5b2be2f32"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-proc-2025-26|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-proc-2025-26",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/F8/2E9779/hosp-epis-stat-admi-proc-2025-26.csv": "1e6e0206cdad85635f5ebcdaf34e792784df4e4ba323c31b83972e5f450ec03b"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/F8/2E9779/hosp-epis-stat-admi-proc-2025-26.csv"
+      ],
+      "file_sha256": [
+        "1e6e0206cdad85635f5ebcdaf34e792784df4e4ba323c31b83972e5f450ec03b"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-spec-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-spec-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 11470,
+      "rows_in": 264,
+      "files": {
+        "https://files.digital.nhs.uk/5A/DD47E9/hosp-epis-stat-admi-spec-2025-26-tab.xlsx": "d9db0c879a09dc1439f28be687e80cdc3ecea8b40fe66f1e15f52934dc95609e"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/5A/DD47E9/hosp-epis-stat-admi-spec-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "d9db0c879a09dc1439f28be687e80cdc3ecea8b40fe66f1e15f52934dc95609e"
+      ],
+      "note": "Specialty Introduction: no numeric metric columns"
+    },
+    "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-summary-tabs-2025-26|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "dataset": "hosp-epis-stat-admi-summary-tabs-2025-26",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 340,
+      "rows_in": 116,
+      "files": {
+        "https://files.digital.nhs.uk/94/B80261/hosp-epis-stat-admi-summary-tabs-2025-26.xlsx": "8e1c131d37df0e5463c2c2836425b8d18a7b6ab2a23c1c599239b5144f255c8f"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/94/B80261/hosp-epis-stat-admi-summary-tabs-2025-26.xlsx"
+      ],
+      "file_sha256": [
+        "8e1c131d37df0e5463c2c2836425b8d18a7b6ab2a23c1c599239b5144f255c8f"
+      ],
+      "note": "Title sheet: no header row found; Contents: no numeric metric columns"
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-all-atte-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-all-atte-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 7098,
+      "rows_in": 279,
+      "files": {
+        "https://files.digital.nhs.uk/D7/CFF2DE/hosp-epis-stat-outp-all-atte-2025-26-tab.xlsx": "b9958473a4fb33096cb11ae81ed45a696acdc5b07d564dd406238c791a37a2f8"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D7/CFF2DE/hosp-epis-stat-outp-all-atte-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "b9958473a4fb33096cb11ae81ed45a696acdc5b07d564dd406238c791a37a2f8"
+      ],
+      "note": "Introduction: no header row found"
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-all-firs-atte-2025-26-data|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-all-firs-atte-2025-26-data",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 12674,
+      "rows_in": 12674,
+      "files": {
+        "https://files.digital.nhs.uk/BC/881240/hosp-epis-stat-outp-all-firs-atte-2025-26-data.csv": "156acf5bc7e94a610439bf43a11236a9d7af1c3eceeea3e7504efd9db5fb76fe"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/BC/881240/hosp-epis-stat-outp-all-firs-atte-2025-26-data.csv"
+      ],
+      "file_sha256": [
+        "156acf5bc7e94a610439bf43a11236a9d7af1c3eceeea3e7504efd9db5fb76fe"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-eth-imd-dec-2025-26-data|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-eth-imd-dec-2025-26-data",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 210,
+      "rows_in": 210,
+      "files": {
+        "https://files.digital.nhs.uk/41/3F7E90/hosp-epis-stat-outp-eth-imd-dec-2025-26-data.csv": "cba53e509779fd4f47018dcc775cd4f6b40ace835ac42055dde00e65d10edd72"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/41/3F7E90/hosp-epis-stat-outp-eth-imd-dec-2025-26-data.csv"
+      ],
+      "file_sha256": [
+        "cba53e509779fd4f47018dcc775cd4f6b40ace835ac42055dde00e65d10edd72"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-ethn-cat-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-ethn-cat-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 133,
+      "rows_in": 35,
+      "files": {
+        "https://files.digital.nhs.uk/55/13532A/hosp-epis-stat-outp-ethn-cat-2025-26-tab.xlsx": "074229a56fa292503c1cf1cbf4160a8e7dcd57653199d6490531e9d246f202b3"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/55/13532A/hosp-epis-stat-outp-ethn-cat-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "074229a56fa292503c1cf1cbf4160a8e7dcd57653199d6490531e9d246f202b3"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-first-atte-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-first-atte-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 7020,
+      "rows_in": 276,
+      "files": {
+        "https://files.digital.nhs.uk/31/46E736/hosp-epis-stat-outp-first-atte-2025-26-tab.xlsx": "b0d7d589bf6c217b9ad629eee2cbd72c83435ce8bdf9d6afc8e6ada44818236b"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/31/46E736/hosp-epis-stat-outp-first-atte-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "b0d7d589bf6c217b9ad629eee2cbd72c83435ce8bdf9d6afc8e6ada44818236b"
+      ],
+      "note": "Introduction: no header row found"
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-imd-dec-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-imd-dec-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 84,
+      "rows_in": 31,
+      "files": {
+        "https://files.digital.nhs.uk/47/4D30F2/hosp-epis-stat-outp-imd-dec-2025-26-tab.xlsx": "0b691b7a5f0ebc5bce5cb02e61f1d18edb7af88e2178a631c1f924fd2be564a7"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/47/4D30F2/hosp-epis-stat-outp-imd-dec-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "0b691b7a5f0ebc5bce5cb02e61f1d18edb7af88e2178a631c1f924fd2be564a7"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-main-proc-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-main-proc-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 33902,
+      "rows_in": 4265,
+      "files": {
+        "https://files.digital.nhs.uk/D9/81DF29/hosp-epis-stat-outp-main-proc-2025-26-tab.xlsx": "6f373a03836a89cb07ce141fb5c7871ed1bd53f44d08d2af49534752e319f30e"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D9/81DF29/hosp-epis-stat-outp-main-proc-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "6f373a03836a89cb07ce141fb5c7871ed1bd53f44d08d2af49534752e319f30e"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-main-spec-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-main-spec-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 728,
+      "rows_in": 107,
+      "files": {
+        "https://files.digital.nhs.uk/EA/F0B796/hosp-epis-stat-outp-main-spec-2025-26-tab.xlsx": "7b1a68feb4fa048df23082ea774a4244397eff629f2158ff3487d03c9b0a5133"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/EA/F0B796/hosp-epis-stat-outp-main-spec-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "7b1a68feb4fa048df23082ea774a4244397eff629f2158ff3487d03c9b0a5133"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-main-spec-tret-spec-2025-26-data|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-main-spec-tret-spec-2025-26-data",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 1956,
+      "rows_in": 1956,
+      "files": {
+        "https://files.digital.nhs.uk/CD/310341/hosp-epis-stat-outp-main-spec-tret_spec-2025-26-data.csv": "90b3e71623032e5b50044dc0032de5182eb08779375a45811e0025f3d52ca17f"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/CD/310341/hosp-epis-stat-outp-main-spec-tret_spec-2025-26-data.csv"
+      ],
+      "file_sha256": [
+        "90b3e71623032e5b50044dc0032de5182eb08779375a45811e0025f3d52ca17f"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-meta-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-meta-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 4,
+      "rows_in": 5,
+      "files": {
+        "https://files.digital.nhs.uk/15/578BB6/hosp-epis-stat-outp-meta-2025-26-tab.xlsx": "be39123d05b16aa17487f8eabf0b92c2551cc60564edf082940131980393da82"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/15/578BB6/hosp-epis-stat-outp-meta-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "be39123d05b16aa17487f8eabf0b92c2551cc60564edf082940131980393da82"
+      ],
+      "note": "Front Sheet: no header row found; Table Descriptions: no numeric metric columns; Column Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns; Measure Description-PLA: no numeric metric columns"
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-pla-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-pla-2025-26-tab",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/5D/654D5E/hosp-epis-stat-outp-pla-2025-26-tab.csv": "7c13d989f5d099ad98893631900a4af1885e78d36bbc7c15ccfdbbf090de9afc"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/5D/654D5E/hosp-epis-stat-outp-pla-2025-26-tab.csv"
+      ],
+      "file_sha256": [
+        "7c13d989f5d099ad98893631900a4af1885e78d36bbc7c15ccfdbbf090de9afc"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-prim-diag-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-prim-diag-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 59208,
+      "rows_in": 7418,
+      "files": {
+        "https://files.digital.nhs.uk/C3/CC4BE1/hosp-epis-stat-outp-prim-diag-2025-26-tab.xlsx": "ab06bee95b24f24d95c8d524e28db97aed9e1d2771fbd724a18fb3265d2e6033"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/C3/CC4BE1/hosp-epis-stat-outp-prim-diag-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "ab06bee95b24f24d95c8d524e28db97aed9e1d2771fbd724a18fb3265d2e6033"
+      ],
+      "note": ""
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-prim-diag-main-proc-2025-26-data|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-prim-diag-main-proc-2025-26-data",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/42/EC1267/hosp-epis-stat-outp-prim-diag-main-proc-2025-26-data.csv": "4a5b69308eccd9e44aec3c671ddde710626a20198e74832468684efb15542075"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/42/EC1267/hosp-epis-stat-outp-prim-diag-main-proc-2025-26-data.csv"
+      ],
+      "file_sha256": [
+        "4a5b69308eccd9e44aec3c671ddde710626a20198e74832468684efb15542075"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-rep-tabs-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-rep-tabs-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 406,
+      "rows_in": 79,
+      "files": {
+        "https://files.digital.nhs.uk/3A/DC44DE/hosp-epis-stat-outp-rep-tabs-2025-26-tab.xlsx": "ceec461e18047005b49db63700ef99a81624463a81cba030db9b2ab008da3fae"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/3A/DC44DE/hosp-epis-stat-outp-rep-tabs-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "ceec461e18047005b49db63700ef99a81624463a81cba030db9b2ab008da3fae"
+      ],
+      "note": "Title sheet: no header row found; Contents: no numeric metric columns"
+    },
+    "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-trea-spec-2025-26-tab|2025-26": {
+      "source": "nhs-digital",
+      "area": "hospital-outpatient-activity",
+      "dataset": "hosp-epis-stat-outp-trea-spec-2025-26-tab",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 1416,
+      "rows_in": 193,
+      "files": {
+        "https://files.digital.nhs.uk/3C/2BC565/hosp-epis-stat-outp-trea-spec-2025-26-tab.xlsx": "f06327e38c9ac6b7b55a7eb36bbbc4c0b922ba9e2da4838e7f63fbf52f35a036"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/3C/2BC565/hosp-epis-stat-outp-trea-spec-2025-26-tab.xlsx"
+      ],
+      "file_sha256": [
+        "f06327e38c9ac6b7b55a7eb36bbbc4c0b922ba9e2da4838e7f63fbf52f35a036"
+      ],
+      "note": ""
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|dq-coverage-octperf-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "dq-coverage-octperf-2026",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/99/E7935A/DQ_coverage_OctPerf_2026.csv": "c2464b3641b4142ce1a2ba47584d0887424e3169750575d0eb2db9b8c391851e"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/99/E7935A/DQ_coverage_OctPerf_2026.csv"
+      ],
+      "file_sha256": [
+        "c2464b3641b4142ce1a2ba47584d0887424e3169750575d0eb2db9b8c391851e"
+      ],
+      "note": "csv: no numeric metric columns"
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|dq-vodim-octperf-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "dq-vodim-octperf-2026",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/1A/24B355/DQ_vodim_OctPerf_2026.csv": "cf4c0b187843d10845aba3d13f390c54b987042eec051163b3c6ad91df312796"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/1A/24B355/DQ_vodim_OctPerf_2026.csv"
+      ],
+      "file_sha256": [
+        "cf4c0b187843d10845aba3d13f390c54b987042eec051163b3c6ad91df312796"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-ascof-octperf-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-ascof-octperf-2026",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 45475,
+      "rows_in": 80750,
+      "files": {
+        "https://files.digital.nhs.uk/01/60DDE5/MHSDS%20ASCOF_OctPerf_2026.zip": "9fb31cd1c6b0a8db160f034eaa85a0257305917300d03f01edd15baab48e1588"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/01/60DDE5/MHSDS%20ASCOF_OctPerf_2026.zip"
+      ],
+      "file_sha256": [
+        "9fb31cd1c6b0a8db160f034eaa85a0257305917300d03f01edd15baab48e1588"
+      ],
+      "note": ""
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-combined-backlog-metrics-perf-oct-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-combined-backlog-metrics-perf-oct-2026",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 368,
+      "rows_in": 368,
+      "files": {
+        "https://files.digital.nhs.uk/9C/9B3D5C/MHSDS%20Combined_Backlog_metrics_Perf_Oct_2026.zip": "0fd04faf84afda15e5975ba6448379827faffdd15a696c9eac6430c49af2d838"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/9C/9B3D5C/MHSDS%20Combined_Backlog_metrics_Perf_Oct_2026.zip"
+      ],
+      "file_sha256": [
+        "0fd04faf84afda15e5975ba6448379827faffdd15a696c9eac6430c49af2d838"
+      ],
+      "note": ""
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-data-4ww-octperf-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-data-4ww-octperf-2026",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 49246,
+      "rows_in": 121754,
+      "files": {
+        "https://files.digital.nhs.uk/37/5966F4/MHSDS%20Data_4WW_OctPerf_2026.zip": "cc179f585436335574a04b4d8118ccafe201202c218ad420fa7d8af04a16ba23"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/37/5966F4/MHSDS%20Data_4WW_OctPerf_2026.zip"
+      ],
+      "file_sha256": [
+        "cc179f585436335574a04b4d8118ccafe201202c218ad420fa7d8af04a16ba23"
+      ],
+      "note": ""
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-data-oaps-octperf-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-data-oaps-octperf-2026",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/65/822A18/MHSDS%20Data_OAPs_OctPerf_2026.zip": "ffe0c22ffc0094d2f512c083f55039bb7f0153fbb94688e85277cb44a226ff0f"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/65/822A18/MHSDS%20Data_OAPs_OctPerf_2026.zip"
+      ],
+      "file_sha256": [
+        "ffe0c22ffc0094d2f512c083f55039bb7f0153fbb94688e85277cb44a226ff0f"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-data-octperf-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-data-octperf-2026",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/68/5BC959/MHSDS%20Data_OctPerf_2026.zip": "3500749e7f3d0eb072d3e54e353112f9aa582e9804607be19acdb498714a45f5"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/68/5BC959/MHSDS%20Data_OctPerf_2026.zip"
+      ],
+      "file_sha256": [
+        "3500749e7f3d0eb072d3e54e353112f9aa582e9804607be19acdb498714a45f5"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-data-rstr-oct2026-prf|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-data-rstr-oct2026-prf",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 115835,
+      "rows_in": 332064,
+      "files": {
+        "https://files.digital.nhs.uk/F3/D3C1D6/MHSDS%20Data_Rstr_Oct2026_Prf.zip": "cd65ab4c35a5aa587c04775a1ee942df20e028acafa7adedb6bbdb6fad0e2ee4"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/F3/D3C1D6/MHSDS%20Data_Rstr_Oct2026_Prf.zip"
+      ],
+      "file_sha256": [
+        "cd65ab4c35a5aa587c04775a1ee942df20e028acafa7adedb6bbdb6fad0e2ee4"
+      ],
+      "note": ""
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-dq-prov-comms-oct26|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-dq-prov-comms-oct26",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/71/B10594/MHSDS_DQ_prov_comms_Oct26.csv": "cccced77c9f01a04d674b369059635540ec8195d44549187b6fe8820109102fd"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/71/B10594/MHSDS_DQ_prov_comms_Oct26.csv"
+      ],
+      "file_sha256": [
+        "cccced77c9f01a04d674b369059635540ec8195d44549187b6fe8820109102fd"
+      ],
+      "note": "csv: no numeric metric columns"
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-oaps-time-series-apr-2023-oct-2026-perf|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-oaps-time-series-apr-2023-oct-2026-perf",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/DE/F96AD6/MHSDS%20OAPs_Time_Series_Apr_2023_Oct_2026_Perf.zip": "45ea127916a79671dc435725eb5c38ace3fcb9f209a62564f1263944cf77f8e7"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/DE/F96AD6/MHSDS%20OAPs_Time_Series_Apr_2023_Oct_2026_Perf.zip"
+      ],
+      "file_sha256": [
+        "45ea127916a79671dc435725eb5c38ace3fcb9f209a62564f1263944cf77f8e7"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-time-series-data-apr-2016-oct-perf-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "dataset": "mhsds-time-series-data-apr-2016-oct-perf-2026",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/99/9DFB5B/MHSDS%20Time_Series_data_Apr_2016_Oct_Perf_2026.zip": "b5ee31ffb7e4c9e8e49be9a708a9018729916f0ad6de96bb08a4c7d97120b762"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/99/9DFB5B/MHSDS%20Time_Series_data_Apr_2016_Oct_Perf_2026.zip"
+      ],
+      "file_sha256": [
+        "b5ee31ffb7e4c9e8e49be9a708a9018729916f0ad6de96bb08a4c7d97120b762"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-dental-statistics|corrected-contractor-v-code-mapping|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "corrected-contractor-v-code-mapping",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 12474,
+      "rows_in": 12474,
+      "files": {
+        "https://files.digital.nhs.uk/1C/30DF26/Corrected%20contractor%20V%20code%20mapping.csv": "27f89ec5fe653fca31a0aec699992b046ffaaf4f8a0b56c9187a4cfacf5aff0e"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/1C/30DF26/Corrected%20contractor%20V%20code%20mapping.csv"
+      ],
+      "file_sha256": [
+        "27f89ec5fe653fca31a0aec699992b046ffaaf4f8a0b56c9187a4cfacf5aff0e"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-dental-statistics|dental-activity-201819-202223|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "dental-activity-201819-202223",
+      "period": "2022-23",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/F0/8E411F/dental_activity_201819_202223.zip": "cc8a5a5a6873182a624d881261c53236db998feb40ecd936766df5daf8d22b71"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/F0/8E411F/dental_activity_201819_202223.zip"
+      ],
+      "file_sha256": [
+        "cc8a5a5a6873182a624d881261c53236db998feb40ecd936766df5daf8d22b71"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-dental-statistics|dental-geographical-breakdown-22-23-v2-0|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "dental-geographical-breakdown-22-23-v2-0",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 14994,
+      "rows_in": 2178,
+      "files": {
+        "https://files.digital.nhs.uk/26/2D0FEF/dental_geographical_breakdown_22_23_v2.0.xlsx": "8c9b1f01b7eeac2137235fdf8abfcd72eb07f4383fcb7e2b2672e7f984fab2d5"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/26/2D0FEF/dental_geographical_breakdown_22_23_v2.0.xlsx"
+      ],
+      "file_sha256": [
+        "8c9b1f01b7eeac2137235fdf8abfcd72eb07f4383fcb7e2b2672e7f984fab2d5"
+      ],
+      "note": "Title sheet: no numeric metric columns; Notes: no numeric metric columns"
+    },
+    "nhs-digital|nhs-dental-statistics|dental-mapping-2023-v2|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "dental-mapping-2023-v2",
+      "period": "2022-23",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/47/8A88C0/dental_mapping_2023_v2.csv": "feaf76589fe1d7667eec7ec61496ccbc7f6a59e6cb9a5debe4dba0e4703c3f99"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/47/8A88C0/dental_mapping_2023_v2.csv"
+      ],
+      "file_sha256": [
+        "feaf76589fe1d7667eec7ec61496ccbc7f6a59e6cb9a5debe4dba0e4703c3f99"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-dental-statistics|dental-metadata-202223|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "dental-metadata-202223",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 9,
+      "rows_in": 32,
+      "files": {
+        "https://files.digital.nhs.uk/C6/EF8759/dental_metadata_202223.xlsx": "da98f18a302de4c581500dc26d8890787e8591894e5bb47242aa8d2b87ce0151"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/C6/EF8759/dental_metadata_202223.xlsx"
+      ],
+      "file_sha256": [
+        "da98f18a302de4c581500dc26d8890787e8591894e5bb47242aa8d2b87ce0151"
+      ],
+      "note": "dental_mapping: no numeric metric columns; dental_patients_seen: no numeric metric columns; dental_workforce: no numeric metric columns; dental_joiners_leavers: no numeric metric columns"
+    },
+    "nhs-digital|nhs-dental-statistics|dental-national-overview-22-23-v2-0|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "dental-national-overview-22-23-v2-0",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 4402,
+      "rows_in": 860,
+      "files": {
+        "https://files.digital.nhs.uk/C3/2740AF/dental_national_overview_22_23_v2.0.xlsx": "3b8cbb32e36d77377404cec852c7119ca353eb410462bf8c5ad6a1ad7fc80abf"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/C3/2740AF/dental_national_overview_22_23_v2.0.xlsx"
+      ],
+      "file_sha256": [
+        "3b8cbb32e36d77377404cec852c7119ca353eb410462bf8c5ad6a1ad7fc80abf"
+      ],
+      "note": "Title sheet: no numeric metric columns; Notes: no numeric metric columns"
+    },
+    "nhs-digital|nhs-dental-statistics|dental-patients-seen-201819-202324-v2|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "dental-patients-seen-201819-202324-v2",
+      "period": "2022-23",
+      "status": "skipped_oversize",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {},
+      "source_urls": [
+        "https://files.digital.nhs.uk/80/CC5AD6/dental_patients_seen_201819_202324_v2.zip"
+      ],
+      "file_sha256": [],
+      "note": "over the 50 MB file guard; listed as a gap (file is 89202738 bytes, over the 52428800 byte limit)"
+    },
+    "nhs-digital|nhs-dental-statistics|dental-workforce-201819-202223|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "dental-workforce-201819-202223",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 28152,
+      "rows_in": 28152,
+      "files": {
+        "https://files.digital.nhs.uk/37/882F48/dental_workforce_201819_202223.zip": "95b3ed9c5c149f2b63a6a6dffcf65ee412ea537b500add8a230d85ffbe7b9775"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/37/882F48/dental_workforce_201819_202223.zip"
+      ],
+      "file_sha256": [
+        "95b3ed9c5c149f2b63a6a6dffcf65ee412ea537b500add8a230d85ffbe7b9775"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-dental-statistics|geo-dental-activity-201819-202223-v2|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "geo-dental-activity-201819-202223-v2",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 567189,
+      "rows_in": 206199,
+      "files": {
+        "https://files.digital.nhs.uk/C8/73A2C6/geo_dental_activity_201819_202223_v2.zip": "6ee3983ab178257db0bf12e74876c14b6fb0359c2655973474e02a574c6d3403"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/C8/73A2C6/geo_dental_activity_201819_202223_v2.zip"
+      ],
+      "file_sha256": [
+        "6ee3983ab178257db0bf12e74876c14b6fb0359c2655973474e02a574c6d3403"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-dental-statistics|geo-dental-charges-201819-202223-v2|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "geo-dental-charges-201819-202223-v2",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 8235,
+      "rows_in": 8235,
+      "files": {
+        "https://files.digital.nhs.uk/A7/C3FAD2/geo_dental_charges_201819_202223_v2.zip": "9ca09ca98f554468968f66ac022898efafe5a7aa377b602ccac65b2bd86a43e2"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/A7/C3FAD2/geo_dental_charges_201819_202223_v2.zip"
+      ],
+      "file_sha256": [
+        "9ca09ca98f554468968f66ac022898efafe5a7aa377b602ccac65b2bd86a43e2"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-dental-statistics|geo-dental-clinical-201819-2022223-v2|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "geo-dental-clinical-201819-2022223-v2",
+      "period": "2022-23",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/23/087109/geo_dental_clinical_201819_2022223_v2.zip": "2631b351a9eb6c7e70aa24996af6fb1b8d1e84dca86650205ffcf673b42ce993"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/23/087109/geo_dental_clinical_201819_2022223_v2.zip"
+      ],
+      "file_sha256": [
+        "2631b351a9eb6c7e70aa24996af6fb1b8d1e84dca86650205ffcf673b42ce993"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-dental-statistics|geo-dental-orthodontic-201819-202223-v2|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "geo-dental-orthodontic-201819-202223-v2",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 1791,
+      "rows_in": 1791,
+      "files": {
+        "https://files.digital.nhs.uk/38/B3323E/geo_dental_orthodontic_201819_202223_v2.zip": "aac222d9f8a51788daa404de49c003cd075367f5c202dd2259a27608c9465f91"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/38/B3323E/geo_dental_orthodontic_201819_202223_v2.zip"
+      ],
+      "file_sha256": [
+        "aac222d9f8a51788daa404de49c003cd075367f5c202dd2259a27608c9465f91"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-dental-statistics|geo-dental-patients-seen-201819-202324-v2|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "geo-dental-patients-seen-201819-202324-v2",
+      "period": "2022-23",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/D4/F683BC/geo_dental_patients_seen_201819_202324_v2.zip": "e1f616c1ee56340e8fd9cea7482692efc1e5c48596a820503dce1e24239d6799"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D4/F683BC/geo_dental_patients_seen_201819_202324_v2.zip"
+      ],
+      "file_sha256": [
+        "e1f616c1ee56340e8fd9cea7482692efc1e5c48596a820503dce1e24239d6799"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-dental-statistics|geo-dental-population-2019-2020|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "geo-dental-population-2019-2020",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 29356,
+      "rows_in": 16468,
+      "files": {
+        "https://files.digital.nhs.uk/DB/B6907D/geo_dental_population_2019_2020.zip": "be8dc22c7ba79ace7fcc9e342a7bdd859a54c58ced364c4055442c45605c37f9"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/DB/B6907D/geo_dental_population_2019_2020.zip"
+      ],
+      "file_sha256": [
+        "be8dc22c7ba79ace7fcc9e342a7bdd859a54c58ced364c4055442c45605c37f9"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-dental-statistics|nhs-dent-stats-22-23-workforce|2022-23": {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "dataset": "nhs-dent-stats-22-23-workforce",
+      "period": "2022-23",
+      "status": "ok",
+      "rows": 4895,
+      "rows_in": 312,
+      "files": {
+        "https://files.digital.nhs.uk/94/E54172/nhs-dent-stats-22-23-workforce.xlsx": "a03655f5d6701d298decafcaba37b24d773934414745d983c2005b885170b72c"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/94/E54172/nhs-dent-stats-22-23-workforce.xlsx"
+      ],
+      "file_sha256": [
+        "a03655f5d6701d298decafcaba37b24d773934414745d983c2005b885170b72c"
+      ],
+      "note": "Title sheet: no numeric metric columns; Notes: no numeric metric columns"
+    },
+    "nhs-digital|nhs-outcomes-framework|nhs-of-indicators-data-source-links-v2-2|2025-02": {
+      "source": "nhs-digital",
+      "area": "nhs-outcomes-framework",
+      "dataset": "nhs-of-indicators-data-source-links-v2-2",
+      "period": "2025-02",
+      "status": "ok",
+      "rows": 24,
+      "rows_in": 80,
+      "files": {
+        "https://files.digital.nhs.uk/34/6AAFEB/NHS%20OF%20Indicators%20-%20Data%20Source%20Links%20v2.2.xlsx": "b23655335b2107624a015450c87d1f60cf1710d82be2a82df08456b2d88f63e6"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/34/6AAFEB/NHS%20OF%20Indicators%20-%20Data%20Source%20Links%20v2.2.xlsx"
+      ],
+      "file_sha256": [
+        "b23655335b2107624a015450c87d1f60cf1710d82be2a82df08456b2d88f63e6"
+      ],
+      "note": "Title sheet: no numeric metric columns"
+    },
+    "nhs-digital|nhs-outcomes-framework|nhs-out-fram-feb-25-csv|2025-02": {
+      "source": "nhs-digital",
+      "area": "nhs-outcomes-framework",
+      "dataset": "nhs-out-fram-feb-25-csv",
+      "period": "2025-02",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/F8/54FE91/nhs-out-fram-feb-25-csv.zip": "127d9472bffadf81ea58627c12ea267890e9d102dc6eee4ec16732b3b308bbf2"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/F8/54FE91/nhs-out-fram-feb-25-csv.zip"
+      ],
+      "file_sha256": [
+        "127d9472bffadf81ea58627c12ea267890e9d102dc6eee4ec16732b3b308bbf2"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-outcomes-framework|nhs-out-fram-feb-25-xlsx|2025-02": {
+      "source": "nhs-digital",
+      "area": "nhs-outcomes-framework",
+      "dataset": "nhs-out-fram-feb-25-xlsx",
+      "period": "2025-02",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/03/3E72A7/nhs-out-fram-feb-25-xlsx.zip": "8cc4d166fb1d83df6538aa1431c4b4f5396b97bdaa0c35f98d268c3b1d423cb1"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/03/3E72A7/nhs-out-fram-feb-25-xlsx.zip"
+      ],
+      "file_sha256": [
+        "8cc4d166fb1d83df6538aa1431c4b4f5396b97bdaa0c35f98d268c3b1d423cb1"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-staff-earnings-estimates|monthly-earnings-by-afc-band-and-grade-step-to-september-2026-nhs-support-organisations-and-central-bodies-csv|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "dataset": "monthly-earnings-by-afc-band-and-grade-step-to-september-2026-nhs-support-organisations-and-central-bodies-csv",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 33860,
+      "rows_in": 8987,
+      "files": {
+        "https://files.digital.nhs.uk/53/7672BF/Monthly%20Earnings%20by%20AfC%20band%20and%20grade%20step%20to%20September%202026%2C%20NHS%20Support%20Organisations%20and%20Central%20Bodies%2C%20CSV.csv": "60cd71542a41424cb0986cb5682f37c9ec3d2e635f43fd0e3a95cc3d6a4054fa"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/53/7672BF/Monthly%20Earnings%20by%20AfC%20band%20and%20grade%20step%20to%20September%202026%2C%20NHS%20Support%20Organisations%20and%20Central%20Bodies%2C%20CSV.csv"
+      ],
+      "file_sha256": [
+        "60cd71542a41424cb0986cb5682f37c9ec3d2e635f43fd0e3a95cc3d6a4054fa"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-staff-earnings-estimates|monthly-earnings-by-afc-band-and-grade-step-to-september-2026-nhs-trusts-and-other-core-orgs-csv|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "dataset": "monthly-earnings-by-afc-band-and-grade-step-to-september-2026-nhs-trusts-and-other-core-orgs-csv",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 73685,
+      "rows_in": 19296,
+      "files": {
+        "https://files.digital.nhs.uk/E2/5356C9/Monthly%20Earnings%20by%20AfC%20band%20and%20grade%20step%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv": "c42b4536240a3a9dbf3c982423efd68ab86687c463e2903566bbdad267b61f6b"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/E2/5356C9/Monthly%20Earnings%20by%20AfC%20band%20and%20grade%20step%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv"
+      ],
+      "file_sha256": [
+        "c42b4536240a3a9dbf3c982423efd68ab86687c463e2903566bbdad267b61f6b"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-staff-earnings-estimates|monthly-earnings-estimates-to-september-2026-nhs-support-orgs-and-central-bodies-csv|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "dataset": "monthly-earnings-estimates-to-september-2026-nhs-support-orgs-and-central-bodies-csv",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/BD/87C181/Monthly%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20CSV.csv": "6ce3d0837a862665177aa68f3fbc4661936f3691af2151e5bafbebd24b6c076a"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/BD/87C181/Monthly%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20CSV.csv"
+      ],
+      "file_sha256": [
+        "6ce3d0837a862665177aa68f3fbc4661936f3691af2151e5bafbebd24b6c076a"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-staff-earnings-estimates|monthly-earnings-estimates-to-september-2026-nhs-trusts-and-other-core-orgs-csv|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "dataset": "monthly-earnings-estimates-to-september-2026-nhs-trusts-and-other-core-orgs-csv",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/BE/2A4328/Monthly%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv": "50b2733b8d45c6b8656927e37cd94d1a8ffe87c65698cc60206b3a77b452e9f7"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/BE/2A4328/Monthly%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv"
+      ],
+      "file_sha256": [
+        "50b2733b8d45c6b8656927e37cd94d1a8ffe87c65698cc60206b3a77b452e9f7"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-staff-earnings-estimates|monthly-non-basic-pay-to-september-2026-nhs-support-orgs-and-central-bodies-csv|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "dataset": "monthly-non-basic-pay-to-september-2026-nhs-support-orgs-and-central-bodies-csv",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 74859,
+      "rows_in": 24953,
+      "files": {
+        "https://files.digital.nhs.uk/A2/D39EF2/Monthly%20Non%20Basic%20Pay%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20CSV.csv": "25520aa9376071200bf32e3b3058d26b7a6fd4175f019dd89f8d43bb5f5c052c"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/A2/D39EF2/Monthly%20Non%20Basic%20Pay%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20CSV.csv"
+      ],
+      "file_sha256": [
+        "25520aa9376071200bf32e3b3058d26b7a6fd4175f019dd89f8d43bb5f5c052c"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-staff-earnings-estimates|monthly-non-basic-pay-to-september-2026-nhs-trusts-and-other-core-orgs-csv|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "dataset": "monthly-non-basic-pay-to-september-2026-nhs-trusts-and-other-core-orgs-csv",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/97/E9245E/Monthly%20Non%20Basic%20Pay%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv": "de1519dc05d00f24e6e54463c1a906d2fe5b4a0ae420fb473468117ffc97d962"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/97/E9245E/Monthly%20Non%20Basic%20Pay%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv"
+      ],
+      "file_sha256": [
+        "de1519dc05d00f24e6e54463c1a906d2fe5b4a0ae420fb473468117ffc97d962"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-staff-earnings-estimates|nhs-staff-annual-earnings-estimates-to-september-2026-nhs-support-orgs-and-central-bodies-tables|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "dataset": "nhs-staff-annual-earnings-estimates-to-september-2026-nhs-support-orgs-and-central-bodies-tables",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 19116,
+      "rows_in": 528,
+      "files": {
+        "https://files.digital.nhs.uk/15/1A7B26/NHS%20Staff%20Annual%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20Tables.xlsx": "8f5c8cc8cdaeced909087b1cb690aae9f9493b69f634d1ecbc7f734ca1184392"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/15/1A7B26/NHS%20Staff%20Annual%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20Tables.xlsx"
+      ],
+      "file_sha256": [
+        "8f5c8cc8cdaeced909087b1cb690aae9f9493b69f634d1ecbc7f734ca1184392"
+      ],
+      "note": "Title sheet: no numeric metric columns"
+    },
+    "nhs-digital|nhs-staff-earnings-estimates|nhs-staff-annual-earnings-estimates-to-september-2026-nhs-trusts-and-other-core-orgs-tables|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "dataset": "nhs-staff-annual-earnings-estimates-to-september-2026-nhs-trusts-and-other-core-orgs-tables",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 23614,
+      "rows_in": 528,
+      "files": {
+        "https://files.digital.nhs.uk/38/63D166/NHS%20Staff%20Annual%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20Tables.xlsx": "8c795a61e63a7a5ede9e074e2280b3c5528b121d01e5c32f8cfea75fea517233"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/38/63D166/NHS%20Staff%20Annual%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20Tables.xlsx"
+      ],
+      "file_sha256": [
+        "8c795a61e63a7a5ede9e074e2280b3c5528b121d01e5c32f8cfea75fea517233"
+      ],
+      "note": "Title sheet: no numeric metric columns"
+    },
+    "nhs-digital|nhs-talking-therapies-monthly-statistics-including-employment-advisors|nhstalkingtherapies-dq-oct-2026-performance|2026-10": {
+      "source": "nhs-digital",
+      "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
+      "dataset": "nhstalkingtherapies-dq-oct-2026-performance",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 42329,
+      "rows_in": 22249,
+      "files": {
+        "https://files.digital.nhs.uk/10/08E1CB/nhstalkingtherapies_dq_oct_2026_performance.csv": "0359552f7403659cdc5ac6274cdbd4b549ed145749386bc5fbc4f7c6536897a4"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/10/08E1CB/nhstalkingtherapies_dq_oct_2026_performance.csv"
+      ],
+      "file_sha256": [
+        "0359552f7403659cdc5ac6274cdbd4b549ed145749386bc5fbc4f7c6536897a4"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-talking-therapies-monthly-statistics-including-employment-advisors|nhstalkingtherapies-month-oct-2026-activity-performance|2026-10": {
+      "source": "nhs-digital",
+      "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
+      "dataset": "nhstalkingtherapies-month-oct-2026-activity-performance",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/35/7567CA/nhstalkingtherapies_month_oct_2026_activity_performance.csv": "4be91ba0f17a2719b590ddadd2dc94dd18940bf5c6783c0ffabb9fde0d8fe5e8"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/35/7567CA/nhstalkingtherapies_month_oct_2026_activity_performance.csv"
+      ],
+      "file_sha256": [
+        "4be91ba0f17a2719b590ddadd2dc94dd18940bf5c6783c0ffabb9fde0d8fe5e8"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-talking-therapies-monthly-statistics-including-employment-advisors|nhstalkingtherapies-month-oct-2026-ea-performance|2026-10": {
+      "source": "nhs-digital",
+      "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
+      "dataset": "nhstalkingtherapies-month-oct-2026-ea-performance",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/F6/049063/nhstalkingtherapies_month_oct_2026_ea_performance.csv": "d4fb425b34e1129a2df890099afa2b3eed529476c0ccdb0a9d9215bce9942281"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/F6/049063/nhstalkingtherapies_month_oct_2026_ea_performance.csv"
+      ],
+      "file_sha256": [
+        "d4fb425b34e1129a2df890099afa2b3eed529476c0ccdb0a9d9215bce9942281"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-talking-therapies-monthly-statistics-including-employment-advisors|nhstalkingtherapies-rolling-quarterly-aug-sep-oct-2026|2026-10": {
+      "source": "nhs-digital",
+      "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
+      "dataset": "nhstalkingtherapies-rolling-quarterly-aug-sep-oct-2026",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 540,
+      "rows_in": 1443,
+      "files": {
+        "https://files.digital.nhs.uk/06/281354/nhstalkingtherapies_rolling_quarterly_aug_sep_oct_2026.csv": "e38097e6e0225558816ff091eba4e2d7f747239f9bde4f4e77e7b67ce793796a"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/06/281354/nhstalkingtherapies_rolling_quarterly_aug_sep_oct_2026.csv"
+      ],
+      "file_sha256": [
+        "e38097e6e0225558816ff091eba4e2d7f747239f9bde4f4e77e7b67ce793796a"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-talking-therapies-monthly-statistics-including-employment-advisors|nhstalkingtherapies-time-series-oct-2025-oct-2026-key-measures|2026-10": {
+      "source": "nhs-digital",
+      "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
+      "dataset": "nhstalkingtherapies-time-series-oct-2025-oct-2026-key-measures",
+      "period": "2026-10",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/4F/7FE260/nhstalkingtherapies_time_series_oct_2025_oct_2026_key_measures.csv": "6f34191c9ff9d1d7ee210d4d64342279f86588324905f4d58ecf074d1a109adc"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/4F/7FE260/nhstalkingtherapies_time_series_oct_2025_oct_2026_key_measures.csv"
+      ],
+      "file_sha256": [
+        "6f34191c9ff9d1d7ee210d4d64342279f86588324905f4d58ecf074d1a109adc"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-data-quality-annex-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-data-quality-annex-september-2026",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/79/8C71F1/NHS%20HCHS%20Workforce%20Statistics%20-%20Data%20Quality%20Annex%2C%20September%202026.xlsx": "1f787f9e7f41cf154683023558f7891eebd985048d24b7b86571a763b8f6ae14"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/79/8C71F1/NHS%20HCHS%20Workforce%20Statistics%20-%20Data%20Quality%20Annex%2C%20September%202026.xlsx"
+      ],
+      "file_sha256": [
+        "1f787f9e7f41cf154683023558f7891eebd985048d24b7b86571a763b8f6ae14"
+      ],
+      "note": "Title sheet: no header row found; Notes and definitions: no numeric metric columns; DQ Annex - Core NHS: no numeric metric columns; DQ Annex - Wider NHS: no numeric metric columns"
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-reasons-for-leaving-data-tables-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-reasons-for-leaving-data-tables-september-2026",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 2435,
+      "rows_in": 64,
+      "files": {
+        "https://files.digital.nhs.uk/94/E4EE8F/NHS%20HCHS%20Workforce%20Statistics%2C%20Reasons%20for%20Leaving%20-%20data%20tables%2C%20September%202026.xlsx": "fc7adbf90ebd6f1044287887593117a8e2f8b6f5e6ac88e1ae52a0c8fc226506"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/94/E4EE8F/NHS%20HCHS%20Workforce%20Statistics%2C%20Reasons%20for%20Leaving%20-%20data%20tables%2C%20September%202026.xlsx"
+      ],
+      "file_sha256": [
+        "fc7adbf90ebd6f1044287887593117a8e2f8b6f5e6ac88e1ae52a0c8fc226506"
+      ],
+      "note": "Title sheet: no header row found"
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-support-organisations-and-central-bodies-csv-data-files-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-support-organisations-and-central-bodies-csv-data-files-september-2026",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/93/9007D8/NHS%20HCHS%20Workforce%20Statistics%2C%20Support%20organisations%20and%20central%20bodies%20-%20CSV%20data%20files%2C%20September%202026.zip": "321091ce3b720d708632f10de4cf1029fdb77868ccbea5c55e5b497a872ba9af"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/93/9007D8/NHS%20HCHS%20Workforce%20Statistics%2C%20Support%20organisations%20and%20central%20bodies%20-%20CSV%20data%20files%2C%20September%202026.zip"
+      ],
+      "file_sha256": [
+        "321091ce3b720d708632f10de4cf1029fdb77868ccbea5c55e5b497a872ba9af"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-support-organisations-and-central-bodies-data-tables-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-support-organisations-and-central-bodies-data-tables-september-2026",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 20305,
+      "rows_in": 847,
+      "files": {
+        "https://files.digital.nhs.uk/6E/50246C/NHS%20HCHS%20Workforce%20Statistics%2C%20Support%20organisations%20and%20central%20bodies%20-%20data%20tables%2C%20September%202026.xlsx": "393be32f0f12ab2e19f82d8dd4c937955490a13c0553189279915157bfd60dea"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/6E/50246C/NHS%20HCHS%20Workforce%20Statistics%2C%20Support%20organisations%20and%20central%20bodies%20-%20data%20tables%2C%20September%202026.xlsx"
+      ],
+      "file_sha256": [
+        "393be32f0f12ab2e19f82d8dd4c937955490a13c0553189279915157bfd60dea"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-trusts-and-core-organisations-csv-data-files-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-trusts-and-core-organisations-csv-data-files-september-2026",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/47/42926B/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20CSV%20data%20files%2C%20September%202026.zip": "977139e67aac7e85c1fa3494be29fd954d3896212df4b9b8791155f8cf189066"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/47/42926B/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20CSV%20data%20files%2C%20September%202026.zip"
+      ],
+      "file_sha256": [
+        "977139e67aac7e85c1fa3494be29fd954d3896212df4b9b8791155f8cf189066"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-trusts-and-core-organisations-data-tables-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-trusts-and-core-organisations-data-tables-september-2026",
+      "period": "2026-09",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/A7/3B8037/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20data%20tables%2C%20September%202026.xlsx": "2a939a2b7012f7970601defba6415d7b6eaad29b3cb77044c462e3be0710cfd9"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/A7/3B8037/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20data%20tables%2C%20September%202026.xlsx"
+      ],
+      "file_sha256": [
+        "2a939a2b7012f7970601defba6415d7b6eaad29b3cb77044c462e3be0710cfd9"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-turnover-benchmarking-csv-data-files-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-turnover-benchmarking-csv-data-files-september-2026",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 39474,
+      "rows_in": 19737,
+      "files": {
+        "https://files.digital.nhs.uk/F3/619530/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20benchmarking%20-%20CSV%20data%20files%2C%20September%202026.zip": "7d577df022e74f497ed8b024b00ee4c254ee95514e8c1f6179295168c328a3e1"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/F3/619530/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20benchmarking%20-%20CSV%20data%20files%2C%20September%202026.zip"
+      ],
+      "file_sha256": [
+        "7d577df022e74f497ed8b024b00ee4c254ee95514e8c1f6179295168c328a3e1"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-turnover-benchmarking-data-tables-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-turnover-benchmarking-data-tables-september-2026",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 77385,
+      "rows_in": 5545,
+      "files": {
+        "https://files.digital.nhs.uk/81/D0280B/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20benchmarking%20-%20data%20tables%2C%20September%202026.xlsx": "2745d4fd35505d49f68ea45fb7ecb75de85631981e98b619eca012199ea622f3"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/81/D0280B/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20benchmarking%20-%20data%20tables%2C%20September%202026.xlsx"
+      ],
+      "file_sha256": [
+        "2745d4fd35505d49f68ea45fb7ecb75de85631981e98b619eca012199ea622f3"
+      ],
+      "note": "Contents: no numeric metric columns"
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-turnover-csv-data-files-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-turnover-csv-data-files-september-2026",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 424470,
+      "rows_in": 212235,
+      "files": {
+        "https://files.digital.nhs.uk/0A/D6A7BD/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20-%20CSV%20data%20files%2C%20September%202026.zip": "00e41676dbbedb802d1966dba516582cff06652a3668321d3c85a4395ea1cfef"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/0A/D6A7BD/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20-%20CSV%20data%20files%2C%20September%202026.zip"
+      ],
+      "file_sha256": [
+        "00e41676dbbedb802d1966dba516582cff06652a3668321d3c85a4395ea1cfef"
+      ],
+      "note": ""
+    },
+    "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-turnover-data-tables-september-2026|2026-09": {
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "dataset": "nhs-hchs-workforce-statistics-turnover-data-tables-september-2026",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 129676,
+      "rows_in": 9280,
+      "files": {
+        "https://files.digital.nhs.uk/99/7DB4D6/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20-%20data%20tables%2C%20September%202026.xlsx": "e8ce2ad58a9580f71518b15679afa56a2d5c91821861f93df2e3d59f66c02e9f"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/99/7DB4D6/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20-%20data%20tables%2C%20September%202026.xlsx"
+      ],
+      "file_sha256": [
+        "e8ce2ad58a9580f71518b15679afa56a2d5c91821861f93df2e3d59f66c02e9f"
+      ],
+      "note": "Contents: no numeric metric columns"
+    },
+    "nhs-digital|out-of-area-placements-in-mental-health-services|oaps-additional-data-mar-2024|2024-03": {
+      "source": "nhs-digital",
+      "area": "out-of-area-placements-in-mental-health-services",
+      "dataset": "oaps-additional-data-mar-2024",
+      "period": "2024-03",
+      "status": "ok",
+      "rows": 67389,
+      "rows_in": 4280,
+      "files": {
+        "https://files.digital.nhs.uk/48/DD6FBE/oaps-additional-data-mar-2024.xlsx": "0406e9fabc7850fa9764a214baa3870a91ab81098cb130a3e69c7fa0f573e581"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/48/DD6FBE/oaps-additional-data-mar-2024.xlsx"
+      ],
+      "file_sha256": [
+        "0406e9fabc7850fa9764a214baa3870a91ab81098cb130a3e69c7fa0f573e581"
+      ],
+      "note": "Title sheet: no header row found; Notes and definitions: no header row found"
+    },
+    "nhs-digital|out-of-area-placements-in-mental-health-services|oaps-open-data-mar-2024|2024-03": {
+      "source": "nhs-digital",
+      "area": "out-of-area-placements-in-mental-health-services",
+      "dataset": "oaps-open-data-mar-2024",
+      "period": "2024-03",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/32/0B358C/oaps-open-data-mar-2024.csv": "801eae620198dc243b5baf19a898bd27518c87b8f60d8691b0197365b5fa66ce"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/32/0B358C/oaps-open-data-mar-2024.csv"
+      ],
+      "file_sha256": [
+        "801eae620198dc243b5baf19a898bd27518c87b8f60d8691b0197365b5fa66ce"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|practice-level-prescribing-data|2019-12-dec|2019-12": {
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "dataset": "2019-12-dec",
+      "period": "2019-12",
+      "status": "skipped_oversize",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {},
+      "source_urls": [
+        "https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip"
+      ],
+      "file_sha256": [],
+      "note": "over the 50 MB file guard; listed as a gap (file is 214337948 bytes, over the 52428800 byte limit)"
+    },
+    "nhs-digital|practice-level-prescribing-data|t201912addr-bnft|2019-12": {
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "dataset": "t201912addr-bnft",
+      "period": "2019-12",
+      "status": "ok",
+      "rows": 9323,
+      "rows_in": 9323,
+      "files": {
+        "https://files.digital.nhs.uk/9E/27E72D/T201912ADDR%20BNFT.csv": "2655ec9847e10927247bccc6b24ecee317b7c5ade4cd15319ce69d13b0f4e5b2"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/9E/27E72D/T201912ADDR%20BNFT.csv"
+      ],
+      "file_sha256": [
+        "2655ec9847e10927247bccc6b24ecee317b7c5ade4cd15319ce69d13b0f4e5b2"
+      ],
+      "note": ""
+    },
+    "nhs-digital|practice-level-prescribing-data|t201912chem-subs|2019-12": {
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "dataset": "t201912chem-subs",
+      "period": "2019-12",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/5A/F7A49D/T201912CHEM%20SUBS.csv": "824be0ba59e6fa6586ce249455810a7889cab89d689fe14ec911cb6498b20b95"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/5A/F7A49D/T201912CHEM%20SUBS.csv"
+      ],
+      "file_sha256": [
+        "824be0ba59e6fa6586ce249455810a7889cab89d689fe14ec911cb6498b20b95"
+      ],
+      "note": "csv: no numeric metric columns"
+    },
+    "nhs-digital|practice-level-prescribing-data|t201912pdpi-bnft|2019-12": {
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "dataset": "t201912pdpi-bnft",
+      "period": "2019-12",
+      "status": "skipped_oversize",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {},
+      "source_urls": [
+        "https://files.digital.nhs.uk/82/4A18B0/T201912PDPI%20BNFT.csv"
+      ],
+      "file_sha256": [],
+      "note": "over the 50 MB file guard; listed as a gap (file is 776786604 bytes, over the 52428800 byte limit)"
+    },
+    "nhs-digital|prescribing-costs-in-hospitals-and-the-community|hosp-pres-eng-201920-tables|2019-20": {
+      "source": "nhs-digital",
+      "area": "prescribing-costs-in-hospitals-and-the-community",
+      "dataset": "hosp-pres-eng-201920-tables",
+      "period": "2019-20",
+      "status": "ok",
+      "rows": 141,
+      "rows_in": 43,
+      "files": {
+        "https://files.digital.nhs.uk/BC/4BAAC9/hosp-pres-eng-201920-tables.xlsx": "697cc8bc64f70959e106d84e8b605adc926a8e3bbca162ab5454a5e0ce9547ef"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/BC/4BAAC9/hosp-pres-eng-201920-tables.xlsx"
+      ],
+      "file_sha256": [
+        "697cc8bc64f70959e106d84e8b605adc926a8e3bbca162ab5454a5e0ce9547ef"
+      ],
+      "note": "Title Sheet: no numeric metric columns; Contents: no numeric metric columns; Notes and Definitions: no header row found"
+    },
+    "nhs-digital|prescriptions-dispensed-in-the-community|pditc-2017-appendix-tables|2007-2017": {
+      "source": "nhs-digital",
+      "area": "prescriptions-dispensed-in-the-community",
+      "dataset": "pditc-2017-appendix-tables",
+      "period": "2007-2017",
+      "status": "ok",
+      "rows": 2588,
+      "rows_in": 240,
+      "files": {
+        "https://files.digital.nhs.uk/14/832F9A/PDitC_2017_Appendix_Tables.xls": "dd58daf2934964aa8f42336aec556418570801a037daa082b50dd1374b822e33"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/14/832F9A/PDitC_2017_Appendix_Tables.xls"
+      ],
+      "file_sha256": [
+        "dd58daf2934964aa8f42336aec556418570801a037daa082b50dd1374b822e33"
+      ],
+      "note": "Titlesheet: no numeric metric columns; Contents: no numeric metric columns; Table 7: no numeric metric columns"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-icb-prev-ach-pca-v2|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-icb-prev-ach-pca-v2",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 28945,
+      "rows_in": 1107,
+      "files": {
+        "https://files.digital.nhs.uk/1D/50473B/qof-2526-icb-prev-ach-pca-v2.xlsx": "3b20e6a1cd39c0750ac10e61e196852fa72b7070407afd645395bf88294dfb8f"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/1D/50473B/qof-2526-icb-prev-ach-pca-v2.xlsx"
+      ],
+      "file_sha256": [
+        "3b20e6a1cd39c0750ac10e61e196852fa72b7070407afd645395bf88294dfb8f"
+      ],
+      "note": "Title sheet: no numeric metric columns"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-nat-reg-prev-ach-pca-v2|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-nat-reg-prev-ach-pca-v2",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 6433,
+      "rows_in": 295,
+      "files": {
+        "https://files.digital.nhs.uk/B4/19DC2E/qof-2526-nat-reg-prev-ach-pca-v2.xlsx": "50985e939ff66f967dc4823a3c6181cbff81eee5849bb40bc9d36b5c4c5ac64b"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/B4/19DC2E/qof-2526-nat-reg-prev-ach-pca-v2.xlsx"
+      ],
+      "file_sha256": [
+        "50985e939ff66f967dc4823a3c6181cbff81eee5849bb40bc9d36b5c4c5ac64b"
+      ],
+      "note": "Title sheet: no numeric metric columns"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-dom-ach|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-dom-ach",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/CA/0125DE/qof-2526-prac-dom-ach.xlsx": "f455704674f7161c89c698130c4287738f8125a07db885cf5bb16c6db3c7238e"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/CA/0125DE/qof-2526-prac-dom-ach.xlsx"
+      ],
+      "file_sha256": [
+        "f455704674f7161c89c698130c4287738f8125a07db885cf5bb16c6db3c7238e"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-dom-pca-v2|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-dom-pca-v2",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/71/0D8460/qof-2526-prac-dom-pca-v2.xlsx": "6d5e33e08004265454c7ee19b01903d2f7b1f6908a86012bbbe7bd75ea17c73c"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/71/0D8460/qof-2526-prac-dom-pca-v2.xlsx"
+      ],
+      "file_sha256": [
+        "6d5e33e08004265454c7ee19b01903d2f7b1f6908a86012bbbe7bd75ea17c73c"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-cv-v2|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-prev-ach-pca-cv-v2",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/95/4E4F5A/qof-2526-prac-prev-ach-pca-cv-v2.xlsx": "73a749ed0ccf5220d645e72d76540ad07ad2894c8c215a7e3f80280281da870b"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/95/4E4F5A/qof-2526-prac-prev-ach-pca-cv-v2.xlsx"
+      ],
+      "file_sha256": [
+        "73a749ed0ccf5220d645e72d76540ad07ad2894c8c215a7e3f80280281da870b"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-gyn|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-prev-ach-pca-gyn",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 172026,
+      "rows_in": 6147,
+      "files": {
+        "https://files.digital.nhs.uk/18/EE1C09/qof-2526-prac-prev-ach-pca-gyn.xlsx": "aea540420dac6f7bc02c8a9fe92a46e14a688b37a4fda994989dfb2bee303d2c"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/18/EE1C09/qof-2526-prac-prev-ach-pca-gyn.xlsx"
+      ],
+      "file_sha256": [
+        "aea540420dac6f7bc02c8a9fe92a46e14a688b37a4fda994989dfb2bee303d2c"
+      ],
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-hd|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-prev-ach-pca-hd",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/BF/2D77AA/qof-2526-prac-prev-ach-pca-hd.xlsx": "17852e242763e9e67e6c06a9a8df0088f12588122d5c68b2a08ebf2edf66ee77"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/BF/2D77AA/qof-2526-prac-prev-ach-pca-hd.xlsx"
+      ],
+      "file_sha256": [
+        "17852e242763e9e67e6c06a9a8df0088f12588122d5c68b2a08ebf2edf66ee77"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-ls|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-prev-ach-pca-ls",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 264187,
+      "rows_in": 12294,
+      "files": {
+        "https://files.digital.nhs.uk/49/BCDC28/qof-2526-prac-prev-ach-pca-ls.xlsx": "5814c12b532c15e4b7bf74181423aa80474ea7adafca97f3e0f3fd7aac64f155"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/49/BCDC28/qof-2526-prac-prev-ach-pca-ls.xlsx"
+      ],
+      "file_sha256": [
+        "5814c12b532c15e4b7bf74181423aa80474ea7adafca97f3e0f3fd7aac64f155"
+      ],
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-ms|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-prev-ach-pca-ms",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 135136,
+      "rows_in": 12294,
+      "files": {
+        "https://files.digital.nhs.uk/D4/0128EF/qof-2526-prac-prev-ach-pca-ms.xlsx": "1dce54393e2e99e04a40e9903a3dc80bc1b3e49172e2fcc4d085a7d033568128"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/D4/0128EF/qof-2526-prac-prev-ach-pca-ms.xlsx"
+      ],
+      "file_sha256": [
+        "1dce54393e2e99e04a40e9903a3dc80bc1b3e49172e2fcc4d085a7d033568128"
+      ],
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-neu|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-prev-ach-pca-neu",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/53/CFB19C/qof-2526-prac-prev-ach-pca-neu.xlsx": "6537e4fd25c8e8de948177433e0720becbb8f8983c8c7552fe634dad5650099a"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/53/CFB19C/qof-2526-prac-prev-ach-pca-neu.xlsx"
+      ],
+      "file_sha256": [
+        "6537e4fd25c8e8de948177433e0720becbb8f8983c8c7552fe634dad5650099a"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-resp|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-prev-ach-pca-resp",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/14/9E27A9/qof-2526-prac-prev-ach-pca-resp.xlsx": "a9516edf01c41859ef5c45b0cd15c6a571a000c19e3f931fb6d334a715bd082c"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/14/9E27A9/qof-2526-prac-prev-ach-pca-resp.xlsx"
+      ],
+      "file_sha256": [
+        "a9516edf01c41859ef5c45b0cd15c6a571a000c19e3f931fb6d334a715bd082c"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-vi|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-prac-prev-ach-pca-vi",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 233195,
+      "rows_in": 6147,
+      "files": {
+        "https://files.digital.nhs.uk/70/31D487/qof-2526-prac-prev-ach-pca-vi.xlsx": "d971738242c56d8f22a85b3e9190fd1e11e2d469b085c57cd54c5a0fd10c90d1"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/70/31D487/qof-2526-prac-prev-ach-pca-vi.xlsx"
+      ],
+      "file_sha256": [
+        "d971738242c56d8f22a85b3e9190fd1e11e2d469b085c57cd54c5a0fd10c90d1"
+      ],
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-sicbl-prev-ach-pca-v2|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-sicbl-prev-ach-pca-v2",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 85225,
+      "rows_in": 3137,
+      "files": {
+        "https://files.digital.nhs.uk/09/104761/qof-2526-sicbl-prev-ach-pca-v2.xlsx": "4f548fe460f131f7702a7213e7af633ad517f30aa589cb123db39a108c57ffa0"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/09/104761/qof-2526-sicbl-prev-ach-pca-v2.xlsx"
+      ],
+      "file_sha256": [
+        "4f548fe460f131f7702a7213e7af633ad517f30aa589cb123db39a108c57ffa0"
+      ],
+      "note": "Title sheet: no numeric metric columns"
+    },
+    "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-v2|2025-26": {
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "dataset": "qof-2526-v2",
+      "period": "2025-26",
+      "status": "empty",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {
+        "https://files.digital.nhs.uk/05/37C52B/QOF_2526_v2.zip": "669deb1ce560386d48e1d1407899eb24bde73445a7a27640060e45e44c08107f"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/05/37C52B/QOF_2526_v2.zip"
+      ],
+      "file_sha256": [
+        "669deb1ce560386d48e1d1407899eb24bde73445a7a27640060e45e44c08107f"
+      ],
+      "note": "source row cap reached; raw file downloaded, rows not parsed"
     },
     "nhs-england|2-hour-urgent-community-response|Urgent Community Response Performance Metrics 2026 27 October|2026-27": {
       "source": "nhs-england",

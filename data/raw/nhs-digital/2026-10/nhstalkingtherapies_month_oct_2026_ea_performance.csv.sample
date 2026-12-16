@@ -1,0 +1,261 @@
+REPORTING_PERIOD_START,REPORTING_PERIOD_END,GROUP_TYPE,ORG_CODE1,ORG_NAME1,ORG_CODE2,ORG_NAME2,MEASURE_ID,MEASURE_NAME,MEASURE_VALUE_SUPPRESSED
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA001,Percentage_ESrefsMissingStatus,0.8
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA002,Count_EmployStatusValid,416762
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA003,Count_EmployStatusDefault,10155
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA004,Count_EmployStatusInvalid,0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA005,Count_EmployStatusMissing,0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA006,Count_WeeklyHoursWorkedValid,83085
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA007,Count_WeeklyHoursWorkedDefault,58355
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA008,Count_WeeklyHoursWorkedInvalid,0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA009,Count_WeeklyHoursWorkedMissing,285477
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA010,Count_BenefitRecIndValid,232912
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA011,Count_BenefitRecIndDefault,66880
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA012,Count_BenefitRecIndInvalid,0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA013,Count_BenefitRecIndMissing,127125
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA018,Count_ESAIndValid,91274
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA019,Count_ESAIndDefault,19122
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA020,Count_ESAIndInvalid,1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA021,Count_ESAIndMissing,316520
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA022,Count_UCIndValid,108965
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA023,Count_UCIndDefault,22667
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA024,Count_UCIndInvalid,1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA025,Count_UCIndMissing,295284
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA026,Count_PIPIndValid,101969
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA027,Count_PIPIndDefault,23079
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA028,Count_PIPIndInvalid,1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA029,Count_PIPIndMissing,301868
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA034,Count_ESrefs,36047
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA035,Count_NoESrefs,664888
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA036,Count_ApptInMonthRefs,310576
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA037,Count_NHSTalkingTherapiesonlyApptInMonthRefs,292465
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA039,Count_NHSTalkingTherapiesandESApptInMonthRefs,9955
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA040,Count_FirstESApptInMonthRefs,7068
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA041,Count_EndingESInMonthRefs,5375
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA050,Count_EndedESandNHSTalkingTherapiesStartInWork,1296
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA051,Count_EndedESandNHSTalkingTherapiesStartOffSick,449
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA052,Count_EndedESandNHSTalkingTherapiesStartNotEmployed,1427
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA053,Count_EndedESandNHSTalkingTherapiesStartUnknownStatus,1935
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA054,Count_EndedESandNHSTalkingTherapiesEndInWork,1828
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA055,Count_EndedESandNHSTalkingTherapiesEndOffSick,346
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA056,Count_EndedESandNHSTalkingTherapiesEndNotEmployed,1403
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA057,Count_EndedESandNHSTalkingTherapiesEndUnknownStatus,1530
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA058,Count_FinishedESWSASWPairedScores,5118
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA059,Mean_FinishedESFirstWASASW,5.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA060,Median_FinishedESFirstWASASW,6.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA061,Mean_FinishedESLastWASASW,3.7
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA062,Median_FinishedESLastWASASW,4.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA083,Count_FinishedNHSTalkingTherapiesonlyWSASWPairedScores,39092
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA084,Mean_FinishedNHSTalkingTherapiesonlyFirstWASASW,3.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA085,Median_FinishedNHSTalkingTherapiesonlyFirstWASASW,4.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA086,Mean_FinishedNHSTalkingTherapiesonlyLastWASASW,2.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA087,Median_FinishedNHSTalkingTherapiesonlyLastWASASW,2.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA108,Count_ApptsEAIncorrectlyLabelledFollowUp,2
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA110,Count_ApptsEAIncorrectlyNotLabelledFollowUp,5364
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA127,Count_EmpSupportIndValid,96593
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA128,Count_EmpSupportIndDefault,17962
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA129,Count_EmpSupportIndInvalid,0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA130,Count_EmpSupportIndMissing,312362
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA131,Count_EndedEmploySuppAppts,20599
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA132,Mean_EndedEmploySuppAppts,3.8
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA133,Median_EndedEmploySuppAppts,3.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA134,Max_EndedEmploySuppAppts,33
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA136,Count_EndedESonly,268
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA139,Count_SuitableESreferrals,43744
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA140,Mean_WaitEmploymentSupport,85.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA276,Count_FirstESStartInWork,2147
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA277,Count_FirstESStartOffSick,672
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA278,Count_FirstESStartNotEmployed,2281
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA279,Count_FirstESStartUnknownStatus,2863
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA280,Count_ApptsEAIncorrectlyNotLabelledES,372
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA281,Median_WaitEmploymentSupport,47.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA282,Mean_FinishedESWASASFirstPairedScores,21.5
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA283,Mean_FinishedNHSTalkingTherapiesOnlyWASASFirstPairedScores,19.2
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA284,Mean_FinishedESWASASLastPairedScores,15.5
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,EA285,Mean_FinishedNHSTalkingTherapiesOnlyWASASLastPairedScores,13.7
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M296,Count_FinishedNHSTalkingTherapiesOnly,51464
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M297,Count_FinishedNHSTalkingTherapiesOnlyNotAtCaseness,2256
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M298,Count_FinishedNHSTalkingTherapiesOnlyReliableImprovement,34798
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M299,Percentage_NHSTalkingTherapiesOnlyReliableImprovement,67.6
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M300,Count_FinishedNHSTalkingTherapiesOnlyNoChange,12974
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M301,Count_FinishedNHSTalkingTherapiesOnlyReliableDeterioration,3056
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M302,Count_FinishedNHSTalkingTherapiesOnlyRecovered,24570
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M303,Percentage_NHSTalkingTherapiesOnlyRecovered,49.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M304,Count_FinishedNHSTalkingTherapiesOnlyReliableRecovery,23249
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M305,Percentage_NHSTalkingTherapiesOnlyReliableRecovery,47.2
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M306,Count_FinishedES,5550
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M307,Count_FinishedESNotAtCaseness,150
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M308,Count_FinishedESReliableImprovement,4016
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M309,Percentage_ESReliableImprovement,72.4
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M310,Count_FinishedESNoChange,1200
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M311,Count_FinishedESReliableDeterioration,307
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M312,Count_FinishedESRecovered,2697
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M313,Percentage_ESRecovered,49.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M314,Count_FinishedESReliableRecovery,2583
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M315,Percentage_ESReliableRecovery,47.8
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M316,Count_FinishedNHSTalkingTherapiesonlyStartInWork,7066
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M317,Count_FinishedNHSTalkingTherapiesonlyStartOffSick,394
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M318,Count_FinishedNHSTalkingTherapiesonlyStartNotEmployed,11423
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M319,Count_FinishedNHSTalkingTherapiesonlyStartUnknownStatus,32581
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M320,Count_FinishedNHSTalkingTherapiesonlyEndInWork,7096
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M321,Count_FinishedNHSTalkingTherapiesonlyEndOffSick,361
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M322,Count_FinishedNHSTalkingTherapiesonlyEndNotEmployed,11446
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M323,Count_FinishedNHSTalkingTherapiesonlyEndUnknownStatus,32561
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M324,Count_FinishedESStartInWork,1050
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M325,Count_FinishedESStartOffSick,199
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M326,Count_FinishedESStartNotEmployed,1249
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M327,Count_FinishedESStartUnknownStatus,3052
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M328,Count_FinishedESEndInWork,1102
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M329,Count_FinishedESEndOffSick,154
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M330,Count_FinishedESEndNotEmployed,1252
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M331,Count_FinishedESEndUnknownStatus,3042
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA001,Percentage_ESrefsMissingStatus,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA034,Count_ESrefs,40
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA035,Count_NoESrefs,605
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA036,Count_ApptInMonthRefs,315
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA037,Count_NHSTalkingTherapiesonlyApptInMonthRefs,290
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA039,Count_NHSTalkingTherapiesandESApptInMonthRefs,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA040,Count_FirstESApptInMonthRefs,5
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA041,Count_EndingESInMonthRefs,5
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA050,Count_EndedESandNHSTalkingTherapiesStartInWork,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA051,Count_EndedESandNHSTalkingTherapiesStartOffSick,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA052,Count_EndedESandNHSTalkingTherapiesStartNotEmployed,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA053,Count_EndedESandNHSTalkingTherapiesStartUnknownStatus,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA054,Count_EndedESandNHSTalkingTherapiesEndInWork,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA055,Count_EndedESandNHSTalkingTherapiesEndOffSick,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA056,Count_EndedESandNHSTalkingTherapiesEndNotEmployed,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA057,Count_EndedESandNHSTalkingTherapiesEndUnknownStatus,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA058,Count_FinishedESWSASWPairedScores,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA059,Mean_FinishedESFirstWASASW,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA060,Median_FinishedESFirstWASASW,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA061,Mean_FinishedESLastWASASW,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA062,Median_FinishedESLastWASASW,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA083,Count_FinishedNHSTalkingTherapiesonlyWSASWPairedScores,50
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA084,Mean_FinishedNHSTalkingTherapiesonlyFirstWASASW,3.8
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA085,Median_FinishedNHSTalkingTherapiesonlyFirstWASASW,4.0
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA086,Mean_FinishedNHSTalkingTherapiesonlyLastWASASW,2.9
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA087,Median_FinishedNHSTalkingTherapiesonlyLastWASASW,2.0
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA108,Count_ApptsEAIncorrectlyLabelledFollowUp,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA110,Count_ApptsEAIncorrectlyNotLabelledFollowUp,15
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA131,Count_EndedEmploySuppAppts,45
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA132,Mean_EndedEmploySuppAppts,6.6
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA133,Median_EndedEmploySuppAppts,7.0
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA134,Max_EndedEmploySuppAppts,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA136,Count_EndedESonly,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA139,Count_SuitableESreferrals,50
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA140,Mean_WaitEmploymentSupport,66.2
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA276,Count_FirstESStartInWork,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA277,Count_FirstESStartOffSick,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA278,Count_FirstESStartNotEmployed,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA279,Count_FirstESStartUnknownStatus,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA280,Count_ApptsEAIncorrectlyNotLabelledES,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA281,Median_WaitEmploymentSupport,58.5
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA282,Mean_FinishedESWASASFirstPairedScores,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA283,Mean_FinishedNHSTalkingTherapiesOnlyWASASFirstPairedScores,18.7
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA284,Mean_FinishedESWASASLastPairedScores,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,EA285,Mean_FinishedNHSTalkingTherapiesOnlyWASASLastPairedScores,12.7
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M296,Count_FinishedNHSTalkingTherapiesOnly,65
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M297,Count_FinishedNHSTalkingTherapiesOnlyNotAtCaseness,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M298,Count_FinishedNHSTalkingTherapiesOnlyReliableImprovement,45
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M299,Percentage_NHSTalkingTherapiesOnlyReliableImprovement,72
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M300,Count_FinishedNHSTalkingTherapiesOnlyNoChange,15
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M301,Count_FinishedNHSTalkingTherapiesOnlyReliableDeterioration,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M302,Count_FinishedNHSTalkingTherapiesOnlyRecovered,35
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M303,Percentage_NHSTalkingTherapiesOnlyRecovered,59
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M304,Count_FinishedNHSTalkingTherapiesOnlyReliableRecovery,35
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M305,Percentage_NHSTalkingTherapiesOnlyReliableRecovery,59
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M306,Count_FinishedES,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M307,Count_FinishedESNotAtCaseness,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M308,Count_FinishedESReliableImprovement,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M309,Percentage_ESReliableImprovement,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M310,Count_FinishedESNoChange,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M311,Count_FinishedESReliableDeterioration,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M312,Count_FinishedESRecovered,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M313,Percentage_ESRecovered,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M314,Count_FinishedESReliableRecovery,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M315,Percentage_ESReliableRecovery,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M316,Count_FinishedNHSTalkingTherapiesonlyStartInWork,20
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M317,Count_FinishedNHSTalkingTherapiesonlyStartOffSick,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M318,Count_FinishedNHSTalkingTherapiesonlyStartNotEmployed,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M319,Count_FinishedNHSTalkingTherapiesonlyStartUnknownStatus,35
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M320,Count_FinishedNHSTalkingTherapiesonlyEndInWork,15
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M321,Count_FinishedNHSTalkingTherapiesonlyEndOffSick,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M322,Count_FinishedNHSTalkingTherapiesonlyEndNotEmployed,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M323,Count_FinishedNHSTalkingTherapiesonlyEndUnknownStatus,35
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M324,Count_FinishedESStartInWork,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M325,Count_FinishedESStartOffSick,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M326,Count_FinishedESStartNotEmployed,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M327,Count_FinishedESStartUnknownStatus,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M328,Count_FinishedESEndInWork,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M329,Count_FinishedESEndOffSick,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M330,Count_FinishedESEndNotEmployed,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M331,Count_FinishedESEndUnknownStatus,*
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA001,Percentage_ESrefsMissingStatus,0
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA034,Count_ESrefs,4855
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA035,Count_NoESrefs,104605
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA036,Count_ApptInMonthRefs,46435
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA037,Count_NHSTalkingTherapiesonlyApptInMonthRefs,43980
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA039,Count_NHSTalkingTherapiesandESApptInMonthRefs,1135
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA040,Count_FirstESApptInMonthRefs,1035
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA041,Count_EndingESInMonthRefs,460
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA050,Count_EndedESandNHSTalkingTherapiesStartInWork,40
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA051,Count_EndedESandNHSTalkingTherapiesStartOffSick,10
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA052,Count_EndedESandNHSTalkingTherapiesStartNotEmployed,160
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA053,Count_EndedESandNHSTalkingTherapiesStartUnknownStatus,235
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA054,Count_EndedESandNHSTalkingTherapiesEndInWork,110
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA055,Count_EndedESandNHSTalkingTherapiesEndOffSick,10
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA056,Count_EndedESandNHSTalkingTherapiesEndNotEmployed,155
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA057,Count_EndedESandNHSTalkingTherapiesEndUnknownStatus,170
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA058,Count_FinishedESWSASWPairedScores,670
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA059,Mean_FinishedESFirstWASASW,4.5
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA060,Median_FinishedESFirstWASASW,5.0
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA061,Mean_FinishedESLastWASASW,3.6
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA062,Median_FinishedESLastWASASW,4.0
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA083,Count_FinishedNHSTalkingTherapiesonlyWSASWPairedScores,6840
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA084,Mean_FinishedNHSTalkingTherapiesonlyFirstWASASW,3.8
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA085,Median_FinishedNHSTalkingTherapiesonlyFirstWASASW,4.0
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA086,Mean_FinishedNHSTalkingTherapiesonlyLastWASASW,2.9
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA087,Median_FinishedNHSTalkingTherapiesonlyLastWASASW,2.0
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA108,Count_ApptsEAIncorrectlyLabelledFollowUp,*
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA110,Count_ApptsEAIncorrectlyNotLabelledFollowUp,825
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA131,Count_EndedEmploySuppAppts,1585
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA132,Mean_EndedEmploySuppAppts,3.4
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA133,Median_EndedEmploySuppAppts,3.0
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA134,Max_EndedEmploySuppAppts,18
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA136,Count_EndedESonly,20
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA139,Count_SuitableESreferrals,3365
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA140,Mean_WaitEmploymentSupport,95.4
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA276,Count_FirstESStartInWork,155
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA277,Count_FirstESStartOffSick,35
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA278,Count_FirstESStartNotEmployed,435
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA279,Count_FirstESStartUnknownStatus,655
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA280,Count_ApptsEAIncorrectlyNotLabelledES,30
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA281,Median_WaitEmploymentSupport,62.0
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA282,Mean_FinishedESWASASFirstPairedScores,20.4
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA283,Mean_FinishedNHSTalkingTherapiesOnlyWASASFirstPairedScores,18.6
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA284,Mean_FinishedESWASASLastPairedScores,15.8
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,EA285,Mean_FinishedNHSTalkingTherapiesOnlyWASASLastPairedScores,13.6
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M296,Count_FinishedNHSTalkingTherapiesOnly,8430
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M297,Count_FinishedNHSTalkingTherapiesOnlyNotAtCaseness,370
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M298,Count_FinishedNHSTalkingTherapiesOnlyReliableImprovement,5830
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M299,Percentage_NHSTalkingTherapiesOnlyReliableImprovement,69
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M300,Count_FinishedNHSTalkingTherapiesOnlyNoChange,2040
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M301,Count_FinishedNHSTalkingTherapiesOnlyReliableDeterioration,520
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M302,Count_FinishedNHSTalkingTherapiesOnlyRecovered,4105
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M303,Percentage_NHSTalkingTherapiesOnlyRecovered,51
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M304,Count_FinishedNHSTalkingTherapiesOnlyReliableRecovery,3865
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M305,Percentage_NHSTalkingTherapiesOnlyReliableRecovery,48
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M306,Count_FinishedES,750
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M307,Count_FinishedESNotAtCaseness,35
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M308,Count_FinishedESReliableImprovement,535
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M309,Percentage_ESReliableImprovement,71
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M310,Count_FinishedESNoChange,170
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M311,Count_FinishedESReliableDeterioration,45
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M312,Count_FinishedESRecovered,345
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M313,Percentage_ESRecovered,48
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M314,Count_FinishedESReliableRecovery,325
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M315,Percentage_ESReliableRecovery,45
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M316,Count_FinishedNHSTalkingTherapiesonlyStartInWork,705
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M317,Count_FinishedNHSTalkingTherapiesonlyStartOffSick,10
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M318,Count_FinishedNHSTalkingTherapiesonlyStartNotEmployed,1525
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M319,Count_FinishedNHSTalkingTherapiesonlyStartUnknownStatus,6190
+2026-10-01,2026-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,a

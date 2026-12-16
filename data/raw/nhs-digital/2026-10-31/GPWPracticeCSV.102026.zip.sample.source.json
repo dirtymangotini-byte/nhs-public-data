@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "general-and-personal-medical-services",
+  "period": "2026-10-31",
+  "url": "https://files.digital.nhs.uk/4E/5C99DF/GPWPracticeCSV.102026.zip",
+  "fetched_at": "2026-12-16T02:42:29Z",
+  "sha256": "f35673ea9fb6b3a4e4cab7be90d1577f2c856977266bb26a9847ce1a866102cc",
+  "bytes": 6385744,
+  "published_sha256": "cb5b5ae71c7451bf822dc071ef3215d112b6505b29226ad72081955d6a00da10",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 6385744 bytes and stays in the run cache"
+}

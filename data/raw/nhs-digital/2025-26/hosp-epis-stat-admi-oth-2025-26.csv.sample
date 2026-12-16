@@ -1,0 +1,506 @@
+﻿UID,Code,Category,Measure,Measure_Value
+1,British (White),Ethnicity,FCE_SUM,15218097
+2,British (White),Ethnicity,FAE_SUM,12175668
+3,British (White),Ethnicity,FCE_Male_Sum,6907700
+4,British (White),Ethnicity,FCE_Female_Sum,8299984
+5,British (White),Ethnicity,FCE_UNKNOWN_GENDER_Sum,10413
+6,British (White),Ethnicity,FAE_EMERGENCY_Sum,4516531
+7,British (White),Ethnicity,FAE_WAITLIST_Sum,4855479
+8,British (White),Ethnicity,FAE_PLANNED_Sum,1768873
+9,British (White),Ethnicity,FAE_OTHER_Sum,1034785
+10,British (White),Ethnicity,ELECDUR_CALC_MEAN,79.460236
+11,British (White),Ethnicity,ELECDUR_CALC_Median,34
+12,British (White),Ethnicity,SPELDUR_CALC_MEAN,4.809798
+13,British (White),Ethnicity,SPELDUR_CALC_Median,1
+14,British (White),Ethnicity,STARTAGE_CALC_MEAN,58.943124
+15,British (White),Ethnicity,Age_0_Sum,466421
+16,British (White),Ethnicity,Age_1_4_Sum,212208
+17,British (White),Ethnicity,Age_5_9_Sum,160570
+18,British (White),Ethnicity,Age_10_14_Sum,167435
+19,British (White),Ethnicity,Age_15_Sum,43951
+20,British (White),Ethnicity,Age_16_Sum,44065
+21,British (White),Ethnicity,Age_17_Sum,49556
+22,British (White),Ethnicity,Age_18_Sum,57940
+23,British (White),Ethnicity,Age_19_Sum,64025
+24,British (White),Ethnicity,Age_20_24_Sum,371159
+25,British (White),Ethnicity,Age_25_29_Sum,515383
+26,British (White),Ethnicity,Age_30_34_Sum,668164
+27,British (White),Ethnicity,Age_35_39_Sum,613617
+28,British (White),Ethnicity,Age_40_44_Sum,525776
+29,British (White),Ethnicity,Age_45_49_Sum,532112
+30,British (White),Ethnicity,Age_50_54_Sum,723403
+31,British (White),Ethnicity,Age_55_59_Sum,979995
+32,British (White),Ethnicity,Age_60_64_Sum,1211355
+33,British (White),Ethnicity,Age_65_69_Sum,1294858
+34,British (White),Ethnicity,Age_70_74_Sum,1401774
+35,British (White),Ethnicity,Age_75_79_Sum,1780061
+36,British (White),Ethnicity,Age_80_84_Sum,1457955
+37,British (White),Ethnicity,Age_85_89_Sum,1053450
+38,British (White),Ethnicity,Age_90_120_Sum,660178
+39,British (White),Ethnicity,FCE_DAY_CASES,5800083
+40,British (White),Ethnicity,FCE_BED_DAYS,31714506
+41,British (White),Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,1540878
+42,British (White),Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,133287
+43,British (White),Ethnicity,SES_OTHER_NDC_ZEPIDUR,371411
+44,Irish (White),Ethnicity,Finished consultant episodes,150494
+45,Irish (White),Ethnicity,Finished Admission Episodes,115480
+46,Irish (White),Ethnicity,Male (FCE),67952
+47,Irish (White),Ethnicity,Female (FCE),82242
+48,Irish (White),Ethnicity,Gender Unknown (FCE),300
+49,Irish (White),Ethnicity,Emergency (FAE),42575
+50,Irish (White),Ethnicity,Waiting list (FAE),47645
+51,Irish (White),Ethnicity,Planned (FAE),15589
+52,Irish (White),Ethnicity,Other (FAE),9671
+53,Irish (White),Ethnicity,Mean time waited (Days),73.149954
+54,Irish (White),Ethnicity,Median time waited (Days),28
+55,Irish (White),Ethnicity,Mean length of stay (Days),5.857711
+56,Irish (White),Ethnicity,Median length of stay (Days),2
+57,Irish (White),Ethnicity,Mean age (Years),64.31528
+58,Irish (White),Ethnicity,Age 0 (FCE),2897
+59,Irish (White),Ethnicity,Age 1-4 (FCE),1175
+60,Irish (White),Ethnicity,Age 5-9 (FCE),784
+61,Irish (White),Ethnicity,Age 10-14 (FCE),792
+62,Irish (White),Ethnicity,Age 15 (FCE),239
+63,Irish (White),Ethnicity,Age 16 (FCE),158
+64,Irish (White),Ethnicity,Age 17 (FCE),251
+65,Irish (White),Ethnicity,Age 18 (FCE),360
+66,Irish (White),Ethnicity,Age 19 (FCE),375
+67,Irish (White),Ethnicity,Age 20-24 (FCE),2351
+68,Irish (White),Ethnicity,Age 25-29 (FCE),3704
+69,Irish (White),Ethnicity,Age 30-34 (FCE),5590
+70,Irish (White),Ethnicity,Age 35-39 (FCE),5537
+71,Irish (White),Ethnicity,Age 40-44 (FCE),4315
+72,Irish (White),Ethnicity,Age 45-49 (FCE),4351
+73,Irish (White),Ethnicity,Age 50-54 (FCE),6057
+74,Irish (White),Ethnicity,Age 55-59 (FCE),8567
+75,Irish (White),Ethnicity,Age 60-64 (FCE),10548
+76,Irish (White),Ethnicity,Age 65-69 (FCE),11911
+77,Irish (White),Ethnicity,Age 70-74 (FCE),15574
+78,Irish (White),Ethnicity,Age 75-79 (FCE),20861
+79,Irish (White),Ethnicity,Age 80-84 (FCE),19421
+80,Irish (White),Ethnicity,Age 85-89 (FCE),14819
+81,Irish (White),Ethnicity,Age 90+ (FCE),7578
+82,Irish (White),Ethnicity,Day case (FCE),54839
+83,Irish (White),Ethnicity,FCE bed days,365637
+84,Irish (White),Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,12699
+85,Irish (White),Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,1150
+86,Irish (White),Ethnicity,SES_OTHER_NDC_ZEPIDUR,3814
+87,Any other White background,Ethnicity,FCE_SUM,1036806
+88,Any other White background,Ethnicity,FAE_SUM,874681
+89,Any other White background,Ethnicity,FCE_Male_Sum,425388
+90,Any other White background,Ethnicity,FCE_Female_Sum,610237
+91,Any other White background,Ethnicity,FCE_UNKNOWN_GENDER_Sum,1181
+92,Any other White background,Ethnicity,FAE_EMERGENCY_Sum,300328
+93,Any other White background,Ethnicity,FAE_WAITLIST_Sum,317707
+94,Any other White background,Ethnicity,FAE_PLANNED_Sum,97104
+95,Any other White background,Ethnicity,FAE_OTHER_Sum,159542
+96,Any other White background,Ethnicity,ELECDUR_CALC_MEAN,76.360483
+97,Any other White background,Ethnicity,ELECDUR_CALC_Median,31
+98,Any other White background,Ethnicity,SPELDUR_CALC_MEAN,3.455044
+99,Any other White background,Ethnicity,SPELDUR_CALC_Median,1
+100,Any other White background,Ethnicity,STARTAGE_CALC_MEAN,45.65699
+101,Any other White background,Ethnicity,Age_0_Sum,79368
+102,Any other White background,Ethnicity,Age_1_4_Sum,28010
+103,Any other White background,Ethnicity,Age_5_9_Sum,21153
+104,Any other White background,Ethnicity,Age_10_14_Sum,16843
+105,Any other White background,Ethnicity,Age_15_Sum,4059
+106,Any other White background,Ethnicity,Age_16_Sum,3903
+107,Any other White background,Ethnicity,Age_17_Sum,4481
+108,Any other White background,Ethnicity,Age_18_Sum,4564
+109,Any other White background,Ethnicity,Age_19_Sum,5046
+110,Any other White background,Ethnicity,Age_20_24_Sum,30210
+111,Any other White background,Ethnicity,Age_25_29_Sum,52429
+112,Any other White background,Ethnicity,Age_30_34_Sum,78248
+113,Any other White background,Ethnicity,Age_35_39_Sum,86323
+114,Any other White background,Ethnicity,Age_40_44_Sum,74886
+115,Any other White background,Ethnicity,Age_45_49_Sum,68627
+116,Any other White background,Ethnicity,Age_50_54_Sum,66092
+117,Any other White background,Ethnicity,Age_55_59_Sum,64255
+118,Any other White background,Ethnicity,Age_60_64_Sum,62568
+119,Any other White background,Ethnicity,Age_65_69_Sum,58049
+120,Any other White background,Ethnicity,Age_70_74_Sum,51982
+121,Any other White background,Ethnicity,Age_75_79_Sum,56097
+122,Any other White background,Ethnicity,Age_80_84_Sum,44021
+123,Any other White background,Ethnicity,Age_85_89_Sum,32704
+124,Any other White background,Ethnicity,Age_90_120_Sum,22267
+125,Any other White background,Ethnicity,FCE_DAY_CASES,359815
+126,Any other White background,Ethnicity,FCE_BED_DAYS,1821941
+127,Any other White background,Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,123350
+128,Any other White background,Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,9333
+129,Any other White background,Ethnicity,SES_OTHER_NDC_ZEPIDUR,52509
+130,White and Black Caribbean (Mixed),Ethnicity,Finished consultant episodes,80776
+131,White and Black Caribbean (Mixed),Ethnicity,Finished Admission Episodes,70779
+132,White and Black Caribbean (Mixed),Ethnicity,Male (FCE),28864
+133,White and Black Caribbean (Mixed),Ethnicity,Female (FCE),51643
+134,White and Black Caribbean (Mixed),Ethnicity,Gender Unknown (FCE),269
+135,White and Black Caribbean (Mixed),Ethnicity,Emergency (FAE),24683
+136,White and Black Caribbean (Mixed),Ethnicity,Waiting list (FAE),21012
+137,White and Black Caribbean (Mixed),Ethnicity,Planned (FAE),6769
+138,White and Black Caribbean (Mixed),Ethnicity,Other (FAE),18315
+139,White and Black Caribbean (Mixed),Ethnicity,Mean time waited (Days),89.006472
+140,White and Black Caribbean (Mixed),Ethnicity,Median time waited (Days),39
+141,White and Black Caribbean (Mixed),Ethnicity,Mean length of stay (Days),3.423151
+142,White and Black Caribbean (Mixed),Ethnicity,Median length of stay (Days),1
+143,White and Black Caribbean (Mixed),Ethnicity,Mean age (Years),31.885911
+144,White and Black Caribbean (Mixed),Ethnicity,Age 0 (FCE),11194
+145,White and Black Caribbean (Mixed),Ethnicity,Age 1-4 (FCE),4186
+146,White and Black Caribbean (Mixed),Ethnicity,Age 5-9 (FCE),3089
+147,White and Black Caribbean (Mixed),Ethnicity,Age 10-14 (FCE),3008
+148,White and Black Caribbean (Mixed),Ethnicity,Age 15 (FCE),697
+149,White and Black Caribbean (Mixed),Ethnicity,Age 16 (FCE),708
+150,White and Black Caribbean (Mixed),Ethnicity,Age 17 (FCE),835
+151,White and Black Caribbean (Mixed),Ethnicity,Age 18 (FCE),937
+152,White and Black Caribbean (Mixed),Ethnicity,Age 19 (FCE),1059
+153,White and Black Caribbean (Mixed),Ethnicity,Age 20-24 (FCE),5794
+154,White and Black Caribbean (Mixed),Ethnicity,Age 25-29 (FCE),6957
+155,White and Black Caribbean (Mixed),Ethnicity,Age 30-34 (FCE),8117
+156,White and Black Caribbean (Mixed),Ethnicity,Age 35-39 (FCE),6627
+157,White and Black Caribbean (Mixed),Ethnicity,Age 40-44 (FCE),4018
+158,White and Black Caribbean (Mixed),Ethnicity,Age 45-49 (FCE),3004
+159,White and Black Caribbean (Mixed),Ethnicity,Age 50-54 (FCE),2841
+160,White and Black Caribbean (Mixed),Ethnicity,Age 55-59 (FCE),3386
+161,White and Black Caribbean (Mixed),Ethnicity,Age 60-64 (FCE),3758
+162,White and Black Caribbean (Mixed),Ethnicity,Age 65-69 (FCE),2760
+163,White and Black Caribbean (Mixed),Ethnicity,Age 70-74 (FCE),1898
+164,White and Black Caribbean (Mixed),Ethnicity,Age 75-79 (FCE),1182
+165,White and Black Caribbean (Mixed),Ethnicity,Age 80-84 (FCE),1282
+166,White and Black Caribbean (Mixed),Ethnicity,Age 85-89 (FCE),1066
+167,White and Black Caribbean (Mixed),Ethnicity,Age 90+ (FCE),768
+168,White and Black Caribbean (Mixed),Ethnicity,Day case (FCE),23330
+169,White and Black Caribbean (Mixed),Ethnicity,FCE bed days,176851
+170,White and Black Caribbean (Mixed),Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,10968
+171,White and Black Caribbean (Mixed),Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,878
+172,White and Black Caribbean (Mixed),Ethnicity,SES_OTHER_NDC_ZEPIDUR,6575
+173,White and Black African (Mixed),Ethnicity,FCE_SUM,48482
+174,White and Black African (Mixed),Ethnicity,FAE_SUM,42418
+175,White and Black African (Mixed),Ethnicity,FCE_Male_Sum,18627
+176,White and Black African (Mixed),Ethnicity,FCE_Female_Sum,29764
+177,White and Black African (Mixed),Ethnicity,FCE_UNKNOWN_GENDER_Sum,91
+178,White and Black African (Mixed),Ethnicity,FAE_EMERGENCY_Sum,14698
+179,White and Black African (Mixed),Ethnicity,FAE_WAITLIST_Sum,11855
+180,White and Black African (Mixed),Ethnicity,FAE_PLANNED_Sum,4252
+181,White and Black African (Mixed),Ethnicity,FAE_OTHER_Sum,11613
+182,White and Black African (Mixed),Ethnicity,ELECDUR_CALC_MEAN,82.610479
+183,White and Black African (Mixed),Ethnicity,ELECDUR_CALC_Median,34
+184,White and Black African (Mixed),Ethnicity,SPELDUR_CALC_MEAN,2.934142
+185,White and Black African (Mixed),Ethnicity,SPELDUR_CALC_Median,1
+186,White and Black African (Mixed),Ethnicity,STARTAGE_CALC_MEAN,30.473774
+187,White and Black African (Mixed),Ethnicity,Age_0_Sum,8328
+188,White and Black African (Mixed),Ethnicity,Age_1_4_Sum,2757
+189,White and Black African (Mixed),Ethnicity,Age_5_9_Sum,1998
+190,White and Black African (Mixed),Ethnicity,Age_10_14_Sum,1937
+191,White and Black African (Mixed),Ethnicity,Age_15_Sum,407
+192,White and Black African (Mixed),Ethnicity,Age_16_Sum,435
+193,White and Black African (Mixed),Ethnicity,Age_17_Sum,459
+194,White and Black African (Mixed),Ethnicity,Age_18_Sum,468
+195,White and Black African (Mixed),Ethnicity,Age_19_Sum,521
+196,White and Black African (Mixed),Ethnicity,Age_20_24_Sum,2481
+197,White and Black African (Mixed),Ethnicity,Age_25_29_Sum,3678
+198,White and Black African (Mixed),Ethnicity,Age_30_34_Sum,4480
+199,White and Black African (Mixed),Ethnicity,Age_35_39_Sum,3327
+200,White and Black African (Mixed),Ethnicity,Age_40_44_Sum,2443
+201,White and Black African (Mixed),Ethnicity,Age_45_49_Sum,2235
+202,White and Black African (Mixed),Ethnicity,Age_50_54_Sum,1937
+203,White and Black African (Mixed),Ethnicity,Age_55_59_Sum,2088
+204,White and Black African (Mixed),Ethnicity,Age_60_64_Sum,2138
+205,White and Black African (Mixed),Ethnicity,Age_65_69_Sum,1664
+206,White and Black African (Mixed),Ethnicity,Age_70_74_Sum,1353
+207,White and Black African (Mixed),Ethnicity,Age_75_79_Sum,779
+208,White and Black African (Mixed),Ethnicity,Age_80_84_Sum,606
+209,White and Black African (Mixed),Ethnicity,Age_85_89_Sum,441
+210,White and Black African (Mixed),Ethnicity,Age_90_120_Sum,200
+211,White and Black African (Mixed),Ethnicity,FCE_DAY_CASES,13498
+212,White and Black African (Mixed),Ethnicity,FCE_BED_DAYS,95064
+213,White and Black African (Mixed),Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,6737
+214,White and Black African (Mixed),Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,526
+215,White and Black African (Mixed),Ethnicity,SES_OTHER_NDC_ZEPIDUR,3262
+216,White and Asian (Mixed),Ethnicity,Finished consultant episodes,67256
+217,White and Asian (Mixed),Ethnicity,Finished Admission Episodes,59903
+218,White and Asian (Mixed),Ethnicity,Male (FCE),28218
+219,White and Asian (Mixed),Ethnicity,Female (FCE),38880
+220,White and Asian (Mixed),Ethnicity,Gender Unknown (FCE),158
+221,White and Asian (Mixed),Ethnicity,Emergency (FAE),18971
+222,White and Asian (Mixed),Ethnicity,Waiting list (FAE),17069
+223,White and Asian (Mixed),Ethnicity,Planned (FAE),6440
+224,White and Asian (Mixed),Ethnicity,Other (FAE),17423
+225,White and Asian (Mixed),Ethnicity,Mean time waited (Days),90.424488
+226,White and Asian (Mixed),Ethnicity,Median time waited (Days),36
+227,White and Asian (Mixed),Ethnicity,Mean length of stay (Days),2.72587
+228,White and Asian (Mixed),Ethnicity,Median length of stay (Days),1
+229,White and Asian (Mixed),Ethnicity,Mean age (Years),29.331437
+230,White and Asian (Mixed),Ethnicity,Age 0 (FCE),14137
+231,White and Asian (Mixed),Ethnicity,Age 1-4 (FCE),4426
+232,White and Asian (Mixed),Ethnicity,Age 5-9 (FCE),2923
+233,White and Asian (Mixed),Ethnicity,Age 10-14 (FCE),2864
+234,White and Asian (Mixed),Ethnicity,Age 15 (FCE),614
+235,White and Asian (Mixed),Ethnicity,Age 16 (FCE),678
+236,White and Asian (Mixed),Ethnicity,Age 17 (FCE),584
+237,White and Asian (Mixed),Ethnicity,Age 18 (FCE),586
+238,White and Asian (Mixed),Ethnicity,Age 19 (FCE),641
+239,White and Asian (Mixed),Ethnicity,Age 20-24 (FCE),3324
+240,White and Asian (Mixed),Ethnicity,Age 25-29 (FCE),4371
+241,White and Asian (Mixed),Ethnicity,Age 30-34 (FCE),5264
+242,White and Asian (Mixed),Ethnicity,Age 35-39 (FCE),4630
+243,White and Asian (Mixed),Ethnicity,Age 40-44 (FCE),2851
+244,White and Asian (Mixed),Ethnicity,Age 45-49 (FCE),2268
+245,White and Asian (Mixed),Ethnicity,Age 50-54 (FCE),2572
+246,White and Asian (Mixed),Ethnicity,Age 55-59 (FCE),2603
+247,White and Asian (Mixed),Ethnicity,Age 60-64 (FCE),2349
+248,White and Asian (Mixed),Ethnicity,Age 65-69 (FCE),2144
+249,White and Asian (Mixed),Ethnicity,Age 70-74 (FCE),1879
+250,White and Asian (Mixed),Ethnicity,Age 75-79 (FCE),1668
+251,White and Asian (Mixed),Ethnicity,Age 80-84 (FCE),1300
+252,White and Asian (Mixed),Ethnicity,Age 85-89 (FCE),868
+253,White and Asian (Mixed),Ethnicity,Age 90+ (FCE),510
+254,White and Asian (Mixed),Ethnicity,Day case (FCE),19973
+255,White and Asian (Mixed),Ethnicity,FCE bed days,113304
+256,White and Asian (Mixed),Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,8680
+257,White and Asian (Mixed),Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,666
+258,White and Asian (Mixed),Ethnicity,SES_OTHER_NDC_ZEPIDUR,4844
+259,Any other Mixed background,Ethnicity,FCE_SUM,146325
+260,Any other Mixed background,Ethnicity,FAE_SUM,127547
+261,Any other Mixed background,Ethnicity,FCE_Male_Sum,63585
+262,Any other Mixed background,Ethnicity,FCE_Female_Sum,82482
+263,Any other Mixed background,Ethnicity,FCE_UNKNOWN_GENDER_Sum,258
+264,Any other Mixed background,Ethnicity,FAE_EMERGENCY_Sum,44302
+265,Any other Mixed background,Ethnicity,FAE_WAITLIST_Sum,39487
+266,Any other Mixed background,Ethnicity,FAE_PLANNED_Sum,12484
+267,Any other Mixed background,Ethnicity,FAE_OTHER_Sum,31274
+268,Any other Mixed background,Ethnicity,ELECDUR_CALC_MEAN,86.465842
+269,Any other Mixed background,Ethnicity,ELECDUR_CALC_Median,38
+270,Any other Mixed background,Ethnicity,SPELDUR_CALC_MEAN,3.362049
+271,Any other Mixed background,Ethnicity,SPELDUR_CALC_Median,1
+272,Any other Mixed background,Ethnicity,STARTAGE_CALC_MEAN,31.703562
+273,Any other Mixed background,Ethnicity,Age_0_Sum,26191
+274,Any other Mixed background,Ethnicity,Age_1_4_Sum,9198
+275,Any other Mixed background,Ethnicity,Age_5_9_Sum,6222
+276,Any other Mixed background,Ethnicity,Age_10_14_Sum,5085
+277,Any other Mixed background,Ethnicity,Age_15_Sum,1192
+278,Any other Mixed background,Ethnicity,Age_16_Sum,1102
+279,Any other Mixed background,Ethnicity,Age_17_Sum,1115
+280,Any other Mixed background,Ethnicity,Age_18_Sum,1274
+281,Any other Mixed background,Ethnicity,Age_19_Sum,1437
+282,Any other Mixed background,Ethnicity,Age_20_24_Sum,7384
+283,Any other Mixed background,Ethnicity,Age_25_29_Sum,9096
+284,Any other Mixed background,Ethnicity,Age_30_34_Sum,10781
+285,Any other Mixed background,Ethnicity,Age_35_39_Sum,10486
+286,Any other Mixed background,Ethnicity,Age_40_44_Sum,8177
+287,Any other Mixed background,Ethnicity,Age_45_49_Sum,6831
+288,Any other Mixed background,Ethnicity,Age_50_54_Sum,6422
+289,Any other Mixed background,Ethnicity,Age_55_59_Sum,6357
+290,Any other Mixed background,Ethnicity,Age_60_64_Sum,6219
+291,Any other Mixed background,Ethnicity,Age_65_69_Sum,5786
+292,Any other Mixed background,Ethnicity,Age_70_74_Sum,4071
+293,Any other Mixed background,Ethnicity,Age_75_79_Sum,3699
+294,Any other Mixed background,Ethnicity,Age_80_84_Sum,2568
+295,Any other Mixed background,Ethnicity,Age_85_89_Sum,1793
+296,Any other Mixed background,Ethnicity,Age_90_120_Sum,1105
+297,Any other Mixed background,Ethnicity,FCE_DAY_CASES,44266
+298,Any other Mixed background,Ethnicity,FCE_BED_DAYS,294579
+299,Any other Mixed background,Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,19212
+300,Any other Mixed background,Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,1437
+301,Any other Mixed background,Ethnicity,SES_OTHER_NDC_ZEPIDUR,7974
+302,Indian (Asian or Asian British),Ethnicity,Finished consultant episodes,549562
+303,Indian (Asian or Asian British),Ethnicity,Finished Admission Episodes,457525
+304,Indian (Asian or Asian British),Ethnicity,Male (FCE),223882
+305,Indian (Asian or Asian British),Ethnicity,Female (FCE),324938
+306,Indian (Asian or Asian British),Ethnicity,Gender Unknown (FCE),742
+307,Indian (Asian or Asian British),Ethnicity,Emergency (FAE),153718
+308,Indian (Asian or Asian British),Ethnicity,Waiting list (FAE),151185
+309,Indian (Asian or Asian British),Ethnicity,Planned (FAE),42514
+310,Indian (Asian or Asian British),Ethnicity,Other (FAE),110108
+311,Indian (Asian or Asian British),Ethnicity,Mean time waited (Days),70.66215
+312,Indian (Asian or Asian British),Ethnicity,Median time waited (Days),28
+313,Indian (Asian or Asian British),Ethnicity,Mean length of stay (Days),3.23109
+314,Indian (Asian or Asian British),Ethnicity,Median length of stay (Days),1
+315,Indian (Asian or Asian British),Ethnicity,Mean age (Years),45.765203
+316,Indian (Asian or Asian British),Ethnicity,Age 0 (FCE),46986
+317,Indian (Asian or Asian British),Ethnicity,Age 1-4 (FCE),13237
+318,Indian (Asian or Asian British),Ethnicity,Age 5-9 (FCE),8797
+319,Indian (Asian or Asian British),Ethnicity,Age 10-14 (FCE),7905
+320,Indian (Asian or Asian British),Ethnicity,Age 15 (FCE),1836
+321,Indian (Asian or Asian British),Ethnicity,Age 16 (FCE),1858
+322,Indian (Asian or Asian British),Ethnicity,Age 17 (FCE),1653
+323,Indian (Asian or Asian British),Ethnicity,Age 18 (FCE),1630
+324,Indian (Asian or Asian British),Ethnicity,Age 19 (FCE),1801
+325,Indian (Asian or Asian British),Ethnicity,Age 20-24 (FCE),17088
+326,Indian (Asian or Asian British),Ethnicity,Age 25-29 (FCE),42566
+327,Indian (Asian or Asian British),Ethnicity,Age 30-34 (FCE),51359
+328,Indian (Asian or Asian British),Ethnicity,Age 35-39 (FCE),39524
+329,Indian (Asian or Asian British),Ethnicity,Age 40-44 (FCE),29609
+330,Indian (Asian or Asian British),Ethnicity,Age 45-49 (FCE),28192
+331,Indian (Asian or Asian British),Ethnicity,Age 50-54 (FCE),26734
+332,Indian (Asian or Asian British),Ethnicity,Age 55-59 (FCE),27037
+333,Indian (Asian or Asian British),Ethnicity,Age 60-64 (FCE),28939
+334,Indian (Asian or Asian British),Ethnicity,Age 65-69 (FCE),36414
+335,Indian (Asian or Asian British),Ethnicity,Age 70-74 (FCE),39282
+336,Indian (Asian or Asian British),Ethnicity,Age 75-79 (FCE),33759
+337,Indian (Asian or Asian British),Ethnicity,Age 80-84 (FCE),24453
+338,Indian (Asian or Asian British),Ethnicity,Age 85-89 (FCE),19018
+339,Indian (Asian or Asian British),Ethnicity,Age 90+ (FCE),9560
+340,Indian (Asian or Asian British),Ethnicity,Day case (FCE),167819
+341,Indian (Asian or Asian British),Ethnicity,FCE bed days,948111
+342,Indian (Asian or Asian British),Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,65799
+343,Indian (Asian or Asian British),Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,4623
+344,Indian (Asian or Asian British),Ethnicity,SES_OTHER_NDC_ZEPIDUR,41500
+345,Pakistani (Asian or Asian British),Ethnicity,FCE_SUM,502941
+346,Pakistani (Asian or Asian British),Ethnicity,FAE_SUM,434204
+347,Pakistani (Asian or Asian British),Ethnicity,FCE_Male_Sum,192188
+348,Pakistani (Asian or Asian British),Ethnicity,FCE_Female_Sum,309601
+349,Pakistani (Asian or Asian British),Ethnicity,FCE_UNKNOWN_GENDER_Sum,1152
+350,Pakistani (Asian or Asian British),Ethnicity,FAE_EMERGENCY_Sum,162573
+351,Pakistani (Asian or Asian British),Ethnicity,FAE_WAITLIST_Sum,121239
+352,Pakistani (Asian or Asian British),Ethnicity,FAE_PLANNED_Sum,42114
+353,Pakistani (Asian or Asian British),Ethnicity,FAE_OTHER_Sum,108278
+354,Pakistani (Asian or Asian British),Ethnicity,ELECDUR_CALC_MEAN,77.142526
+355,Pakistani (Asian or Asian British),Ethnicity,ELECDUR_CALC_Median,31
+356,Pakistani (Asian or Asian British),Ethnicity,SPELDUR_CALC_MEAN,2.880452
+357,Pakistani (Asian or Asian British),Ethnicity,SPELDUR_CALC_Median,1
+358,Pakistani (Asian or Asian British),Ethnicity,STARTAGE_CALC_MEAN,36.910884
+359,Pakistani (Asian or Asian British),Ethnicity,Age_0_Sum,50758
+360,Pakistani (Asian or Asian British),Ethnicity,Age_1_4_Sum,20304
+361,Pakistani (Asian or Asian British),Ethnicity,Age_5_9_Sum,16585
+362,Pakistani (Asian or Asian British),Ethnicity,Age_10_14_Sum,15142
+363,Pakistani (Asian or Asian British),Ethnicity,Age_15_Sum,3590
+364,Pakistani (Asian or Asian British),Ethnicity,Age_16_Sum,3454
+365,Pakistani (Asian or Asian British),Ethnicity,Age_17_Sum,3385
+366,Pakistani (Asian or Asian British),Ethnicity,Age_18_Sum,3176
+367,Pakistani (Asian or Asian British),Ethnicity,Age_19_Sum,4076
+368,Pakistani (Asian or Asian British),Ethnicity,Age_20_24_Sum,30449
+369,Pakistani (Asian or Asian British),Ethnicity,Age_25_29_Sum,50238
+370,Pakistani (Asian or Asian British),Ethnicity,Age_30_34_Sum,46844
+371,Pakistani (Asian or Asian British),Ethnicity,Age_35_39_Sum,38193
+372,Pakistani (Asian or Asian British),Ethnicity,Age_40_44_Sum,31161
+373,Pakistani (Asian or Asian British),Ethnicity,Age_45_49_Sum,28324
+374,Pakistani (Asian or Asian British),Ethnicity,Age_50_54_Sum,25304
+375,Pakistani (Asian or Asian British),Ethnicity,Age_55_59_Sum,23213
+376,Pakistani (Asian or Asian British),Ethnicity,Age_60_64_Sum,18554
+377,Pakistani (Asian or Asian British),Ethnicity,Age_65_69_Sum,22194
+378,Pakistani (Asian or Asian British),Ethnicity,Age_70_74_Sum,23227
+379,Pakistani (Asian or Asian British),Ethnicity,Age_75_79_Sum,14327
+380,Pakistani (Asian or Asian British),Ethnicity,Age_80_84_Sum,10023
+381,Pakistani (Asian or Asian British),Ethnicity,Age_85_89_Sum,9107
+382,Pakistani (Asian or Asian British),Ethnicity,Age_90_120_Sum,4647
+383,Pakistani (Asian or Asian British),Ethnicity,FCE_DAY_CASES,139578
+384,Pakistani (Asian or Asian British),Ethnicity,FCE_BED_DAYS,888501
+385,Pakistani (Asian or Asian British),Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,69859
+386,Pakistani (Asian or Asian British),Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,4711
+387,Pakistani (Asian or Asian British),Ethnicity,SES_OTHER_NDC_ZEPIDUR,38918
+388,Bangladeshi (Asian or Asian British),Ethnicity,Finished consultant episodes,164928
+389,Bangladeshi (Asian or Asian British),Ethnicity,Finished Admission Episodes,139993
+390,Bangladeshi (Asian or Asian British),Ethnicity,Male (FCE),65981
+391,Bangladeshi (Asian or Asian British),Ethnicity,Female (FCE),98754
+392,Bangladeshi (Asian or Asian British),Ethnicity,Gender Unknown (FCE),193
+393,Bangladeshi (Asian or Asian British),Ethnicity,Emergency (FAE),47476
+394,Bangladeshi (Asian or Asian British),Ethnicity,Waiting list (FAE),43017
+395,Bangladeshi (Asian or Asian British),Ethnicity,Planned (FAE),12758
+396,Bangladeshi (Asian or Asian British),Ethnicity,Other (FAE),36742
+397,Bangladeshi (Asian or Asian British),Ethnicity,Mean time waited (Days),81.623216
+398,Bangladeshi (Asian or Asian British),Ethnicity,Median time waited (Days),35
+399,Bangladeshi (Asian or Asian British),Ethnicity,Mean length of stay (Days),3.266841
+400,Bangladeshi (Asian or Asian British),Ethnicity,Median length of stay (Days),1
+401,Bangladeshi (Asian or Asian British),Ethnicity,Mean age (Years),35.822057
+402,Bangladeshi (Asian or Asian British),Ethnicity,Age 0 (FCE),20496
+403,Bangladeshi (Asian or Asian British),Ethnicity,Age 1-4 (FCE),6811
+404,Bangladeshi (Asian or Asian British),Ethnicity,Age 5-9 (FCE),5587
+405,Bangladeshi (Asian or Asian British),Ethnicity,Age 10-14 (FCE),4548
+406,Bangladeshi (Asian or Asian British),Ethnicity,Age 15 (FCE),1093
+407,Bangladeshi (Asian or Asian British),Ethnicity,Age 16 (FCE),1063
+408,Bangladeshi (Asian or Asian British),Ethnicity,Age 17 (FCE),991
+409,Bangladeshi (Asian or Asian British),Ethnicity,Age 18 (FCE),902
+410,Bangladeshi (Asian or Asian British),Ethnicity,Age 19 (FCE),1054
+411,Bangladeshi (Asian or Asian British),Ethnicity,Age 20-24 (FCE),9288
+412,Bangladeshi (Asian or Asian British),Ethnicity,Age 25-29 (FCE),15435
+413,Bangladeshi (Asian or Asian British),Ethnicity,Age 30-34 (FCE),14909
+414,Bangladeshi (Asian or Asian British),Ethnicity,Age 35-39 (FCE),11782
+415,Bangladeshi (Asian or Asian British),Ethnicity,Age 40-44 (FCE),9894
+416,Bangladeshi (Asian or Asian British),Ethnicity,Age 45-49 (FCE),9871
+417,Bangladeshi (Asian or Asian British),Ethnicity,Age 50-54 (FCE),9538
+418,Bangladeshi (Asian or Asian British),Ethnicity,Age 55-59 (FCE),7544
+419,Bangladeshi (Asian or Asian British),Ethnicity,Age 60-64 (FCE),6661
+420,Bangladeshi (Asian or Asian British),Ethnicity,Age 65-69 (FCE),7276
+421,Bangladeshi (Asian or Asian British),Ethnicity,Age 70-74 (FCE),6647
+422,Bangladeshi (Asian or Asian British),Ethnicity,Age 75-79 (FCE),3760
+423,Bangladeshi (Asian or Asian British),Ethnicity,Age 80-84 (FCE),3301
+424,Bangladeshi (Asian or Asian British),Ethnicity,Age 85-89 (FCE),2826
+425,Bangladeshi (Asian or Asian British),Ethnicity,Age 90+ (FCE),1055
+426,Bangladeshi (Asian or Asian British),Ethnicity,Day case (FCE),47732
+427,Bangladeshi (Asian or Asian British),Ethnicity,FCE bed days,312866
+428,Bangladeshi (Asian or Asian British),Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,20115
+429,Bangladeshi (Asian or Asian British),Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,1488
+430,Bangladeshi (Asian or Asian British),Ethnicity,SES_OTHER_NDC_ZEPIDUR,9768
+431,Any other Asian background,Ethnicity,FCE_SUM,390305
+432,Any other Asian background,Ethnicity,FAE_SUM,327715
+433,Any other Asian background,Ethnicity,FCE_Male_Sum,169039
+434,Any other Asian background,Ethnicity,FCE_Female_Sum,220629
+435,Any other Asian background,Ethnicity,FCE_UNKNOWN_GENDER_Sum,637
+436,Any other Asian background,Ethnicity,FAE_EMERGENCY_Sum,115514
+437,Any other Asian background,Ethnicity,FAE_WAITLIST_Sum,112983
+438,Any other Asian background,Ethnicity,FAE_PLANNED_Sum,29236
+439,Any other Asian background,Ethnicity,FAE_OTHER_Sum,69982
+440,Any other Asian background,Ethnicity,ELECDUR_CALC_MEAN,72.421539
+441,Any other Asian background,Ethnicity,ELECDUR_CALC_Median,28
+442,Any other Asian background,Ethnicity,SPELDUR_CALC_MEAN,3.320911
+443,Any other Asian background,Ethnicity,SPELDUR_CALC_Median,1
+444,Any other Asian background,Ethnicity,STARTAGE_CALC_MEAN,41.296619
+445,Any other Asian background,Ethnicity,Age_0_Sum,34537
+446,Any other Asian background,Ethnicity,Age_1_4_Sum,11929
+447,Any other Asian background,Ethnicity,Age_5_9_Sum,9677
+448,Any other Asian background,Ethnicity,Age_10_14_Sum,8418
+449,Any other Asian background,Ethnicity,Age_15_Sum,1947
+450,Any other Asian background,Ethnicity,Age_16_Sum,1967
+451,Any other Asian background,Ethnicity,Age_17_Sum,2160
+452,Any other Asian background,Ethnicity,Age_18_Sum,1961
+453,Any other Asian background,Ethnicity,Age_19_Sum,2352
+454,Any other Asian background,Ethnicity,Age_20_24_Sum,18123
+455,Any other Asian background,Ethnicity,Age_25_29_Sum,29967
+456,Any other Asian background,Ethnicity,Age_30_34_Sum,34993
+457,Any other Asian background,Ethnicity,Age_35_39_Sum,32116
+458,Any other Asian background,Ethnicity,Age_40_44_Sum,24381
+459,Any other Asian background,Ethnicity,Age_45_49_Sum,23377
+460,Any other Asian background,Ethnicity,Age_50_54_Sum,23225
+461,Any other Asian background,Ethnicity,Age_55_59_Sum,21550
+462,Any other Asian background,Ethnicity,Age_60_64_Sum,19851
+463,Any other Asian background,Ethnicity,Age_65_69_Sum,20153
+464,Any other Asian background,Ethnicity,Age_70_74_Sum,19008
+465,Any other Asian background,Ethnicity,Age_75_79_Sum,17001
+466,Any other Asian background,Ethnicity,Age_80_84_Sum,12090
+467,Any other Asian background,Ethnicity,Age_85_89_Sum,8427
+468,Any other Asian background,Ethnicity,Age_90_120_Sum,4532
+469,Any other Asian background,Ethnicity,FCE_DAY_CASES,122801
+470,Any other Asian background,Ethnicity,FCE_BED_DAYS,705288
+471,Any other Asian background,Ethnicity,SES_EMERGENCY_NDC_ZEPIDUR,49892
+472,Any other Asian background,Ethnicity,SES_ELECTIVE_NDC_ZEPIDUR,3427
+473,Any other Asian background,Ethnicity,SES_OTHER_NDC_ZEPIDUR,23594
+474,Caribbean (Black or Black British),Ethnicity,Finished consultant episodes,207766
+475,Caribbean (Black or Black British),Ethnicity,Finished Admission Episodes,164203
+476,Caribbean (Black or Black British),Ethnicity,Male (FCE),83435
+477,Caribbean (Black or Black British),Ethnicity,Female (FCE),123714
+478,Caribbean (Black or Black British),Ethnicity,Gender Unknown (FCE),617
+479,Caribbean (Black or Black British),Ethnicity,Emergency (FAE),60986
+480,Caribbean (Black or Black British),Ethnicity,Waiting list (FAE),66788
+481,Caribbean (Black or Black British),Ethnicity,Planned (FAE),19287
+482,Caribbean (Black or Black British),Ethnicity,Other (FAE),17142
+483,Caribbean (Black or Black British),Ethnicity,Mean time waited (Days),75.430842
+484,Caribbean (Black or Black British),Ethnicity,Median time waited (Days),29
+485,Caribbean (Black or Black British),Ethnicity,Mean length of stay (Days),6.004432
+486,Caribbean (Black or Black British),Ethnicity,Median length of stay (Days),1
+487,Caribbean (Black or Black British),Ethnicity,Mean age (Years),54.683753
+488,Caribbean (Black or Black British),Ethnicity,Age 0 (FCE),6039
+489,Caribbean (Black or Black British),Ethnicity,Age 1-4 (FCE),2479
+490,Caribbean (Black or Black British),Ethnicity,Age 5-9 (FCE),2263
+491,Caribbean (Black or Black British),Ethnicity,Age 10-14 (FCE),2863
+492,Caribbean (Black or Black British),Ethnicity,Age 15 (FCE),793
+493,Caribbean (Black or Black British),Ethnicity,Age 16 (FCE),704
+494,Caribbean (Black or Black British),Ethnicity,Age 17 (FCE),734
+495,Caribbean (Black or Black British),Ethnicity,Age 18 (FCE),802
+496,Caribbean (Black or Black British),Ethnicity,Age 19 (FCE),1041
+497,Caribbean (Black or Black British),Ethnicity,Age 20-24 (FCE),6345
+498,Caribbean (Black or Black British),Ethnicity,Age 25-29 (FCE),9045
+499,Caribbean (Black or Black British),Ethnicity,Age 30-34 (FCE),10860
+500,Caribbean (Black or Black British),Ethnicity,Age 35-39 (FCE),11535
+501,Caribbean (Black or Black British),Ethnicity,Age 40-44 (FCE),10234
+502,Caribbean (Black or Black British),Ethnicity,Age 45-49 (FCE),9418
+503,Caribbean (Black or Black British),Ethnicity,Age 50-54 (FCE),11056
+504,Caribbean (Black or Black British),Ethnicity,Age 55-59 (FCE),17330
+505,Caribbean (Black or Black British),E

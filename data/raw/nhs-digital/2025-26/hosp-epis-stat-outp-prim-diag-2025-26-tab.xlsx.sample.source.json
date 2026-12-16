@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "hospital-outpatient-activity",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/C3/CC4BE1/hosp-epis-stat-outp-prim-diag-2025-26-tab.xlsx",
+  "fetched_at": "2026-12-16T02:39:13Z",
+  "sha256": "ab06bee95b24f24d95c8d524e28db97aed9e1d2771fbd724a18fb3265d2e6033",
+  "bytes": 628803,
+  "published_sha256": "b1019927b4426a63bb38a63aaab52dc9d7b28417a731c7350feadd37d06372b3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 628803 bytes and stays in the run cache"
+}
