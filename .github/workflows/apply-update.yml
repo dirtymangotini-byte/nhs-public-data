@@ -1,0 +1,35 @@
+name: Apply staged update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download and extract staged files
+        run: |
+          curl -fsSL -o /tmp/update.tar.xz https://tmpfiles.org/dl/wHAcrApRNfQM/nhsd-update.tar.xz
+          tar -xJf /tmp/update.tar.xz
+
+      - name: Commit code update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git status --short
+          git add nhs_public_data tests docs README.md requirements.txt pyproject.toml
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Add NHS Digital source with Playwright Chromium"
+            git push
+          fi
