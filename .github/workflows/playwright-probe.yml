@@ -29,6 +29,7 @@ jobs:
           python - <<'PY'
           from playwright.sync_api import sync_playwright
 
+          failures = []
           with sync_playwright() as p:
               for channel in ("chromium", None):
                   kwargs = {"headless": True}
@@ -38,6 +39,7 @@ jobs:
                       browser = p.chromium.launch(**kwargs)
                   except Exception as exc:
                       print("launch failed", channel, repr(exc))
+                      failures.append(f"launch {channel}: {exc}")
                       continue
                   context = browser.new_context(locale="en-GB", viewport={"width": 1366, "height": 768})
                   page = context.new_page()
@@ -46,18 +48,35 @@ jobs:
                       wait_until="domcontentloaded",
                       timeout=60000,
                   )
-                  print("status", channel, response.status if response else None, "title", page.title())
+                  status = response.status if response else None
                   for _ in range(15):
                       if "just a moment" not in page.title().lower():
                           break
                       page.wait_for_timeout(1500)
-                  print("after wait title", page.title(), "anchors", page.locator("a[href]").count())
-                  body = page.locator("body").inner_text()[:300] if page.locator("body").count() else ""
-                  print("body", repr(body))
+                  title = page.title()
+                  anchors = page.locator("a[href]").count()
+                  print("RESULT", channel, "status", status, "title", title, "anchors", anchors)
+                  try:
+                      assert "just a moment" not in title.lower(), "page stayed on challenge"
+                      assert anchors > 50, f"too few anchors: {anchors}"
+                  except AssertionError as exc:
+                      failures.append(f"{channel}: {exc}")
+                      browser.close()
+                      continue
                   req = context.request.get(
                       "https://files.digital.nhs.uk/2D/896A7A/National_Overview.csv",
                       timeout=60000,
                   )
-                  print("file status", req.status, "bytes", len(req.body()))
+                  size = len(req.body())
+                  print("FILE", req.status, size)
+                  try:
+                      assert req.status == 200 and size > 1000, "file download failed"
+                  except AssertionError as exc:
+                      failures.append(f"{channel}: {exc}")
                   browser.close()
+                  if not failures:
+                      print("PROBE_OK", channel)
+                      break
+          if failures:
+              raise SystemExit("PROBE_FAILED: " + "; ".join(failures))
           PY
