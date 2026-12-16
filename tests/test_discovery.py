@@ -459,21 +459,249 @@ def test_raw_publisher_full_sample_and_sidecar(tmp_path):
     assert len(index["files"]) == 2
 
 
-def test_nhs_digital_unsourceable_is_reported():
-    class BlockedFetcher:
-        def get_text(self, url, **kwargs):
-            from nhs_public_data.http import FetchError
+def test_nhs_digital_selects_edition_and_filters_data_links():
+    series_url = (
+        "https://digital.nhs.uk/data-and-information/publications/statistical/"
+        "appointments-in-general-practice"
+    )
+    anchors = [
+        {
+            "href": series_url + "/october-2026",
+            "text": "Appointments in General Practice, October 2026",
+            "section": "Upcoming publications",
+        },
+        {
+            "href": series_url + "/september-2026",
+            "text": "Appointments in General Practice, September 2026",
+            "section": "Latest statistics",
+        },
+        {
+            "href": series_url + "/june-2026",
+            "text": "Appointments in General Practice, June 2026",
+            "section": "Past publications",
+        },
+    ]
+    edition, note = nhs_digital.select_latest_edition(anchors, series_url)
+    assert edition is not None and edition["href"].endswith("/september-2026")
+    assert "Latest statistics" in note
+    fallback, note = nhs_digital.select_latest_edition(
+        [anchors[0], anchors[2]], series_url
+    )
+    assert fallback is not None and fallback["href"].endswith("/june-2026")
+    assert "Past publications" in note
 
-            raise FetchError(f"HTTP 403 for {url}")
+    file_anchors = [
+        {"href": "https://files.digital.nhs.uk/A/B/data.csv", "text": "Data csv 6 MB"},
+        {"href": "https://files.digital.nhs.uk/A/B/pre-release.pdf", "text": "Pre-release pdf"},
+        {"href": "https://example.test/other.csv", "text": "Other host"},
+        {"href": "https://files.digital.nhs.uk/A/B/data.csv", "text": "Duplicate"},
+        {"href": "https://files.digital.nhs.uk/A/B/workbook.xlsx", "text": "Workbook xlsx 1 MB"},
+    ]
+    links = nhs_digital.data_file_links(file_anchors)
+    assert [link.url for link in links] == [
+        "https://files.digital.nhs.uk/A/B/data.csv",
+        "https://files.digital.nhs.uk/A/B/workbook.xlsx",
+    ]
+    assert links[0].size_hint == 6 * 1024 * 1024
+    assert links[1].size_hint == 1024 * 1024
 
-    class FakeCollector:
-        fetcher = BlockedFetcher()
-        log = staticmethod(lambda message: None)
+    edition_url = series_url + "/september-2026"
+    children = nhs_digital.child_data_pages(
+        [
+            {"href": edition_url + "/datasets", "text": "Data sets"},
+            {"href": edition_url + "/referrals", "text": "Referrals"},
+            {"href": edition_url + "/datasets", "text": "Duplicate"},
+        ],
+        edition_url,
+    )
+    assert children == [edition_url + "/datasets"]
+    assert nhs_digital.edition_period("Appointments in General Practice, September 2026", "september-2026").label == "2026-09"
+    assert nhs_digital.edition_period("Hospital Outpatient Activity 2025-26", "2025-26").label == "2025-26"
 
-    report = nhs_digital.collect(FakeCollector())
-    assert report["status"] == "unsourceable"
-    assert "403" in report["error"]
-    assert report["notes"]
+
+def _fake_nhs_digital_browser(series_slug, edition_slug, edition_anchors, payloads):
+    series_url = f"{nhs_digital.BASE_URL}/{series_slug}"
+    edition_url = f"{series_url}/{edition_slug}"
+
+    class FakeBrowserFetcher:
+        def __init__(self):
+            self.requests_made = 0
+
+        def download(self, url, target, *, max_bytes=None):
+            from nhs_public_data.http import FileTooLarge
+
+            payload = payloads[url]
+            if max_bytes and len(payload) > max_bytes:
+                raise FileTooLarge(url, len(payload), max_bytes)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(payload)
+            import hashlib
+
+            return {
+                "sha256": hashlib.sha256(payload).hexdigest(),
+                "bytes": len(payload),
+                "etag": '"fake"',
+                "last_modified": None,
+            }
+
+        def download_conditional(self, url, target, *, etag=None, last_modified=None, max_bytes=None):
+            return 304, None
+
+    class FakeBrowser:
+        def __init__(self):
+            self.requests_made = 0
+            self.fetcher = FakeBrowserFetcher()
+            self.pages = {
+                series_url: {
+                    "title": "Test series",
+                    "h1": "Test series",
+                    "text": "",
+                    "anchors": [
+                        {
+                            "href": edition_url,
+                            "text": f"Test series, {edition_slug}",
+                            "section": "Latest statistics",
+                        }
+                    ],
+                },
+                edition_url: {
+                    "title": "Test edition",
+                    "h1": "Test edition",
+                    "text": "",
+                    "anchors": edition_anchors,
+                },
+            }
+
+        def get_page(self, url):
+            self.requests_made += 1
+            return self.pages[url]
+
+        def close(self):
+            pass
+
+    return FakeBrowser(), series_url, edition_url
+
+
+def test_nhs_digital_collect_parses_csv_and_keeps_licence(tmp_path):
+    from nhs_public_data.core import Collector, Options
+
+    series_slug = "test-series"
+    file_url = "https://files.digital.nhs.uk/AA/BB/test-data.csv"
+    payloads = {file_url: b"Org Code,Org Name,Value\nR1A,Trust Alpha,12\n"}
+    browser, _, edition_url = _fake_nhs_digital_browser(
+        series_slug,
+        "2025-26",
+        [{"href": file_url, "text": "Test data csv 1 KB", "section": "Resources"}],
+        payloads,
+    )
+    options = Options(
+        out_dir=tmp_path,
+        cache_dir=tmp_path / "cache",
+        sources=("nhs-digital",),
+        delay=0,
+    )
+    writer = DatasetWriter(tmp_path)
+    collector = Collector(options, writer=writer, log=lambda message: None)
+    report = nhs_digital.collect(
+        collector,
+        browser=browser,
+        series=[
+            {
+                "work_area": "hospital-activity",
+                "slug": series_slug,
+                "title": "Test series",
+                "update_rhythm": "annual",
+            }
+        ],
+    )
+    parts = writer.close()
+    assert report["status"] == "ok"
+    assert report["rows"] == 1
+    assert report["license"] == "Open Government Licence v3.0 (OGL)"
+    assert report["method"] == "playwright-chromium"
+    assert report["series"][0]["edition_url"] == edition_url
+    assert report["files"][0]["status"] == "ok"
+    assert report["files"][0]["rows"] == 1
+    assert collector.rows_by_source["nhs-digital"] == 1
+    raw = collector.raw_entries()
+    assert raw and raw[0]["url"] == file_url
+    assert raw[0]["sha256"] and raw[0]["fetched_at"]
+    assert len(parts) == 1
+    manifest = __import__("nhs_public_data.report", fromlist=["build_manifest"]).build_manifest(
+        run_date="2026-12-16T00:00:00Z",
+        dataset_path="data/tidy",
+        dataset_sha256="abc",
+        dataset_bytes=10,
+        dataset_files=[],
+        rows=1,
+        datasets=list(collector.datasets.values()),
+        source_reports=[report],
+    )
+    assert manifest["sources"]["nhs-digital"]["license"] == "Open Government Licence v3.0 (OGL)"
+    assert manifest["datasets"][0]["license"] == "Open Government Licence v3.0 (OGL)"
+
+
+def test_nhs_digital_records_blocked_and_oversize_files(tmp_path):
+    from nhs_public_data.core import Collector, Options
+
+    series_slug = "test-series"
+    blocked_url = "https://files.digital.nhs.uk/CC/DD/blocked.csv"
+    big_url = "https://files.digital.nhs.uk/EE/FF/big.csv"
+    payloads = {big_url: b"x" * 5000}
+    browser, series_url, _ = _fake_nhs_digital_browser(
+        series_slug,
+        "2025-26",
+        [
+            {"href": blocked_url, "text": "Blocked csv 1 KB", "section": "Resources"},
+            {"href": big_url, "text": "Big csv 5 KB", "section": "Resources"},
+        ],
+        payloads,
+    )
+
+    original_download = browser.fetcher.download
+
+    def blocked_download(url, target, *, max_bytes=None):
+        from nhs_public_data.sources.nhs_digital import BrowserBlocked
+
+        if url == blocked_url:
+            raise BrowserBlocked(f"HTTP 403 browser challenge or access block for {url}")
+        return original_download(url, target, max_bytes=max_bytes)
+
+    browser.fetcher.download = blocked_download
+    options = Options(
+        out_dir=tmp_path,
+        cache_dir=tmp_path / "cache",
+        sources=("nhs-digital",),
+        delay=0,
+        max_file_mb=0.001,
+    )
+    writer = DatasetWriter(tmp_path)
+    collector = Collector(options, writer=writer, log=lambda message: None)
+    report = nhs_digital.collect(
+        collector,
+        browser=browser,
+        series=[
+            {
+                "work_area": "hospital-activity",
+                "slug": series_slug,
+                "title": "Test series",
+                "update_rhythm": "annual",
+            }
+        ],
+    )
+    writer.close()
+    assert report["status"] == "failed"
+    assert report["rows"] == 0
+    assert report["blocked"][0]["kind"] == "file"
+    assert report["blocked"][0]["url"] == blocked_url
+    assert "403" in report["blocked"][0]["reason"]
+    statuses = {item["url"]: item["status"] for item in report["files"]}
+    assert statuses[blocked_url] == "failed"
+    assert statuses[big_url] == "skipped_oversize"
+    assert report["files_blocked"] == 1
+    blocked_file = next(item for item in report["files"] if item["url"] == blocked_url)
+    assert blocked_file["blocked"] is True
+    assert "403" in blocked_file["error"]
 
 
 def test_compare_state_detects_changes_and_regressions():

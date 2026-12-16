@@ -614,10 +614,12 @@ def process_table(
                 "source_file_sha256": context.sha256,
                 "fetched_at": context.fetched_at,
             }
+            if emit(row_out) is False:
+                result.gaps["row cap reached"] = result.gaps.get("row cap reached", 0) + 1
+                return
             result.rows_out += 1
             if metric_name not in result.metrics and len(result.metrics) < 5000:
                 result.metrics.add(metric_name)
-            emit(row_out)
 
     for row in data_buffer:
         handle(row)

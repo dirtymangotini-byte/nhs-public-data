@@ -16,8 +16,8 @@ from .raw import publish_raw
 from .report import build_manifest, build_state, compare_state, markdown_report
 from .sources import cqc, nhs_digital, nhsbsa, nhse, ohid, ons, ukhsa
 
-SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips")
-ALL_REPORT_SOURCES = SOURCE_ORDER + ("nhs-digital",)
+SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital")
+ALL_REPORT_SOURCES = SOURCE_ORDER
 
 
 def _run_source(collector: Collector, source: str) -> dict[str, object]:
@@ -76,13 +76,6 @@ def run(options: Options) -> dict[str, object]:
             collector.log(f"{source}: FAILED {report['error']}")
         report["seconds"] = round(time.time() - source_started, 1)
         source_reports.append(report)
-
-    # Always probe the blocked NHS Digital source when running the full set.
-    if options.sources is None:
-        source_started = time.time()
-        digital_report = nhs_digital.collect(collector)
-        digital_report["seconds"] = round(time.time() - source_started, 1)
-        source_reports.append(digital_report)
 
     dataset_files: list[dict[str, object]] = []
     if writer is not None:
@@ -147,7 +140,7 @@ def run(options: Options) -> dict[str, object]:
         if source == "nhs-england":
             for area in report.get("areas") or []:
                 files.extend(area.get("files") or [])
-        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips"):
+        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital"):
             if source == "nhsbsa":
                 for package in report.get("packages") or []:
                     files.extend(package.get("files") or [])
@@ -175,6 +168,7 @@ def run(options: Options) -> dict[str, object]:
         "files_downloaded": collector.files_downloaded,
         "files_cached": collector.files_cached,
         "files_failed": files_failed,
+        "files_blocked": sum(1 for item in files if item.get("blocked")),
         "files_skipped_oversize": file_statuses.get("skipped_oversize", 0),
         "files_skipped_no_period": skipped_no_period,
         "requests_made": collector.fetcher.requests_made,
@@ -284,7 +278,7 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--delay", type=float, default=0.5, help="seconds between HTTP requests")
         sub.add_argument("--timeout", type=int, default=60, help="HTTP timeout in seconds")
         sub.add_argument("--attempts", type=int, default=4, help="HTTP attempts per request")
-        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips")
+        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital")
         sub.add_argument("--area-filter", default=None, help="only NHS England areas whose slug contains this text")
         sub.add_argument("--source-row-cap", action="append", default=None, metavar="SOURCE=ROWS", help="override a per-source row cap; repeat for more sources")
         sub.add_argument("--raw-full-mb", type=float, default=1.0, help="commit raw files up to this size in full")

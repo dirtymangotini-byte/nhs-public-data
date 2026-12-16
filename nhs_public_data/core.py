@@ -28,6 +28,7 @@ DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
     "ons": 1_000_000,
     "ukhsa": 1_500_000,
     "ohid-fingertips": 1_500_000,
+    "nhs-digital": 4_000_000,
 }
 
 
@@ -410,10 +411,10 @@ class Collector:
             entries.append(dict(entry))
         return sorted(entries, key=lambda item: (str(item.get("source")), str(item.get("period")), str(item.get("url"))))
 
-    def download(self, source: str, url: str) -> CachedFile:
+    def download(self, source: str, url: str, *, fetcher=None) -> CachedFile:
         max_bytes = int(self.options.max_file_mb * 1024 * 1024) if self.options.max_file_mb > 0 else None
         cached = self.cache.fetch(
-            self.fetcher,
+            fetcher or self.fetcher,
             source=source,
             url=url,
             refresh=self.options.refresh,

@@ -2,7 +2,7 @@
 
 Python pipeline that collects publicly available NHS and health data into one normalised dataset with source links.
 
-It discovers and downloads published tables from NHS England statistical work areas, CQC ratings and locations, NHSBSA open data, ONS health releases, UKHSA publications on GOV.UK and OHID Fingertips profiles, then writes a raw layer and one tidy long Parquet dataset, a JSON manifest, a state file and a run report. Every tidy row keeps the source URL and the SHA-256 checksum of the file it came from. A GitHub Actions workflow runs it every morning (UK time) and commits updated outputs only when they change.
+It discovers and downloads published tables from NHS England statistical work areas, CQC ratings and locations, NHSBSA open data, ONS health releases, UKHSA publications on GOV.UK, OHID Fingertips profiles and NHS England Digital (NHS Digital) statistical publications, then writes a raw layer and one tidy long Parquet dataset, a JSON manifest, a state file and a run report. Every tidy row keeps the source URL and the SHA-256 checksum of the file it came from. A GitHub Actions workflow runs it every morning (UK time) and commits updated outputs only when they change.
 
 This repo is the collection layer for [nhs-provider-atlas](https://github.com/dirtymangotini-byte/nhs-provider-atlas). The atlas stays a presentation app and reads the committed snapshot from here.
 
@@ -16,7 +16,7 @@ This repo is the collection layer for [nhs-provider-atlas](https://github.com/di
 | **ONS** | Health-related releases: weekly deaths (region, local authority, health board, age and sex), personal well-being, life expectancy, healthy life expectancy (male and female), avoidable mortality, suicides, population estimates, health accounts, children's well-being, care-worker earnings. | ONS beta API, CSV + CSVW column metadata, plus curated ONS CSV/XLSX releases. Newest period per dataset. |
 | **UKHSA** | Healthcare-associated infections (C. difficile, E. coli, MRSA, MSSA, Klebsiella, P. aeruginosa bacteraemia), notifiable diseases last 52 weeks, HPV / Td-IPV / MenACWY vaccine coverage, NHS population screening KPIs, breastfeeding, child development at 2 to 2.5 years, oral health surveys, health visitor service delivery metrics. | GOV.UK search and content APIs; newest matching publication and its data attachments. HCAI keeps the newest month per organism; other topics keep the newest year. |
 | **OHID Fingertips** | Mortality, obesity / physical activity / nutrition, sexual and reproductive health, wider determinants, National GP Profiles. | Fingertips API: profile groups, latest data for child areas, indicator names and metadata. Local authorities for the first four profiles; ICBs for National GP Profiles. |
-| **NHS England Digital / NHS Digital** | Statistical publications hub. | **Unsourceable unattended:** Cloudflare challenge returns HTTP 403 to scripted reads. Recorded as a gap in every run report; no workaround is used. |
+| **NHS England Digital (NHS Digital)** | Curated statistical work areas: hospital activity (admitted patient care, outpatient activity, A&E activity and monthly A&E attendances/emergency admissions), mental health (MHSDS, NHS Talking Therapies, out of area placements), community and primary care (GP workforce, GP appointments, dental, ophthalmology, community services), prescribing and medicines, workforce and earnings, adult social care activity and finance, and quality and outcomes (QOF, NHS Outcomes Framework). Latest edition per series, CSVs and XLSX/XLS/ODS/ZIP workbooks. | Playwright headless Chromium: series page -> Latest statistics edition -> data file links on `files.digital.nhs.uk`, with one-level Data sets chapter pages where used. Downloads use the browser context; plain HTTP cannot pass the Cloudflare challenge. CI installs and caches Chromium. |
 
 See [docs/sources.md](docs/sources.md) for the access method, selection rules and known gaps for each source.
 
@@ -43,7 +43,7 @@ There are 18 columns:
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `source` | string | `nhs-england`, `cqc`, `nhsbsa`, `ons`, `ukhsa`, `ohid-fingertips` |
+| `source` | string | `nhs-england`, `cqc`, `nhsbsa`, `ons`, `ukhsa`, `ohid-fingertips`, `nhs-digital` |
 | `area` | string | Work area slug, CQC dataset name or NHSBSA package name |
 | `dataset` | string | Source table or file family |
 | `period` | string | Published period label, e.g. `2026-10`, `2026-27 Q2`, `2026-W25` |
@@ -130,13 +130,13 @@ The download cache stores the body, SHA-256, ETag, Last-Modified, fetch time and
 python -m pytest -q
 ```
 
-Tests cover period parsing, value normalisation (zeros, null markers, numeric parsing), raw publishing (full files, samples, sidecars), and source discovery/selection logic (NHS England work area parse, NHSBSA, ONS, UKHSA and OHID parsing, manifest/state round trip, Parquet writer).
+Tests cover period parsing, value normalisation (zeros, null markers, numeric parsing), raw publishing (full files, samples, sidecars), and source discovery/selection logic (NHS England work area parse, NHSBSA, ONS, UKHSA, OHID and NHS Digital edition/file selection, blocked and oversize file accounting, licence retention, manifest/state round trip, Parquet writer).
 
 ## Schedule
 
-`.github/workflows/collect.yml` runs at **05:17 UTC every day** (early morning UK time, after the previous day's NHS England, CQC, NHSBSA, ONS, UKHSA and OHID publications) and on manual `workflow_dispatch`. It caches `.cache/downloads`, runs the collection, runs the tests, commits `data/` only when something changed using the repo's `GITHUB_TOKEN`, and uploads `report.json`/`report.md` as an artifact. No secrets are stored.
+`.github/workflows/collect.yml` runs at **05:17 UTC every day** (early morning UK time, after the previous day's NHS England, CQC, NHSBSA, ONS, UKHSA, OHID and NHS Digital publications) and on manual `workflow_dispatch`. It installs Playwright and Chromium, caches `~/.cache/ms-playwright` and `.cache/downloads`, runs the collection, runs the tests, commits `data/` only when something changed using the repo's `GITHUB_TOKEN`, and uploads `report.json`/`report.md` as an artifact. No secrets are stored. Manual test runs can pass a `sources` subset or `dry_run`; those runs do not commit outputs.
 
-`.github/workflows/ci.yml` runs the test suite on pushes and pull requests to `main`.
+`.github/workflows/ci.yml` runs the test suite on pushes and pull requests to `main`. It also caches and installs Chromium with Playwright.
 
 ## Current snapshot
 
@@ -160,7 +160,7 @@ Gap accounting for the same snapshot: **6,729,198 cells** were left out rather t
 
 ## Limitations and gaps
 
-- **NHS Digital / NHS England Digital** cannot be reached unattended (Cloudflare 403) and is reported as unsourceable.
+- **NHS Digital** uses Playwright headless Chromium because plain HTTP gets a Cloudflare browser challenge. Pages or files that still block are recorded by exact URL and reason in `data/report.json` and `data/report.md` under NHS Digital `blocked` items rather than dropping the source. Files over 50 MB are skipped and listed. Some older or discontinued series have no current data files on NHS Digital (for example monthly A&E attendances and emergency admissions points to NHS England); those series are reported empty with the reason.
 - Legacy `.xls` files are parsed with `xlrd`; a file that still cannot be read is listed as a gap in the report. XLSX files are read with `openpyxl`.
 - Files larger than 50 MB are skipped by default and listed as gaps; pass `--max-file-mb 0` to try them (the 300 MB+ NHSBSA prescription cost analysis files and the 68 MB ONS mid-year population estimates CSV remain a gap under the guard).
 - Raw files above the full-file cap are committed as a prefix sample, not the whole file. The full original stays in the run cache and the manifest records its URL, SHA-256 and byte count. Use `--raw-full-mb` / `--raw-total-mb` to change the policy.

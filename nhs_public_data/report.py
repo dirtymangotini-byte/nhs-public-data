@@ -167,10 +167,17 @@ def build_manifest(
     raw_files: list[dict[str, object]] | None = None,
     raw_summary: dict[str, object] | None = None,
 ) -> dict[str, object]:
+    source_licenses = {
+        str(report.get("source")): str(report.get("license"))
+        for report in source_reports
+        if report.get("license")
+    }
     dataset_entries = []
     for stat in sorted(datasets, key=lambda item: (item.source, item.area, item.dataset, item.period)):
         entry = stat.as_manifest()
         entry["area_url"] = stat.area_url
+        if stat.source in source_licenses:
+            entry["license"] = source_licenses[stat.source]
         dataset_entries.append(entry)
     sources: dict[str, object] = {}
     for report in source_reports:
@@ -188,6 +195,12 @@ def build_manifest(
         }
         if report.get("error"):
             sources[source]["error"] = report.get("error")  # type: ignore[index]
+        if report.get("license"):
+            sources[source]["license"] = report.get("license")
+        if report.get("method"):
+            sources[source]["method"] = report.get("method")
+        if report.get("update_rhythm"):
+            sources[source]["update_rhythm"] = report.get("update_rhythm")
     return {
         "name": "nhs-public-data",
         "version": 1,
@@ -307,10 +320,63 @@ def markdown_report(report: dict[str, object]) -> str:
             )
         lines.append("")
 
+    digital = next(
+        (item for item in report.get("sources") or [] if item.get("source") == "nhs-digital"),
+        None,
+    )
+    if digital:
+        lines.append("## NHS England Digital (Playwright Chromium)")
+        lines.append("")
+        lines.append(f"- Access method: {digital.get('method')}")
+        lines.append(f"- Licence: {digital.get('license')}")
+        lines.append(f"- Update rhythm: {digital.get('update_rhythm')}")
+        lines.append(f"- Browser requests: {_fmt(digital.get('browser_requests', 0))}")
+        lines.append(
+            f"- Series: {digital.get('series_ok', 0)} with rows, "
+            f"{digital.get('series_empty', 0)} empty, "
+            f"{digital.get('series_failed', 0)} failed; "
+            f"blocked files: {_fmt(digital.get('files_blocked', 0))}"
+        )
+        if digital.get("work_areas"):
+            lines.append("")
+            lines.append("| Work area | Series | With rows | Datasets/files | Rows |")
+            lines.append("| --- | ---: | ---: | ---: | ---: |")
+            for area in digital.get("work_areas") or []:
+                lines.append(
+                    f"| `{area.get('work_area')}` | {area.get('series')} | "
+                    f"{area.get('series_ok')} | {area.get('datasets')} | "
+                    f"{_fmt(area.get('rows', 0))} |"
+                )
+        if digital.get("series"):
+            lines.append("")
+            lines.append("| Series | Work area | Latest edition | Period | Status | Rows | Files | Notes |")
+            lines.append("| --- | --- | --- | --- | --- | ---: | ---: | --- |")
+            for series in digital.get("series") or []:
+                note = series.get("error") or "; ".join(
+                    str(item) for item in (series.get("notes") or [])[:2]
+                )
+                lines.append(
+                    f"| `{series.get('slug')}` | {series.get('work_area')} | "
+                    f"{series.get('edition_title') or ''} | {series.get('period') or ''} | "
+                    f"{series.get('status')} | {_fmt(series.get('rows', 0))} | "
+                    f"{len(series.get('files') or [])} | {str(note or '').replace('|', '/')} |"
+                )
+        lines.append("")
+        if digital.get("blocked"):
+            lines.append("### Blocked NHS Digital items")
+            lines.append("")
+            for item in digital.get("blocked") or []:
+                lines.append(
+                    f"- `{item.get('kind')}` {item.get('series') or ''} {item.get('url')}: "
+                    f"{item.get('reason')}"
+                )
+            lines.append("")
+
     lines.append("## What was empty, skipped or failed")
     lines.append("")
     lines.append(f"- Empty or skipped datasets: {_fmt(summary.get('datasets_not_ok', 0))}")
     lines.append(f"- Failed files: {_fmt(summary.get('files_failed', 0))}")
+    lines.append(f"- Blocked files: {_fmt(summary.get('files_blocked', 0))}")
     lines.append(f"- Files over the size guard: {_fmt(summary.get('files_skipped_oversize', 0))}")
     lines.append(f"- Files without a published period: {_fmt(summary.get('files_skipped_no_period', 0))}")
     lines.append(f"- Reported gaps (cells left out, not zero): {_fmt(summary.get('gaps_total', 0))}")
@@ -356,9 +422,12 @@ def markdown_report(report: dict[str, object]) -> str:
                         f"- `ons/{dataset.get('dataset')}`: {dataset.get('status')} "
                         f"{dataset.get('error') or '; '.join(str(n) for n in (dataset.get('notes') or [])[:2])}"
                     )
-        elif source in ("ukhsa", "ohid-fingertips"):
+        elif source in ("ukhsa", "ohid-fingertips", "nhs-digital"):
             for file in report_item.get("files") or []:
-                if file.get("status") != "ok" or int(file.get("rows") or 0) == 0:
+                if (
+                    file.get("status") not in ("ok", "discovered")
+                    or int(file.get("rows") or 0) == 0
+                ):
                     more_notes.append(
                         f"- `{source}` file {file.get('file_name')}: {file.get('status')} "
                         f"{file.get('error') or file.get('note') or ''}"

@@ -2,4 +2,5 @@ requests>=2.31,<3
 openpyxl>=3.1,<4
 xlrd>=2,<3
 pyarrow>=15,<30
+playwright>=1.50,<2
 pytest>=8,<9
