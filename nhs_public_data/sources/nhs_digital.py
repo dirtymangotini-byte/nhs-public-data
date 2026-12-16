@@ -56,6 +56,7 @@ BLOCKED_STATUS = frozenset({401, 403, 407, 429, 451, 503})
 DATA_SET_SLUGS = frozenset({"datasets", "data-sets", "data-files", "resources", "data"})
 CHILD_PAGE_LIMIT = 8
 CHALLENGE_WAIT_SECONDS = 20.0
+NAVIGATION_ATTEMPTS = 4
 # These series have moved to another publisher. The edition page is kept for
 # history and points to the new publisher; no data files are expected there.
 SERIES_NOTES = {
@@ -531,7 +532,7 @@ class PlaywrightBrowser:
     def _load_page(self, url: str, *, proxy_base: str | None = None) -> dict:
         """Load one page and return its title, h1, text and anchors with headings."""
         last_error: Exception | None = None
-        for attempt in range(1, 3):
+        for attempt in range(1, NAVIGATION_ATTEMPTS + 1):
             self._pause()
             self.requests_made += 1
             try:
@@ -540,8 +541,11 @@ class PlaywrightBrowser:
                 )
             except Exception as error:  # noqa: BLE001 - report a clear browser error
                 last_error = error
-                if attempt < 2:
-                    self.sleep(2.0)
+                if attempt < NAVIGATION_ATTEMPTS:
+                    self.log(
+                        f"nhs-digital: navigation attempt {attempt} failed for {url}; retrying"
+                    )
+                    self.sleep(min(30.0, float(2 ** attempt)))
                     continue
                 raise BrowserError(f"browser navigation failed for {url}: {error}") from error
             status = response.status if response is not None else 0
