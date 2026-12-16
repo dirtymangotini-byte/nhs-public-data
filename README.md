@@ -117,6 +117,7 @@ python -m nhs_public_data collect --source-row-cap ukhsa=1000000
 python -m nhs_public_data collect --dry-run
 python -m nhs_public_data collect --refresh          # ignore cache, download again
 python -m nhs_public_data collect --max-file-mb 0    # no file-size guard
+python -m nhs_public_data collect --nhs-digital-file-row-cap 1000000 --nhs-digital-max-file-mb 1024
 python -m nhs_public_data collect --raw-full-mb 1 --raw-total-mb 24 --raw-sample-kb 32 --raw-sample-total-mb 12
 ```
 
@@ -140,29 +141,29 @@ Tests cover period parsing, value normalisation (zeros, null markers, numeric pa
 
 ## Current snapshot
 
-Snapshot from **16 December 2026** (full collection run finished `2026-12-16T02:44:41Z` in GitHub Actions):
+Snapshot from **16 December 2026** (full collection run finished `2026-12-16T08:36:31Z` in GitHub Actions):
 
-- **31,134,182 rows** across **444 datasets** in **151 Parquet files** (72,871,443 bytes, about 69.5 MiB), with **0 regressions**.
-- **388 raw files** are published under `data/raw/`: **179 full originals** and **209 size-capped samples** (31,658,889 bytes, about 30.2 MiB). Every raw file is listed in `data/manifest.json` with its source URL, fetch date and SHA-256; the full original of every sample stays in the run cache.
+- **63,748,598 rows** across **444 datasets** in **215 Parquet files** (195,820,747 bytes, about 186.8 MiB), with **0 regressions**.
+- **395 raw files** are published under `data/raw/`: **179 full originals** and **216 size-capped samples** (31,888,265 bytes, about 30.4 MiB). Every raw file is listed in `data/manifest.json` with its source URL, fetch date and SHA-256; the full original of every sample stays in the run cache.
 - Every tidy row has its source URL, source file SHA-256 and fetch timestamp.
 
 | Source | Status | Rows | Datasets | Coverage |
 | --- | --- | ---: | ---: | --- |
-| NHS England | ok | 17,450,977 | 103 | 63 work areas: 52 with data, 11 empty |
+| NHS England | ok | 17,451,511 | 103 | 63 work areas: 52 with data, 11 empty |
 | CQC | ok | 396,140 | 2 | Locations directory and latest ratings |
 | NHSBSA | ok | 8,465,465 | 67 | 20 curated packages: 17 with data, 3 empty |
 | ONS | ok | 476,136 | 17 | 16 with data; mid-year population estimates CSV skipped by the 50 MB guard |
-| UKHSA | ok | 258,649 | 10 | HCAI monthly (6 organisms, October 2026), notifiable diseases, HPV, Td/IPV, MenACWY, screening KPIs, breastfeeding, child development, oral health, health visitors |
+| UKHSA | ok | 260,000 | 10 | HCAI monthly (6 organisms, October 2026), notifiable diseases, HPV, Td/IPV, MenACWY, screening KPIs, breastfeeding, child development, oral health, health visitors |
 | OHID Fingertips | ok | 86,815 | 108 | 5 profiles, 47 groups, latest data per indicator and area |
-| NHS England Digital / NHS Digital | ok | 4,000,000 | 137 | 20 series: 18 with rows, 2 empty; 137 data files logged (including 6 over the 50 MB guard, 5 empty and 1 blocked); 4,000,000 row cap reached with 260,205 rows not added |
+| NHS England Digital / NHS Digital | ok | 36,612,531 | 137 | 20 series: 19 with rows, 1 empty; 137 data files logged: 113 ok, 20 capped at 1,000,000 tidy rows per file, 4 metadata/reference files with no numeric values; 0 blocked, 0 skipped for size; no source row cap; 7 downloads used the plain HTTP fallback; 42 discovery pages read through the OpenPrescribing mirror |
 
-Gap accounting for the same snapshot: **7,389,832 cells** were left out rather than invented. The largest reasons were blank cell (6,539,480), source marker `*` (329,182), row cap reached (260,205), not a number (147,845), source marker `-` (42,757), source marker `NONE` (29,693), source marker `c` (20,991), blank or placeholder CQC rating (4,709), and source marker `..` (3,918). The 6 NHS Digital files over the 50 MB guard, 5 NHS Digital files with no numeric metric columns, 272 files with no published period, and one blocked NHS Digital file are listed by exact URL in `data/report.json` / `data/report.md`.
+Gap accounting for the same snapshot: **13,903,035 cells** were left out rather than invented. The largest reasons were blank cell (6,677,600), source marker `*` (5,515,991), not a number (843,439), source marker `NONE` (755,585), source marker `-` (45,201), source marker `c` (28,884), source marker `X` (12,514), source marker `[x]` (5,250), blank or placeholder CQC rating (4,709), and source marker `..` (3,918). This cell total covers parsed rows only; rows beyond the 1,000,000-row per-file cap are not parsed and are listed as capped files, not counted as cell gaps. The 20 capped NHS Digital files, 4 NHS Digital metadata/reference files with no numeric values, 272 files with no published period, one NHS England XLSX that fails to open (invalid XML in the published workbook), three NHSBSA packages with no CSV under the 50 MB guard, the ONS mid-year population estimates CSV over the 50 MB guard (68,413,226 bytes), and 7 NHS Digital files downloaded through the plain HTTP fallback are listed by exact URL or reason in `data/report.json` / `data/report.md`. No files or pages were blocked in this snapshot.
 
 ## Limitations and gaps
 
-- **NHS Digital** uses Playwright headless Chromium because plain HTTP gets a Cloudflare browser challenge. It does not solve CAPTCHAs. When the direct challenge stays up on a hosted runner, discovery reads series and edition pages through the public NHSD mirror (`nhsd-proxy.openprescribing.net`) in the same Chromium session; recorded source URLs stay on `digital.nhs.uk`, and file downloads go direct to `files.digital.nhs.uk`. Pages or files that still block are recorded by exact URL and reason in `data/report.json` and `data/report.md` under NHS Digital `blocked` items rather than dropping the source. In this snapshot one file blocked: `CSV data pack 2023-24 (V2).zip` (`https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip`) returned HTTP 503. Files over 50 MB are skipped and listed. Some older or discontinued series have no current data files on NHS Digital (for example monthly A&E attendances and emergency admissions points to NHS England); those series are reported empty with the reason.
-- Legacy `.xls` files are parsed with `xlrd`; a file that still cannot be read is listed as a gap in the report. XLSX files are read with `openpyxl`.
-- Files larger than 50 MB are skipped by default and listed as gaps; pass `--max-file-mb 0` to try them (the 300 MB+ NHSBSA prescription cost analysis files and the 68 MB ONS mid-year population estimates CSV remain a gap under the guard).
+- **NHS Digital** uses Playwright headless Chromium because plain HTTP gets a Cloudflare browser challenge. It does not solve CAPTCHAs. When the direct challenge stays up on a hosted runner, discovery reads series and edition pages through the public NHSD mirror (`nhsd-proxy.openprescribing.net`) in the same Chromium session; recorded source URLs stay on `digital.nhs.uk`, and file downloads go direct to `files.digital.nhs.uk`. Pages or files that still block are recorded by exact URL and reason in `data/report.json` and `data/report.md` under NHS Digital `blocked` items rather than dropping the source. In this snapshot 42 pages used the mirror and 0 pages or files were blocked. NHS Digital has no source row cap; each file has a stated per-file tidy row cap of 1,000,000 rows (`--nhs-digital-file-row-cap`, 0 = none), and 20 files reached it. The NHS Digital file guard is 1024 MB (`--nhs-digital-max-file-mb`), so the six files over 50 MB (up to 776,786,604 bytes) are downloaded. Browser downloads retry on 429/5xx; if a browser download still fails, the file is retried with plain HTTP and recorded under `fallback_downloads` (7 files in this snapshot). Some older or discontinued series have no current data files on NHS Digital (for example monthly A&E attendances and emergency admissions points to NHS England); those series are reported empty with the reason. The monthly A&E series is collected from NHS England as area `ae-waiting-times-and-activity`.
+- Legacy `.xls` files are parsed with `xlrd`; a file that still cannot be read is listed as a gap in the report. XLSX files are read with `openpyxl`. One NHS England XLSX on the current editions (`CYPED-Publication-Q4-2022-23-Provider-SubICB-new-codes-V2-1.xlsx`) fails to open because the published workbook contains invalid XML; it is listed as a failed file in the report while the rest of `cyped-waiting-times` succeeds.
+- Files larger than 50 MB are skipped by default for sources other than NHS Digital and listed as gaps; pass `--max-file-mb 0` to try them. The 68 MB ONS mid-year population estimates CSV and several NHSBSA dental and prescription cost analysis resources (up to 7.5 GB) remain gaps under the 50 MB guard; three NHSBSA packages have no CSV under the guard and are empty.
 - Raw files above the full-file cap are committed as a prefix sample, not the whole file. The full original stays in the run cache and the manifest records its URL, SHA-256 and byte count. Use `--raw-full-mb` / `--raw-total-mb` to change the policy.
 - Fingertips keeps the latest data point for each indicator and area; older points remain on the API and are not in the snapshot. UKHSA keeps the newest publication and, for HCAI, the newest month per organism; older editions are listed as skipped.
 - Only the newest published period per area/dataset is collected into the snapshot; older periods remain on the source sites and are listed in the report as skipped.

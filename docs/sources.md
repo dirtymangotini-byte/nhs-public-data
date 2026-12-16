@@ -272,13 +272,14 @@ every other source keeps plain HTTP.
     and has no data files. That NHS England work area is collected by the
     `nhs-england` source (`ae-waiting-times-and-activity`) and is reported in
     the NHS Digital series notes, not invented.
-  - Five files with no numeric metric values are downloaded and parsed, then
+  - Four files with no numeric metric values are downloaded and parsed, then
     recorded as `empty` with the note "downloaded and parsed; no numeric
     metric columns (metadata or reference file, not a fetch failure)". They
-    are metadata/reference files at source (AE metadata workbook, MHSDS data
-    quality comments, prescribing chemical names reference, HCHS data quality
-    annex), except the MHSDS data coverage CSV, whose numeric `COVERAGE_COUNT`
-    values are now parsed and whose `*` cells are recorded as gaps.
+    are metadata/reference files at source: AE metadata workbook, MHSDS data
+    quality comments, prescribing chemical names reference, and HCHS data
+    quality annex. The MHSDS data coverage CSV
+    (`DQ_coverage_OctPerf_2026.csv`) has numeric `COVERAGE_COUNT` values and
+    is now parsed; its `*` cells are recorded as gaps.
   - PDFs, DOCX files and external HTML links are not data files and are
     skipped. ZIP archives that contain only XLSX workbooks are now parsed
     through their XLSX members.
