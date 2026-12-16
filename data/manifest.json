@@ -1,7 +1,7 @@
 {
   "name": "nhs-public-data",
   "version": 1,
-  "run_date": "2026-12-16T02:44:41Z",
+  "run_date": "2026-12-16T08:36:31Z",
   "license": "MIT",
   "dataset_path": "data/tidy",
   "raw_path": "data/raw",
@@ -11,12 +11,12 @@
   "raw_summary": {
     "raw_path": "data/raw",
     "raw_index_path": "data/raw/index.json",
-    "raw_files_total": 388,
+    "raw_files_total": 395,
     "raw_originals": 179,
-    "raw_samples": 209,
+    "raw_samples": 216,
     "raw_metadata_only": 0,
-    "raw_committed_bytes": 31658889,
-    "raw_sha256": "a34c507e95d5e05908418612402679802b203c56ad698ce2bb5eb5c9d16ac5ac",
+    "raw_committed_bytes": 31888265,
+    "raw_sha256": "9f7c299caf6cc7227240c1b2c5980d57c55bae7a9dc2ed2b967811a952cacedf",
     "policy": {
       "full_file_max_bytes": 1048576,
       "full_file_total_bytes": 25165824,
@@ -78,6 +78,22 @@
       "source": "nhs-digital",
       "area": "practice-level-prescribing-data",
       "period": "2019-12",
+      "url": "https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip",
+      "filename": "2019_12_Dec.zip",
+      "sha256": "95c8a2e8761c5d84596e4260901f117516bc01f3ea33b2dcafb0b1bdb921f567",
+      "bytes": 214337948,
+      "fetched_at": "2026-12-16T08:32:38Z",
+      "raw_path": "data/raw/nhs-digital/2019-12/2019_12_Dec.zip.sample",
+      "metadata_path": "data/raw/nhs-digital/2019-12/2019_12_Dec.zip.sample.source.json",
+      "kind": "sample",
+      "published_bytes": 32768,
+      "published_sha256": "f4411e706f30c3311e53a0748dc14c6dbfc819bf8721dbdb30db7835ab43eb91",
+      "note": "size-capped sample of the first 32768 bytes; full original is 214337948 bytes and stays in the run cache"
+    },
+    {
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "period": "2019-12",
       "url": "https://files.digital.nhs.uk/9E/27E72D/T201912ADDR%20BNFT.csv",
       "filename": "T201912ADDR-20BNFT.csv",
       "sha256": "2655ec9847e10927247bccc6b24ecee317b7c5ade4cd15319ce69d13b0f4e5b2",
@@ -105,6 +121,22 @@
       "published_bytes": 101637,
       "published_sha256": "824be0ba59e6fa6586ce249455810a7889cab89d689fe14ec911cb6498b20b95",
       "note": "full original file"
+    },
+    {
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "period": "2019-12",
+      "url": "https://files.digital.nhs.uk/82/4A18B0/T201912PDPI%20BNFT.csv",
+      "filename": "T201912PDPI-20BNFT.csv",
+      "sha256": "bfbc63abede381633fb607a5a20b3fe24155911e425871729aa785d4c0cdd719",
+      "bytes": 776786604,
+      "fetched_at": "2026-12-16T08:33:54Z",
+      "raw_path": "data/raw/nhs-digital/2019-12/T201912PDPI-20BNFT.csv.sample",
+      "metadata_path": "data/raw/nhs-digital/2019-12/T201912PDPI-20BNFT.csv.sample.source.json",
+      "kind": "sample",
+      "published_bytes": 32768,
+      "published_sha256": "12b81191e22e354581d1e2e6c9a9f4d75030073719a201dbdf1a8735ac6f0b0d",
+      "note": "size-capped sample of the first 32768 bytes; full original is 776786604 bytes and stays in the run cache"
     },
     {
       "source": "nhs-digital",
@@ -233,6 +265,22 @@
       "published_bytes": 285131,
       "published_sha256": "3b8cbb32e36d77377404cec852c7119ca353eb410462bf8c5ad6a1ad7fc80abf",
       "note": "full original file"
+    },
+    {
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "period": "2022-23",
+      "url": "https://files.digital.nhs.uk/80/CC5AD6/dental_patients_seen_201819_202324_v2.zip",
+      "filename": "dental_patients_seen_201819_202324_v2.zip",
+      "sha256": "068191b8a24230c86d9337f48208497cf744db8ea826c4d5cf3c89a3288d485b",
+      "bytes": 89202738,
+      "fetched_at": "2026-12-16T08:31:56Z",
+      "raw_path": "data/raw/nhs-digital/2022-23/dental_patients_seen_201819_202324_v2.zip.sample",
+      "metadata_path": "data/raw/nhs-digital/2022-23/dental_patients_seen_201819_202324_v2.zip.sample.source.json",
+      "kind": "sample",
+      "published_bytes": 32768,
+      "published_sha256": "29829c98503b6d7e6c5d349407cf53dcd8284761579a2b709cd0987962887420",
+      "note": "size-capped sample of the first 32768 bytes; full original is 89202738 bytes and stays in the run cache"
     },
     {
       "source": "nhs-digital",
@@ -393,6 +441,22 @@
       "published_bytes": 32768,
       "published_sha256": "c1f403aae0363897f1dac80669a14c5bf787705913c1d2efe39fb8ca323497d4",
       "note": "size-capped sample of the first 32768 bytes; full original is 781490 bytes and stays in the run cache"
+    },
+    {
+      "source": "nhs-digital",
+      "area": "adult-social-care-activity-and-finance-report",
+      "period": "2023-24",
+      "url": "https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip",
+      "filename": "CSV-20data-20pack-202023-24-20-28V2-29.zip",
+      "sha256": "349a5caf7662823f3f3e2275e96eb6317a07588afc4557447b7f160b274a38e8",
+      "bytes": 23100557,
+      "fetched_at": "2026-12-16T08:23:38Z",
+      "raw_path": "data/raw/nhs-digital/2023-24/CSV-20data-20pack-202023-24-20-28V2-29.zip.sample",
+      "metadata_path": "data/raw/nhs-digital/2023-24/CSV-20data-20pack-202023-24-20-28V2-29.zip.sample.source.json",
+      "kind": "sample",
+      "published_bytes": 32768,
+      "published_sha256": "61768ef374ab3314a3ef43ce87fbdef824f1d8d45754148e70ddd7de1f2b8ae8",
+      "note": "size-capped sample of the first 32768 bytes; full original is 23100557 bytes and stays in the run cache"
     },
     {
       "source": "nhs-digital",
@@ -617,6 +681,22 @@
       "published_bytes": 32768,
       "published_sha256": "950c06e1f9106fe7cce31558fc4b23e39556e8abc07f7eaee6963c854094f9e0",
       "note": "size-capped sample of the first 32768 bytes; full original is 47476792 bytes and stays in the run cache"
+    },
+    {
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "period": "2025-26",
+      "url": "https://files.digital.nhs.uk/A4/F3A6CF/AE_2526_ECDS_pla_output.csv",
+      "filename": "AE_2526_ECDS_pla_output.csv",
+      "sha256": "85cf6c23704f445027be84fc7144d95e09e1f3b0d2a6adf51460150888fd0b76",
+      "bytes": 60846489,
+      "fetched_at": "2026-12-16T08:31:07Z",
+      "raw_path": "data/raw/nhs-digital/2025-26/AE_2526_ECDS_pla_output.csv.sample",
+      "metadata_path": "data/raw/nhs-digital/2025-26/AE_2526_ECDS_pla_output.csv.sample.source.json",
+      "kind": "sample",
+      "published_bytes": 32768,
+      "published_sha256": "39a6211934b608eaa4d177b0bb41c29ee37d1f04f6883ad7f588445ffa1bf614",
+      "note": "size-capped sample of the first 32768 bytes; full original is 60846489 bytes and stays in the run cache"
     },
     {
       "source": "nhs-digital",
@@ -1710,6 +1790,22 @@
       "source": "nhs-digital",
       "area": "appointments-in-general-practice",
       "period": "2026-10",
+      "url": "https://files.digital.nhs.uk/ED/E0EA85/Appointments_GP_Daily_CSV_Oct_26.zip",
+      "filename": "Appointments_GP_Daily_CSV_Oct_26.zip",
+      "sha256": "028d628bc26ec7fa24ca0193faeecce4f52ce161feda0d36dbdbebfda33f5cc3",
+      "bytes": 55401449,
+      "fetched_at": "2026-12-16T08:30:10Z",
+      "raw_path": "data/raw/nhs-digital/2026-10/Appointments_GP_Daily_CSV_Oct_26.zip.sample",
+      "metadata_path": "data/raw/nhs-digital/2026-10/Appointments_GP_Daily_CSV_Oct_26.zip.sample.source.json",
+      "kind": "sample",
+      "published_bytes": 32768,
+      "published_sha256": "edf4d3d5ef615f6f30a23b30897c75bbc68ead0e187b1a7969152aba3cf0fb46",
+      "note": "size-capped sample of the first 32768 bytes; full original is 55401449 bytes and stays in the run cache"
+    },
+    {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "period": "2026-10",
       "url": "https://files.digital.nhs.uk/3A/5C65B7/Appointments_GP_National_Categories_CSV_Oct_26.zip",
       "filename": "Appointments_GP_National_Categories_CSV_Oct_26.zip",
       "sha256": "256d48f47bba1f1242eb8ccbd3863e70dc5f8aacf17a4fd1e30ed09ba8da9684",
@@ -1993,6 +2089,22 @@
       "published_bytes": 32768,
       "published_sha256": "12588ccf7195db093aaa02839b1a7b115e469b1341a8c140ad17d0a01d7b88f8",
       "note": "size-capped sample of the first 32768 bytes; full original is 6156600 bytes and stays in the run cache"
+    },
+    {
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "period": "2026-10",
+      "url": "https://files.digital.nhs.uk/31/50E15C/PCN_GRANULAR.csv",
+      "filename": "PCN_GRANULAR.csv",
+      "sha256": "e45471bce6312675e88a4d61e450a8e0730fd0c62832f03e48646a7d48266424",
+      "bytes": 64505577,
+      "fetched_at": "2026-12-16T08:31:29Z",
+      "raw_path": "data/raw/nhs-digital/2026-10/PCN_GRANULAR.csv.sample",
+      "metadata_path": "data/raw/nhs-digital/2026-10/PCN_GRANULAR.csv.sample.source.json",
+      "kind": "sample",
+      "published_bytes": 32768,
+      "published_sha256": "5f511ac3995e29cd910d4efa8aa07adeab595928803dce33e708b737e2d10dc4",
+      "note": "size-capped sample of the first 32768 bytes; full original is 64505577 bytes and stays in the run cache"
     },
     {
       "source": "nhs-digital",
@@ -4866,7 +4978,7 @@
       "filename": "obesity-physical-activity-nutrition-contextual-indicators.json",
       "sha256": "c6966d8c3c1ce574633401a94960f2f73e6393460cf0202e2a4dfd2b1c98ffbf",
       "bytes": 65997,
-      "fetched_at": "2026-12-16T02:34:49Z",
+      "fetched_at": "2026-12-16T07:56:10Z",
       "raw_path": "data/raw/ohid-fingertips/2019/obesity-physical-activity-nutrition-contextual-indicators.json",
       "metadata_path": "data/raw/ohid-fingertips/2019/obesity-physical-activity-nutrition-contextual-indicators.json.source.json",
       "kind": "original",
@@ -4882,7 +4994,7 @@
       "filename": "obesity-physical-activity-nutrition-child-bmi-tracking.json",
       "sha256": "afd46a01a92f801330aba92a12972fbba0704954fa0c3cdd0eebd916ce996b67",
       "bytes": 153080,
-      "fetched_at": "2026-12-16T02:34:46Z",
+      "fetched_at": "2026-12-16T07:56:07Z",
       "raw_path": "data/raw/ohid-fingertips/2021-2023/obesity-physical-activity-nutrition-child-bmi-tracking.json",
       "metadata_path": "data/raw/ohid-fingertips/2021-2023/obesity-physical-activity-nutrition-child-bmi-tracking.json.source.json",
       "kind": "original",
@@ -4898,7 +5010,7 @@
       "filename": "mortality-profile-child-mortality.json",
       "sha256": "d23381c5b30b2e8ddb74145e8bd3fe3290964893c57a5e615503dcec2121e868",
       "bytes": 432835,
-      "fetched_at": "2026-12-16T02:34:30Z",
+      "fetched_at": "2026-12-16T07:55:58Z",
       "raw_path": "data/raw/ohid-fingertips/2022-2024/mortality-profile-child-mortality.json",
       "metadata_path": "data/raw/ohid-fingertips/2022-2024/mortality-profile-child-mortality.json.source.json",
       "kind": "original",
@@ -4914,7 +5026,7 @@
       "filename": "obesity-physical-activity-nutrition-child-height.json",
       "sha256": "4032d5bb5d0896334f8f7ae84ca89387f5d32fa8ad2c8b74fa142a84a6b70017",
       "bytes": 483596,
-      "fetched_at": "2026-12-16T02:34:46Z",
+      "fetched_at": "2026-12-16T07:56:07Z",
       "raw_path": "data/raw/ohid-fingertips/2023/obesity-physical-activity-nutrition-child-height.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2023/obesity-physical-activity-nutrition-child-height.json.sample.source.json",
       "kind": "sample",
@@ -4930,7 +5042,7 @@
       "filename": "obesity-physical-activity-nutrition-child-bmi-categories-small-area-data.json",
       "sha256": "3281b4bdee7c5fd575a99d6a6c71156d0748e0de0fbe8a3c63f1202ea5d58cf0",
       "bytes": 352403,
-      "fetched_at": "2026-12-16T02:34:44Z",
+      "fetched_at": "2026-12-16T07:56:06Z",
       "raw_path": "data/raw/ohid-fingertips/2023-2025/obesity-physical-activity-nutrition-child-bmi-categories-small-area-data.json",
       "metadata_path": "data/raw/ohid-fingertips/2023-2025/obesity-physical-activity-nutrition-child-bmi-categories-small-area-data.json.source.json",
       "kind": "original",
@@ -4946,7 +5058,7 @@
       "filename": "general-practice-gp-patient-survey.json",
       "sha256": "a332cddb09fbf5483f1e11c4b7410c869fe0069e3da097d3c1e1540027771163",
       "bytes": 397314,
-      "fetched_at": "2026-12-16T02:35:10Z",
+      "fetched_at": "2026-12-16T07:56:28Z",
       "raw_path": "data/raw/ohid-fingertips/2024/general-practice-gp-patient-survey.json",
       "metadata_path": "data/raw/ohid-fingertips/2024/general-practice-gp-patient-survey.json.source.json",
       "kind": "original",
@@ -4962,7 +5074,7 @@
       "filename": "general-practice-vaccinations.json",
       "sha256": "47dba4056f4fff6efa4c806b70e82f4a4ad991691039c04e4d70b30154fe7676",
       "bytes": 102270,
-      "fetched_at": "2026-12-16T02:35:13Z",
+      "fetched_at": "2026-12-16T07:56:30Z",
       "raw_path": "data/raw/ohid-fingertips/2024/general-practice-vaccinations.json",
       "metadata_path": "data/raw/ohid-fingertips/2024/general-practice-vaccinations.json.source.json",
       "kind": "original",
@@ -4978,7 +5090,7 @@
       "filename": "mortality-profile-covid-19.json",
       "sha256": "f68bfb1a3f656965254b0f2f9c2a033c4f9453d28ecaf0717e07974f1f36bb97",
       "bytes": 1952919,
-      "fetched_at": "2026-12-16T02:34:31Z",
+      "fetched_at": "2026-12-16T07:55:58Z",
       "raw_path": "data/raw/ohid-fingertips/2024/mortality-profile-covid-19.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2024/mortality-profile-covid-19.json.sample.source.json",
       "kind": "sample",
@@ -4994,7 +5106,7 @@
       "filename": "mortality-profile-mentions-of-cause-on-death-certificate.json",
       "sha256": "dc064fcdf98ba974dfb50c12b79b402e0447d8e0516fb2876e7e604aff0f47f6",
       "bytes": 1596610,
-      "fetched_at": "2026-12-16T02:34:38Z",
+      "fetched_at": "2026-12-16T07:56:02Z",
       "raw_path": "data/raw/ohid-fingertips/2024/mortality-profile-mentions-of-cause-on-death-certificate.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2024/mortality-profile-mentions-of-cause-on-death-certificate.json.sample.source.json",
       "kind": "sample",
@@ -5010,7 +5122,7 @@
       "filename": "mortality-profile-preventable-mortality.json",
       "sha256": "11244c52022b1140a516db7d74360a5de7aaaac7c956401a657d13235a7386b6",
       "bytes": 1584773,
-      "fetched_at": "2026-12-16T02:34:33Z",
+      "fetched_at": "2026-12-16T07:56:00Z",
       "raw_path": "data/raw/ohid-fingertips/2024/mortality-profile-preventable-mortality.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2024/mortality-profile-preventable-mortality.json.sample.source.json",
       "kind": "sample",
@@ -5026,7 +5138,7 @@
       "filename": "obesity-physical-activity-nutrition-adult-obesity.json",
       "sha256": "cfec9d117920c2dd32f9112eab977223e9d2af6558d8782cbbc89c3f81a7ab22",
       "bytes": 248931,
-      "fetched_at": "2026-12-16T02:34:48Z",
+      "fetched_at": "2026-12-16T07:56:09Z",
       "raw_path": "data/raw/ohid-fingertips/2024/obesity-physical-activity-nutrition-adult-obesity.json",
       "metadata_path": "data/raw/ohid-fingertips/2024/obesity-physical-activity-nutrition-adult-obesity.json.source.json",
       "kind": "original",
@@ -5042,7 +5154,7 @@
       "filename": "obesity-physical-activity-nutrition-diet-and-nutrition.json",
       "sha256": "5909c188c2d79b2d192becb6e266390b0524da1d1df93ce60629e2abb8494993",
       "bytes": 165104,
-      "fetched_at": "2026-12-16T02:34:48Z",
+      "fetched_at": "2026-12-16T07:56:09Z",
       "raw_path": "data/raw/ohid-fingertips/2024/obesity-physical-activity-nutrition-diet-and-nutrition.json",
       "metadata_path": "data/raw/ohid-fingertips/2024/obesity-physical-activity-nutrition-diet-and-nutrition.json.source.json",
       "kind": "original",
@@ -5058,7 +5170,7 @@
       "filename": "obesity-physical-activity-nutrition-physical-activity.json",
       "sha256": "0df6e73c31d307a4bd3daca4827b18aeb3f3bdd935f29f0c94efd2755f9cf194",
       "bytes": 405324,
-      "fetched_at": "2026-12-16T02:34:47Z",
+      "fetched_at": "2026-12-16T07:56:08Z",
       "raw_path": "data/raw/ohid-fingertips/2024/obesity-physical-activity-nutrition-physical-activity.json",
       "metadata_path": "data/raw/ohid-fingertips/2024/obesity-physical-activity-nutrition-physical-activity.json.source.json",
       "kind": "original",
@@ -5074,7 +5186,7 @@
       "filename": "sexualhealth-reproductive-health.json",
       "sha256": "db30890f565c53ece8a0268de9c5902379224f1bced4a07205b4e8aee3f2fba4",
       "bytes": 1661562,
-      "fetched_at": "2026-12-16T02:34:55Z",
+      "fetched_at": "2026-12-16T07:56:14Z",
       "raw_path": "data/raw/ohid-fingertips/2024/sexualhealth-reproductive-health.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2024/sexualhealth-reproductive-health.json.sample.source.json",
       "kind": "sample",
@@ -5090,7 +5202,7 @@
       "filename": "sexualhealth-teenage-pregnancy.json",
       "sha256": "bbb4b049714ac51af741fc19061b46fd7dfa360d7f0f5b7b855a1798978b0975",
       "bytes": 464652,
-      "fetched_at": "2026-12-16T02:34:56Z",
+      "fetched_at": "2026-12-16T07:56:14Z",
       "raw_path": "data/raw/ohid-fingertips/2024/sexualhealth-teenage-pregnancy.json",
       "metadata_path": "data/raw/ohid-fingertips/2024/sexualhealth-teenage-pregnancy.json.source.json",
       "kind": "original",
@@ -5106,7 +5218,7 @@
       "filename": "wider-determinants-gambling.json",
       "sha256": "2e41f6371a8a7bd09f8c1b551b59de8ad9b16e7338e2b2f38e38c3a28f04aeb8",
       "bytes": 606357,
-      "fetched_at": "2026-12-16T02:35:04Z",
+      "fetched_at": "2026-12-16T07:56:22Z",
       "raw_path": "data/raw/ohid-fingertips/2024-25/wider-determinants-gambling.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2024-25/wider-determinants-gambling.json.sample.source.json",
       "kind": "sample",
@@ -5122,7 +5234,7 @@
       "filename": "general-practice-cancer.json",
       "sha256": "bb8019c50861b6284e6d095acf98b34d5b03f8a2e645d8b43384a7a97826e82f",
       "bytes": 141466,
-      "fetched_at": "2026-12-16T02:35:07Z",
+      "fetched_at": "2026-12-16T07:56:24Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-cancer.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-cancer.json.source.json",
       "kind": "original",
@@ -5138,7 +5250,7 @@
       "filename": "general-practice-cvd-coronary-heart-disease.json",
       "sha256": "ff954f82559dc7c422782e592ff19595f5329707bcac83337d1ff03c1b90a96c",
       "bytes": 115885,
-      "fetched_at": "2026-12-16T02:35:07Z",
+      "fetched_at": "2026-12-16T07:56:25Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-cvd-coronary-heart-disease.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-cvd-coronary-heart-disease.json.source.json",
       "kind": "original",
@@ -5154,7 +5266,7 @@
       "filename": "general-practice-cvd-heart-failure-and-atrial-fibrillation.json",
       "sha256": "2907e0d3218cb7e29cd16d9de3497a4afe572921cc99df50848d2322b82f5913",
       "bytes": 208995,
-      "fetched_at": "2026-12-16T02:35:08Z",
+      "fetched_at": "2026-12-16T07:56:26Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-cvd-heart-failure-and-atrial-fibrillation.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-cvd-heart-failure-and-atrial-fibrillation.json.source.json",
       "kind": "original",
@@ -5170,7 +5282,7 @@
       "filename": "general-practice-cvd-risk-factors-for-cvd.json",
       "sha256": "cdec2cd33266ea8582a1f866cb1247e392580c0dfd9225817c91cf3b5b2066a1",
       "bytes": 254053,
-      "fetched_at": "2026-12-16T02:35:09Z",
+      "fetched_at": "2026-12-16T07:56:27Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-cvd-risk-factors-for-cvd.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-cvd-risk-factors-for-cvd.json.source.json",
       "kind": "original",
@@ -5186,7 +5298,7 @@
       "filename": "general-practice-cvd-stroke-and-tia.json",
       "sha256": "226f9ce14df5088843529dc0b36e925a5dced449bb77bb913040e1fbdd4af40e",
       "bytes": 115941,
-      "fetched_at": "2026-12-16T02:35:07Z",
+      "fetched_at": "2026-12-16T07:56:25Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-cvd-stroke-and-tia.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-cvd-stroke-and-tia.json.source.json",
       "kind": "original",
@@ -5202,7 +5314,7 @@
       "filename": "general-practice-diabetes.json",
       "sha256": "e522451808d69b1be3305859ac8fa207a15230d95d404948e6a5ec93f6e13f7c",
       "bytes": 306147,
-      "fetched_at": "2026-12-16T02:35:09Z",
+      "fetched_at": "2026-12-16T07:56:27Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-diabetes.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-diabetes.json.source.json",
       "kind": "original",
@@ -5218,7 +5330,7 @@
       "filename": "general-practice-mental-health.json",
       "sha256": "668e8e9d921195518e4f1b4f19815e5d55b7a6bca360be6fe80b20285d07615d",
       "bytes": 322794,
-      "fetched_at": "2026-12-16T02:35:10Z",
+      "fetched_at": "2026-12-16T07:56:28Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-mental-health.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-mental-health.json.source.json",
       "kind": "original",
@@ -5234,7 +5346,7 @@
       "filename": "general-practice-practice-summary.json",
       "sha256": "2d5cd5300b8664143458ddd3fb39c42bdfa48f61f5c57542e7b30193b5ab7dd9",
       "bytes": 179535,
-      "fetched_at": "2026-12-16T02:35:06Z",
+      "fetched_at": "2026-12-16T07:56:24Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-practice-summary.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-practice-summary.json.source.json",
       "kind": "original",
@@ -5250,7 +5362,7 @@
       "filename": "general-practice-qof-prevalences.json",
       "sha256": "d3798504a905ab28f68b9eca0f49af8b160d986555de06572a0db78e70ac14c3",
       "bytes": 534618,
-      "fetched_at": "2026-12-16T02:35:11Z",
+      "fetched_at": "2026-12-16T07:56:29Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-qof-prevalences.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-qof-prevalences.json.sample.source.json",
       "kind": "sample",
@@ -5266,7 +5378,7 @@
       "filename": "general-practice-respiratory-disease.json",
       "sha256": "1a833f9fbbec37d5ea53062eff2deb809c26b13fac452b7b103b250d1a163119",
       "bytes": 274670,
-      "fetched_at": "2026-12-16T02:35:12Z",
+      "fetched_at": "2026-12-16T07:56:29Z",
       "raw_path": "data/raw/ohid-fingertips/2025/general-practice-respiratory-disease.json",
       "metadata_path": "data/raw/ohid-fingertips/2025/general-practice-respiratory-disease.json.source.json",
       "kind": "original",
@@ -5282,7 +5394,7 @@
       "filename": "mortality-profile-cancer.json",
       "sha256": "7f0d7e03a9c048a3ec2eca0f9496bd0e37443bfb5cfc6484b4ed63119c23a74c",
       "bytes": 4061252,
-      "fetched_at": "2026-12-16T02:34:28Z",
+      "fetched_at": "2026-12-16T07:55:54Z",
       "raw_path": "data/raw/ohid-fingertips/2025/mortality-profile-cancer.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/mortality-profile-cancer.json.sample.source.json",
       "kind": "sample",
@@ -5298,7 +5410,7 @@
       "filename": "mortality-profile-cardiovascular-disease.json",
       "sha256": "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c",
       "bytes": 3173787,
-      "fetched_at": "2026-12-16T02:34:30Z",
+      "fetched_at": "2026-12-16T07:55:57Z",
       "raw_path": "data/raw/ohid-fingertips/2025/mortality-profile-cardiovascular-disease.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/mortality-profile-cardiovascular-disease.json.sample.source.json",
       "kind": "sample",
@@ -5314,7 +5426,7 @@
       "filename": "mortality-profile-dementia-and-alzheimer-s-disease.json",
       "sha256": "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36",
       "bytes": 1043533,
-      "fetched_at": "2026-12-16T02:34:32Z",
+      "fetched_at": "2026-12-16T07:55:59Z",
       "raw_path": "data/raw/ohid-fingertips/2025/mortality-profile-dementia-and-alzheimer-s-disease.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/mortality-profile-dementia-and-alzheimer-s-disease.json.sample.source.json",
       "kind": "sample",
@@ -5330,7 +5442,7 @@
       "filename": "mortality-profile-life-expectancy.json",
       "sha256": "7772e94cbaadc75cc323fb333ce7aab49d27e9973a65526cb98df27ce8921e26",
       "bytes": 613789,
-      "fetched_at": "2026-12-16T02:34:41Z",
+      "fetched_at": "2026-12-16T07:56:03Z",
       "raw_path": "data/raw/ohid-fingertips/2025/mortality-profile-life-expectancy.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/mortality-profile-life-expectancy.json.sample.source.json",
       "kind": "sample",
@@ -5346,7 +5458,7 @@
       "filename": "mortality-profile-liver-disease.json",
       "sha256": "5cff4bcf3e14e0273187583b33430ff739009b9335f6ca28907b58328461c76a",
       "bytes": 1834623,
-      "fetched_at": "2026-12-16T02:34:32Z",
+      "fetched_at": "2026-12-16T07:55:59Z",
       "raw_path": "data/raw/ohid-fingertips/2025/mortality-profile-liver-disease.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/mortality-profile-liver-disease.json.sample.source.json",
       "kind": "sample",
@@ -5362,7 +5474,7 @@
       "filename": "mortality-profile-other-mortality.json",
       "sha256": "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6",
       "bytes": 3532954,
-      "fetched_at": "2026-12-16T02:34:40Z",
+      "fetched_at": "2026-12-16T07:56:03Z",
       "raw_path": "data/raw/ohid-fingertips/2025/mortality-profile-other-mortality.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/mortality-profile-other-mortality.json.sample.source.json",
       "kind": "sample",
@@ -5378,7 +5490,7 @@
       "filename": "mortality-profile-respiratory-disease.json",
       "sha256": "7f30b52dd15d3829e7bcadc57ea313b25e473226e5fb33b58aa63151c99c819e",
       "bytes": 2892801,
-      "fetched_at": "2026-12-16T02:34:37Z",
+      "fetched_at": "2026-12-16T07:56:01Z",
       "raw_path": "data/raw/ohid-fingertips/2025/mortality-profile-respiratory-disease.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/mortality-profile-respiratory-disease.json.sample.source.json",
       "kind": "sample",
@@ -5394,7 +5506,7 @@
       "filename": "mortality-profile-summary.json",
       "sha256": "3409741d7f94d90eacfa2e2982a43a4c8790f0d8b2372932a852361af135c12e",
       "bytes": 6398235,
-      "fetched_at": "2026-12-16T02:34:27Z",
+      "fetched_at": "2026-12-16T07:55:53Z",
       "raw_path": "data/raw/ohid-fingertips/2025/mortality-profile-summary.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/mortality-profile-summary.json.sample.source.json",
       "kind": "sample",
@@ -5410,7 +5522,7 @@
       "filename": "obesity-physical-activity-nutrition-child-bmi-categories.json",
       "sha256": "47a88e528594c2fd69364886cacd25e371296067126d6cc66e4e8b1bcbaf950e",
       "bytes": 1115071,
-      "fetched_at": "2026-12-16T02:34:44Z",
+      "fetched_at": "2026-12-16T07:56:06Z",
       "raw_path": "data/raw/ohid-fingertips/2025/obesity-physical-activity-nutrition-child-bmi-categories.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/obesity-physical-activity-nutrition-child-bmi-categories.json.sample.source.json",
       "kind": "sample",
@@ -5426,7 +5538,7 @@
       "filename": "obesity-physical-activity-nutrition-child-measurement-data-quality-ncmp.json",
       "sha256": "2d673ad66eb94397f87fa39e4739752b64668536daac6c0361fa0cbbb612c948",
       "bytes": 537071,
-      "fetched_at": "2026-12-16T02:34:47Z",
+      "fetched_at": "2026-12-16T07:56:08Z",
       "raw_path": "data/raw/ohid-fingertips/2025/obesity-physical-activity-nutrition-child-measurement-data-quality-ncmp.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/obesity-physical-activity-nutrition-child-measurement-data-quality-ncmp.json.sample.source.json",
       "kind": "sample",
@@ -5442,7 +5554,7 @@
       "filename": "sexualhealth-hiv.json",
       "sha256": "ec15d6beab634f6a124f302b2185a36ea83880fd49d0b5660d06487095e5aa57",
       "bytes": 1148457,
-      "fetched_at": "2026-12-16T02:34:54Z",
+      "fetched_at": "2026-12-16T07:56:13Z",
       "raw_path": "data/raw/ohid-fingertips/2025/sexualhealth-hiv.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/sexualhealth-hiv.json.sample.source.json",
       "kind": "sample",
@@ -5458,7 +5570,7 @@
       "filename": "sexualhealth-key-indicators.json",
       "sha256": "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1",
       "bytes": 1171236,
-      "fetched_at": "2026-12-16T02:34:51Z",
+      "fetched_at": "2026-12-16T07:56:12Z",
       "raw_path": "data/raw/ohid-fingertips/2025/sexualhealth-key-indicators.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/sexualhealth-key-indicators.json.sample.source.json",
       "kind": "sample",
@@ -5474,7 +5586,7 @@
       "filename": "sexualhealth-sti.json",
       "sha256": "2bcabab222f624d48a81b317aa8e430bfee2f9329da5e08f0ea8bc0357a9b0a8",
       "bytes": 1240497,
-      "fetched_at": "2026-12-16T02:34:52Z",
+      "fetched_at": "2026-12-16T07:56:13Z",
       "raw_path": "data/raw/ohid-fingertips/2025/sexualhealth-sti.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/sexualhealth-sti.json.sample.source.json",
       "kind": "sample",
@@ -5490,7 +5602,7 @@
       "filename": "sexualhealth-wider-determinants-of-health.json",
       "sha256": "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd",
       "bytes": 520208,
-      "fetched_at": "2026-12-16T02:34:56Z",
+      "fetched_at": "2026-12-16T07:56:15Z",
       "raw_path": "data/raw/ohid-fingertips/2025/sexualhealth-wider-determinants-of-health.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/sexualhealth-wider-determinants-of-health.json.sample.source.json",
       "kind": "sample",
@@ -5506,7 +5618,7 @@
       "filename": "wider-determinants-crime.json",
       "sha256": "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5",
       "bytes": 475358,
-      "fetched_at": "2026-12-16T02:35:01Z",
+      "fetched_at": "2026-12-16T07:56:21Z",
       "raw_path": "data/raw/ohid-fingertips/2025/wider-determinants-crime.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/wider-determinants-crime.json.sample.source.json",
       "kind": "sample",
@@ -5522,7 +5634,7 @@
       "filename": "wider-determinants-education.json",
       "sha256": "7ef4ea46aee00b67839f6d1436393ee6ded081f583e252a3057bdca16cfa51cf",
       "bytes": 508321,
-      "fetched_at": "2026-12-16T02:35:02Z",
+      "fetched_at": "2026-12-16T07:56:21Z",
       "raw_path": "data/raw/ohid-fingertips/2025/wider-determinants-education.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/wider-determinants-education.json.sample.source.json",
       "kind": "sample",
@@ -5538,7 +5650,7 @@
       "filename": "wider-determinants-income-and-vulnerability.json",
       "sha256": "c2ff406d55d61bbad95926ef71f1f2c343b4b6c9bccb0370069c8418c4a80b03",
       "bytes": 927754,
-      "fetched_at": "2026-12-16T02:35:01Z",
+      "fetched_at": "2026-12-16T07:56:18Z",
       "raw_path": "data/raw/ohid-fingertips/2025/wider-determinants-income-and-vulnerability.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/wider-determinants-income-and-vulnerability.json.sample.source.json",
       "kind": "sample",
@@ -5554,7 +5666,7 @@
       "filename": "wider-determinants-marmot-indicators.json",
       "sha256": "3f3469e0d46541e235f025e33a95c05848f58645a9ef5b365d09c31e62cd6de1",
       "bytes": 558893,
-      "fetched_at": "2026-12-16T02:35:04Z",
+      "fetched_at": "2026-12-16T07:56:22Z",
       "raw_path": "data/raw/ohid-fingertips/2025/wider-determinants-marmot-indicators.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/wider-determinants-marmot-indicators.json.sample.source.json",
       "kind": "sample",
@@ -5570,7 +5682,7 @@
       "filename": "wider-determinants-work-and-the-labour-market.json",
       "sha256": "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212",
       "bytes": 942512,
-      "fetched_at": "2026-12-16T02:35:00Z",
+      "fetched_at": "2026-12-16T07:56:17Z",
       "raw_path": "data/raw/ohid-fingertips/2025/wider-determinants-work-and-the-labour-market.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2025/wider-determinants-work-and-the-labour-market.json.sample.source.json",
       "kind": "sample",
@@ -5586,7 +5698,7 @@
       "filename": "wider-determinants-natural-and-built-environment.json",
       "sha256": "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298",
       "bytes": 779923,
-      "fetched_at": "2026-12-16T02:34:59Z",
+      "fetched_at": "2026-12-16T07:56:17Z",
       "raw_path": "data/raw/ohid-fingertips/2026/wider-determinants-natural-and-built-environment.json.sample",
       "metadata_path": "data/raw/ohid-fingertips/2026/wider-determinants-natural-and-built-environment.json.sample.source.json",
       "kind": "sample",
@@ -5602,7 +5714,7 @@
       "filename": "general-practice-amr-local-indicators.json",
       "sha256": "407bcc52c5be1d319e29c69525486d0617e988399cc16cedb773aae8eb222fb0",
       "bytes": 60618,
-      "fetched_at": "2026-12-16T02:35:12Z",
+      "fetched_at": "2026-12-16T07:56:29Z",
       "raw_path": "data/raw/ohid-fingertips/2026-Q2/general-practice-amr-local-indicators.json",
       "metadata_path": "data/raw/ohid-fingertips/2026-Q2/general-practice-amr-local-indicators.json.source.json",
       "kind": "original",
@@ -6235,9 +6347,9 @@
       "note": "full original file"
     }
   ],
-  "dataset_sha256": "c970f8258668dda1d5629688a849fee43eaf0c9ca3431fc4118235c4ce7b10f5",
-  "dataset_bytes": 72871443,
-  "dataset_file_count": 151,
+  "dataset_sha256": "478986aa21804ddf2ec8bd193f4e9d331f3a1ed8e93c17177dc91762b9f69b25",
+  "dataset_bytes": 195820747,
+  "dataset_file_count": 215,
   "dataset_files": [
     {
       "path": "data/tidy/source=cqc/area=care-directory/part-000.parquet",
@@ -6259,9 +6371,25 @@
       "path": "data/tidy/source=nhs-digital/area=adult-social-care-activity-and-finance-report/part-000.parquet",
       "source": "nhs-digital",
       "area": "adult-social-care-activity-and-finance-report",
-      "rows": 50981,
-      "bytes": 268746,
-      "sha256": "714ea6e7846ae0c9d0b5cfced99b2094aca65964cf5824bf183cd8a0a77e796c"
+      "rows": 500000,
+      "bytes": 3986517,
+      "sha256": "89daca2208bdd771e1098189be49033b6cbe2323e0c57dcf23c696674d5007e8"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=adult-social-care-activity-and-finance-report/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "adult-social-care-activity-and-finance-report",
+      "rows": 500000,
+      "bytes": 3989324,
+      "sha256": "0b9f1f567ee196a95c4aec7928d79d3aab55405fc6e7cb8d4f9dd6f237b56069"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=adult-social-care-activity-and-finance-report/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "adult-social-care-activity-and-finance-report",
+      "rows": 51392,
+      "bytes": 403724,
+      "sha256": "69212c45ae14f7172ed7a99de9b6c758eef7ea91751edd3f1164d31cb0095a9a"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-000.parquet",
@@ -6275,17 +6403,161 @@
       "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-001.parquet",
       "source": "nhs-digital",
       "area": "appointments-in-general-practice",
-      "rows": 268540,
-      "bytes": 549086,
-      "sha256": "17fe6faa5c72e2da1c3c1973790cd7036c1a0f2b764684bef551eb6e5dcef2fb"
+      "rows": 500000,
+      "bytes": 1091645,
+      "sha256": "505608a96df1c714f9eb49ab0ba619f824e6b96014cd2b52e30804711b3cc617"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 4157411,
+      "sha256": "7baa002fd64964bf66abf6779330f22979c6f1c61d783cf645c0a2be5e2ecbc3"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 3243874,
+      "sha256": "2640e1f85f5f304ee5e59ebe3cbbaceb109e3edfc4d6334495039d220233bfb9"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-004.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 849501,
+      "sha256": "b85b768257d6d79fb47d5c2b2b4396f52f0e4b778727afd98c768adda7373364"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-005.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 1205494,
+      "sha256": "6b0236f03e9fb260026837e37a0b1c7ca5fd1a9401bd60f2c204be51e0fe8d64"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-006.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 1319167,
+      "sha256": "abe90722fb2c8d1b805d03ecb0d3ca3cb720c1c7274b044db6d4f6e869ae3cd9"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-007.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 5835900,
+      "sha256": "78886bcf18542f39140d0ee89f3a3c70bda754d842461721c94e79e44bfe0aa9"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-008.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 5874156,
+      "sha256": "317ab07e3036da8fbbfccb3bdce4cbf20472a8d7fa3b53495ce0ff3776dd6308"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-009.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 1582436,
+      "sha256": "003963f08b2a72e3a98415485e34a98def20177ad58fae3ec24bc2598da44b3d"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-010.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 500000,
+      "bytes": 1665509,
+      "sha256": "08fabe244df1e6e07d1860ea9cc746f333f823cec553b222b697b0631b0ace94"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=appointments-in-general-practice/part-011.parquet",
+      "source": "nhs-digital",
+      "area": "appointments-in-general-practice",
+      "rows": 335745,
+      "bytes": 3360641,
+      "sha256": "63c8536afbd453b881411f99c9525c91dd481941a49be4b47382b72c7667cbc0"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=community-services-statistics-for-children-young-people-and-adults/part-000.parquet",
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "rows": 500000,
+      "bytes": 663445,
+      "sha256": "fecd736cfc611f5a54b5468e1d6e0517a35c893fabc114de395347ddb88c5dd9"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=community-services-statistics-for-children-young-people-and-adults/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "rows": 500000,
+      "bytes": 644444,
+      "sha256": "40737bd0f60768226f308e2ffc72db08725990d1368df42bc126a758d29f0e61"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=community-services-statistics-for-children-young-people-and-adults/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "rows": 500000,
+      "bytes": 662548,
+      "sha256": "cb83aa9d47c50d4051e4498f619a641e6d981b47a3311f21f49a21837081ece8"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=community-services-statistics-for-children-young-people-and-adults/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "rows": 500000,
+      "bytes": 779715,
+      "sha256": "7be455af10de10c71c50d05d4fb631ec85a4a7792be3730328fa5d1abc9ab517"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=community-services-statistics-for-children-young-people-and-adults/part-004.parquet",
+      "source": "nhs-digital",
+      "area": "community-services-statistics-for-children-young-people-and-adults",
+      "rows": 172816,
+      "bytes": 266523,
+      "sha256": "943f22de33f78d963320a8aeb5f4da858596930e8da5d312d736e66513593f59"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=general-and-personal-medical-services/part-000.parquet",
       "source": "nhs-digital",
       "area": "general-and-personal-medical-services",
-      "rows": 105184,
-      "bytes": 470971,
-      "sha256": "17c40828ed6d5723fd5288e43b8ad9e873e2942e05caaac1b7f609481e684895"
+      "rows": 500000,
+      "bytes": 5777977,
+      "sha256": "656a4f5d8bc6ee0e67da9a8cc6b3a91b78c43b0c4a381c6cbe94c68769dc18f9"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=general-and-personal-medical-services/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "general-and-personal-medical-services",
+      "rows": 500000,
+      "bytes": 3301790,
+      "sha256": "0c844fdcf13c98ecbd0aedc5c875d2bddcb66fbedeedd8ea17a7db6630b9d262"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=general-and-personal-medical-services/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "general-and-personal-medical-services",
+      "rows": 500000,
+      "bytes": 603883,
+      "sha256": "effed4c94a2706d242cb812e354a23c892cda608393646c5f379090795ca1f35"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=general-and-personal-medical-services/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "general-and-personal-medical-services",
+      "rows": 231087,
+      "bytes": 274791,
+      "sha256": "c003c973fc2172dd4d883bf94e1aa327375af46fede0090d55c5f59b9de27d18"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=general-ophthalmic-services-activity-statistics/part-000.parquet",
@@ -6299,33 +6571,113 @@
       "path": "data/tidy/source=nhs-digital/area=hospital-accident--emergency-activity/part-000.parquet",
       "source": "nhs-digital",
       "area": "hospital-accident--emergency-activity",
-      "rows": 7197,
-      "bytes": 46210,
-      "sha256": "172ff10b61f953afe89090545b0d3ecb5c2113293651f2495d338ee3698518f4"
+      "rows": 500000,
+      "bytes": 1895151,
+      "sha256": "cc43c8f42cc1bcd5ef8caf000947604c54ff1ebadd7948112fc90fa3136eac26"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=hospital-accident--emergency-activity/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "rows": 500000,
+      "bytes": 1404851,
+      "sha256": "1858d1ff149b47b2e75533df67c513b811aa815bffb7f77fa02f51ccea7f2127"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=hospital-accident--emergency-activity/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "hospital-accident--emergency-activity",
+      "rows": 138702,
+      "bytes": 2262383,
+      "sha256": "1663f4653234b5e6ca1f7fe48838ff6b95d482118bb4ffdffb372796ab4b6c9b"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=hospital-admitted-patient-care-activity/part-000.parquet",
       "source": "nhs-digital",
       "area": "hospital-admitted-patient-care-activity",
-      "rows": 93782,
-      "bytes": 271049,
-      "sha256": "915b35af034864aed34869a4fbed64bcc68a5398309fd97b1cf89a8614616ced"
+      "rows": 500000,
+      "bytes": 948433,
+      "sha256": "35c68a5cc33b1dec33951525a6602ddd7491b206a30ddb5cbdbacc4f66f5706d"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=hospital-admitted-patient-care-activity/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "rows": 500000,
+      "bytes": 699287,
+      "sha256": "bafbe338cd30eaa89f7c22b178c43c7d31f6627c8550f90fbc707554a4277244"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=hospital-admitted-patient-care-activity/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "rows": 500000,
+      "bytes": 936999,
+      "sha256": "83f40d8f005eb0d110bd5ff1a4b3f9d250aeef465c48e88eae421ab3c5a45956"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=hospital-admitted-patient-care-activity/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "rows": 500000,
+      "bytes": 922002,
+      "sha256": "044509ef97439760f2ff2078ad9d1cd70dc1447b44aefe6b5003ffd9d2ec07c6"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=hospital-admitted-patient-care-activity/part-004.parquet",
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "rows": 500000,
+      "bytes": 823545,
+      "sha256": "ea08ae9b5a710da0745f285f72370bd9038148424dd680868a3b48994f6a3ba0"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=hospital-admitted-patient-care-activity/part-005.parquet",
+      "source": "nhs-digital",
+      "area": "hospital-admitted-patient-care-activity",
+      "rows": 407771,
+      "bytes": 663303,
+      "sha256": "feead1aa23cc260c52537b46869f7442a1f8e76373a639f5e54e1c67889f94c1"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=hospital-outpatient-activity/part-000.parquet",
       "source": "nhs-digital",
       "area": "hospital-outpatient-activity",
-      "rows": 124839,
-      "bytes": 232000,
-      "sha256": "10a4e385d005ebc72871b0b9c3f75f46380bfd4ce344871d631f9eb2d63ff81f"
+      "rows": 237608,
+      "bytes": 655658,
+      "sha256": "448446f65689db9bcb69b92b44386604590bd6a1ffe0a5de07a1f9962f153cb1"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=mental-health-services-monthly-statistics/part-000.parquet",
       "source": "nhs-digital",
       "area": "mental-health-services-monthly-statistics",
-      "rows": 210924,
-      "bytes": 1569237,
-      "sha256": "1a8d57367d295da3056ce5c62ebe92c3bb7f8fa2ce7ab496f96e857190a77f72"
+      "rows": 500000,
+      "bytes": 3392644,
+      "sha256": "3db3c9240adcdbe3d9e3421c233c629cd7e10cccef8ef85e6545295622f4f1c6"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=mental-health-services-monthly-statistics/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "rows": 500000,
+      "bytes": 4989832,
+      "sha256": "b21c78938ac73f096d2b6afbd2c4d2513fb47d65fb4d1a83dfe7c118567a2630"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=mental-health-services-monthly-statistics/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "rows": 500000,
+      "bytes": 1260052,
+      "sha256": "c23972a6542a0e20299515cdd7ce63c679fe7d70b6c89603e3b4d936a76171d1"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=mental-health-services-monthly-statistics/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "mental-health-services-monthly-statistics",
+      "rows": 402805,
+      "bytes": 2813401,
+      "sha256": "1bb657e03bd28e53f8591ff6429ef606b7876e73c3c525c09722633a38b39ea4"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-000.parquet",
@@ -6339,65 +6691,249 @@
       "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-001.parquet",
       "source": "nhs-digital",
       "area": "nhs-dental-statistics",
-      "rows": 171497,
-      "bytes": 884923,
-      "sha256": "4528a880969565f7f7c7ae2003c252f5131d4938b299e587ccb3b45c178f0fb1"
+      "rows": 500000,
+      "bytes": 1651653,
+      "sha256": "7aed5168a0eff15a73905b89bc173b9d52f0aef00d1d00b7606781afe5e219af"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "rows": 500000,
+      "bytes": 1200463,
+      "sha256": "ef49789639467e9f7f09702d03c047baf4558b79da41a11ba526feb01b8fd212"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "rows": 500000,
+      "bytes": 1567852,
+      "sha256": "2b8b1249a3ad43782a6e23a125f586abaea190776ba42b951ec921c20a9aee79"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-004.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "rows": 500000,
+      "bytes": 768961,
+      "sha256": "9b90a97dcd8915a71f59aa34b1537e98c738b9e1d6052b7156a1b9c0d47b1595"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-005.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "rows": 500000,
+      "bytes": 1107408,
+      "sha256": "535d80717245b67b9a0c879a4f43e53e0caa0627efc72f520e226ccbd5cdce1a"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-006.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "rows": 500000,
+      "bytes": 1499821,
+      "sha256": "7947febc1215199d92e7233393fc615f96b4de12e26ced6d3dfbdbe9bd8ae348"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-007.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "rows": 500000,
+      "bytes": 1325879,
+      "sha256": "554cd6ef8c962bc962c346d78c19698b9d520b89c96321b36d4c28ef42b702e7"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-008.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "rows": 500000,
+      "bytes": 1116661,
+      "sha256": "02bb66d59ce6c6ded7e25c459fe37eb04c6e628a936caaed0faa338b4db0028b"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-dental-statistics/part-009.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-dental-statistics",
+      "rows": 258590,
+      "bytes": 578596,
+      "sha256": "0738321171960621711fb8360935aa8fe3bacebb1fca16f004c7df2348600f7c"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=nhs-outcomes-framework/part-000.parquet",
       "source": "nhs-digital",
       "area": "nhs-outcomes-framework",
+      "rows": 500000,
+      "bytes": 1494352,
+      "sha256": "a87f6435c0ff92ff009e06f41ee20828ed6c8f7ce623170b112da4835c1cc853"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-outcomes-framework/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-outcomes-framework",
+      "rows": 500000,
+      "bytes": 1543495,
+      "sha256": "1ea639c13f8ed058b5624623edf551911864e5583b979199f93982ac47ad0a18"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-outcomes-framework/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-outcomes-framework",
+      "rows": 500000,
+      "bytes": 1560649,
+      "sha256": "e64a3b848e289422144e435587d42ec7f0545e228f3452fc41e0a89db77fbcc3"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-outcomes-framework/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-outcomes-framework",
+      "rows": 500000,
+      "bytes": 1490461,
+      "sha256": "f54ce9b67b5b40d576c6bf2f2ee2d13734b251698c67505f339f2bdfd44fc31b"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-outcomes-framework/part-004.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-outcomes-framework",
       "rows": 24,
-      "bytes": 16541,
-      "sha256": "3e1f13dcb6e0c9029c566d5c4225d833b683719fb281cd571017a6e353c6042b"
+      "bytes": 6943,
+      "sha256": "9dc76d9a2ffadd61904772bad4b4d0a51def9bfbfec0c6f0aa396676a7f99260"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=nhs-staff-earnings-estimates/part-000.parquet",
       "source": "nhs-digital",
       "area": "nhs-staff-earnings-estimates",
-      "rows": 225134,
-      "bytes": 865559,
-      "sha256": "b10f0d5253f8a2bab2e32d47c329476e4ec2d576ba492637324957164b5608a2"
+      "rows": 500000,
+      "bytes": 1781744,
+      "sha256": "55c1123a498d9136f3b7066c223863c5c0d0d94023309028b004ac744f12fb14"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-staff-earnings-estimates/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-staff-earnings-estimates",
+      "rows": 277654,
+      "bytes": 859428,
+      "sha256": "3fc4a339fdb8872da14a6e3ed293d579dea50ca90077c3b48358040429d57536"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=nhs-talking-therapies-monthly-statistics-including-employment-advisors/part-000.parquet",
       "source": "nhs-digital",
       "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
-      "rows": 42869,
-      "bytes": 72360,
-      "sha256": "cf2f9143fd6d8e4a0973da96680ca9f18b34b968182ba2fefe475f674b9fbf30"
+      "rows": 210299,
+      "bytes": 883631,
+      "sha256": "18862f13248436f639ea7fd5c6b29924e8f4cbf359c0d047c9f5defd9fea8b40"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=nhs-workforce-statistics/part-000.parquet",
       "source": "nhs-digital",
       "area": "nhs-workforce-statistics",
       "rows": 500000,
-      "bytes": 3660856,
-      "sha256": "151ca8162100f8c62d3073c52f0c01437685f768eefe407cbd8bd48c403dfb9d"
+      "bytes": 3657795,
+      "sha256": "a1790b48b93236cee4b8d44b5f868d63d27dc5908e4b3b47157d41f32e548dac"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=nhs-workforce-statistics/part-001.parquet",
       "source": "nhs-digital",
       "area": "nhs-workforce-statistics",
-      "rows": 193745,
-      "bytes": 1208584,
-      "sha256": "55a3259de61c7b07bde9057f7e584ac620e0ec7cd32b0826fd65b99bd7b27407"
+      "rows": 500000,
+      "bytes": 2497040,
+      "sha256": "e7d0756bb3a00353d81eb9aebee5b9314858d5e28c7ed4dc72dccfec2432cdf2"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-workforce-statistics/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "rows": 500000,
+      "bytes": 2305628,
+      "sha256": "dc6dcfffedd87c623e453e95fb16c5345a8c0318d509718ac67e2f58bae9e338"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-workforce-statistics/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "rows": 500000,
+      "bytes": 1827322,
+      "sha256": "0145af7b8b23fd6089d6bca394c50159fd64aabb2d05125e7dd8a560d689c854"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-workforce-statistics/part-004.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "rows": 500000,
+      "bytes": 1807297,
+      "sha256": "1f61ff8e4be6d8d52cb6ec49fe08afb8c059783fbfc0e1139ebf9221883a4c80"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-workforce-statistics/part-005.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "rows": 500000,
+      "bytes": 4806413,
+      "sha256": "48246e076d4eecac73998dc45a0698051095cb258d83813775cc88a1689badb4"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-workforce-statistics/part-006.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "rows": 500000,
+      "bytes": 2198634,
+      "sha256": "7434a289226a3d9e35fac8bb1598c2cf57d7a575a8d9863b6c53e02f6eced39e"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=nhs-workforce-statistics/part-007.parquet",
+      "source": "nhs-digital",
+      "area": "nhs-workforce-statistics",
+      "rows": 85143,
+      "bytes": 673721,
+      "sha256": "516a5f70189f7a41c249a2dda126321eecfbae2106795b136a5d28c0b7afece4"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=out-of-area-placements-in-mental-health-services/part-000.parquet",
       "source": "nhs-digital",
       "area": "out-of-area-placements-in-mental-health-services",
-      "rows": 67389,
-      "bytes": 131403,
-      "sha256": "75a9e8833611a8f23f6f385dc213b6f1930b493613ec561c1030f626f79e3156"
+      "rows": 133825,
+      "bytes": 221863,
+      "sha256": "98b1706c4df714e7e3252b6ce51e6a52bb55511ee0911e638f670b241e055dd8"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=practice-level-prescribing-data/part-000.parquet",
       "source": "nhs-digital",
       "area": "practice-level-prescribing-data",
+      "rows": 500000,
+      "bytes": 1228224,
+      "sha256": "3b7a5e1b9c93e5e36d2ee1bdd437b25dfc1915347c35bca44bf1711a05297688"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=practice-level-prescribing-data/part-001.parquet",
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "rows": 500000,
+      "bytes": 1221891,
+      "sha256": "8cd88e53a77824991927848e1282b6f1e8ff8e8c5800a39ebdafab167c7ff0be"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=practice-level-prescribing-data/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "rows": 500000,
+      "bytes": 1240218,
+      "sha256": "9dd7f96fa82380bed2867a30e75a6cf9a25af53360a72de81dad2f0e29cb48a8"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=practice-level-prescribing-data/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
+      "rows": 500000,
+      "bytes": 1222981,
+      "sha256": "424f2df806cbe2ef0827fd2b4585b42e38ffd88ec28a6bce878514fa2d809d1d"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=practice-level-prescribing-data/part-004.parquet",
+      "source": "nhs-digital",
+      "area": "practice-level-prescribing-data",
       "rows": 9323,
-      "bytes": 15211,
-      "sha256": "869d113cab97243632fba879586c32a28a67eb7d2dbbe1370dd5f62a4c0c2995"
+      "bytes": 34396,
+      "sha256": "d32e5bb03d8852ac0b53e47e2bbe8092eeefb6acc32c7f6acdf9a8b42adc94fc"
     },
     {
       "path": "data/tidy/source=nhs-digital/area=prescribing-costs-in-hospitals-and-the-community/part-000.parquet",
@@ -6427,9 +6963,97 @@
       "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-001.parquet",
       "source": "nhs-digital",
       "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
-      "rows": 425147,
-      "bytes": 1123559,
-      "sha256": "7f22841cb08dabc29d9db062a6c6140a732b0ba23e63873c73e566220f583d53"
+      "rows": 500000,
+      "bytes": 1311461,
+      "sha256": "4b68ecc775bd0a4493a6e7f1d8d28c0f47a05536a4837955cc08d00e63bc965a"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-002.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1342702,
+      "sha256": "ca488c6e04c2f11f5c14d8466538841768fe85ba4f6862e3e9d3d1e86f54cda5"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-003.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1413251,
+      "sha256": "d7d31920477f5c49dd6197d517b8736d41ef4de95659baa39f6a0607d846f516"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-004.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1265729,
+      "sha256": "e9b67c82f0c838879f2c56d1850a9111be9bbd985189e6bcfe56eef969388f3e"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-005.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1243365,
+      "sha256": "700d06faeb4594c3cbd8edd0db4c882ba325aa25a9a605bffb426d94ad28c07a"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-006.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1132285,
+      "sha256": "1685ae1477976eb63be4bff08ebe5a84273753041e006ba1f33c0f65b1e1b777"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-007.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1343656,
+      "sha256": "815fe55dee487627ee7f43a7c16a1e4705eeee5a47a6094f9f169ec35a5db2c4"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-008.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1143519,
+      "sha256": "e8f6b74eb0006a2daadf43cae2071f02620eef90c6b5de9ddeb1ba1794cb35df"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-009.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 842294,
+      "sha256": "d8662e5b8e8a7e1c957d206bf0d49dc9f9ad3eda4814d96c3df66493c4737ec6"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-010.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1095155,
+      "sha256": "5baadc104bb0be2e230489538373386b29f625be637accfa96ba8f0a3525556e"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-011.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 500000,
+      "bytes": 1274449,
+      "sha256": "f26aa870bdeaf084268f2919e41d7405031cb7a325b7274be7fab18a0186c398"
+    },
+    {
+      "path": "data/tidy/source=nhs-digital/area=quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/part-012.parquet",
+      "source": "nhs-digital",
+      "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+      "rows": 156322,
+      "bytes": 345702,
+      "sha256": "e7bfc2dd544e542681ebe593379a0996d7290abf74c45623e2c8dfe5b94ec8db"
     },
     {
       "path": "data/tidy/source=nhs-england/area=2-hour-urgent-community-response/part-000.parquet",
@@ -6451,9 +7075,9 @@
       "path": "data/tidy/source=nhs-england/area=ae-waiting-times-and-activity/part-000.parquet",
       "source": "nhs-england",
       "area": "ae-waiting-times-and-activity",
-      "rows": 104106,
-      "bytes": 383344,
-      "sha256": "4f565f6b6d2442b3e008ad71dc5cc472a4bf0f561d9b64d3db710f704b90c4f6"
+      "rows": 104507,
+      "bytes": 383488,
+      "sha256": "a8b04465c3ea69c8e06921daf3d9d41ed6f715421dc51362abb7ba2204668aac"
     },
     {
       "path": "data/tidy/source=nhs-england/area=ambulance-quality-indicators/part-000.parquet",
@@ -7083,9 +7707,9 @@
       "path": "data/tidy/source=nhs-england/area=winter-daily-sitreps/part-000.parquet",
       "source": "nhs-england",
       "area": "winter-daily-sitreps",
-      "rows": 21237,
-      "bytes": 47188,
-      "sha256": "3b13b8ccdf518e891512a1443616acc63c58eb8feb63f5a5ed8f6cf527e0970b"
+      "rows": 21370,
+      "bytes": 46217,
+      "sha256": "04ffce7e4236d50fa031a3b0223247df01a2754c6f72f1b34afd970b72b45f2e"
     },
     {
       "path": "data/tidy/source=nhsbsa/area=childhood-seasonal-influenza-vaccination-service-historic-report-pharmacy-contractors/part-000.parquet",
@@ -7324,40 +7948,40 @@
       "source": "ohid-fingertips",
       "area": "general-practice",
       "rows": 5586,
-      "bytes": 149583,
-      "sha256": "4f1f438e1d5bb9be4d21f2cf7f4403d4a59ff7609fc22d6f73cfc4a875be5326"
+      "bytes": 149577,
+      "sha256": "afd2a129ace7fb1a18f445fd4e2d752f4970bb494cfd701cf3928a9ee29ead60"
     },
     {
       "path": "data/tidy/source=ohid-fingertips/area=mortality-profile/part-000.parquet",
       "source": "ohid-fingertips",
       "area": "mortality-profile",
       "rows": 51561,
-      "bytes": 1347734,
-      "sha256": "f7d498ddd7ab2ac244e88eaa4a4ac63c59322c6f6b153850a92c01ceecb6c6a6"
+      "bytes": 1347724,
+      "sha256": "a408f3ebd51e70da6fa98655ad211fd72499f2e2115027adbc4d63782a2bcf83"
     },
     {
       "path": "data/tidy/source=ohid-fingertips/area=obesity-physical-activity-nutrition/part-000.parquet",
       "source": "ohid-fingertips",
       "area": "obesity-physical-activity-nutrition",
       "rows": 6885,
-      "bytes": 156665,
-      "sha256": "97a7a952039f308b49fe9ab34db5129fb115ba36e7b4269e8145e029aafa6132"
+      "bytes": 156666,
+      "sha256": "d6996b0b4e9c53c109f25d300260e830e5e65be98e16056d157a06308a9f2ade"
     },
     {
       "path": "data/tidy/source=ohid-fingertips/area=sexualhealth/part-000.parquet",
       "source": "ohid-fingertips",
       "area": "sexualhealth",
       "rows": 12850,
-      "bytes": 332334,
-      "sha256": "289b001ccf5bbc531dcd86166316795038fa215fccacdee9014838d29119111c"
+      "bytes": 332328,
+      "sha256": "ee2050068cb2f01b79cff3bd4a1bd7d79ada3644663d363b99015f2f57885111"
     },
     {
       "path": "data/tidy/source=ohid-fingertips/area=wider-determinants/part-000.parquet",
       "source": "ohid-fingertips",
       "area": "wider-determinants",
       "rows": 9933,
-      "bytes": 225640,
-      "sha256": "8f8b1e6e23d7f2403afd8114eeac7d590836e8d0d50da5f2c95b442c6c588ad1"
+      "bytes": 225631,
+      "sha256": "dae3b04cf3e21ac637832a97475ae33ec5d08309f8ef2495d057a155c2021f5c"
     },
     {
       "path": "data/tidy/source=ons/area=ons/part-000.parquet",
@@ -7419,9 +8043,9 @@
       "path": "data/tidy/source=ukhsa/area=oral-health-surveys/part-000.parquet",
       "source": "ukhsa",
       "area": "oral-health-surveys",
-      "rows": 88302,
-      "bytes": 256620,
-      "sha256": "6e1c93ece626ee7eb4811c04738ec18f8807f48a672cee3bb2196f5934fc7bd5"
+      "rows": 89653,
+      "bytes": 250132,
+      "sha256": "e5809373d8dd551a603514728da1c1b7dfb4b8942aaf5feb6fc6396b4563f69b"
     },
     {
       "path": "data/tidy/source=ukhsa/area=vaccine-coverage-hpv/part-000.parquet",
@@ -7448,8 +8072,8 @@
       "sha256": "734d695b6c67706e2dceb7956f10e245152ac13e3c851210b2761a58a72bc8bf"
     }
   ],
-  "raw_file_count": 388,
-  "rows": 31134182,
+  "raw_file_count": 395,
+  "rows": 63748598,
   "schema": [
     "source",
     "area",
@@ -7494,7 +8118,7 @@
   "sources": {
     "nhs-england": {
       "status": "ok",
-      "rows": 17450977,
+      "rows": 17451511,
       "datasets": 103,
       "periods": [
         "2012-13 Q4",
@@ -7812,7 +8436,7 @@
     },
     "ukhsa": {
       "status": "ok",
-      "rows": 258649,
+      "rows": 260000,
       "datasets": 10,
       "periods": [
         "2024",
@@ -7924,7 +8548,7 @@
     },
     "nhs-digital": {
       "status": "ok",
-      "rows": 4000000,
+      "rows": 36612531,
       "datasets": 137,
       "periods": [
         "2007-2017",
@@ -8082,9 +8706,9 @@
       "notes": [
         "Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.",
         "Data is published under the Open Government Licence v3.0 (OGL).",
-        "The direct Cloudflare challenge did not clear; discovery read 42 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs.",
-        "1 blocked item(s) recorded; see blocked list and docs/sources.md.",
-        "row cap reached; 260,205 rows were not added"
+        "Per-file tidy row cap: 1,000,000 rows; no source row cap. 20 file(s) reached the per-file cap.",
+        "7 file(s) were downloaded through the plain HTTP streaming fallback after the browser download failed; see fallback_downloads.",
+        "The direct Cloudflare challenge did not clear; discovery read 42 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs."
       ],
       "license": "Open Government Licence v3.0 (OGL)",
       "method": "playwright-chromium",
@@ -8271,15 +8895,17 @@
       "area": "adult-social-care-activity-and-finance-report",
       "dataset": "csv-data-pack-2023-24-v2",
       "period": "2023-24",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 344565,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip"
       ],
-      "file_sha256": [],
-      "status": "failed",
-      "note": "HTTP 503 browser challenge or access block for https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip",
+      "file_sha256": [
+        "349a5caf7662823f3f3e2275e96eb6317a07588afc4557447b7f160b274a38e8"
+      ],
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/adult-social-care-activity-and-finance-report/2023-24",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8288,17 +8914,17 @@
       "area": "adult-social-care-activity-and-finance-report",
       "dataset": "data-quality-summary-2023-24",
       "period": "2023-24",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 411,
+      "rows_in": 426,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/D9/4B05F6/Data%20Quality%20Summary%202023-24.xlsx"
       ],
       "file_sha256": [
         "5f488f3c68fa31f7bb68e739edc6aa9fc422fb4bea936b29c01bb2bc1b1b9acb"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title: no numeric metric columns; SALT DQ Summary: no numeric metric columns; ASC-FR DQ Summary: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/adult-social-care-activity-and-finance-report/2023-24",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8326,7 +8952,7 @@
       "area": "appointments-in-general-practice",
       "dataset": "appointments-gp-actual-duration-csv-oct-26",
       "period": "2026-10",
-      "rows": 330892,
+      "rows": 591097,
       "rows_in": 591097,
       "metrics": 1,
       "source_urls": [
@@ -8345,15 +8971,17 @@
       "area": "appointments-in-general-practice",
       "dataset": "appointments-gp-daily-csv-oct-26",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 1000001,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/ED/E0EA85/Appointments_GP_Daily_CSV_Oct_26.zip"
       ],
-      "file_sha256": [],
-      "status": "skipped_oversize",
-      "note": "over the 50 MB file guard; listed as a gap (file is 55401449 bytes, over the 52428800 byte limit)",
+      "file_sha256": [
+        "028d628bc26ec7fa24ca0193faeecce4f52ce161feda0d36dbdbebfda33f5cc3"
+      ],
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8362,17 +8990,17 @@
       "area": "appointments-in-general-practice",
       "dataset": "appointments-gp-national-categories-csv-oct-26",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 1000001,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/3A/5C65B7/Appointments_GP_National_Categories_CSV_Oct_26.zip"
       ],
       "file_sha256": [
         "256d48f47bba1f1242eb8ccbd3863e70dc5f8aacf17a4fd1e30ed09ba8da9684"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8381,17 +9009,17 @@
       "area": "appointments-in-general-practice",
       "dataset": "appointments-gp-regional-csv-oct-26",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 723096,
+      "rows_in": 723096,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/50/D19C9C/Appointments_GP_Regional_CSV_Oct_26.zip"
       ],
       "file_sha256": [
         "0472a1c5a574a9137f65739b3d3f61c3d517fc7d224f634c236324f04f297afe"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8438,17 +9066,17 @@
       "area": "appointments-in-general-practice",
       "dataset": "gpad-annex1-practice-level-breakdown-summary-october-2026",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 689074,
+      "rows_in": 73189,
+      "metrics": 41,
       "source_urls": [
         "https://files.digital.nhs.uk/E5/1B793E/GPAD_Annex1_Practice_Level_Breakdown_Summary_October_2026.xlsx"
       ],
       "file_sha256": [
         "79e6471f37c4730251340037d8d569978eaebd81099f6818e34a2b377885470c"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title sheet: no header row found; Official Statistics in Developm: no header row found; Data Quality: no header row found",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8457,17 +9085,17 @@
       "area": "appointments-in-general-practice",
       "dataset": "national-overview",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 53687,
+      "rows_in": 53687,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/C6/20B72B/National_Overview.csv"
       ],
       "file_sha256": [
         "111e62cbf7e45d15be5195945f04b6dcd2db4688360a8f9b5e36c173b345cb55"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8495,15 +9123,17 @@
       "area": "appointments-in-general-practice",
       "dataset": "pcn-granular",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 341143,
+      "rows_in": 341143,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/31/50E15C/PCN_GRANULAR.csv"
       ],
-      "file_sha256": [],
-      "status": "skipped_oversize",
-      "note": "over the 50 MB file guard; listed as a gap (file is 64505577 bytes, over the 52428800 byte limit)",
+      "file_sha256": [
+        "e45471bce6312675e88a4d61e450a8e0730fd0c62832f03e48646a7d48266424"
+      ],
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8512,17 +9142,17 @@
       "area": "appointments-in-general-practice",
       "dataset": "practice-level-crosstab-oct-26",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 1000001,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/83/F0D40D/Practice_Level_Crosstab_Oct_26.zip"
       ],
       "file_sha256": [
         "7e610953459eb63106a4f2656463ae037f5e60a3089299553c48fff2380d9882"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Mapping.csv: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8531,17 +9161,17 @@
       "area": "community-services-statistics-for-children-young-people-and-adults",
       "dataset": "csds-exp-metadata-v3-2",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 117,
+      "rows_in": 108,
+      "metrics": 5,
       "source_urls": [
         "https://files.digital.nhs.uk/0C/7E779B/csds-exp-metadata-v3-2.xlsx"
       ],
       "file_sha256": [
         "1b181ed8ba7fed221d9bee760870515a8dd865974ce6247fc69f7b24e1b4b4f7"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Cover: no numeric metric columns; Notes: no numeric metric columns; Table 1a Field names: no numeric metric columns; Table 1b Dimensions: no numeric metric columns; Table 1c Counts: no numeric metric columns; Monthly HV Data Measures: no numeric metric columns; Glossary: no numeric metric columns; Monthly Core Data Measures old: no numeric metric columns; Table 1b Dimensions old: no numeric metric columns; Table 3: no numeric metric columns; Table 4 Counts wking: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/community-services-statistics-for-children-young-people-and-adults/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8550,17 +9180,17 @@
       "area": "community-services-statistics-for-children-young-people-and-adults",
       "dataset": "csds-oct26-exp-prov-data",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 210672,
+      "metrics": 742,
       "source_urls": [
         "https://files.digital.nhs.uk/38/BA0840/csds-oct26-exp-prov-data.zip"
       ],
       "file_sha256": [
         "a6a50d3e104c7e09ec1b0303631a566cf74a0d5e00be0040916db371d47e7116"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/community-services-statistics-for-children-young-people-and-adults/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8569,17 +9199,17 @@
       "area": "community-services-statistics-for-children-young-people-and-adults",
       "dataset": "csds-sep26-exp-core-data",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 210315,
+      "metrics": 742,
       "source_urls": [
         "https://files.digital.nhs.uk/5B/94EA24/csds-sep26-exp-core-data.zip"
       ],
       "file_sha256": [
         "b6b0bf57b9fe0a4f66f17cfa50548591766d4606bb9d775db851629981ad03fb"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/community-services-statistics-for-children-young-people-and-adults/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8588,17 +9218,17 @@
       "area": "community-services-statistics-for-children-young-people-and-adults",
       "dataset": "csds-sep26-exp-dq",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 162111,
+      "rows_in": 54037,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/76/4B97AB/csds-sep26-exp-dq.csv"
       ],
       "file_sha256": [
         "e9720a66e733958853248de3a29bb196f837977b5a992b4e0b9b3bcb9aa0fcd9"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/community-services-statistics-for-children-young-people-and-adults/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8607,17 +9237,17 @@
       "area": "community-services-statistics-for-children-young-people-and-adults",
       "dataset": "csds-sep26-exp-hv-data",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 10588,
+      "rows_in": 10752,
+      "metrics": 52,
       "source_urls": [
         "https://files.digital.nhs.uk/1D/98B480/csds-sep26-exp-hv-data.csv"
       ],
       "file_sha256": [
         "074b7f600c4ad19e8180a4edafb1f983b0180db974d743dbb35a1c5888c190dd"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/community-services-statistics-for-children-young-people-and-adults/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8645,17 +9275,17 @@
       "area": "general-and-personal-medical-services",
       "dataset": "gpwindividualcsv-102026",
       "period": "2026-10-31",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 625903,
+      "rows_in": 210037,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/D1/49505A/GPWIndividualCSV.102026.zip"
       ],
       "file_sha256": [
         "a7294acb7c94a2468e55acb6c080f17a0719ab68e9cb432ac69c0761c14f3eaf"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "0.General Practice Individual-Level CSV. Overall Definitions.xlsx: Individual-level CSV Definition: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/general-and-personal-medical-services/31-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8664,17 +9294,17 @@
       "area": "general-and-personal-medical-services",
       "dataset": "gpwpracticecsv-102026",
       "period": "2026-10-31",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 5395,
+      "metrics": 186,
       "source_urls": [
         "https://files.digital.nhs.uk/4E/5C99DF/GPWPracticeCSV.102026.zip"
       ],
       "file_sha256": [
         "f35673ea9fb6b3a4e4cab7be90d1577f2c856977266bb26a9847ce1a866102cc"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/general-and-personal-medical-services/31-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8721,17 +9351,17 @@
       "area": "hospital-accident--emergency-activity",
       "dataset": "ae-2526-ecds-open-data-csv",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 448109,
+      "rows_in": 448092,
+      "metrics": 96,
       "source_urls": [
         "https://files.digital.nhs.uk/C0/04ACD8/AE_2526_ECDS_open_data_csv.csv"
       ],
       "file_sha256": [
         "2292658eb43f11672c87f06e06a4a21fc8b69c0d5b5101469501bb7ae344b432"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-accident--emergency-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8740,15 +9370,17 @@
       "area": "hospital-accident--emergency-activity",
       "dataset": "ae-2526-ecds-pla-output",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 189821,
+      "rows_in": 422229,
+      "metrics": 167,
       "source_urls": [
         "https://files.digital.nhs.uk/A4/F3A6CF/AE_2526_ECDS_pla_output.csv"
       ],
-      "file_sha256": [],
-      "status": "skipped_oversize",
-      "note": "over the 50 MB file guard; listed as a gap (file is 60846489 bytes, over the 52428800 byte limit)",
+      "file_sha256": [
+        "85cf6c23704f445027be84fc7144d95e09e1f3b0d2a6adf51460150888fd0b76"
+      ],
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-accident--emergency-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8767,7 +9399,7 @@
         "192f5522f2b7a0a98c5895a1790cb1a52b139e1e018dd325e8a57e063a8bbddf"
       ],
       "status": "empty",
-      "note": "Front Sheet: no header row found; Version History: no numeric metric columns; Table Descriptions: no numeric metric columns; Technical Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns; Measure Descriptions-PLA: no numeric metric columns; CQI Descriptions: no numeric metric columns",
+      "note": "Front Sheet: no header row found; Version History: no numeric metric columns; Table Descriptions: no numeric metric columns; Technical Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns; Measure Descriptions-PLA: no numeric metric columns; CQI Descriptions: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-accident--emergency-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8776,17 +9408,17 @@
       "area": "hospital-accident--emergency-activity",
       "dataset": "ae2526-cqi-open-data-ar",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 46266,
+      "rows_in": 46266,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/96/785BF6/AE2526_CQI_Open_Data_AR.csv"
       ],
       "file_sha256": [
         "fd14ae027dd6392bb947e741b6d06d3be4edf012c92cd7b7e51aaac2a379d217"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-accident--emergency-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8814,17 +9446,17 @@
       "area": "hospital-accident--emergency-activity",
       "dataset": "ae2526-ecds-national-data-tables",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 447309,
+      "rows_in": 222999,
+      "metrics": 179,
       "source_urls": [
         "https://files.digital.nhs.uk/70/666D19/AE2526_ECDS_National_Data_Tables.xlsx"
       ],
       "file_sha256": [
         "40251b4d03436ccccddde597b16c6e4fe11abfd9307834cfc0ef726a74d5f279"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title Page: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-accident--emergency-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8909,17 +9541,17 @@
       "area": "hospital-admitted-patient-care-activity",
       "dataset": "hosp-epis-stat-admi-diag-2025-26",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 509037,
+      "rows_in": 509621,
+      "metrics": 2,
       "source_urls": [
         "https://files.digital.nhs.uk/8B/C76110/hosp-epis-stat-admi-diag-2025-26.csv"
       ],
       "file_sha256": [
         "18d993d31a99205c7642087964d19641379ec6879d6e5f609a7286e5e9e7426a"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -8928,17 +9560,17 @@
       "area": "hospital-admitted-patient-care-activity",
       "dataset": "hosp-epis-stat-admi-diag-imd-2025-26-tab",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 20875,
+      "metrics": 87,
       "source_urls": [
         "https://files.digital.nhs.uk/93/0AF1FC/hosp-epis-stat-admi-diag-imd-2025-26-tab.xlsx"
       ],
       "file_sha256": [
         "bac11bdad87fc3f229c3eecfe1cbf49d66ec84a64d6fa3386377f38396836812"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Diagnosis Introduction: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9042,17 +9674,17 @@
       "area": "hospital-admitted-patient-care-activity",
       "dataset": "hosp-epis-stat-admi-pla-2025-26",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 199349,
+      "rows_in": 68294,
+      "metrics": 579,
       "source_urls": [
         "https://files.digital.nhs.uk/59/6F78FA/hosp-epis-stat-admi-pla-2025-26.csv"
       ],
       "file_sha256": [
         "4ce17f22159058d6226a740546b60c677c6f354325802c7a8252e9663b26f466"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9061,17 +9693,17 @@
       "area": "hospital-admitted-patient-care-activity",
       "dataset": "hosp-epis-stat-admi-proc-2025-26",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 367088,
+      "rows_in": 367255,
+      "metrics": 2,
       "source_urls": [
         "https://files.digital.nhs.uk/F8/2E9779/hosp-epis-stat-admi-proc-2025-26.csv"
       ],
       "file_sha256": [
         "1e6e0206cdad85635f5ebcdaf34e792784df4e4ba323c31b83972e5f450ec03b"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9080,17 +9712,17 @@
       "area": "hospital-admitted-patient-care-activity",
       "dataset": "hosp-epis-stat-admi-proc-2025-26-tab",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 738515,
+      "rows_in": 19577,
+      "metrics": 77,
       "source_urls": [
         "https://files.digital.nhs.uk/42/F2F800/hosp-epis-stat-admi-proc-2025-26-tab.xlsx"
       ],
       "file_sha256": [
         "f277f947067f88ab06efec5a20ce22e468568b895c8ccb3b981e5ec5b2be2f32"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Procedure Introduction: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9327,17 +9959,17 @@
       "area": "hospital-outpatient-activity",
       "dataset": "hosp-epis-stat-outp-pla-2025-26-tab",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 44906,
+      "rows_in": 55845,
+      "metrics": 76,
       "source_urls": [
         "https://files.digital.nhs.uk/5D/654D5E/hosp-epis-stat-outp-pla-2025-26-tab.csv"
       ],
       "file_sha256": [
         "7c13d989f5d099ad98893631900a4af1885e78d36bbc7c15ccfdbbf090de9afc"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-outpatient-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9365,17 +9997,17 @@
       "area": "hospital-outpatient-activity",
       "dataset": "hosp-epis-stat-outp-prim-diag-main-proc-2025-26-data",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 67863,
+      "rows_in": 67863,
+      "metrics": 8,
       "source_urls": [
         "https://files.digital.nhs.uk/42/EC1267/hosp-epis-stat-outp-prim-diag-main-proc-2025-26-data.csv"
       ],
       "file_sha256": [
         "4a5b69308eccd9e44aec3c671ddde710626a20198e74832468684efb15542075"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/hospital-outpatient-activity/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9422,17 +10054,17 @@
       "area": "mental-health-services-monthly-statistics",
       "dataset": "dq-coverage-octperf-2026",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 5376,
+      "rows_in": 25315,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/99/E7935A/DQ_coverage_OctPerf_2026.csv"
       ],
       "file_sha256": [
         "c2464b3641b4142ce1a2ba47584d0887424e3169750575d0eb2db9b8c391851e"
       ],
-      "status": "empty",
-      "note": "csv: no numeric metric columns",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9441,17 +10073,17 @@
       "area": "mental-health-services-monthly-statistics",
       "dataset": "dq-vodim-octperf-2026",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 32328,
+      "rows_in": 87898,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/1A/24B355/DQ_vodim_OctPerf_2026.csv"
       ],
       "file_sha256": [
         "cf4c0b187843d10845aba3d13f390c54b987042eec051163b3c6ad91df312796"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9460,9 +10092,9 @@
       "area": "mental-health-services-monthly-statistics",
       "dataset": "mhsds-ascof-octperf-2026",
       "period": "2026-10",
-      "rows": 45475,
+      "rows": 66117,
       "rows_in": 80750,
-      "metrics": 4,
+      "metrics": 12,
       "source_urls": [
         "https://files.digital.nhs.uk/01/60DDE5/MHSDS%20ASCOF_OctPerf_2026.zip"
       ],
@@ -9517,17 +10149,17 @@
       "area": "mental-health-services-monthly-statistics",
       "dataset": "mhsds-data-oaps-octperf-2026",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 115402,
+      "rows_in": 1158346,
+      "metrics": 64,
       "source_urls": [
         "https://files.digital.nhs.uk/65/822A18/MHSDS%20Data_OAPs_OctPerf_2026.zip"
       ],
       "file_sha256": [
         "ffe0c22ffc0094d2f512c083f55039bb7f0153fbb94688e85277cb44a226ff0f"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9536,17 +10168,17 @@
       "area": "mental-health-services-monthly-statistics",
       "dataset": "mhsds-data-octperf-2026",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 170066,
+      "rows_in": 810003,
+      "metrics": 110,
       "source_urls": [
         "https://files.digital.nhs.uk/68/5BC959/MHSDS%20Data_OctPerf_2026.zip"
       ],
       "file_sha256": [
         "3500749e7f3d0eb072d3e54e353112f9aa582e9804607be19acdb498714a45f5"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9584,7 +10216,7 @@
         "cccced77c9f01a04d674b369059635540ec8195d44549187b6fe8820109102fd"
       ],
       "status": "empty",
-      "note": "csv: no numeric metric columns",
+      "note": "csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9593,17 +10225,17 @@
       "area": "mental-health-services-monthly-statistics",
       "dataset": "mhsds-oaps-time-series-apr-2023-oct-2026-perf",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 440554,
+      "rows_in": 590301,
+      "metrics": 21,
       "source_urls": [
         "https://files.digital.nhs.uk/DE/F96AD6/MHSDS%20OAPs_Time_Series_Apr_2023_Oct_2026_Perf.zip"
       ],
       "file_sha256": [
         "45ea127916a79671dc435725eb5c38ace3fcb9f209a62564f1263944cf77f8e7"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9612,17 +10244,17 @@
       "area": "mental-health-services-monthly-statistics",
       "dataset": "mhsds-time-series-data-apr-2016-oct-perf-2026",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 907513,
+      "rows_in": 3351934,
+      "metrics": 34,
       "source_urls": [
         "https://files.digital.nhs.uk/99/9DFB5B/MHSDS%20Time_Series_data_Apr_2016_Oct_Perf_2026.zip"
       ],
       "file_sha256": [
         "b5ee31ffb7e4c9e8e49be9a708a9018729916f0ad6de96bb08a4c7d97120b762"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9650,17 +10282,17 @@
       "area": "nhs-dental-statistics",
       "dataset": "dental-activity-201819-202223",
       "period": "2022-23",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 500001,
+      "metrics": 2,
       "source_urls": [
         "https://files.digital.nhs.uk/F0/8E411F/dental_activity_201819_202223.zip"
       ],
       "file_sha256": [
         "cc8a5a5a6873182a624d881261c53236db998feb40ecd936766df5daf8d22b71"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-dental-statistics/2022-23-annual-report",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9688,17 +10320,17 @@
       "area": "nhs-dental-statistics",
       "dataset": "dental-mapping-2023-v2",
       "period": "2022-23",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 87093,
+      "rows_in": 87093,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/47/8A88C0/dental_mapping_2023_v2.csv"
       ],
       "file_sha256": [
         "feaf76589fe1d7667eec7ec61496ccbc7f6a59e6cb9a5debe4dba0e4703c3f99"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-dental-statistics/2022-23-annual-report",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9745,15 +10377,17 @@
       "area": "nhs-dental-statistics",
       "dataset": "dental-patients-seen-201819-202324-v2",
       "period": "2022-23",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 515785,
+      "metrics": 2,
       "source_urls": [
         "https://files.digital.nhs.uk/80/CC5AD6/dental_patients_seen_201819_202324_v2.zip"
       ],
-      "file_sha256": [],
-      "status": "skipped_oversize",
-      "note": "over the 50 MB file guard; listed as a gap (file is 89202738 bytes, over the 52428800 byte limit)",
+      "file_sha256": [
+        "068191b8a24230c86d9337f48208497cf744db8ea826c4d5cf3c89a3288d485b"
+      ],
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-dental-statistics/2022-23-annual-report",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9819,17 +10453,17 @@
       "area": "nhs-dental-statistics",
       "dataset": "geo-dental-clinical-201819-2022223-v2",
       "period": "2022-23",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 1000001,
+      "metrics": 33,
       "source_urls": [
         "https://files.digital.nhs.uk/23/087109/geo_dental_clinical_201819_2022223_v2.zip"
       ],
       "file_sha256": [
         "2631b351a9eb6c7e70aa24996af6fb1b8d1e84dca86650205ffcf673b42ce993"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-dental-statistics/2022-23-annual-report",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9857,17 +10491,17 @@
       "area": "nhs-dental-statistics",
       "dataset": "geo-dental-patients-seen-201819-202324-v2",
       "period": "2022-23",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 353761,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/D4/F683BC/geo_dental_patients_seen_201819_202324_v2.zip"
       ],
       "file_sha256": [
         "e1f616c1ee56340e8fd9cea7482692efc1e5c48596a820503dce1e24239d6799"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-dental-statistics/2022-23-annual-report",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9933,17 +10567,17 @@
       "area": "nhs-outcomes-framework",
       "dataset": "nhs-out-fram-feb-25-csv",
       "period": "2025-02",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 108293,
+      "metrics": 90,
       "source_urls": [
         "https://files.digital.nhs.uk/F8/54FE91/nhs-out-fram-feb-25-csv.zip"
       ],
       "file_sha256": [
         "127d9472bffadf81ea58627c12ea267890e9d102dc6eee4ec16732b3b308bbf2"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-outcomes-framework/february-2025",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -9952,17 +10586,17 @@
       "area": "nhs-outcomes-framework",
       "dataset": "nhs-out-fram-feb-25-xlsx",
       "period": "2025-02",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 102631,
+      "metrics": 96,
       "source_urls": [
         "https://files.digital.nhs.uk/03/3E72A7/nhs-out-fram-feb-25-xlsx.zip"
       ],
       "file_sha256": [
         "8cc4d166fb1d83df6538aa1431c4b4f5396b97bdaa0c35f98d268c3b1d423cb1"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "NHSOF_3a_I00711_D.xlsx: Title sheet: no numeric metric columns; NHSOF_3a_I00711_D.xlsx: Notes and definitions: no header row found; NHSOF_5.1_I00675_D.xlsx: Title sheet: no numeric metric columns; NHSOF_5.1_I00675_D.xlsx: Notes and definitions: no numeric metric columns; NHSOF_2.3.i_I00708_D.xlsx: Title sheet: no numeric metric columns; NHSOF_2.3.i_I00708_D.xlsx: Notes and definitions: no header row found; stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-outcomes-framework/february-2025",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10009,17 +10643,17 @@
       "area": "nhs-staff-earnings-estimates",
       "dataset": "monthly-earnings-estimates-to-september-2026-nhs-support-orgs-and-central-bodies-csv",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 189867,
+      "rows_in": 63289,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/BD/87C181/Monthly%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20CSV.csv"
       ],
       "file_sha256": [
         "6ce3d0837a862665177aa68f3fbc4661936f3691af2151e5bafbebd24b6c076a"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-staff-earnings-estimates/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10028,17 +10662,17 @@
       "area": "nhs-staff-earnings-estimates",
       "dataset": "monthly-earnings-estimates-to-september-2026-nhs-trusts-and-other-core-orgs-csv",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 232470,
+      "rows_in": 77490,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/BE/2A4328/Monthly%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv"
       ],
       "file_sha256": [
         "50b2733b8d45c6b8656927e37cd94d1a8ffe87c65698cc60206b3a77b452e9f7"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-staff-earnings-estimates/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10066,17 +10700,17 @@
       "area": "nhs-staff-earnings-estimates",
       "dataset": "monthly-non-basic-pay-to-september-2026-nhs-trusts-and-other-core-orgs-csv",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 130179,
+      "rows_in": 43393,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/97/E9245E/Monthly%20Non%20Basic%20Pay%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv"
       ],
       "file_sha256": [
         "de1519dc05d00f24e6e54463c1a906d2fe5b4a0ae420fb473468117ffc97d962"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-staff-earnings-estimates/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10085,9 +10719,9 @@
       "area": "nhs-staff-earnings-estimates",
       "dataset": "nhs-staff-annual-earnings-estimates-to-september-2026-nhs-support-orgs-and-central-bodies-tables",
       "period": "2026-09",
-      "rows": 19116,
-      "rows_in": 528,
-      "metrics": 229,
+      "rows": 19118,
+      "rows_in": 560,
+      "metrics": 230,
       "source_urls": [
         "https://files.digital.nhs.uk/15/1A7B26/NHS%20Staff%20Annual%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20Tables.xlsx"
       ],
@@ -10095,7 +10729,7 @@
         "8f5c8cc8cdaeced909087b1cb690aae9f9493b69f634d1ecbc7f734ca1184392"
       ],
       "status": "ok",
-      "note": "Title sheet: no numeric metric columns",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-staff-earnings-estimates/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10104,9 +10738,9 @@
       "area": "nhs-staff-earnings-estimates",
       "dataset": "nhs-staff-annual-earnings-estimates-to-september-2026-nhs-trusts-and-other-core-orgs-tables",
       "period": "2026-09",
-      "rows": 23614,
-      "rows_in": 528,
-      "metrics": 231,
+      "rows": 23616,
+      "rows_in": 560,
+      "metrics": 232,
       "source_urls": [
         "https://files.digital.nhs.uk/38/63D166/NHS%20Staff%20Annual%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20Tables.xlsx"
       ],
@@ -10114,7 +10748,7 @@
         "8c795a61e63a7a5ede9e074e2280b3c5528b121d01e5c32f8cfea75fea517233"
       ],
       "status": "ok",
-      "note": "Title sheet: no numeric metric columns",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-staff-earnings-estimates/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10142,17 +10776,17 @@
       "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
       "dataset": "nhstalkingtherapies-month-oct-2026-activity-performance",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 78579,
+      "rows_in": 318539,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/35/7567CA/nhstalkingtherapies_month_oct_2026_activity_performance.csv"
       ],
       "file_sha256": [
         "4be91ba0f17a2719b590ddadd2dc94dd18940bf5c6783c0ffabb9fde0d8fe5e8"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-monthly-statistics-including-employment-advisors/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10161,17 +10795,17 @@
       "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
       "dataset": "nhstalkingtherapies-month-oct-2026-ea-performance",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 27423,
+      "rows_in": 116311,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/F6/049063/nhstalkingtherapies_month_oct_2026_ea_performance.csv"
       ],
       "file_sha256": [
         "d4fb425b34e1129a2df890099afa2b3eed529476c0ccdb0a9d9215bce9942281"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-monthly-statistics-including-employment-advisors/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10199,17 +10833,17 @@
       "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
       "dataset": "nhstalkingtherapies-time-series-oct-2025-oct-2026-key-measures",
       "period": "2026-10",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 61428,
+      "rows_in": 187110,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/4F/7FE260/nhstalkingtherapies_time_series_oct_2025_oct_2026_key_measures.csv"
       ],
       "file_sha256": [
         "6f34191c9ff9d1d7ee210d4d64342279f86588324905f4d58ecf074d1a109adc"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-monthly-statistics-including-employment-advisors/performance-october-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10228,7 +10862,7 @@
         "1f787f9e7f41cf154683023558f7891eebd985048d24b7b86571a763b8f6ae14"
       ],
       "status": "empty",
-      "note": "Title sheet: no header row found; Notes and definitions: no numeric metric columns; DQ Annex - Core NHS: no numeric metric columns; DQ Annex - Wider NHS: no numeric metric columns",
+      "note": "Title sheet: no header row found; Notes and definitions: no numeric metric columns; DQ Annex - Core NHS: no numeric metric columns; DQ Annex - Wider NHS: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-workforce-statistics/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10256,17 +10890,17 @@
       "area": "nhs-workforce-statistics",
       "dataset": "nhs-hchs-workforce-statistics-support-organisations-and-central-bodies-csv-data-files-september-2026",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 891393,
+      "rows_in": 445698,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/93/9007D8/NHS%20HCHS%20Workforce%20Statistics%2C%20Support%20organisations%20and%20central%20bodies%20-%20CSV%20data%20files%2C%20September%202026.zip"
       ],
       "file_sha256": [
         "321091ce3b720d708632f10de4cf1029fdb77868ccbea5c55e5b497a872ba9af"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Support 0. CSV data files description, notes and metadata.xlsx: CSV description: no numeric metric columns; Support 0. CSV data files description, notes and metadata.xlsx: CSV data items: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-workforce-statistics/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10294,17 +10928,17 @@
       "area": "nhs-workforce-statistics",
       "dataset": "nhs-hchs-workforce-statistics-trusts-and-core-organisations-csv-data-files-september-2026",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 500004,
+      "metrics": 3,
       "source_urls": [
         "https://files.digital.nhs.uk/47/42926B/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20CSV%20data%20files%2C%20September%202026.zip"
       ],
       "file_sha256": [
         "977139e67aac7e85c1fa3494be29fd954d3896212df4b9b8791155f8cf189066"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Core 0. CSV data files description, notes and metadata.xlsx: CSV description: no numeric metric columns; Core 0. CSV data files description, notes and metadata.xlsx: CSV data items: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-workforce-statistics/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10313,17 +10947,17 @@
       "area": "nhs-workforce-statistics",
       "dataset": "nhs-hchs-workforce-statistics-trusts-and-core-organisations-data-tables-september-2026",
       "period": "2026-09",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 5648,
+      "metrics": 226,
       "source_urls": [
         "https://files.digital.nhs.uk/A7/3B8037/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20data%20tables%2C%20September%202026.xlsx"
       ],
       "file_sha256": [
         "2a939a2b7012f7970601defba6415d7b6eaad29b3cb77044c462e3be0710cfd9"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-workforce-statistics/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10389,9 +11023,9 @@
       "area": "nhs-workforce-statistics",
       "dataset": "nhs-hchs-workforce-statistics-turnover-data-tables-september-2026",
       "period": "2026-09",
-      "rows": 129676,
-      "rows_in": 9280,
-      "metrics": 15,
+      "rows": 129681,
+      "rows_in": 9301,
+      "metrics": 16,
       "source_urls": [
         "https://files.digital.nhs.uk/99/7DB4D6/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20-%20data%20tables%2C%20September%202026.xlsx"
       ],
@@ -10399,7 +11033,7 @@
         "e8ce2ad58a9580f71518b15679afa56a2d5c91821861f93df2e3d59f66c02e9f"
       ],
       "status": "ok",
-      "note": "Contents: no numeric metric columns",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-workforce-statistics/september-2026",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10427,17 +11061,17 @@
       "area": "out-of-area-placements-in-mental-health-services",
       "dataset": "oaps-open-data-mar-2024",
       "period": "2024-03",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 66436,
+      "rows_in": 67428,
+      "metrics": 1,
       "source_urls": [
         "https://files.digital.nhs.uk/32/0B358C/oaps-open-data-mar-2024.csv"
       ],
       "file_sha256": [
         "801eae620198dc243b5baf19a898bd27518c87b8f60d8691b0197365b5fa66ce"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/out-of-area-placements-in-mental-health-services/march-2024",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10446,15 +11080,17 @@
       "area": "practice-level-prescribing-data",
       "dataset": "2019-12-dec",
       "period": "2019-12",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 250001,
+      "metrics": 4,
       "source_urls": [
         "https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip"
       ],
-      "file_sha256": [],
-      "status": "skipped_oversize",
-      "note": "over the 50 MB file guard; listed as a gap (file is 214337948 bytes, over the 52428800 byte limit)",
+      "file_sha256": [
+        "95c8a2e8761c5d84596e4260901f117516bc01f3ea33b2dcafb0b1bdb921f567"
+      ],
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/practice-level-prescribing-data/december-2019",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10492,7 +11128,7 @@
         "824be0ba59e6fa6586ce249455810a7889cab89d689fe14ec911cb6498b20b95"
       ],
       "status": "empty",
-      "note": "csv: no numeric metric columns",
+      "note": "csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/practice-level-prescribing-data/december-2019",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10501,15 +11137,17 @@
       "area": "practice-level-prescribing-data",
       "dataset": "t201912pdpi-bnft",
       "period": "2019-12",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 250001,
+      "metrics": 4,
       "source_urls": [
         "https://files.digital.nhs.uk/82/4A18B0/T201912PDPI%20BNFT.csv"
       ],
-      "file_sha256": [],
-      "status": "skipped_oversize",
-      "note": "over the 50 MB file guard; listed as a gap (file is 776786604 bytes, over the 52428800 byte limit)",
+      "file_sha256": [
+        "bfbc63abede381633fb607a5a20b3fe24155911e425871729aa785d4c0cdd719"
+      ],
+      "status": "ok",
+      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/practice-level-prescribing-data/december-2019",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10594,17 +11232,17 @@
       "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
       "dataset": "qof-2526-prac-dom-ach",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 411627,
+      "rows_in": 36887,
+      "metrics": 57,
       "source_urls": [
         "https://files.digital.nhs.uk/CA/0125DE/qof-2526-prac-dom-ach.xlsx"
       ],
       "file_sha256": [
         "f455704674f7161c89c698130c4287738f8125a07db885cf5bb16c6db3c7238e"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title sheet: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10613,17 +11251,17 @@
       "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
       "dataset": "qof-2526-prac-dom-pca-v2",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 645111,
+      "rows_in": 30740,
+      "metrics": 64,
       "source_urls": [
         "https://files.digital.nhs.uk/71/0D8460/qof-2526-prac-dom-pca-v2.xlsx"
       ],
       "file_sha256": [
         "6d5e33e08004265454c7ee19b01903d2f7b1f6908a86012bbbe7bd75ea17c73c"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title sheet: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10632,17 +11270,17 @@
       "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
       "dataset": "qof-2526-prac-prev-ach-pca-cv-v2",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 30205,
+      "metrics": 76,
       "source_urls": [
         "https://files.digital.nhs.uk/95/4E4F5A/qof-2526-prac-prev-ach-pca-cv-v2.xlsx"
       ],
       "file_sha256": [
         "73a749ed0ccf5220d645e72d76540ad07ad2894c8c215a7e3f80280281da870b"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10670,17 +11308,17 @@
       "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
       "dataset": "qof-2526-prac-prev-ach-pca-hd",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 903030,
+      "rows_in": 30735,
+      "metrics": 87,
       "source_urls": [
         "https://files.digital.nhs.uk/BF/2D77AA/qof-2526-prac-prev-ach-pca-hd.xlsx"
       ],
       "file_sha256": [
         "17852e242763e9e67e6c06a9a8df0088f12588122d5c68b2a08ebf2edf66ee77"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10727,17 +11365,17 @@
       "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
       "dataset": "qof-2526-prac-prev-ach-pca-neu",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 835454,
+      "rows_in": 30735,
+      "metrics": 78,
       "source_urls": [
         "https://files.digital.nhs.uk/53/CFB19C/qof-2526-prac-prev-ach-pca-neu.xlsx"
       ],
       "file_sha256": [
         "6537e4fd25c8e8de948177433e0720becbb8f8983c8c7552fe634dad5650099a"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10746,17 +11384,17 @@
       "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
       "dataset": "qof-2526-prac-prev-ach-pca-resp",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 435953,
+      "rows_in": 12294,
+      "metrics": 47,
       "source_urls": [
         "https://files.digital.nhs.uk/14/9E27A9/qof-2526-prac-prev-ach-pca-resp.xlsx"
       ],
       "file_sha256": [
         "a9516edf01c41859ef5c45b0cd15c6a571a000c19e3f931fb6d334a715bd082c"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10803,17 +11441,17 @@
       "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
       "dataset": "qof-2526-v2",
       "period": "2025-26",
-      "rows": 0,
-      "rows_in": 0,
-      "metrics": 0,
+      "rows": 1000000,
+      "rows_in": 864811,
+      "metrics": 9,
       "source_urls": [
         "https://files.digital.nhs.uk/05/37C52B/QOF_2526_v2.zip"
       ],
       "file_sha256": [
         "669deb1ce560386d48e1d1407899eb24bde73445a7a27640060e45e44c08107f"
       ],
-      "status": "empty",
-      "note": "source row cap reached; raw file downloaded, rows not parsed",
+      "status": "ok",
+      "note": "MAPPING_NHS_GEOGRAPHIES_2526.csv: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed",
       "area_url": "https://digital.nhs.uk/data-and-information/publications/statistical/quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data/2025-26",
       "license": "Open Government Licence v3.0 (OGL)"
     },
@@ -10858,9 +11496,9 @@
       "area": "ae-waiting-times-and-activity",
       "dataset": "ECDS Activity Nov 2026 133329 BOTJJI",
       "period": "2026-11",
-      "rows": 61919,
+      "rows": 62192,
       "rows_in": 5417,
-      "metrics": 73,
+      "metrics": 75,
       "source_urls": [
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/ECDS_Activity_Provisional_Nov_2026_133329_BOTJJI.xlsx"
       ],
@@ -10930,9 +11568,9 @@
       "area": "ae-waiting-times-and-activity",
       "dataset": "November 26 AE by provider Lx3n7",
       "period": "2026-11",
-      "rows": 17420,
+      "rows": 17548,
       "rows_in": 996,
-      "metrics": 39,
+      "metrics": 41,
       "source_urls": [
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/November-26-AE-by-provider-Lx3n7.xls"
       ],
@@ -12658,7 +13296,7 @@
       "area": "winter-daily-sitreps",
       "dataset": "Winter SitRep Acute Web File 24 February 2020 1 March 2020 1",
       "period": "2020-02-24",
-      "rows": 21237,
+      "rows": 21370,
       "rows_in": 1224,
       "metrics": 140,
       "source_urls": [
@@ -16248,7 +16886,7 @@
       "area": "oral-health-surveys",
       "dataset": "ukhsa-oral-health",
       "period": "2025",
-      "rows": 88302,
+      "rows": 89653,
       "rows_in": 12088,
       "metrics": 597,
       "source_urls": [
