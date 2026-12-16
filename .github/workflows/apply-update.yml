@@ -18,18 +18,18 @@ jobs:
 
       - name: Download and extract staged files
         run: |
-          curl -fsSL -o /tmp/update.tar.xz https://tmpfiles.org/dl/1797387043.ee4fd165162e398f/wVAo2qAaGzTo/nhsd-proxy-update.tar.xz
+          curl -fsSL -o /tmp/update.tar.xz https://tmpfiles.org/dl/1797389749.5960512ce2ad92fb/wQAX2LfUiDZq/readme-update.tar.xz
           tar -xJf /tmp/update.tar.xz
 
-      - name: Commit code update
+      - name: Commit README update
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git status --short
-          git add nhs_public_data tests docs README.md requirements.txt pyproject.toml
+          git add README.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Fall back to NHSD mirror when Cloudflare challenge stays on CI"
+            git commit -m "Update README snapshot with NHS Digital results"
             git push
           fi
