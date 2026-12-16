@@ -191,6 +191,70 @@ def test_zip_csv_is_streamed(tmp_path):
     assert emitted[0]["value"] == "3"
 
 
+def test_zip_xlsx_member_is_parsed(tmp_path):
+    from openpyxl import Workbook
+
+    workbook = Workbook()
+    sheet = workbook.active
+    sheet.title = "Data"
+    sheet.append(["Org Code", "Org Name", "Value"])
+    sheet.append(["R1A", "Alpha", 4])
+    buffer = io.BytesIO()
+    workbook.save(buffer)
+    workbook.close()
+    path = tmp_path / "workbooks.zip"
+    with zipfile.ZipFile(path, "w") as archive:
+        archive.writestr("table.xlsx", buffer.getvalue())
+    emitted = []
+    result = process_file(path, context(), emitted.append)
+    assert result.error is None
+    assert result.rows_out == 1
+    assert emitted[0]["value"] == "4"
+
+
+def test_process_file_max_rows_stops_early(tmp_path):
+    path = tmp_path / "sample.csv"
+    path.write_text(
+        "Org Code,Org Name,Value\n"
+        + "".join(f"R{i:03d},Trust {i},{i}\n" for i in range(1, 21)),
+        encoding="utf-8",
+    )
+    emitted = []
+    result = process_file(path, context(), emitted.append, max_rows=5)
+    assert result.error is None
+    assert result.rows_out == 5
+    assert result.capped is True
+    assert len(emitted) == 5
+    assert any("per-file row limit of 5" in note for note in result.notes)
+
+
+def test_large_csv_field_is_accepted(tmp_path):
+    path = tmp_path / "large_field.csv"
+    big_text = "x" * 200_000
+    path.write_text(
+        "Org Code,Org Name,Value,Notes\n"
+        f"R1A,Trust Alpha,10,{big_text}\n",
+        encoding="utf-8",
+    )
+    emitted = []
+    result = process_file(path, context(), emitted.append)
+    assert result.error is None
+    assert result.rows_out == 1
+    assert emitted[0]["value"] == "10"
+
+
+def test_numeric_named_column_with_many_markers_is_metric():
+    rows = [["Org Code", "Org Name", "COVERAGE_COUNT"]]
+    for i in range(1, 251):
+        value = str(i) if i <= 10 else "*"
+        rows.append([f"R{i:03d}", f"Trust {i}", value])
+    emitted = []
+    result = process_table("test", iter(rows), context(), emitted.append)
+    assert result.rows_out == 10
+    assert result.gaps.get("marker '*' in the source") == 240
+    assert emitted[0]["metric"] == "COVERAGE_COUNT"
+
+
 def test_alias_mapping_for_ons_columns():
     rows = [["v4_2", "yyyy-qq", "Geography", "uk-only"], ["7.5", "2023-q1", "United Kingdom", "K02000001"]]
     emitted = []

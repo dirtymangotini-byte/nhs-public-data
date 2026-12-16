@@ -185,6 +185,13 @@ every other source keeps plain HTTP.
   `~/.cache/ms-playwright` between runs. The collector uses one page at a time,
   a short delay between requests (the shared `--delay`, default 0.5 s), no
   logins and no CAPTCHA solving; it only waits for a normal page load.
+  Browser file downloads retry up to 4 times with backoff on
+  429/500/502/503/504 and have a 300 s download timeout. If the browser request
+  still fails for a `files.digital.nhs.uk` file (for example HTTP 503 or a
+  body read error), the collector retries that file with the plain HTTP
+  streaming fetcher (the same one other sources use). The file entry records
+  `download_route` (`playwright-chromium` or `http-fallback`) and the report
+  lists each fallback under `fallback_downloads` with the original error.
   - Direct `digital.nhs.uk` pages still sometimes show an interactive
     Cloudflare Turnstile box from GitHub-hosted runners (their datacenter IP
     is challenged, and Cloudflare's challenge host
@@ -205,15 +212,30 @@ every other source keeps plain HTTP.
   (used by Community Services Statistics). PDFs and other non-data links are
   ignored.
 - **Selection and schema:** all CSV, XLSX, XLS, ODS and ZIP data files on the
-  latest edition that pass the 50 MB file guard are downloaded and parsed into
-  the shared 18-column long schema. XLSX workbooks are opened with openpyxl;
-  ZIP archives are read for CSV members. Files are processed smallest first
-  across all series so each work area can contribute before the NHS Digital row
-  cap (4,000,000 rows) is reached. Any cell that is blank, a marker or not a
-  number is recorded as a gap, never filled in. A file with no readable metric
-  columns is recorded as empty or failed with its reason. Every row keeps the
-  exact file URL and SHA-256, and the manifest records the source URL, fetch
-  date and licence (Open Government Licence v3.0).
+  latest edition that pass the NHS Digital file guard are downloaded and
+  parsed into the shared 18-column long schema. The NHS Digital file guard is
+  1024 MB (1 GiB) by default (`--nhs-digital-max-file-mb`), so the six largest
+  files on the current editions (up to 777 MB) are downloaded; other sources
+  keep the shared 50 MB guard (`--max-file-mb`). XLSX workbooks are opened with
+  openpyxl; ZIP archives are read for both CSV and XLSX members. CSV field
+  size is raised above the Python default 128 KiB so tables with long
+  free-text fields parse without a field-size error.
+  - **Row cap:** there is no NHS Digital source row cap. Each NHS Digital file
+    has a stated per-file tidy row cap of **1,000,000 rows** by default
+    (`--nhs-digital-file-row-cap`; 0 = no cap). Parsing stops at the cap and
+    the file is marked `capped` with the note "stopped at the per-file row
+    limit of 1,000,000; rest of file not parsed". All files on the latest
+    editions are attempted, sorted smallest first; a capped file never blocks
+    another file. An uncapped probe of 52 of the 58 gap files produced
+    37,251,438 rows and the six largest files were much larger still, so the
+    per-file cap keeps the snapshot and run bounded while every file reaches
+    the tidy layer. Any cell that is blank, a marker or not a number is
+    recorded as a gap, never filled in. A column whose name is numeric (for
+    example `COVERAGE_COUNT`) is treated as a metric when it has numbers even
+    if most cells are markers such as `*`. A file with no readable metric
+    columns is recorded as empty or failed with its reason. Every row keeps
+    the exact file URL and SHA-256, and the manifest records the source URL,
+    fetch date and licence (Open Government Licence v3.0).
 - **Update rhythm:** varies by series: monthly for MHSDS, NHS Talking Therapies,
   GP workforce, GP appointments, community services, NHS workforce statistics
   and NHS staff earnings estimates; annual for hospital admitted patient care,
@@ -237,17 +259,34 @@ every other source keeps plain HTTP.
     still run. The OpenPrescribing mirror is a third-party convenience, not a
     publisher API; if it is unavailable, the affected page is recorded as
     blocked and the direct Playwright attempt still runs first each time.
-  - Files over the 50 MB guard are skipped and listed as
-    `skipped_oversize`; for example large GP appointments daily/PCN extracts
-    and other very large open-data CSVs.
+  - Files above the 1024 MB NHS Digital file guard are skipped and listed as
+    `skipped_oversize` (none on the current editions; the largest is 777 MB).
+  - Files that reach the per-file cap (1,000,000 tidy rows) are listed as
+    `capped` with the cap note. The largest files are partially parsed by
+    design; the cap is stated per file and no value is guessed. Rows beyond
+    the cap are an honest gap in `data/report.json` / `data/report.md`.
   - Some old or discontinued series have no data files on the NHS Digital
-    edition page (for example the monthly A&E attendances and emergency
-    admissions page points to NHS England); those are listed as empty with the
-    reason, not invented. NHS England's version of that collection is already
-    collected by the NHS England source.
+    edition page. The monthly A&E attendances and emergency admissions series
+    moved to NHS England: its NHS Digital edition page links to
+    <https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/>
+    and has no data files. That NHS England work area is collected by the
+    `nhs-england` source (`ae-waiting-times-and-activity`) and is reported in
+    the NHS Digital series notes, not invented.
+  - Five files with no numeric metric values are downloaded and parsed, then
+    recorded as `empty` with the note "downloaded and parsed; no numeric
+    metric columns (metadata or reference file, not a fetch failure)". They
+    are metadata/reference files at source (AE metadata workbook, MHSDS data
+    quality comments, prescribing chemical names reference, HCHS data quality
+    annex), except the MHSDS data coverage CSV, whose numeric `COVERAGE_COUNT`
+    values are now parsed and whose `*` cells are recorded as gaps.
   - PDFs, DOCX files and external HTML links are not data files and are
-    skipped. ZIP archives that contain only workbooks (no CSV members) are
-    listed as gaps because the streaming ZIP reader only reads CSV members.
+    skipped. ZIP archives that contain only XLSX workbooks are now parsed
+    through their XLSX members.
+  - The `2019_12_Dec.zip` archive on the Practice Level Prescribing edition
+    contains a second copy of `T201912PDPI BNFT.csv` (same CSV as the
+    standalone link) plus address and chemical reference CSVs; both file URLs
+    are parsed and capped separately, so this table appears from two source
+    URLs.
   - If Chromium cannot start (for example Playwright is not installed or the
     browser cannot launch), the source is reported as `failed` with the exact
     launch error and each series is listed as blocked with that reason.

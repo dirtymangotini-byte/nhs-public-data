@@ -15,6 +15,7 @@ import io
 import json
 import math
 import re
+import sys
 import zipfile
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -162,6 +163,15 @@ UNIT_MARKERS: tuple[tuple[str, str], ...] = (
 NUMBER_RE = re.compile(r"^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$")
 
 
+# Some published CSVs contain very long free-text fields (for example embedded
+# notes or lists). The Python csv default 128 KiB field limit stops with
+# "field larger than field limit". Raise it for the collector process.
+try:
+    csv.field_size_limit(min(sys.maxsize, 2**31 - 1))
+except (OverflowError, ValueError):
+    pass
+
+
 def clean(value: object) -> str:
     if value is None:
         return ""
@@ -290,6 +300,7 @@ class TableResult:
     metrics: set[str] = field(default_factory=set)
     ignored_columns: list[str] = field(default_factory=list)
     skipped_reason: str | None = None
+    capped: bool = False
 
     def add_gap(self, reason: str, count: int = 1) -> None:
         self.gaps[reason] = self.gaps.get(reason, 0) + count
@@ -306,11 +317,14 @@ class FileResult:
     ignored_columns: list[str] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
     error: str | None = None
+    capped: bool = False
 
     def merge(self, result: TableResult) -> None:
         self.tables += 1
         self.rows_in += result.rows_in
         self.rows_out += result.rows_out
+        if result.capped:
+            self.capped = True
         for key, value in result.gaps.items():
             self.gaps[key] = self.gaps.get(key, 0) + value
         self.metrics.update(result.metrics)
@@ -403,8 +417,14 @@ def process_table(
     profile_rows: int = 250,
     keep_periods: set[str] | None = None,
     use_context_period: bool = False,
+    max_rows: int | None = None,
 ) -> TableResult:
-    """Turn one table into tidy long rows, streaming where possible."""
+    """Turn one table into tidy long rows, streaming where possible.
+
+    ``max_rows`` stops reading the table once that many tidy rows have been
+    emitted. It is a per-file cap chosen by the caller and reported as a gap;
+    it never fills in or guesses values.
+    """
     result = TableResult(table=table_name)
     iterator = iter(rows)
     header_buffer: list[list[object]] = []
@@ -499,7 +519,24 @@ def process_table(
         if key in PERIOD_HEADERS or key in ("yyyyqq", "yyyymm", "yyyyww", "weeknumber") or key.endswith("date"):
             # A second period/date column next to the period role is not a metric.
             continue
-        if filled and numbers > 0 and numbers >= max(1, int(0.3 * filled)) and not key.endswith("year"):
+        numeric_name = key in GENERIC_VALUE_HEADERS or any(
+            token in key
+            for token in (
+                "count",
+                "value",
+                "number",
+                "total",
+                "rate",
+                "amount",
+                "cost",
+                "score",
+                "percent",
+                "percentage",
+            )
+        )
+        if filled and numbers > 0 and (
+            numbers >= max(1, int(0.3 * filled)) or numeric_name
+        ) and not key.endswith("year"):
             metric_columns.append(index)
         elif filled and (len(distinct_values) <= 30 or key in LABEL_HEADERS or any(hint in key for hint in DIMENSION_HINTS)):
             dimension_columns.append(index)
@@ -576,6 +613,9 @@ def process_table(
             dimensions["sheet"] = table_name
         dims_json = json.dumps(dimensions, ensure_ascii=False, sort_keys=True, separators=(",", ":")) if dimensions else ""
         for index in metric_columns:
+            if max_rows is not None and result.rows_out >= max_rows:
+                result.capped = True
+                return
             raw_value = _cell(row, index)
             number = parse_number(raw_value)
             if number is None:
@@ -622,11 +662,16 @@ def process_table(
                 result.metrics.add(metric_name)
 
     for row in data_buffer:
+        if result.capped:
+            break
         handle(row)
-    for row in iterator:
-        if not _row_filled(row):
-            continue
-        handle(row)
+    if not result.capped:
+        for row in iterator:
+            if result.capped:
+                break
+            if not _row_filled(row):
+                continue
+            handle(row)
     return result
 
 
@@ -747,10 +792,56 @@ def iter_zip_csv(path: Path):
                 yield name, iter_csv_rows(stream)
 
 
+def iter_zip_tables(path: Path):
+    """Yield (table_name, rows, include_sheet) for CSV and XLSX zip members."""
+    with zipfile.ZipFile(path) as archive:
+        for info in archive.infolist():
+            name = info.filename
+            lower = name.lower()
+            if name.startswith("__MACOSX") or lower.endswith("/"):
+                continue
+            if lower.endswith(".csv"):
+                with archive.open(info) as raw:
+                    stream = io.TextIOWrapper(
+                        raw, encoding="utf-8-sig", errors="replace", newline=""
+                    )
+                    yield Path(name).name, iter_csv_rows(stream), False
+            elif lower.endswith(".xlsx"):
+                from openpyxl import load_workbook
+
+                data = archive.read(info)
+                workbook = load_workbook(
+                    filename=io.BytesIO(data), read_only=True, data_only=True
+                )
+                try:
+                    sheets = list(workbook.worksheets)
+                    include_sheet = len(sheets) > 1
+                    for sheet in sheets:
+                        if hasattr(sheet, "reset_dimensions"):
+                            sheet.reset_dimensions()
+
+                        def rows(sheet=sheet):
+                            for row in sheet.iter_rows(values_only=True):
+                                yield list(row)
+
+                        yield f"{Path(name).name}: {sheet.title}", rows(), include_sheet
+                finally:
+                    workbook.close()
+
+
+def _note_row_cap(result: FileResult, max_rows: int) -> None:
+    if result.capped and not any("per-file row limit" in note for note in result.notes):
+        result.notes.append(
+            f"stopped at the per-file row limit of {max_rows:,}; rest of file not parsed"
+        )
+
+
 def process_file(
     path: Path,
     context: RowContext,
     emit: Callable[[dict[str, object]], None],
+    *,
+    max_rows: int | None = None,
 ) -> FileResult:
     """Parse one downloaded file and emit tidy rows."""
     result = FileResult(path=str(path))
@@ -758,16 +849,32 @@ def process_file(
     try:
         if suffix == ".csv":
             with path.open("r", encoding="utf-8-sig", errors="replace", newline="") as handle:
-                table = process_table("csv", iter_csv_rows(handle), context, emit)
+                table = process_table("csv", iter_csv_rows(handle), context, emit, max_rows=max_rows)
             result.merge(table)
+            _note_row_cap(result, max_rows or 0)
         elif suffix == ".zip":
-            csv_members = 0
-            for name, rows in iter_zip_csv(path):
-                csv_members += 1
-                table = process_table(Path(name).name, rows, context, emit)
+            tables = 0
+            remaining = max_rows
+            for table_name, rows, include_sheet in iter_zip_tables(path):
+                tables += 1
+                table = process_table(
+                    table_name,
+                    rows,
+                    context,
+                    emit,
+                    include_sheet=include_sheet,
+                    max_rows=remaining,
+                )
                 result.merge(table)
-            if csv_members == 0:
-                result.notes.append("zip file holds no CSV member; not parsed")
+                if remaining is not None:
+                    remaining -= table.rows_out
+                    if remaining <= 0:
+                        result.capped = True
+                if result.capped:
+                    _note_row_cap(result, max_rows or 0)
+                    break
+            if tables == 0:
+                result.notes.append("zip file holds no CSV or XLSX member; not parsed")
         elif suffix == ".xlsx":
             from openpyxl import load_workbook
 
@@ -775,6 +882,7 @@ def process_file(
             try:
                 sheets = list(workbook.worksheets)
                 include_sheet = len(sheets) > 1
+                remaining = max_rows
                 for sheet in sheets:
                     if hasattr(sheet, "reset_dimensions"):
                         sheet.reset_dimensions()
@@ -783,14 +891,29 @@ def process_file(
                         for row in sheet.iter_rows(values_only=True):
                             yield list(row)
 
-                    table = process_table(sheet.title, rows(), context, emit, include_sheet=include_sheet)
+                    table = process_table(
+                        sheet.title,
+                        rows(),
+                        context,
+                        emit,
+                        include_sheet=include_sheet,
+                        max_rows=remaining,
+                    )
                     result.merge(table)
+                    if remaining is not None:
+                        remaining -= table.rows_out
+                        if remaining <= 0:
+                            result.capped = True
+                    if result.capped:
+                        _note_row_cap(result, max_rows or 0)
+                        break
             finally:
                 workbook.close()
         elif suffix == ".ods":
             names = [sheet for kind, sheet, _ in iter_ods_events(path) if kind == "start"]
             include_sheet = len(names) > 1
             events = iter_ods_events(path)
+            remaining = max_rows
             for kind, sheet, values in events:
                 if kind != "start":
                     continue
@@ -802,8 +925,22 @@ def process_file(
                         if next_kind == "row" and next_values is not None and next_sheet == sheet:
                             yield next_values
 
-                table = process_table(sheet, rows(), context, emit, include_sheet=include_sheet)
+                table = process_table(
+                    sheet,
+                    rows(),
+                    context,
+                    emit,
+                    include_sheet=include_sheet,
+                    max_rows=remaining,
+                )
                 result.merge(table)
+                if remaining is not None:
+                    remaining -= table.rows_out
+                    if remaining <= 0:
+                        result.capped = True
+                if result.capped:
+                    _note_row_cap(result, max_rows or 0)
+                    break
         elif suffix == ".xls":
             try:
                 import xlrd
@@ -814,6 +951,7 @@ def process_file(
                 try:
                     sheets = workbook.sheets()
                     include_sheet = len(sheets) > 1
+                    remaining = max_rows
                     for sheet in sheets:
                         def rows(sheet=sheet):
                             for row_index in range(sheet.nrows):
@@ -829,8 +967,22 @@ def process_file(
                                     values.append(value)
                                 yield values
 
-                        table = process_table(sheet.name, rows(), context, emit, include_sheet=include_sheet)
+                        table = process_table(
+                            sheet.name,
+                            rows(),
+                            context,
+                            emit,
+                            include_sheet=include_sheet,
+                            max_rows=remaining,
+                        )
                         result.merge(table)
+                        if remaining is not None:
+                            remaining -= table.rows_out
+                            if remaining <= 0:
+                                result.capped = True
+                        if result.capped:
+                            _note_row_cap(result, max_rows or 0)
+                            break
                 finally:
                     workbook.release_resources()
         else:

@@ -697,7 +697,8 @@ def test_nhs_digital_records_blocked_and_oversize_files(tmp_path):
         cache_dir=tmp_path / "cache",
         sources=("nhs-digital",),
         delay=0,
-        max_file_mb=0.001,
+        nhs_digital_max_file_mb=0.001,
+        nhs_digital_http_fallback=False,
     )
     writer = DatasetWriter(tmp_path)
     collector = Collector(options, writer=writer, log=lambda message: None)
@@ -726,6 +727,116 @@ def test_nhs_digital_records_blocked_and_oversize_files(tmp_path):
     blocked_file = next(item for item in report["files"] if item["url"] == blocked_url)
     assert blocked_file["blocked"] is True
     assert "403" in blocked_file["error"]
+
+
+def test_nhs_digital_per_file_row_cap_keeps_all_files(tmp_path):
+    from nhs_public_data.core import Collector, Options
+
+    series_slug = "test-series"
+    big_url = "https://files.digital.nhs.uk/AA/BB/big.csv"
+    small_url = "https://files.digital.nhs.uk/AA/BB/small.csv"
+    metadata_url = "https://files.digital.nhs.uk/AA/BB/metadata.csv"
+    payloads = {
+        big_url: b"Org Code,Org Name,Value,Value2\nR1A,Alpha,1,2\nR1B,Beta,3,4\nR1C,Gamma,5,6\n",
+        small_url: b"Org Code,Org Name,Value\nR1D,Delta,7\n",
+        metadata_url: b"Code,Description\nA,Some reference text\n",
+    }
+    browser, _, _ = _fake_nhs_digital_browser(
+        series_slug,
+        "2025-26",
+        [
+            {"href": big_url, "text": "Big csv 1 KB", "section": "Resources"},
+            {"href": small_url, "text": "Small csv 1 KB", "section": "Resources"},
+            {"href": metadata_url, "text": "Metadata csv 1 KB", "section": "Resources"},
+        ],
+        payloads,
+    )
+    options = Options(
+        out_dir=tmp_path,
+        cache_dir=tmp_path / "cache",
+        sources=("nhs-digital",),
+        delay=0,
+        nhs_digital_file_row_cap=2,
+    )
+    writer = DatasetWriter(tmp_path)
+    collector = Collector(options, writer=writer, log=lambda message: None)
+    report = nhs_digital.collect(
+        collector,
+        browser=browser,
+        series=[
+            {
+                "work_area": "hospital-activity",
+                "slug": series_slug,
+                "title": "Test series",
+                "update_rhythm": "annual",
+            }
+        ],
+    )
+    writer.close()
+    by_url = {item["url"]: item for item in report["files"]}
+    assert by_url[big_url]["status"] == "capped"
+    assert by_url[big_url]["rows"] == 2
+    assert "per-file row limit of 2" in by_url[big_url]["note"]
+    assert by_url[small_url]["status"] == "ok"
+    assert by_url[small_url]["rows"] == 1
+    assert by_url[metadata_url]["status"] == "empty"
+    assert "metadata or reference file" in by_url[metadata_url]["note"]
+    assert report["rows"] == 3
+    assert report["files_capped"] == 1
+    assert report["file_row_cap"] == 2
+    assert "nhs-digital" not in collector.source_caps
+    assert collector.capped_rows["nhs-digital"] == 0
+    assert any("Per-file tidy row cap" in note for note in report["notes"])
+
+
+def test_nhs_digital_http_fallback_after_browser_block(tmp_path):
+    from nhs_public_data.core import Collector, Options
+
+    series_slug = "test-series"
+    blocked_url = "https://files.digital.nhs.uk/CC/DD/blocked.csv"
+    payloads = {blocked_url: b"Org Code,Org Name,Value\nR1A,Trust Alpha,12\n"}
+    browser, _, _ = _fake_nhs_digital_browser(
+        series_slug,
+        "2025-26",
+        [{"href": blocked_url, "text": "Blocked csv 1 KB", "section": "Resources"}],
+        payloads,
+    )
+
+    def blocked_download(url, target, *, max_bytes=None):
+        from nhs_public_data.sources.nhs_digital import BrowserBlocked
+
+        raise BrowserBlocked(f"HTTP 503 browser challenge or access block for {url}")
+
+    browser.fetcher.download = blocked_download
+    options = Options(
+        out_dir=tmp_path,
+        cache_dir=tmp_path / "cache",
+        sources=("nhs-digital",),
+        delay=0,
+    )
+    writer = DatasetWriter(tmp_path)
+    collector = Collector(options, writer=writer, log=lambda message: None)
+    collector.fetcher = FakeFetcher(payloads=payloads)
+    report = nhs_digital.collect(
+        collector,
+        browser=browser,
+        series=[
+            {
+                "work_area": "hospital-activity",
+                "slug": series_slug,
+                "title": "Test series",
+                "update_rhythm": "annual",
+            }
+        ],
+    )
+    writer.close()
+    assert report["rows"] == 1
+    assert report["blocked"] == []
+    assert report["files"][0]["status"] == "ok"
+    assert report["files"][0]["download_route"] == "http-fallback"
+    assert report["fallback_downloads"][0]["url"] == blocked_url
+    assert "503" in report["fallback_downloads"][0]["reason"]
+    assert any("plain HTTP streaming fallback" in note for note in report["notes"])
 
 
 def test_compare_state_detects_changes_and_regressions():

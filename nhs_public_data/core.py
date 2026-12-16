@@ -21,6 +21,8 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 # A cap per source keeps one very large source from crowding out the rest of
 # the run. The existing sources sit below their caps; the new API sources are
 # capped at a level that keeps the snapshot useful and the run bounded.
+# NHS Digital has no source cap: each file gets its own tidy row cap instead
+# (nhs_digital_file_row_cap) so many files and series all reach the output.
 DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
     "nhs-england": 20_000_000,
     "cqc": 1_000_000,
@@ -28,7 +30,6 @@ DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
     "ons": 1_000_000,
     "ukhsa": 1_500_000,
     "ohid-fingertips": 1_500_000,
-    "nhs-digital": 4_000_000,
 }
 
 
@@ -46,6 +47,9 @@ class Options:
     sources: tuple[str, ...] | None = None
     area_filter: str | None = None
     source_row_caps: dict[str, int] | None = None
+    nhs_digital_file_row_cap: int = 1_000_000
+    nhs_digital_max_file_mb: float = 1024.0
+    nhs_digital_http_fallback: bool = True
     raw_full_max_mb: float = 1.0
     raw_total_mb: float = 24.0
     raw_sample_kb: int = 32
@@ -411,8 +415,16 @@ class Collector:
             entries.append(dict(entry))
         return sorted(entries, key=lambda item: (str(item.get("source")), str(item.get("period")), str(item.get("url"))))
 
-    def download(self, source: str, url: str, *, fetcher=None) -> CachedFile:
-        max_bytes = int(self.options.max_file_mb * 1024 * 1024) if self.options.max_file_mb > 0 else None
+    def download(
+        self,
+        source: str,
+        url: str,
+        *,
+        fetcher=None,
+        max_file_mb: float | None = None,
+    ) -> CachedFile:
+        limit_mb = self.options.max_file_mb if max_file_mb is None else max_file_mb
+        max_bytes = int(limit_mb * 1024 * 1024) if limit_mb > 0 else None
         cached = self.cache.fetch(
             fetcher or self.fetcher,
             source=source,
