@@ -3,7 +3,7 @@ name: Collect NHS public data
 on:
   schedule:
     # 05:17 UTC every day (early morning UK time, after the previous day's
-    # NHS England / CQC / NHSBSA / ONS / UKHSA / OHID publications).
+    # NHS England / CQC / NHSBSA / ONS / UKHSA / OHID / NHS Digital publications).
     - cron: "17 5 * * *"
   workflow_dispatch:
     inputs:
@@ -11,6 +11,15 @@ on:
         description: "Skip files larger than this size (MB); 0 = no guard"
         required: false
         default: "50"
+      sources:
+        description: "Optional comma-separated subset for a test run (not committed)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Discover only, write no dataset or raw files (not committed)"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,6 +46,17 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Cache Playwright Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            playwright-chromium-${{ runner.os }}-
+
+      - name: Install Playwright Chromium
+        run: python -m playwright install --with-deps chromium
+
       - name: Restore download cache
         uses: actions/cache@v4
         with:
@@ -48,16 +68,23 @@ jobs:
       - name: Run collection
         env:
           MAX_FILE_MB: ${{ inputs.max_file_mb || '50' }}
+          SOURCES: ${{ inputs.sources || '' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
         run: |
-          python -m nhs_public_data collect \
-            --out-dir data \
-            --cache-dir .cache/downloads \
-            --max-file-mb "$MAX_FILE_MB"
+          args=(--out-dir data --cache-dir .cache/downloads --max-file-mb "$MAX_FILE_MB")
+          if [ -n "$SOURCES" ]; then
+            args+=(--sources "$SOURCES")
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
+          fi
+          python -m nhs_public_data collect "${args[@]}"
 
       - name: Run tests
         run: python -m pytest -q
 
       - name: Commit updated outputs when they change
+        if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
