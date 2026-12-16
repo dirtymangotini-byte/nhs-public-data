@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "hospital-outpatient-activity",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/31/46E736/hosp-epis-stat-outp-first-atte-2025-26-tab.xlsx",
+  "fetched_at": "2026-12-16T02:38:13Z",
+  "sha256": "b0d7d589bf6c217b9ad629eee2cbd72c83435ce8bdf9d6afc8e6ada44818236b",
+  "bytes": 127839,
+  "published_sha256": "b0d7d589bf6c217b9ad629eee2cbd72c83435ce8bdf9d6afc8e6ada44818236b",
+  "published_bytes": 127839,
+  "kind": "original",
+  "note": "full original file"
+}

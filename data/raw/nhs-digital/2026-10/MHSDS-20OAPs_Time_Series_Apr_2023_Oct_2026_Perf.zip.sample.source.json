@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "mental-health-services-monthly-statistics",
+  "period": "2026-10",
+  "url": "https://files.digital.nhs.uk/DE/F96AD6/MHSDS%20OAPs_Time_Series_Apr_2023_Oct_2026_Perf.zip",
+  "fetched_at": "2026-12-16T02:42:21Z",
+  "sha256": "45ea127916a79671dc435725eb5c38ace3fcb9f209a62564f1263944cf77f8e7",
+  "bytes": 4953835,
+  "published_sha256": "32d134d9e8412bb1be40ac1d81641e5c3b316bd39d99c27f15e943ae9f87a9fc",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4953835 bytes and stays in the run cache"
+}

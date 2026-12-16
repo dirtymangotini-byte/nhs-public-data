@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "hospital-outpatient-activity",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/BC/881240/hosp-epis-stat-outp-all-firs-atte-2025-26-data.csv",
+  "fetched_at": "2026-12-16T02:39:49Z",
+  "sha256": "156acf5bc7e94a610439bf43a11236a9d7af1c3eceeea3e7504efd9db5fb76fe",
+  "bytes": 1051150,
+  "published_sha256": "0f59d2483f69f24de38bb1ef726610a7d7a3ab5bf242a8f026e87a06d153d8fc",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1051150 bytes and stays in the run cache"
+}

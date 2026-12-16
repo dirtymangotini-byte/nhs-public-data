@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "hospital-outpatient-activity",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/3C/2BC565/hosp-epis-stat-outp-trea-spec-2025-26-tab.xlsx",
+  "fetched_at": "2026-12-16T02:37:46Z",
+  "sha256": "f06327e38c9ac6b7b55a7eb36bbbc4c0b922ba9e2da4838e7f63fbf52f35a036",
+  "bytes": 69685,
+  "published_sha256": "f06327e38c9ac6b7b55a7eb36bbbc4c0b922ba9e2da4838e7f63fbf52f35a036",
+  "published_bytes": 69685,
+  "kind": "original",
+  "note": "full original file"
+}

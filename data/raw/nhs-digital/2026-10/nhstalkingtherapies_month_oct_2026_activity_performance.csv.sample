@@ -1,0 +1,297 @@
+REPORTING_PERIOD_START,REPORTING_PERIOD_END,GROUP_TYPE,ORG_CODE1,ORG_NAME1,ORG_CODE2,ORG_NAME2,MEASURE_ID,MEASURE_NAME,MEASURE_VALUE_SUPPRESSED
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M001,Count_ReferralsReceived,160715
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M002,Count_SelfReferrals,114332
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M003,Count_GPReferrals,14091
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M004,Count_HealthVisitorReferrals,583
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M005,Count_OtherPrimaryCareReferrals,6096
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M006,Count_CarerReferrals,50
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M007,Count_LAReferrals,432
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M008,Count_EmployerReferrals,36
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M009,Count_JusticeSystemReferrals,201
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M010,Count_ChildHealthReferrals,236
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M011,Count_IndependentVoluntaryReferrals,443
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M012,Count_SecondaryCareReferrals,4014
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M013,Count_OtherMHReferrals,4
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M014,Count_InternalReferrals,1687
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M017,Count_OtherReferrals,14455
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M018,Count_NHSTalkingTherapiesReferrals,1392
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M019,Count_OpenReferralNoActivity60days,297326
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M020,Count_OpenReferralNoActivity61to90days,32710
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M021,Count_OpenReferralNoActivity91to120days,21471
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M022,Count_OpenReferralNoActivityOver120days,51581
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M023,Count_FirstAssessment,97620
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M024,Count_FirstAssessment28days,68295
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M025,Count_FirstAssessment29to56days,23843
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M026,Count_FirstAssessment57to90days,4274
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M027,Count_FirstAssessmentOver90days,1208
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M028,Count_EndedBeforeAssessment,58742
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M029,Count_WaitingForAssessment,139981
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M030,Count_WaitingForAssessmentOver90days,12348
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M031,Count_AccessingServices,98953
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M032,Count_AccessingServices28days,68349
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M033,Count_AccessingServices29to56days,24079
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M034,Count_AccessingServices57to90days,4519
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M035,Count_AccessingServicesOver90days,2006
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M036,Count_AccessingServices6Weeks,85055
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M037,Count_AccessingServices18Weeks,98166
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M038,Count_WaitingForTreatment,137277
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M039,Count_WaitingForTreatment0to2weeks,57503
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M040,Count_WaitingForTreatment0to4weeks,94341
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M041,Count_WaitingForTreatment0to6weeks,111835
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M042,Count_WaitingForTreatment0to12weeks,126454
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M043,Count_WaitingForTreatment0to18weeks,130205
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M044,Count_WaitingForTreatmentOver18weeks,7072
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M045,Count_WaitingForTreatmentOver90days,9945
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M046,Count_FirstToSecondTreatmentOver28days,36937
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M047,Count_FirstToSecondTreatmentOver90days,13767
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M048,Mean_WaitAccessingServices,24.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M049,Median_WaitAccessingServices,20.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M050,Mean_WaitFinishedCourseTreatment,26.5
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M051,Median_WaitFinishedCourseTreatment,20.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M052,Count_AccessingServices6WeeksFinishedCourseTreatment,47972
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,84.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M054,Count_AccessingServices18WeeksFinishedCourseTreatment,56169
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,98.5
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M056,Count_EndedReferrals,155775
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M057,Count_EndedNotSuitable,6668
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M058,Count_EndedSignposted,10003
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M059,Count_EndedMutualAgreement,6108
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M060,Count_EndedReferredElsewhere,8237
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M061,Count_EndedDeclined,14177
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M062,Count_EndedDeceasedAssessedOnly,25
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M063,Count_EndedUnknownAssessedOnly,1656
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M066,Count_EndedCompleted,36092
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M069,Count_EndedDeceasedTreated,29
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M070,Count_EndedUnknownTreated,1782
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M071,Count_EndedInvalid,787
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M072,Count_EndedNoReasonRecorded,10080
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M073,Count_EndedNotSeen,55266
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M074,Count_EndedSeenNotTreated,1830
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M075,Count_EndedTreatedOnce,41665
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M076,Count_FinishedCourseTreatment,57014
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M077,Percentage_EndedBeforeTreatment,36.7
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M078,Percentage_EndedTreatedOnce,26.7
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M079,Percentage_EndedFinishedCourseTreatment,36.6
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M080,Percentage_EndedOneOrMoreTreatment,63.3
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M081,Percentage_FinishedCourseTreatmentEndedOneOrMoreTreatment,57.8
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M082,Count_Appointments,745645
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M083,Count_ApptsCancelledPatient,80425
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M084,Count_ApptsDNA,60945
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M085,Count_ApptsCancelledProvider,44083
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M086,Count_ApptsAttended,550104
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M087,Count_ApptsAttendedLate,6500
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M088,Count_ApptsLateNotSeen,1911
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M089,Count_ApptsFinishedCourseTreatment,478334
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M090,Count_GuideSelfHelpBookAppts,82726
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M091,Count_NonGuideSelfHelpBookAppts,3344
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M092,Count_GuideSelfHelpCompAppts,5461
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M093,Count_NonGuideSelfHelpCompAppts,1547
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M095,Count_StructPhysActAppts,41
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M097,Count_PsychoEducPeerSuppAppts,22711
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M098,Count_OtherLIAppts,65592
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M099,Count_EmploySuppAppts,27003
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M100,Count_AppRelaxAppts,64
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1001,Count_FacetoFaceAppts,110084
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1002,Count_TelephoneAppts,219336
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1004,Count_TalktypeAppts,35
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1005,Count_EmailAppts,5039
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1006,Count_SMSAppts,1889
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1007,Count_InstantMessagingAppts,2154
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1008,Count_ConsMediumOtherAppts,4290
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1009,Count_ConsMediumUnknownAppts,15539
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1010,Percentage_ReliableDeterioration,5.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1014,Count_ApptsStaffQualified,205285
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1015,Count_ApptsStaffInTraining,19796
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1016,Count_ApptsStaffNotQualifiedOrInTraining,45167
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1017,Count_ApptsMissingQualificationsAndTraining,286997
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1018,Count_ConsMediumVideoConsultAppts,195832
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1019,Count_ConsMediumMessageBoardAppts,1016
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M102,Count_CoupleTherapyDepAppts,2788
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M1020,Count_ConsMediumChatRoomAppts,2031
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M103,Count_CollabCareAppts,1673
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M104,Count_CounselDepAppts,51091
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M105,Count_BPDAppts,1320
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M106,Count_EyeMoveDesenReproAppts,11001
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M107,Count_MindfulAppts,789
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M108,Count_OtherHIAppts,36903
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M110,Count_CBTAppts,200918
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M111,Count_IPTAppts,6956
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M112,Mean_HISessions,8.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M113,Mean_CBTSessions,7.7
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M114,Mean_BPDSessions,7.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M115,Mean_CounsellingSessions,7.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M116,Mean_IPTSession,8.2
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M117,Mean_CouplesSessions,8.2
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M119,Mean_OtherHISessions,4.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M120,Mean_LiSessions,3.4
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M121,Count_FirstToSecondTreatment28days,19828
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M122,Count_FirstToSecondTreatment29to90days,23170
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M123,Percentage_FirstToSecondTreatment28days,34.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M124,Percentage_FirstToSecondTreatmentOver28days,65.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M125,Percentage_FirstToSecondTreatment29to90days,40.8
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M126,Percentage_FirstToSecondTreatmentOver90days,24.3
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M141,Mean_ApptsFinishedCourseTreatment,8.4
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M142,Median_ApptsFinishedCourseTreatment,7.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M143,Max_ApptsFinishedCourseTreatment,117
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M144,Min_ApptsFinishedCourseTreatment,2
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M153,Count_EndedBeforeTreatment,57096
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M179,Count_NotAtCaseness,2406
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M180,Percentage_NotAtCaseness,4.2
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M184,Count_SecondTreatment,56765
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M185,Count_ReliableImprovement,38814
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M186,Percentage_ReliableImprovement,68.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M187,Count_NoReliableChange,14174
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M189,Count_ReliableDeterioration,3363
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M191,Count_Recovery,27267
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M192,Percentage_Recovery,49.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M193,Count_ReliableRecovery,25832
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M195,Percentage_ReliableRecovery,47.3
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M196,Count_FirstADSMOrGADOnly,522
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M197,Count_NoADSMOrGAD,132
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M198,Count_PairedADSMOrGAD,56360
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M199,Count_FirstPHQOnly,513
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M200,Count_NoPHQ,127
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M201,Count_PairedPHQ,56374
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M202,Count_PairedPHQAndADSMOrGAD,56351
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M203,Count_ADSMFinishedTreatment,11173
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M204,Count_AppropriatePairedADSM,8360
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M205,Percentage_AppropriatePairedADSM,74.8
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M206,Percentage_ReliableRecovery_EthnicGroupWhite,48.5
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M207,Percentage_ReliableRecovery_EthnicGroupAsianOrAsianBritish,42.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M208,Percentage_ReliableRecovery_EthnicGroupBlackOrBlackBritish,48.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M209,Percentage_ReliableRecovery_EthnicGroupMixed,43.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M210,Percentage_ReliableRecovery_EthnicGroupOther,41.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M212,Count_WSASWPairedScores,44210
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M213,Mean_FirstWSASW,4.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M214,Median_FirstWSASW,4.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M215,Mean_LastWSASW,3.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M216,Median_LastWSASW,2.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M217,Count_WSASHMPairedScores,54314
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M218,Mean_FirstWSASHM,3.8
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M219,Median_FirstWSASHM,4.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M220,Mean_LastWSASHM,2.8
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M221,Median_LastWSASHM,2.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M222,Count_WSASSLAPairedScores,54319
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M223,Mean_FirstWSASSLA,4.4
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M224,Median_FirstWSASSLA,4.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M225,Mean_LastWSASSLA,3.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M226,Median_LastWSASSLA,3.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M227,Count_WSASPLAPairedScores,54309
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M228,Mean_FirstWSASPLA,3.6
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M229,Median_FirstWSASPLA,4.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M230,Mean_LastWSASPLA,2.6
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M231,Median_LastWSASPLA,2.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M232,Count_WSASRPairedScores,54312
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M233,Mean_FirstWSASR,3.7
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M234,Median_FirstWSASR,4.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M235,Mean_LastWSASR,2.6
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M236,Median_LastWSASR,2.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M271,Count_FirstIntegratedContact,24526
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M272,Count_FirstIntegratedTreatment,24166
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M273,Count_FinishedIntegratedReferrals,14837
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M274,Count_FinishedIntegratedReferralsCoreOnly,42177
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M275,Count_IntegratedReferralsAtCaseness,14141
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M276,Count_IntegratedReferralsNotAtCaseness,640
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M277,Count_IntegratedReferralsRecovered,7058
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M278,Percentage_IntegratedReferralsRecovered,49.7
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M283,Count_IntegratedReferralsCoreOnlyAtCaseness,40340
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M284,Count_IntegratedReferralsCoreOnlyNotAtCaseness,1766
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M285,Count_IntegratedReferralsCoreOnlyRecovered,20209
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M286,Percentage_IntegratedReferralsCoreOnlyRecovered,50.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M287,Count_MHDropInReferrals,226
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M288,Percentage_AccessAttrition,42.2
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M340,Count_EndedIncompleteAssessment,6113
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M341,Count_EndedBeforePatientRequested,2276
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M342,Count_EndedNotAssessed,30475
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M343,Count_InternetEnabledTherapySessions,14922
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M344,Count_EndedBeforeCareProfessionalPlanned,21267
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M345,Count_MaternityServiceReferrals,258
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M346,Count_CommunitySignpostingAppts,2432
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M347,Mean_Wait_AssessmentDate_HighIntensityFirstDate,69.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M348,Mean_Wait_AssessmentDate_LowIntensityFirstDate,9.3
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M349,Mean_Wait_StepDown_LastHighIntensity_FirstLowIntensity,42.4
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M350,Mean_Wait_StepUp_LastLowIntensity_FirstHighIntensity,82.7
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M351,Mean_DaysWaitedBetweenTreatments,22.1
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M352,Count_AssessmentDate_HighIntensityFirstDate,26046
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M353,Count_AssessmentDate_LowIntensityFirstDate,24607
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M354,Count_StepDown_LastHighIntensity_FirstLowIntensity,277
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M355,Count_StepUp_LastLowIntensity_FirstHighIntensity,5179
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M356,Count_AssessmentDate_HighIntensityFirstDate28days,11205
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M357,Count_AssessmentDate_LowIntensityFirstDate28days,22059
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M358,Count_AssessmentDate_HighIntensityFirstDate90days,19091
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M359,Count_AssessmentDate_LowIntensityFirstDate90days,23851
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M360,Count_StepUp_LastLowIntensity_FirstHighIntensity28days,1622
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M361,Count_StepUp_LastLowIntensity_FirstHighIntensity90days,3429
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M362,Percentage_AssessmentDate_HighIntensityFirstDate28days,43.0
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M363,Percentage_AssessmentDate_LowIntensityFirstDate28days,89.6
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M364,Percentage_AssessmentDate_HighIntensityFirstDate90days,73.3
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M365,Percentage_AssessmentDate_LowIntensityFirstDate90days,96.9
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M366,Percentage_StepUp_LastLowIntensity_FirstHighIntensity28days,31.3
+2026-10-01,2026-10-31,England,all,all SubICBs,all,all Providers,M367,Percentage_StepUp_LastLowIntensity_FirstHighIntensity90days,66.2
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M001,Count_ReferralsReceived,200
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M002,Count_SelfReferrals,120
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M003,Count_GPReferrals,35
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M004,Count_HealthVisitorReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M005,Count_OtherPrimaryCareReferrals,5
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M006,Count_CarerReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M007,Count_LAReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M008,Count_EmployerReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M009,Count_JusticeSystemReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M010,Count_ChildHealthReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M011,Count_IndependentVoluntaryReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M012,Count_SecondaryCareReferrals,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M013,Count_OtherMHReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M014,Count_InternalReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M017,Count_OtherReferrals,25
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M018,Count_NHSTalkingTherapiesReferrals,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M019,Count_OpenReferralNoActivity60days,265
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M020,Count_OpenReferralNoActivity61to90days,20
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M021,Count_OpenReferralNoActivity91to120days,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M022,Count_OpenReferralNoActivityOver120days,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M023,Count_FirstAssessment,105
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M024,Count_FirstAssessment28days,80
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M025,Count_FirstAssessment29to56days,20
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M026,Count_FirstAssessment57to90days,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M027,Count_FirstAssessmentOver90days,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M028,Count_EndedBeforeAssessment,90
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M029,Count_WaitingForAssessment,130
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M030,Count_WaitingForAssessmentOver90days,20
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M031,Count_AccessingServices,100
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M032,Count_AccessingServices28days,75
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M033,Count_AccessingServices29to56days,20
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M034,Count_AccessingServices57to90days,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M035,Count_AccessingServicesOver90days,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M036,Count_AccessingServices6Weeks,90
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M037,Count_AccessingServices18Weeks,100
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M038,Count_WaitingForTreatment,120
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M039,Count_WaitingForTreatment0to2weeks,55
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M040,Count_WaitingForTreatment0to4weeks,90
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M041,Count_WaitingForTreatment0to6weeks,100
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M042,Count_WaitingForTreatment0to12weeks,110
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M043,Count_WaitingForTreatment0to18weeks,115
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M044,Count_WaitingForTreatmentOver18weeks,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M045,Count_WaitingForTreatmentOver90days,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M046,Count_FirstToSecondTreatmentOver28days,30
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M047,Count_FirstToSecondTreatmentOver90days,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M048,Mean_WaitAccessingServices,21.7
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M049,Median_WaitAccessingServices,15.0
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M050,Mean_WaitFinishedCourseTreatment,20.4
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M051,Median_WaitFinishedCourseTreatment,11.0
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M052,Count_AccessingServices6WeeksFinishedCourseTreatment,60
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,87
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M054,Count_AccessingServices18WeeksFinishedCourseTreatment,70
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M056,Count_EndedReferrals,200
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M057,Count_EndedNotSuitable,30
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M058,Count_EndedSignposted,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M059,Count_EndedMutualAgreement,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M060,Count_EndedReferredElsewhere,5
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M061,Count_EndedDeclined,10
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M062,Count_EndedDeceasedAssessedOnly,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M063,Count_EndedUnknownAssessedOnly,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M066,Count_EndedCompleted,45
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M069,Count_EndedDeceasedTreated,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M070,Count_EndedUnknownTreated,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M071,Count_EndedInvalid,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M072,Count_EndedNoReasonRecorded,*
+2026-10-01,2026-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Prov

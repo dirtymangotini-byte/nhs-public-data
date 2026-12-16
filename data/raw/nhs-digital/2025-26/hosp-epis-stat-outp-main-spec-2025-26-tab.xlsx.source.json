@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "hospital-outpatient-activity",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/EA/F0B796/hosp-epis-stat-outp-main-spec-2025-26-tab.xlsx",
+  "fetched_at": "2026-12-16T02:37:43Z",
+  "sha256": "7b1a68feb4fa048df23082ea774a4244397eff629f2158ff3487d03c9b0a5133",
+  "bytes": 62377,
+  "published_sha256": "7b1a68feb4fa048df23082ea774a4244397eff629f2158ff3487d03c9b0a5133",
+  "published_bytes": 62377,
+  "kind": "original",
+  "note": "full original file"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "general-and-personal-medical-services",
+  "period": "2026-10-31",
+  "url": "https://files.digital.nhs.uk/6D/D106A3/GPW%20Bulletin%20Tables%20-%20October%202026.xlsx",
+  "fetched_at": "2026-12-16T02:39:51Z",
+  "sha256": "3f368a13ca241ee4307e9a3e0240bdac190b85696fe3b15b34c379b72139736b",
+  "bytes": 1474012,
+  "published_sha256": "d74f18b66ccc47fb8dd878e6b949c2ccd0a1390be316c7c002b18eaac659acdd",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1474012 bytes and stays in the run cache"
+}
