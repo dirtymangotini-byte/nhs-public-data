@@ -1,19 +1,23 @@
 # NHS public data run report
 
-- Run started: 2026-12-15T22:35:43Z
-- Run finished: 2026-12-15T22:49:53Z
-- Duration: 850.5 seconds
+- Run started: 2026-12-16T00:29:45Z
+- Run finished: 2026-12-16T00:51:40Z
+- Duration: 1315.2 seconds
 - Mode: collection
-- Rows in tidy dataset: 26,325,784
+- Rows in tidy dataset: 27,134,182
+- Raw files recorded: 258 (142 full, 116 samples, 0 metadata only)
+- Raw committed bytes: 28,745,533
 
 ## Sources
 
 | Source | Status | Datasets | Files | Rows | Notes |
 | --- | --- | ---: | ---: | ---: | --- |
-| nhs-england | ok | 103 | 0 | 17,368,583 |  |
-| cqc | ok | 2 | 0 | 396,140 |  |
-| nhsbsa | ok | 67 | 0 | 8,465,465 |  |
-| ons | ok | 11 | 0 | 95,596 |  |
+| nhs-england | ok | 103 | 0 | 17,450,977 | cap 20,000,000; capped rows 0.  |
+| cqc | ok | 2 | 0 | 396,140 | cap 1,000,000; capped rows 0.  |
+| nhsbsa | ok | 67 | 0 | 8,465,465 | cap 10,000,000; capped rows 0.  |
+| ons | ok | 17 | 0 | 476,136 | cap 1,000,000; capped rows 0.  |
+| ukhsa | ok | 10 | 23 | 258,649 | cap 1,500,000; capped rows 0.  |
+| ohid-fingertips | ok | 108 | 0 | 86,815 | cap 1,500,000; capped rows 0.  |
 | nhs-digital | unsourceable | 0 | 0 | 0 | HTTP 403 for https://digital.nhs.uk/data-and-information/publications/statistical |
 
 - `nhs-digital`: Blocked by a browser challenge (Cloudflare/WAF). Cannot be reached unattended; listed as unsourceable.
@@ -22,13 +26,13 @@
 ## NHS England statistical work areas
 
 - Discovery method: rest
-- Areas: 63 total, 50 with rows, 13 empty, 0 failed, 0 skipped
+- Areas: 63 total, 52 with rows, 11 empty, 0 failed, 0 skipped
 
 | Area | Status | Period | Rows | Files | Notes |
 | --- | --- | --- | ---: | ---: | --- |
 | `2-hour-urgent-community-response` | ok | 2026-27 | 5,838 | 1 | 4 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `acute-provider-table` | ok | 2026-12 | 13,644 | 1 | 1 file(s) from an older period were skipped. |
-| `ae-waiting-times-and-activity` | ok | 2026-11 | 78,216 | 5 | 96 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: Quarterly-Annual-Time-Series-Sw39Tc-Revised-12.11.26-XLS-178KB-after.xls |
+| `ae-waiting-times-and-activity` | ok | 2026-11 | 104,106 | 5 | 96 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: Quarterly-Annual-Time-Series-Sw39Tc-Revised-12.11.26-XLS-178KB-after.xls |
 | `ambulance-quality-indicators` | ok | 2026-11 | 260,386 | 3 | 51 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: 20260130-AmbSYS-AmbCO-indicator-list.xlsx, Handover-time-series-to-20261130-reh02.xlsx; XLSX-only area: 3 XLSX file(s), no CSV for this period. |
 | `bed-availability-and-occupancy` | ok | 2026-27 Q2 | 2,065 | 1 | 165 file(s) from an older period were skipped.; 6 file(s) have no stated or page period and were skipped: KH03-Occupied-by-Spec-Day-only.csv, KH03-Occupied-Day-only.csv, KH03-Available-Day-only.csv, KH03-Occupied-by-Spec-Overnight-only.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `cancelled-elective-operations` | ok | 2026 Q2 | 745 | 1 | 127 file(s) from an older period were skipped.; 42 file(s) have no stated or page period and were skipped: dh_134036.xls, dh_134035.xls, dh_134033.xls, dh_134030.xls; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
@@ -44,25 +48,25 @@
 | `covid-19-vaccinations` | ok | 2026-12-10 | 1,674 | 2 | 31 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: COVID-19-Vaccinations-of-NHS-Trust-Health-Care-Workers.xlsx, Older-Adult-Care-homes-vaccinating-80-of-staff-and-90-of-residents-1.xlsx; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
 | `covid-19-vaccinations-archive-publications` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `covid-therapeutics-antivirals-and-neutralising-monoclonal-antibodies` | ok | 2023-07 | 3,931 | 1 | 1 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
-| `critical-care-capacity` | empty | 2020-02 | 0 | 1 | 46 file(s) from an older period were skipped. |
+| `critical-care-capacity` | ok | 2020-02 | 1,380 | 1 | 46 file(s) from an older period were skipped. |
 | `cyped-waiting-times` | ok | 2022-23 Q4 | 802 | 3 | 50 file(s) from an older period were skipped.; XLSX-only area: 3 XLSX file(s), no CSV for this period. |
-| `delayed-transfers-of-care` | ok | 2020-02 | 30,792 | 2 | 78 file(s) from an older period were skipped.; XLSX files used where no CSV file covers the same table. |
+| `delayed-transfers-of-care` | ok | 2020-02 | 41,142 | 2 | 78 file(s) from an older period were skipped.; XLSX files used where no CSV file covers the same table. |
 | `dementia` | ok | 2020-02 | 1,146 | 1 | 22 file(s) from an older period were skipped.; 1 non-CSV duplicate file(s) skipped in favour of CSV. |
 | `dental-commissioning` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `dental-workforce` | ok | 2024-12 | 20,647 | 2 | 1 file(s) from an older period were skipped.; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
 | `diagnostic-imaging-dataset` | ok | 2026-11-26 | 7,969 | 2 | 39 file(s) from an older period were skipped.; 5 file(s) have no stated or page period and were skipped: Annex-1-DID_lookup_group.xls, Annex-1-Exam-LookUp-Table-v8.xlsx, Annex-5-DID-Interventional-procedures-version-1.xlsx, Annex-5-DID-Interventional-procedures-version-2-XLSX-438KB-2.xlsx; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
 | `diagnostics-waiting-times-and-activity` | ok | 2026-06-11 | 139 | 1 | 23 file(s) from an older period were skipped.; 17 file(s) have no stated or page period and were skipped: DM01_Revision-Request-Form.xlsx, KH12-CSV1.csv, dh_129322.xls, dh_113804.xls; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
-| `direct-access-audiology` | ok | 2020-02 | 137,280 | 4 | 252 file(s) from an older period were skipped.; 120 file(s) have no stated or page period and were skipped: Download-Completed-Pathways-Provider-View-–-1011-March-XLS-263K.xls, Download-Incomplete-Pathways-Provider-View-–-1011-March-XLS-107K.xls, Download-Completed-Pathways-Commissioner-View-–-1011-March-XLS-357K.xls, Download-Incomplete-Pathways-Commissioner-View-–-1011-March-XLS-116K.xls |
+| `direct-access-audiology` | ok | 2020-02 | 176,997 | 4 | 252 file(s) from an older period were skipped.; 120 file(s) have no stated or page period and were skipped: Download-Completed-Pathways-Provider-View-–-1011-March-XLS-263K.xls, Download-Incomplete-Pathways-Provider-View-–-1011-March-XLS-107K.xls, Download-Completed-Pathways-Commissioner-View-–-1011-March-XLS-357K.xls, Download-Incomplete-Pathways-Commissioner-View-–-1011-March-XLS-116K.xls |
 | `discharge-delays` | ok | 2026-11 | 86,329 | 2 | 156 file(s) from an older period were skipped.; 3 file(s) have no stated or page period and were skipped: Daily-discharge-sitrep-monthly-data-webfile-March2026v1.xlsx, Daily-discharge-sitrep-monthly-data-webfile-1-CSV-apr25v2.csv, Daily-discharge-sitrep-monthly-data-CSV-webfile-June2025v3.csv |
 | `discharge-delays-acute-data` | ok | 2024-10 | 25,921 | 1 | 52 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: Daily-discharge-sitrep-monthly-data-webfile-May2024revised.csv, Discharge-Ready-Date-monthly-data.zip; 1 non-CSV duplicate file(s) skipped in favour of CSV. |
 | `discharge-delays-community-data` | ok | 2024-07 | 23,843 | 1 | 14 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
-| `eip-waiting-times` | ok | 2019-09 | 3,436 | 3 | 46 file(s) from an older period were skipped. |
+| `eip-waiting-times` | ok | 2019-09 | 6,018 | 3 | 46 file(s) from an older period were skipped. |
 | `extended-access-general-practice` | ok | 2018-09 | 38,276 | 2 | 8 file(s) from an older period were skipped. |
 | `flu-vaccinations` | ok | 2026-12-10 | 739 | 2 | 125 file(s) from an older period were skipped.; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
 | `genomic-testing-activity` | ok | 2026-27 Q2 | 559 | 1 | 4 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `health-visitors` | ok | 2015-09 | 355 | 1 | 2 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: Total-established-workforce4.csv, Starters-and-leavers13.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `hospital-activity` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
-| `integrated-performance-measures-monitoring` | empty | 2012-13 Q4 | 0 | 3 | 43 file(s) from an older period were skipped. |
+| `integrated-performance-measures-monitoring` | ok | 2012-13 Q4 | 2,475 | 3 | 43 file(s) from an older period were skipped. |
 | `intermediate-care` | ok | 2026-11 | 86,011 | 1 | 28 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `iucadc-new-from-april-2021` | empty | 2026-04-01/2027-03-31 | 0 | 1 | 38 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `marthas-rule` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
@@ -92,59 +96,52 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 14
+- Empty or skipped datasets: 4
 - Failed files: 1
 - Files over the size guard: 0
 - Files without a published period: 272
-- Reported gaps (cells left out, not zero): 6,679,301
+- Reported gaps (cells left out, not zero): 6,729,198
 
 | Gap reason | Count |
 | --- | ---: |
-| blank cell | 6,484,217 |
-| not a number | 135,741 |
-| marker '-' in the source | 40,110 |
+| blank cell | 6,509,649 |
+| not a number | 138,608 |
+| marker '-' in the source | 40,625 |
+| marker 'c' in the source | 20,991 |
 | marker '*' in the source | 13,082 |
 | blank or placeholder rating | 4,709 |
-| marker '[x]' in the source | 800 |
+| marker '[x]' in the source | 830 |
 | marker '[c]' in the source | 412 |
 | marker '..' in the source | 82 |
 | marker 'x' in the source | 81 |
+| marker 'n/a' in the source | 62 |
 | marker 'N/A' in the source | 53 |
 | marker 'NULL' in the source | 12 |
 | marker '--' in the source | 2 |
 
 ### Area, package and dataset notes
 
-- `nhs-england/ae-waiting-times-and-activity` file Monthly-AE-Time-Series-November-2026-GR37dc.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/ae-waiting-times-and-activity` file November-26-AE-by-provider-Lx3n7.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/critical-care-capacity` file MSitRep-Timeseries-February-2020-alHTC.xls: ok legacy .xls format is not supported; listed as a gap
 - `nhs-england/cyped-waiting-times` file CYPED-Publication-Q4-2022-23-Provider-SubICB-new-codes-V2-1.xlsx: failed ValueError: Unable to read workbook: could not assign names from .cache/downloads/nhs-england/fb61d8898ee3/CYPED-Publication-Q4-2022-23-Provider-SubICB-new-codes-V2-1.xlsx.
 This is most probably because the workbook source files contain some invalid XML.
 Please see the exception for more details.
-- `nhs-england/delayed-transfers-of-care` file DTOC-England-Timeseries-February-2020-4W5PA.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/direct-access-audiology` file ADWT-Timeseries-Feb20-XLS-59K.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/direct-access-audiology` file Completed-Pathways-Commissioner-Provider-View-Feb20-XLS-224K.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/direct-access-audiology` file Incomplete-Pathways-Commissioner-Provider-View-Feb20-XLS-219K.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/eip-waiting-times` file EIP-Publication-Sep19-XLS-.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/integrated-performance-measures-monitoring` file Diabetes-Web-file-Q4-2012-13.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/integrated-performance-measures-monitoring` file Health-Checks-web-file-Q4-2012-13.xls: ok legacy .xls format is not supported; listed as a gap
-- `nhs-england/integrated-performance-measures-monitoring` file Maternity-Web-file-Q4-2012-13-v2.xls: ok legacy .xls format is not supported; listed as a gap
 - `nhs-england/iucadc-new-from-april-2021` file IUC-ADC-Glossary-v4.xlsx: ok IUC ADC Glossary: no numeric metric columns
 - `nhsbsa/dispensing-practices-dispensing-data`: empty 115 more unselected resources not listed; No CSV resource fits the file guard for this package.
 - `nhsbsa/prescription-cost-analysis-pca-annual-statistics`: empty No CSV resource fits the file guard for this package.
 - `nhsbsa/prescription-cost-analysis-pca-monthly-data`: empty 44 more unselected resources not listed; No CSV resource fits the file guard for this package.
+- `ons/mid-year-pop-est`: skipped CSV is 68413226 bytes, over the file guard
 
 ## Changes since the previous run
 
-- New datasets: 183
+- New datasets: 124
 - Datasets that disappeared: 0
 - Files with a new checksum: 0
-- Datasets with a row-count change: 0
+- Datasets with a row-count change: 11
 - Regressions: 0
 
 ## How another repo reads this
 
-- Data: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
-- Index: `data/manifest.json` (`dataset_files`, rows, periods, source URLs, checksums, run date).
-- State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 26,325,784
+- Raw: `data/raw/` (original files, one folder per source and period, with `.source.json` sidecars).
+- Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
+- Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
+- Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
+- Tidy rows: 27,134,182

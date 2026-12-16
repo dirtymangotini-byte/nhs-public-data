@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "cyped-waiting-times",
+  "period": "2022-23 Q4",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2023/06/CYPED-Publication-Q4-2022-23-Provider-SubICB-new-codes-V2-1.xlsx",
+  "fetched_at": "2026-12-15T22:37:30Z",
+  "sha256": "ce2aa1422dd4ccdfa423a384508642ade8d74cdd516d9a7eee553bbd2ce9a1d5",
+  "bytes": 81206,
+  "published_sha256": "ce2aa1422dd4ccdfa423a384508642ade8d74cdd516d9a7eee553bbd2ce9a1d5",
+  "published_bytes": 81206,
+  "kind": "original",
+  "note": "full original file"
+}

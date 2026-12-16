@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "english-community-pharmacy-covid-19-vaccination-fees-current",
+  "period": "2026-05",
+  "url": "https://opendata.nhsbsa.net/dataset/1bf5bf78-f17f-4df3-8d3e-55f399bef66f/resource/02a0c1c1-779d-4dc9-82ed-d0f59492470d/download/pharmacy_covid_vacc_fees_current_202605.csv",
+  "fetched_at": "2026-12-15T22:48:17Z",
+  "sha256": "a2d00e2e60f895a93068e144692dabcd2b5854f36354cef713c6d0acf5f1d3dc",
+  "bytes": 972085,
+  "published_sha256": "2880ba22782094d7154fe5008bd7fa0764d8da3a30aca275b66d5f8cd884a85d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 972085 bytes and stays in the run cache"
+}

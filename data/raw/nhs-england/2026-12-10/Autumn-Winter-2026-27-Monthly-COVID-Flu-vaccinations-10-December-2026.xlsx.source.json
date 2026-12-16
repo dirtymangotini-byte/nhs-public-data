@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "covid-19-vaccinations",
+  "period": "2026-12-10",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Autumn-Winter-2026-27-Monthly-COVID-Flu-vaccinations-10-December-2026.xlsx",
+  "fetched_at": "2026-12-15T22:37:22Z",
+  "sha256": "3bf15dcd9bc9eebb2da5af267b3b042222883d06217c7097ec07252b2ba3a51c",
+  "bytes": 139082,
+  "published_sha256": "3bf15dcd9bc9eebb2da5af267b3b042222883d06217c7097ec07252b2ba3a51c",
+  "published_bytes": 139082,
+  "kind": "original",
+  "note": "full original file"
+}

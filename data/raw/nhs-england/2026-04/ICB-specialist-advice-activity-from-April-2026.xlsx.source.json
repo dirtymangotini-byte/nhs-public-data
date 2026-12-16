@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "outpatient-transformation",
+  "period": "2026-04",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/ICB-specialist-advice-activity-from-April-2026.xlsx",
+  "fetched_at": "2026-12-15T22:38:55Z",
+  "sha256": "9ab8806bd6943d7168b86353fe04bb18dfc884b8b9da84a477602a63d7a78ba5",
+  "bytes": 83835,
+  "published_sha256": "9ab8806bd6943d7168b86353fe04bb18dfc884b8b9da84a477602a63d7a78ba5",
+  "published_bytes": 83835,
+  "kind": "original",
+  "note": "full original file"
+}

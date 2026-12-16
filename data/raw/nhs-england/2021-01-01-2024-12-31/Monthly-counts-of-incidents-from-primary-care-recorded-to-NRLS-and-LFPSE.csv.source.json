@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "patient-safety",
+  "period": "2021-01-01/2024-12-31",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Monthly-counts-of-incidents-from-primary-care-recorded-to-NRLS-and-LFPSE.csv",
+  "fetched_at": "2026-12-15T22:39:04Z",
+  "sha256": "e3cd64cda7fbda1d8b908b18b83104e4d0ecd8c6c392ac663d270faf981f121f",
+  "bytes": 7511,
+  "published_sha256": "e3cd64cda7fbda1d8b908b18b83104e4d0ecd8c6c392ac663d270faf981f121f",
+  "published_bytes": 7511,
+  "kind": "original",
+  "note": "full original file"
+}

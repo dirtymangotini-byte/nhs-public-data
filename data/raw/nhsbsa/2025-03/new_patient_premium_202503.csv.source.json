@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "dental-new-patient-premium",
+  "period": "2025-03",
+  "url": "https://opendata.nhsbsa.net/dataset/8281d80d-6b51-42dc-a0cf-d0176c524e50/resource/e05b1fef-6a07-418b-aecd-37fb20c8d049/download/new_patient_premium_202503.csv",
+  "fetched_at": "2026-12-15T22:45:51Z",
+  "sha256": "da1f52a7d1916a49e0b1bae57b04a166f3caf32239b4c6ef2b5946213eba5e0e",
+  "bytes": 4442,
+  "published_sha256": "da1f52a7d1916a49e0b1bae57b04a166f3caf32239b4c6ef2b5946213eba5e0e",
+  "published_bytes": 4442,
+  "kind": "original",
+  "note": "full original file"
+}

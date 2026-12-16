@@ -1,0 +1,13 @@
+{
+  "source": "ohid-fingertips",
+  "area": "mortality-profile",
+  "period": "2025",
+  "url": "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133413&area_type_id=502&parent_area_code=E92000001",
+  "fetched_at": "2026-12-16T00:50:45Z",
+  "sha256": "7f0d7e03a9c048a3ec2eca0f9496bd0e37443bfb5cfc6484b4ed63119c23a74c",
+  "bytes": 4061252,
+  "published_sha256": "ac3baaef33e22788a19e28a5939bf2398dbe3b18daf87ea5a388d5f29e43b66b",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4061252 bytes and stays in the run cache"
+}

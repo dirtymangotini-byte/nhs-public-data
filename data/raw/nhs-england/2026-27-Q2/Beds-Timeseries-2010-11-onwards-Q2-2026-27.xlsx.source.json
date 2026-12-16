@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "bed-availability-and-occupancy",
+  "period": "2026-27 Q2",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Beds-Timeseries-2010-11-onwards-Q2-2026-27.xlsx",
+  "fetched_at": "2026-12-15T22:36:06Z",
+  "sha256": "a79378dd976b1da11737ebe9657f81aad5369075ee775a8950883833958937ef",
+  "bytes": 76104,
+  "published_sha256": "a79378dd976b1da11737ebe9657f81aad5369075ee775a8950883833958937ef",
+  "published_bytes": 76104,
+  "kind": "original",
+  "note": "full original file"
+}

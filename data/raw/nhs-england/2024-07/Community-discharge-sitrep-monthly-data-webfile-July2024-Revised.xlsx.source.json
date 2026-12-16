@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "discharge-delays-community-data",
+  "period": "2024-07",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2024/09/Community-discharge-sitrep-monthly-data-webfile-July2024-Revised.xlsx",
+  "fetched_at": "2026-12-15T22:38:02Z",
+  "sha256": "ddab275b944e7978a62fd6f79b516e82d7513c9399d40a0cd62de21689657459",
+  "bytes": 226561,
+  "published_sha256": "ddab275b944e7978a62fd6f79b516e82d7513c9399d40a0cd62de21689657459",
+  "published_bytes": 226561,
+  "kind": "original",
+  "note": "full original file"
+}

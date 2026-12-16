@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "community-pharmacy-childhood-seasonal-influenza-vaccination-pilot-report-pharmacy-contractors",
+  "period": "2026-03",
+  "url": "https://opendata.nhsbsa.net/dataset/5a925995-2aed-4759-b1e4-8b61f49a7d27/resource/b2723bc4-b256-4c8b-a8eb-2b85864097b9/download/pharmacy_child_flu_pay_current_202603.csv",
+  "fetched_at": "2026-12-15T22:48:03Z",
+  "sha256": "f33c862c8f859ab661e586f2a6ddb15ffe9a2fe88bbf5d1c7e794b8a2f6386b9",
+  "bytes": 1112130,
+  "published_sha256": "1badcadfacbb15bdea5187d7f8266ba20aaee87b3bffd37ec8551742f232b76f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1112130 bytes and stays in the run cache"
+}

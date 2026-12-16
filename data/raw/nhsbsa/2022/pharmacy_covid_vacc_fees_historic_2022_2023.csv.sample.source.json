@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "english-community-pharmacy-covid-19-vaccination-service-fees-historic",
+  "period": "2022",
+  "url": "https://opendata.nhsbsa.net/dataset/043d6275-9c7e-46de-83a9-ae71bda6c256/resource/baa53043-5f1d-48db-986d-adfa93088d97/download/pharmacy_covid_vacc_fees_historic_2022_2023.csv",
+  "fetched_at": "2026-12-15T22:48:29Z",
+  "sha256": "cbe0fa9906a170dc0f618e2de9043e424c6c351868fdab9b00637c963e4b04a9",
+  "bytes": 1937420,
+  "published_sha256": "77f688db98d3197bf56ccd838c706febfcee632ce9d32dbe14ac7d64f6fccce1",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1937420 bytes and stays in the run cache"
+}

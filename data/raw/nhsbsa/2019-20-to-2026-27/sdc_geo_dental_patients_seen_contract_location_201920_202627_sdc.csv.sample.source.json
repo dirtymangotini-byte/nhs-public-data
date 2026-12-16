@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "dental-official-statistics",
+  "period": "2019-20 to 2026-27",
+  "url": "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/cc135196-8300-43a2-98ee-0e1795532c96/download/sdc_geo_dental_patients_seen_contract_location_201920_202627_sdc.csv",
+  "fetched_at": "2026-12-15T22:45:01Z",
+  "sha256": "752f09573d29d513b90512523d67077871bf4c8c48c82e3e772c6037e0b0c62a",
+  "bytes": 50105341,
+  "published_sha256": "a3dca5ac218c974b46147ad2b985acde233df5d3c09ed63518bf576c2fc50db0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 50105341 bytes and stays in the run cache"
+}

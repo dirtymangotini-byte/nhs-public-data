@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "maternity-and-breastfeeding",
+  "period": "2016-17",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2014/03/Breastfeeding-12-Week-Risk-Assessment-201617-GP.xlsx",
+  "fetched_at": "2026-12-15T22:38:36Z",
+  "sha256": "d4dee9b68ef90d2d341a69200dbdbd81606cf3cc857499c8adf94e203e172898",
+  "bytes": 1824883,
+  "published_sha256": "d1987f8c71d08037dc5d80568a0de0a4fd06c8f41fdf55c9b3026698c6317f5a",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1824883 bytes and stays in the run cache"
+}

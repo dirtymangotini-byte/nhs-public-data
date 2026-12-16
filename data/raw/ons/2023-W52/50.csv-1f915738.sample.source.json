@@ -1,0 +1,13 @@
+{
+  "source": "ons",
+  "area": "ons",
+  "period": "2023-W52",
+  "url": "https://download.ons.gov.uk/downloads/datasets/weekly-deaths-local-authority/editions/2023/versions/50.csv",
+  "fetched_at": "2026-12-15T22:49:36Z",
+  "sha256": "418555de92fdd42d4e0dac58db852f7e85e7873d652eb787b3afc0b1c36ace80",
+  "bytes": 49325723,
+  "published_sha256": "15da58d045bc2f097e16e44e6938949657b824a380d6ebb923525aa11d2bd83f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 49325723 bytes and stays in the run cache"
+}

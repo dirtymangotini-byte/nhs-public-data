@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "patient-safety",
+  "period": "2021-01-01/2024-12-31",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Monthly-counts-of-incidents-by-degree-of-harm-recorded-to-NRLS-and-LFPSE.csv",
+  "fetched_at": "2026-12-15T22:39:04Z",
+  "sha256": "38312590ffa56aa9f28b6c21be08b665fc0df01c17628510a4ec285b141f6c6f",
+  "bytes": 14429,
+  "published_sha256": "38312590ffa56aa9f28b6c21be08b665fc0df01c17628510a4ec285b141f6c6f",
+  "published_bytes": 14429,
+  "kind": "original",
+  "note": "full original file"
+}

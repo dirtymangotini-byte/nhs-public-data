@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "critical-care-capacity",
+  "period": "2020-02",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/04/MSitRep-Timeseries-February-2020-alHTC.xls",
+  "fetched_at": "2026-12-15T22:37:28Z",
+  "sha256": "36d60e8e52b41e19646f872f10720682d5e28459d52e99b5eabc912170bed2b6",
+  "bytes": 71168,
+  "published_sha256": "36d60e8e52b41e19646f872f10720682d5e28459d52e99b5eabc912170bed2b6",
+  "published_bytes": 71168,
+  "kind": "original",
+  "note": "full original file"
+}
