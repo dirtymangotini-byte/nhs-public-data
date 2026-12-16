@@ -18,7 +18,7 @@ jobs:
 
       - name: Download and extract staged files
         run: |
-          curl -fsSL -o /tmp/update.tar.xz https://tmpfiles.org/dl/1797384559.1c33b7d7aabc2fa4/wHAcrApRNfQM/nhsd-update.tar.xz
+          curl -fsSL -o /tmp/update.tar.xz https://tmpfiles.org/dl/1797387043.ee4fd165162e398f/wVAo2qAaGzTo/nhsd-proxy-update.tar.xz
           tar -xJf /tmp/update.tar.xz
 
       - name: Commit code update
@@ -30,6 +30,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Add NHS Digital source with Playwright Chromium"
+            git commit -m "Fall back to NHSD mirror when Cloudflare challenge stays on CI"
             git push
           fi
