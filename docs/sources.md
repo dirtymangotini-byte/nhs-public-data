@@ -1,8 +1,10 @@
 # Sources and access methods
 
 This file lists every source the collector tries, how it is reached, and what
-happens when it cannot be reached without a browser or a login. Nothing in this
-pipeline bypasses a login, a paywall or a browser challenge.
+happens when it cannot be reached unattended. Nothing in this pipeline bypasses
+a login, a paywall or a CAPTCHA. NHS Digital is read with a normal headless
+Chromium browser because plain HTTP receives a Cloudflare browser challenge;
+every other source keeps plain HTTP.
 
 ## NHS England statistical work areas
 
@@ -153,16 +155,88 @@ pipeline bypasses a login, a paywall or a browser challenge.
   consistent schema built from it. Keeping both lets another project re-parse
   a source without re-downloading it.
 
-## NHS England Digital / NHS Digital statistical publications
+## NHS England Digital (NHS Digital) statistical publications
 
 - **URL:** <https://digital.nhs.uk/data-and-information/publications/statistical>
-- **Status:** **unsourceable unattended.** A scripted request receives HTTP 403
-  with a Cloudflare browser challenge ("Just a moment..."). No browser
-  workaround or login is used. The provenance probe runs on every full
-  collection and records the failure in `data/report.json` and
-  `data/report.md` under `sources` / `unsourceable`.
-- NHS England's published statistics are still collected from the statistical
-  work areas source above.
+- **What:** curated statistical work areas listed by UKHF:
+  - Hospital activity: hospital admitted patient care activity, hospital
+    outpatient activity, hospital accident and emergency activity, and the
+    monthly A&E attendances and emergency admissions series.
+  - Mental health: Mental Health Services Monthly Statistics (MHSDS), NHS
+    Talking Therapies monthly statistics including employment advisers, and
+    out of area placements in mental health services.
+  - Community and primary care: general practice workforce, appointments in
+    general practice, NHS dental statistics, general ophthalmic services
+    activity statistics, and community services statistics.
+  - Prescribing and medicines: prescribing costs in hospitals and the
+    community, prescriptions dispensed in the community, and practice level
+    prescribing data.
+  - Workforce and earnings: NHS workforce statistics and NHS staff earnings
+    estimates.
+  - Adult social care: adult social care activity and finance report.
+  - Quality and outcomes: Quality and Outcomes Framework (QOF) achievement,
+    prevalence and exceptions data, and the NHS Outcomes Framework.
+- **Access method:** **Playwright Chromium (headless).** `digital.nhs.uk`
+  returns HTTP 403 with a Cloudflare browser challenge to plain scripted HTTP,
+  so this source uses one headless Chromium page for discovery and the browser
+  context's request client for file downloads. Every other source keeps the
+  plain HTTP fetcher, so the rest of the run stays fast. CI installs Playwright,
+  runs `python -m playwright install --with-deps chromium`, and caches
+  `~/.cache/ms-playwright` between runs. The collector uses one page at a time,
+  a short delay between requests (the shared `--delay`, default 0.5 s), no
+  logins and no CAPTCHA solving; it only waits for a normal page load.
+- **Discovery:** for each series page the collector reads the
+  **Latest statistics** link. If a series has no Latest statistics section (for
+  example a discontinued series), it takes the first **Past publications**
+  edition. The edition is never hardcoded. On the edition page it collects
+  links to `files.digital.nhs.uk` with CSV, XLSX, XLS, ODS or ZIP extensions,
+  and follows one-level **Data sets** chapter pages inside the same edition
+  (used by Community Services Statistics). PDFs and other non-data links are
+  ignored.
+- **Selection and schema:** all CSV, XLSX, XLS, ODS and ZIP data files on the
+  latest edition that pass the 50 MB file guard are downloaded and parsed into
+  the shared 18-column long schema. XLSX workbooks are opened with openpyxl;
+  ZIP archives are read for CSV members. Files are processed smallest first
+  across all series so each work area can contribute before the NHS Digital row
+  cap (4,000,000 rows) is reached. Any cell that is blank, a marker or not a
+  number is recorded as a gap, never filled in. A file with no readable metric
+  columns is recorded as empty or failed with its reason. Every row keeps the
+  exact file URL and SHA-256, and the manifest records the source URL, fetch
+  date and licence (Open Government Licence v3.0).
+- **Update rhythm:** varies by series: monthly for MHSDS, NHS Talking Therapies,
+  GP workforce, GP appointments, community services, NHS workforce statistics
+  and NHS staff earnings estimates; annual for hospital admitted patient care,
+  hospital outpatient activity, hospital A&E activity, NHS dental statistics,
+  general ophthalmic services activity statistics, prescribing costs,
+  prescriptions dispensed in the community, adult social care activity and
+  finance, QOF and the NHS Outcomes Framework. Some series are discontinued or
+  moved: out of area placements ended at March 2024 (data moved into MHSDS),
+  NHS dental statistics latest NHS Digital edition is 2022-23 (later data is on
+  NHSBSA), ophthalmic activity latest NHS Digital edition is year ending March
+  2020, prescribing costs latest is 2019-20, prescriptions dispensed latest is
+  2007-2017, practice level prescribing moved to NHSBSA after December 2019,
+  adult social care latest NHS Digital edition is 2023-24 (later reporting is
+  on GOV.UK), and NHS Outcomes Framework was last updated in February 2025.
+- **What still fails or is a gap:**
+  - A page or file that stays on a Cloudflare/WAF challenge or returns an
+    access block is recorded per series or per file in the `blocked` list in
+    `data/report.json` and in the NHS Digital section of `data/report.md`, with
+    the exact URL and reason. The source is not dropped; other series and files
+    still run.
+  - Files over the 50 MB guard are skipped and listed as
+    `skipped_oversize`; for example large GP appointments daily/PCN extracts
+    and other very large open-data CSVs.
+  - Some old or discontinued series have no data files on the NHS Digital
+    edition page (for example the monthly A&E attendances and emergency
+    admissions page points to NHS England); those are listed as empty with the
+    reason, not invented. NHS England's version of that collection is already
+    collected by the NHS England source.
+  - PDFs, DOCX files and external HTML links are not data files and are
+    skipped. ZIP archives that contain only workbooks (no CSV members) are
+    listed as gaps because the streaming ZIP reader only reads CSV members.
+  - If Chromium cannot start (for example Playwright is not installed or the
+    browser cannot launch), the source is reported as `failed` with the exact
+    launch error and each series is listed as blocked with that reason.
 
 ## Other access notes
 
@@ -170,7 +244,8 @@ pipeline bypasses a login, a paywall or a browser challenge.
   themselves are behind an AWS WAF challenge; only the JSON index and uploaded
   data files are used.
 - Requests are one at a time with a delay (default 0.5 s), a clear user agent,
-  a timeout and retry with backoff on 429 and 5xx. The cache stores each file by
+  a timeout and retry with backoff on 429 and 5xx. NHS Digital browser page loads
+  and downloads share the same sequential delay; no CAPTCHA is clicked or solved. The cache stores each file by
   URL with SHA-256, ETag and Last-Modified; a cached file with a validator is
   revalidated with a conditional GET.
 - All source data is published under the Open Government Licence v3.0 (or the

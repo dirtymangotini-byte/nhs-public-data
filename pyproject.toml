@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "Python pipeline that collects publicly available NHS and health data into one normalised dataset with source links."
 requires-python = ">=3.10"
 license = {text = "MIT"}
-dependencies = ["requests>=2.31,<3", "openpyxl>=3.1,<4", "pyarrow>=15,<30"]
+dependencies = ["requests>=2.31,<3", "openpyxl>=3.1,<4", "pyarrow>=15,<30", "playwright>=1.50,<2"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
