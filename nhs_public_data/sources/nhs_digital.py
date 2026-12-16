@@ -56,6 +56,16 @@ BLOCKED_STATUS = frozenset({401, 403, 407, 429, 451, 503})
 DATA_SET_SLUGS = frozenset({"datasets", "data-sets", "data-files", "resources", "data"})
 CHILD_PAGE_LIMIT = 8
 CHALLENGE_WAIT_SECONDS = 20.0
+# These series have moved to another publisher. The edition page is kept for
+# history and points to the new publisher; no data files are expected there.
+SERIES_NOTES = {
+    "nhse-ae-attendances-and-emergency-admissions": (
+        "NHS England publishes this monthly series at "
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ ; "
+        "it is collected by the nhs-england source as area ae-waiting-times-and-activity. "
+        "The NHS Digital edition page has no CSV/XLSX/XLS/ODS/ZIP data files."
+    ),
+}
 WORK_AREAS = (
     "hospital-activity",
     "mental-health",
@@ -583,21 +593,57 @@ class PlaywrightBrowser:
 class BrowserFetcher:
     """File downloader that uses the Chromium context's request client."""
 
-    def __init__(self, browser: PlaywrightBrowser) -> None:
+    RETRYABLE_STATUS = frozenset({429, 500, 502, 503, 504})
+
+    def __init__(self, browser: PlaywrightBrowser, *, attempts: int = 4) -> None:
         self.browser = browser
         self.requests_made = 0
+        self.attempts = max(1, int(attempts))
+        self.backoff = 2.0
+        # Large files need more than the page navigation timeout.
+        self.download_timeout_ms = max(self.browser.timeout_ms, 300000)
 
     def _request(self, url: str, *, method: str = "GET", headers: dict[str, str] | None = None):
-        self.browser._pause()
-        self.browser.requests_made += 1
-        self.requests_made += 1
-        return self.browser.context.request.fetch(
-            url,
-            method=method,
-            headers=headers or {"Accept": "*/*"},
-            timeout=self.browser.timeout_ms,
-            fail_on_status_code=False,
-        )
+        last_error: object = "no response"
+        for attempt in range(1, self.attempts + 1):
+            self.browser._pause()
+            self.browser.requests_made += 1
+            self.requests_made += 1
+            timeout = self.download_timeout_ms if method != "HEAD" else self.browser.timeout_ms
+            try:
+                response = self.browser.context.request.fetch(
+                    url,
+                    method=method,
+                    headers=headers or {"Accept": "*/*"},
+                    timeout=timeout,
+                    fail_on_status_code=False,
+                )
+                status = int(getattr(response, "status", 0) or 0)
+            except Exception as error:  # noqa: BLE001 - retry a failed browser request
+                last_error = error
+                if attempt < self.attempts:
+                    self.browser.sleep(min(30.0, self.backoff ** attempt))
+                    continue
+                raise BrowserError(f"browser request failed for {url}: {error}") from error
+            if status in self.RETRYABLE_STATUS and attempt < self.attempts:
+                retry_after = self._headers(response).get("retry-after")
+                wait = min(30.0, self.backoff ** attempt)
+                if retry_after:
+                    try:
+                        wait = max(wait, min(60.0, float(retry_after)))
+                    except ValueError:
+                        pass
+                dispose = getattr(response, "dispose", None)
+                if callable(dispose):
+                    try:
+                        dispose()
+                    except Exception:  # noqa: BLE001 - cleanup only
+                        pass
+                self.browser.sleep(wait)
+                last_error = f"HTTP {status}"
+                continue
+            return response
+        raise BrowserError(f"browser request failed for {url}: {last_error}")
 
     @staticmethod
     def _headers(response) -> dict[str, str]:
@@ -653,7 +699,10 @@ class BrowserFetcher:
         length = self._size_from_headers(headers)
         if max_bytes and length is not None and length > max_bytes:
             raise FileTooLarge(url, length, max_bytes)
-        payload = response.body()
+        try:
+            payload = response.body()
+        except Exception as error:  # noqa: BLE001 - report a body read failure cleanly
+            raise BrowserError(f"browser download body failed for {url}: {error}") from error
         if not payload:
             raise FetchError(f"empty response for {url}")
         if max_bytes and len(payload) > max_bytes:
@@ -689,7 +738,10 @@ class BrowserFetcher:
         length = self._size_from_headers(headers)
         if max_bytes and length is not None and length > max_bytes:
             raise FileTooLarge(url, length, max_bytes)
-        payload = response.body()
+        try:
+            payload = response.body()
+        except Exception as error:  # noqa: BLE001 - report a body read failure cleanly
+            raise BrowserError(f"browser download body failed for {url}: {error}") from error
         if not payload:
             raise FetchError(f"empty response for {url}")
         if max_bytes and len(payload) > max_bytes:
@@ -701,6 +753,89 @@ class BrowserFetcher:
             "etag": headers.get("etag"),
             "last_modified": headers.get("last-modified"),
         }
+
+
+class FallbackFileFetcher:
+    """Use the browser download first; fall back to plain HTTP for file host errors."""
+
+    def __init__(self, primary, fallback, *, log: Callable[[str], None] | None = None, enabled: bool = True) -> None:
+        self.primary = primary
+        self.fallback = fallback
+        self.log = log or (lambda message: None)
+        self.enabled = enabled
+        self.fallback_urls: list[str] = []
+        self.fallback_reasons: dict[str, str] = {}
+        self.requests_made = 0
+
+    def _can_fallback(self, url: str) -> bool:
+        return self.enabled and urlparse(url).hostname == "files.digital.nhs.uk"
+
+    def _record(self, url: str, error: Exception) -> None:
+        if url not in self.fallback_reasons:
+            self.fallback_urls.append(url)
+        self.fallback_reasons[url] = str(error)
+
+    def download(self, url: str, target: Path, *, max_bytes: int | None = None) -> dict[str, object]:
+        try:
+            return self.primary.download(url, target, max_bytes=max_bytes)
+        except FileTooLarge:
+            raise
+        except (BrowserError, FetchError, OSError) as error:
+            if not self._can_fallback(url):
+                raise
+            self.log(
+                f"nhs-digital: browser download failed for {url} ({error}); "
+                "retrying with the plain HTTP streaming fallback"
+            )
+            try:
+                result = self.fallback.download(url, target, max_bytes=max_bytes)
+            except Exception as fallback_error:  # noqa: BLE001
+                raise BrowserBlocked(
+                    f"{error}; plain HTTP fallback failed: {fallback_error}"
+                ) from fallback_error
+            self._record(url, error)
+            return result
+
+    def download_conditional(
+        self,
+        url: str,
+        target: Path,
+        *,
+        etag: str | None = None,
+        last_modified: str | None = None,
+        max_bytes: int | None = None,
+    ) -> tuple[int, dict[str, object] | None]:
+        try:
+            return self.primary.download_conditional(
+                url,
+                target,
+                etag=etag,
+                last_modified=last_modified,
+                max_bytes=max_bytes,
+            )
+        except FileTooLarge:
+            raise
+        except (BrowserError, FetchError, OSError) as error:
+            if not self._can_fallback(url):
+                raise
+            self.log(
+                f"nhs-digital: browser download failed for {url} ({error}); "
+                "retrying with the plain HTTP streaming fallback"
+            )
+            try:
+                result = self.fallback.download_conditional(
+                    url,
+                    target,
+                    etag=etag,
+                    last_modified=last_modified,
+                    max_bytes=max_bytes,
+                )
+            except Exception as fallback_error:  # noqa: BLE001
+                raise BrowserBlocked(
+                    f"{error}; plain HTTP fallback failed: {fallback_error}"
+                ) from fallback_error
+            self._record(url, error)
+            return result
 
 
 def collect(
@@ -722,6 +857,7 @@ def collect(
         "work_areas": [],
         "files": [],
         "blocked": [],
+        "fallback_downloads": [],
         "rows": 0,
         "discovery_proxy": {"base": "", "pages": 0},
         "notes": [],
@@ -730,6 +866,7 @@ def collect(
     }
     report_series: list[dict[str, object]] = report["series"]  # type: ignore[assignment]
     blocked: list[dict[str, object]] = report["blocked"]  # type: ignore[assignment]
+    fallback_downloads: list[dict[str, object]] = report["fallback_downloads"]  # type: ignore[assignment]
     notes: list[str] = report["notes"]  # type: ignore[assignment]
     owns_browser = browser is None
     browser_obj = browser
@@ -742,7 +879,17 @@ def collect(
             )
         fetcher_obj = getattr(browser_obj, "fetcher", None)
         if fetcher_obj is None:
-            fetcher_obj = BrowserFetcher(browser_obj)
+            fetcher_obj = BrowserFetcher(
+                browser_obj,
+                attempts=max(1, int(getattr(collector.options, "attempts", 4) or 4)),
+            )
+        if not isinstance(fetcher_obj, FallbackFileFetcher):
+            fetcher_obj = FallbackFileFetcher(
+                fetcher_obj,
+                collector.fetcher,
+                log=collector.log,
+                enabled=bool(getattr(collector.options, "nhs_digital_http_fallback", True)),
+            )
     except BrowserError as error:
         message = str(error)
         report["error"] = message
@@ -886,7 +1033,12 @@ def collect(
                 unique_links.append(link)
             entry["files_found"] = len(unique_links)
             if not unique_links:
-                entry_notes.append("no CSV/XLSX/XLS/ODS/ZIP file links on the latest edition page")
+                if slug in SERIES_NOTES:
+                    entry_notes.append(SERIES_NOTES[slug])
+                else:
+                    entry_notes.append(
+                        "no CSV/XLSX/XLS/ODS/ZIP file links on the latest edition page"
+                    )
                 collector.log(f"nhs-digital {slug}: EMPTY no data file links")
                 continue
             for file_index, link in enumerate(unique_links):
@@ -917,7 +1069,8 @@ def collect(
                 int(item["order"][1]),  # type: ignore[index]
             )
         )
-        max_mb = collector.options.max_file_mb
+        max_mb = collector.options.nhs_digital_max_file_mb
+        max_rows = int(collector.options.nhs_digital_file_row_cap or 0) or None
         for item in pending:
             series_entry = item["series"]
             assert isinstance(series_entry, dict)
@@ -951,10 +1104,15 @@ def collect(
                 series_files_tmp.append((item["order"], file_entry))  # type: ignore[union-attr]
                 continue
             try:
-                cached = collector.download("nhs-digital", url_file, fetcher=fetcher_obj)
+                cached = collector.download(
+                    "nhs-digital",
+                    url_file,
+                    fetcher=fetcher_obj,
+                    max_file_mb=max_mb,
+                )
             except FileTooLarge as error:
                 note = (
-                    f"over the {max_mb:g} MB file guard; listed as a gap ({error})"
+                    f"over the {max_mb:g} MB NHS Digital file guard; listed as a gap ({error})"
                 )
                 file_entry.update(
                     {"status": "skipped_oversize", "error": str(error), "note": note}
@@ -1027,6 +1185,22 @@ def collect(
                     "fetched_at": cached.fetched_at,
                 }
             )
+            route = "playwright-chromium"
+            fallback_reason = ""
+            if isinstance(fetcher_obj, FallbackFileFetcher) and url_file in fetcher_obj.fallback_reasons:
+                route = "http-fallback"
+                fallback_reason = fetcher_obj.fallback_reasons[url_file]
+                file_entry["download_note"] = (
+                    f"browser download failed ({fallback_reason}); plain HTTP fallback worked"
+                )
+                fallback_downloads.append(
+                    {
+                        "series": item["series_slug"],
+                        "url": url_file,
+                        "reason": fallback_reason,
+                    }
+                )
+            file_entry["download_route"] = route
             if collector.cap_reached("nhs-digital"):
                 note = "source row cap reached; raw file downloaded, rows not parsed"
                 file_entry.update(
@@ -1055,14 +1229,23 @@ def collect(
                 sha256=cached.sha256,
                 fetched_at=cached.fetched_at,
             )
-            result = process_file(cached.path, context, collector.emit)
+            result = process_file(cached.path, context, collector.emit, max_rows=max_rows)
             rows_total += result.rows_out
             if result.error:
                 status = "partial" if result.rows_out else "failed"
             elif result.rows_out == 0:
                 status = "empty"
+            elif result.capped:
+                status = "capped"
             else:
                 status = "ok"
+            note = "; ".join(result.notes)
+            if status == "empty" and not result.error:
+                empty_note = (
+                    "downloaded and parsed; no numeric metric columns "
+                    "(metadata or reference file, not a fetch failure)"
+                )
+                note = f"{note}; {empty_note}" if note else empty_note
             file_entry.update(
                 {
                     "status": status,
@@ -1070,8 +1253,9 @@ def collect(
                     "rows_in": result.rows_in,
                     "gaps": result.gaps,
                     "metrics": len(result.metrics),
-                    "note": "; ".join(result.notes),
+                    "note": note,
                     "error": result.error,
+                    "capped": bool(result.capped),
                 }
             )
             collector.record_file(
@@ -1083,8 +1267,8 @@ def collect(
                 area_url=str(item["edition_url"]),
                 cached=cached,
                 result=result,
-                status=status if status != "ok" else None,
-                note="; ".join(result.notes),
+                status=status if status not in ("ok", "capped") else None,
+                note=note,
             )
             series_files_tmp.append((item["order"], file_entry))  # type: ignore[union-attr]
             collector.log(
@@ -1139,6 +1323,10 @@ def collect(
     report["series_empty"] = sum(1 for entry in report_series if entry.get("status") == "empty")
     report["series_blocked"] = blocked_series
     report["files_blocked"] = sum(1 for item in all_files if item.get("blocked"))
+    report["files_capped"] = sum(1 for item in all_files if item.get("status") == "capped")
+    report["files_empty"] = sum(1 for item in all_files if item.get("status") == "empty")
+    report["file_row_cap"] = int(collector.options.nhs_digital_file_row_cap or 0)
+    report["file_size_guard_mb"] = float(collector.options.nhs_digital_max_file_mb)
     report["browser_requests"] = int(getattr(browser_obj, "requests_made", 0) or 0)
     proxy_pages = int(getattr(browser_obj, "proxy_pages", 0) or 0)
     proxy_base = str(getattr(browser_obj, "proxy_base", "") or "")
@@ -1170,6 +1358,17 @@ def collect(
         "other sources keep the plain HTTP fetcher."
     )
     notes.append("Data is published under the Open Government Licence v3.0 (OGL).")
+    if max_rows:
+        notes.append(
+            f"Per-file tidy row cap: {max_rows:,} rows; no source row cap. "
+            f"{report['files_capped']} file(s) reached the per-file cap."
+        )
+    if fallback_downloads:
+        notes.append(
+            f"{len(fallback_downloads)} file(s) were downloaded through the plain "
+            "HTTP streaming fallback after the browser download failed; see "
+            "fallback_downloads."
+        )
     if proxy_pages:
         notes.append(
             "The direct Cloudflare challenge did not clear; discovery read "
