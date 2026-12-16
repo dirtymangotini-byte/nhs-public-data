@@ -15,10 +15,10 @@ jobs:
           fetch-depth: 0
       - name: Apply patch
         run: |
-          cat update.patch.part1 update.patch.part2 | base64 -d | gunzip > /tmp/update.patch
+          cat update.patch.part1 update.patch.part2a update.patch.part2b update.patch.part2c | base64 -d | gunzip > /tmp/update.patch
           git apply --check /tmp/update.patch
           git apply /tmp/update.patch
-          rm update.patch.part1 update.patch.part2
+          rm -f update.patch.part1 update.patch.part2 update.patch.part2a update.patch.part2b update.patch.part2c
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
