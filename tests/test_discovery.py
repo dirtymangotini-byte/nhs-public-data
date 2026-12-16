@@ -518,6 +518,30 @@ def test_nhs_digital_selects_edition_and_filters_data_links():
     assert nhs_digital.edition_period("Appointments in General Practice, September 2026", "september-2026").label == "2026-09"
     assert nhs_digital.edition_period("Hospital Outpatient Activity 2025-26", "2025-26").label == "2025-26"
 
+    # The mirror fallback keeps canonical digital.nhs.uk URLs for parsing and
+    # for the source URL recorded against each dataset.
+    url = "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice"
+    assert nhs_digital.proxy_page_url(url) == (
+        "https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/appointments-in-general-practice"
+    )
+    mirror_anchors = [
+        {
+            "href": "https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/appointments-in-general-practice/october-2026",
+            "text": "October 2026",
+            "section": "Latest statistics",
+        },
+        {
+            "href": "https://files.digital.nhs.uk/C6/20B72B/National_Overview.csv",
+            "text": "National overview",
+            "section": "Resources",
+        },
+    ]
+    rewritten = nhs_digital.canonicalise_anchors(mirror_anchors)
+    assert rewritten[0]["href"] == (
+        "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/october-2026"
+    )
+    assert rewritten[1]["href"] == "https://files.digital.nhs.uk/C6/20B72B/National_Overview.csv"
+
 
 def _fake_nhs_digital_browser(series_slug, edition_slug, edition_anchors, payloads):
     series_url = f"{nhs_digital.BASE_URL}/{series_slug}"

@@ -30,6 +30,13 @@ from ..normalize import RowContext, process_file
 from ..periods import Period, parse_period
 
 BASE_URL = "https://digital.nhs.uk/data-and-information/publications/statistical"
+DIGITAL_ORIGIN = "https://digital.nhs.uk"
+# Public mirror run by OpenPrescribing for the NHS Digital site. It is only a
+# fallback for series/edition pages when the direct Cloudflare challenge does
+# not clear (for example from a hosted CI runner). File links stay direct on
+# files.digital.nhs.uk and every recorded source URL is the canonical
+# digital.nhs.uk URL.
+DISCOVERY_PROXY_BASE = "https://nhsd-proxy.openprescribing.net"
 DATA_EXTENSIONS = (".csv", ".xlsx", ".xls", ".ods", ".zip")
 SIZE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(kb|mb|gb)\b", re.I)
 SIZE_FACTORS = {"kb": 1024, "mb": 1024 * 1024, "gb": 1024 * 1024 * 1024}
@@ -207,6 +214,39 @@ def normalise_url(url: str) -> str:
 
 def clean_text(value: object) -> str:
     return re.sub(r"\s+", " ", str(value or "")).strip()
+
+
+def proxy_page_url(url: str, proxy_base: str = DISCOVERY_PROXY_BASE) -> str:
+    """Map a canonical digital.nhs.uk page URL to the public NHSD mirror."""
+    parsed = urlparse(url)
+    if parsed.hostname != "digital.nhs.uk" or not proxy_base:
+        return url
+    path = parsed.path or "/"
+    if parsed.query:
+        path += "?" + parsed.query
+    return proxy_base.rstrip("/") + path
+
+
+def canonicalise_anchors(
+    anchors: list[dict], proxy_base: str = DISCOVERY_PROXY_BASE
+) -> list[dict]:
+    """Rewrite mirror-host anchor URLs back to canonical digital.nhs.uk URLs."""
+    proxy_host = urlparse(proxy_base).hostname
+    if not proxy_host:
+        return list(anchors or [])
+    out: list[dict] = []
+    for anchor in anchors or []:
+        item = dict(anchor)
+        parsed = urlparse(str(item.get("href") or ""))
+        if parsed.hostname == proxy_host:
+            href = DIGITAL_ORIGIN + (parsed.path or "/")
+            if parsed.query:
+                href += "?" + parsed.query
+            if parsed.fragment:
+                href += "#" + parsed.fragment
+            item["href"] = href
+        out.append(item)
+    return out
 
 
 def parse_size_hint(text: str) -> int | None:
@@ -400,6 +440,9 @@ class PlaywrightBrowser:
         self.sleep = sleep
         self.log = log or (lambda message: None)
         self.requests_made = 0
+        self.proxy_base = DISCOVERY_PROXY_BASE
+        self.use_proxy = False
+        self.proxy_pages = 0
         self._last_request = 0.0
         self._playwright = None
         self.browser = None
@@ -449,7 +492,34 @@ class PlaywrightBrowser:
         self._last_request = time.monotonic()
 
     def get_page(self, url: str) -> dict:
-        """Load a page and return its title, h1, text and anchors with headings."""
+        """Load a page, falling back to the public NHSD mirror if challenged."""
+        direct_digital = urlparse(url).hostname == "digital.nhs.uk"
+        if self.use_proxy and self.proxy_base and direct_digital:
+            data = self._load_page(proxy_page_url(url, self.proxy_base), proxy_base=self.proxy_base)
+            self.proxy_pages += 1
+            return data
+        try:
+            return self._load_page(url)
+        except BrowserBlocked as error:
+            if not self.proxy_base or not direct_digital:
+                raise
+            mirror_url = proxy_page_url(url, self.proxy_base)
+            self.log(
+                "nhs-digital: direct challenge did not clear; reading "
+                f"{url} through NHSD mirror {self.proxy_base}"
+            )
+            try:
+                data = self._load_page(mirror_url, proxy_base=self.proxy_base)
+            except BrowserError as mirror_error:
+                raise BrowserBlocked(
+                    f"{error}; mirror fallback failed: {mirror_error}"
+                ) from mirror_error
+            self.use_proxy = True
+            self.proxy_pages += 1
+            return data
+
+    def _load_page(self, url: str, *, proxy_base: str | None = None) -> dict:
+        """Load one page and return its title, h1, text and anchors with headings."""
         last_error: Exception | None = None
         for attempt in range(1, 3):
             self._pause()
@@ -479,6 +549,10 @@ class PlaywrightBrowser:
                             raise BrowserBlocked(message)
                         raise BrowserError(message)
                     data["status"] = status
+                    if proxy_base:
+                        data["anchors"] = canonicalise_anchors(
+                            data.get("anchors") or [], proxy_base
+                        )
                     return data
                 if time.monotonic() >= deadline:
                     title = clean_text((data or {}).get("title"))
@@ -649,6 +723,7 @@ def collect(
         "files": [],
         "blocked": [],
         "rows": 0,
+        "discovery_proxy": {"base": "", "pages": 0},
         "notes": [],
         "error": None,
         "browser_requests": 0,
@@ -1065,6 +1140,9 @@ def collect(
     report["series_blocked"] = blocked_series
     report["files_blocked"] = sum(1 for item in all_files if item.get("blocked"))
     report["browser_requests"] = int(getattr(browser_obj, "requests_made", 0) or 0)
+    proxy_pages = int(getattr(browser_obj, "proxy_pages", 0) or 0)
+    proxy_base = str(getattr(browser_obj, "proxy_base", "") or "")
+    report["discovery_proxy"] = {"base": proxy_base if proxy_pages else "", "pages": proxy_pages}
     report["work_areas"] = [
         {
             "work_area": work_area,
@@ -1092,6 +1170,13 @@ def collect(
         "other sources keep the plain HTTP fetcher."
     )
     notes.append("Data is published under the Open Government Licence v3.0 (OGL).")
+    if proxy_pages:
+        notes.append(
+            "The direct Cloudflare challenge did not clear; discovery read "
+            f"{proxy_pages} page(s) through the public NHSD mirror {proxy_base} "
+            "in the same Chromium session. Recorded source URLs remain "
+            "digital.nhs.uk URLs."
+        )
     if blocked:
         notes.append(f"{len(blocked)} blocked item(s) recorded; see blocked list and docs/sources.md.")
     if collector.capped_rows.get("nhs-digital"):
