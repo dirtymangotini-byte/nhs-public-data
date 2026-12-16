@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "corridor-care-urgent-and-emergency-care-daily-situation-reports",
+  "period": "2026",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Corridor-Care-Publication-2026.08-August-final-v1-csv.csv",
+  "fetched_at": "2026-12-15T22:37:04Z",
+  "sha256": "5c28cd35969489e28c819c370a7d12f5f2dd2ec8d20e838e9449e9eabef3350a",
+  "bytes": 3154046,
+  "published_sha256": "b0d2f2f58824d10cde7d556f618b50306001779352c0931a515b66ebc0157609",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 3154046 bytes and stays in the run cache"
+}

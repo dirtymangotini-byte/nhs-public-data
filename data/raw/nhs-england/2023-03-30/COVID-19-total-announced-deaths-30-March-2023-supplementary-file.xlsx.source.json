@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "covid-19-deaths",
+  "period": "2023-03-30",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2023/03/COVID-19-total-announced-deaths-30-March-2023-supplementary-file.xlsx",
+  "fetched_at": "2026-12-15T22:37:11Z",
+  "sha256": "6a775100103b51e8fcd454bafc76db988989f267ceaf7b37f7fb8321350d203b",
+  "bytes": 185914,
+  "published_sha256": "6a775100103b51e8fcd454bafc76db988989f267ceaf7b37f7fb8321350d203b",
+  "published_bytes": 185914,
+  "kind": "original",
+  "note": "full original file"
+}

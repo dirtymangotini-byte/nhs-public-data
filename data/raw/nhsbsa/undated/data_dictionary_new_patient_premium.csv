@@ -1,0 +1,15 @@
+COLUMN,TITLE,TYPE,DESCRIPTION
+COMMISSIONER_CODE,Commissioner Code,string,"This is the 3 character code associated with the Commissioning Organisation, currently ICBs in England"
+COMMISSIONER_NAME,Commissioner Name,string,"This is the name associated with the Commissioning Organisation, currently ICBs in England"
+YEAR_MONTH,Treatment Month,date,This is the month in which the treatment was completed - an FP17 (course of treatment) is assigned to a treatment month based on the date of completion or date of last visit (the date of last visit may be the treatment acceptance date).
+NPT_AMOUNT,New Patient Premium UDA,number,"A count of the number of UDA received from the New Patient Premium scheme, for treating eligible patients"
+BAND1_CHILD_COUNT,Band 1 Child Count,integer,A count of the number of child patients who received a Band 1 in the month which was eligible for the new patient premium
+BAND23_CHILD_COUNT,Band 2 or 3 Child Count,integer,A count of the number of child patients who received a Band 2 or 3 in the month which was eligible for the new patient premium
+BAND1_ADULT_COUNT,Band 1 Adult Count,integer,A count of the number of adult patients who received a Band 1 in the month which was eligible for the new patient premium
+BAND23_ADULT_COUNT,Band 2 or 3 Adult Count,integer,A count of the number of adult patients who received a Band 2 or 3 in the month which was eligible for the new patient premium
+TOTAL_BAND1_COUNT,Total Band 1 Patients,integer,A count of the number of adult and child patients who received a Band 1 in the month which was eligible for the new patient premium
+TOTAL_BAND23_COUNT,Total Band 2 or 3 Patients,integer,A count of the number of adult and child patients who received a Band 2 or 3 in the month which was eligible for the new patient premium
+TOTAL_CHILD_COUNT,Total Child Patients,integer,"A count of the number of child patients who received a Band 1, 2 or 3 in the month which was eligible for the new patient premium"
+TOTAL_ADULT_COUNT,Total Adult Patients,integer,"A count of the number of adult patients who received a Band 1, 2 or 3 in the month which was eligible for the new patient premium"
+TOTAL_COUNT,Total Patients,integer,"A count of the number of adult and child patients who received a Band 1, 2 or 3 in the month which was eligible for the new patient premium"
+TOTAL_NPP_COST,Total New Patient Premium Cost,Integer,"The cost associated with the New Patient Premium Scheme based on £15 per Band 1, £50 per Band 2 or 3. This is calculated by multiplying the Total_Band1_Count by £15 and multiplying the Total_Band23_Count by £50"

@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "pharmacy-and-appliance-contractor-dispensing-data",
+  "period": "2026-08",
+  "url": "https://opendata.nhsbsa.net/dataset/25230765-9494-4fde-b3fc-af9c00037dfb/resource/c7237625-9cb8-4dc6-9c68-115d81d9a84e/download/dispensing_data_202608.csv",
+  "fetched_at": "2026-12-15T22:46:02Z",
+  "sha256": "ae6c937519872f349531c74927645281c07761b62d861ba6e60561a21da309d7",
+  "bytes": 50402206,
+  "published_sha256": "2dab7d0ba47761a98d7ffe9fae6f2d263a00589d5a7aeac032f0754b461ee2de",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 50402206 bytes and stays in the run cache"
+}

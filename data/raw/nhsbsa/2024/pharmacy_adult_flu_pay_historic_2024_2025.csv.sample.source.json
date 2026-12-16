@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-historic-report-pharmacy-contractors",
+  "period": "2024",
+  "url": "https://opendata.nhsbsa.net/dataset/1e656c61-69a3-47c5-a03d-f6bc74bbee92/resource/2c17cf77-5d1c-4408-a490-0b50f0c855e7/download/pharmacy_adult_flu_pay_historic_2024_2025.csv",
+  "fetched_at": "2026-12-15T22:47:13Z",
+  "sha256": "ffcb92ebe98bc420eddaac0df85522cea5f276ac03f1841d3e916d7c3ed7942c",
+  "bytes": 24448692,
+  "published_sha256": "9f9f768a7c0fc0d12b8e8f6717613517ffff0c34058b7c2b020268c3ad1f2bfa",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 24448692 bytes and stays in the run cache"
+}

@@ -1,0 +1,454 @@
+FINANCIAL_YEAR,GEOG_TYPE,GEOG_ODS_CODE,GEOG_ONS_CODE,GEOG_NAME,CONTRACT_TYPE,AGE_GROUP,GENDER,DENTIST_TYPE,DENTIST_COUNT
+2019/2020,England,"",E92000001,England,GDS,Under 35,F,Associates,4426
+2019/2020,England,"",E92000001,England,GDS,Under 35,F,Provider/Performer,165
+2019/2020,England,"",E92000001,England,GDS,Under 35,F,Unknown,7
+2019/2020,England,"",E92000001,England,GDS,Under 35,M,Associates,3022
+2019/2020,England,"",E92000001,England,GDS,Under 35,M,Provider/Performer,277
+2019/2020,England,"",E92000001,England,GDS,Under 35,M,Unknown,6
+2019/2020,England,"",E92000001,England,GDS,35-44,F,Associates,2895
+2019/2020,England,"",E92000001,England,GDS,35-44,F,Provider/Performer,426
+2019/2020,England,"",E92000001,England,GDS,35-44,F,Unknown,6
+2019/2020,England,"",E92000001,England,GDS,35-44,M,Associates,1916
+2019/2020,England,"",E92000001,England,GDS,35-44,M,Provider/Performer,771
+2019/2020,England,"",E92000001,England,GDS,35-44,M,Unknown,5
+2019/2020,England,"",E92000001,England,GDS,45-54,F,Associates,1412
+2019/2020,England,"",E92000001,England,GDS,45-54,F,Provider/Performer,415
+2019/2020,England,"",E92000001,England,GDS,45-54,F,Unknown,1
+2019/2020,England,"",E92000001,England,GDS,45-54,M,Associates,1304
+2019/2020,England,"",E92000001,England,GDS,45-54,M,Provider/Performer,982
+2019/2020,England,"",E92000001,England,GDS,45-54,M,Unknown,3
+2019/2020,England,"",E92000001,England,GDS,55+,F,Associates,534
+2019/2020,England,"",E92000001,England,GDS,55+,F,Provider/Performer,204
+2019/2020,England,"",E92000001,England,GDS,55+,F,Unknown,4
+2019/2020,England,"",E92000001,England,GDS,55+,M,Associates,1179
+2019/2020,England,"",E92000001,England,GDS,55+,M,Provider/Performer,1051
+2019/2020,England,"",E92000001,England,GDS,55+,M,Unknown,6
+2019/2020,England,"",E92000001,England,Mixed,Under 35,F,Associates,327
+2019/2020,England,"",E92000001,England,Mixed,Under 35,F,Provider/Performer,5
+2019/2020,England,"",E92000001,England,Mixed,Under 35,M,Associates,222
+2019/2020,England,"",E92000001,England,Mixed,Under 35,M,Provider/Performer,20
+2019/2020,England,"",E92000001,England,Mixed,35-44,F,Associates,223
+2019/2020,England,"",E92000001,England,Mixed,35-44,F,Provider/Performer,19
+2019/2020,England,"",E92000001,England,Mixed,35-44,M,Associates,168
+2019/2020,England,"",E92000001,England,Mixed,35-44,M,Provider/Performer,49
+2019/2020,England,"",E92000001,England,Mixed,45-54,F,Associates,94
+2019/2020,England,"",E92000001,England,Mixed,45-54,F,Provider/Performer,24
+2019/2020,England,"",E92000001,England,Mixed,45-54,M,Associates,76
+2019/2020,England,"",E92000001,England,Mixed,45-54,M,Provider/Performer,66
+2019/2020,England,"",E92000001,England,Mixed,55+,F,Associates,28
+2019/2020,England,"",E92000001,England,Mixed,55+,F,Provider/Performer,4
+2019/2020,England,"",E92000001,England,Mixed,55+,M,Associates,43
+2019/2020,England,"",E92000001,England,Mixed,55+,M,Provider/Performer,48
+2019/2020,England,"",E92000001,England,PDS,Under 35,F,Associates,228
+2019/2020,England,"",E92000001,England,PDS,Under 35,F,Provider/Performer,3
+2019/2020,England,"",E92000001,England,PDS,Under 35,M,Associates,87
+2019/2020,England,"",E92000001,England,PDS,Under 35,M,Provider/Performer,5
+2019/2020,England,"",E92000001,England,PDS,35-44,F,Associates,227
+2019/2020,England,"",E92000001,England,PDS,35-44,F,Provider/Performer,21
+2019/2020,England,"",E92000001,England,PDS,35-44,M,Associates,123
+2019/2020,England,"",E92000001,England,PDS,35-44,M,Provider/Performer,27
+2019/2020,England,"",E92000001,England,PDS,45-54,F,Associates,177
+2019/2020,England,"",E92000001,England,PDS,45-54,F,Provider/Performer,49
+2019/2020,England,"",E92000001,England,PDS,45-54,M,Associates,106
+2019/2020,England,"",E92000001,England,PDS,45-54,M,Provider/Performer,87
+2019/2020,England,"",E92000001,England,PDS,55+,F,Associates,118
+2019/2020,England,"",E92000001,England,PDS,55+,F,Provider/Performer,29
+2019/2020,England,"",E92000001,England,PDS,55+,M,Associates,108
+2019/2020,England,"",E92000001,England,PDS,55+,M,Provider/Performer,69
+2019/2020,England,"",E92000001,England,TDS,Under 35,F,Associates,176
+2019/2020,England,"",E92000001,England,TDS,Under 35,M,Associates,33
+2019/2020,England,"",E92000001,England,TDS,35-44,F,Associates,166
+2019/2020,England,"",E92000001,England,TDS,35-44,F,Provider/Performer,1
+2019/2020,England,"",E92000001,England,TDS,35-44,M,Associates,46
+2019/2020,England,"",E92000001,England,TDS,35-44,M,Provider/Performer,3
+2019/2020,England,"",E92000001,England,TDS,45-54,F,Associates,122
+2019/2020,England,"",E92000001,England,TDS,45-54,F,Provider/Performer,11
+2019/2020,England,"",E92000001,England,TDS,45-54,M,Associates,41
+2019/2020,England,"",E92000001,England,TDS,45-54,M,Provider/Performer,2
+2019/2020,England,"",E92000001,England,TDS,55+,F,Associates,97
+2019/2020,England,"",E92000001,England,TDS,55+,F,Provider/Performer,9
+2019/2020,England,"",E92000001,England,TDS,55+,F,Unknown,1
+2019/2020,England,"",E92000001,England,TDS,55+,M,Associates,62
+2019/2020,England,"",E92000001,England,TDS,55+,M,Provider/Performer,8
+2019/2020,England,"",E92000001,England,TDS,55+,M,Unknown,1
+2019/2020,Region,Y56,E40000003,London,GDS,Under 35,F,Associates,985
+2019/2020,Region,Y56,E40000003,London,GDS,Under 35,F,Provider/Performer,45
+2019/2020,Region,Y56,E40000003,London,GDS,Under 35,F,Unknown,1
+2019/2020,Region,Y56,E40000003,London,GDS,Under 35,M,Associates,551
+2019/2020,Region,Y56,E40000003,London,GDS,Under 35,M,Provider/Performer,71
+2019/2020,Region,Y56,E40000003,London,GDS,Under 35,M,Unknown,1
+2019/2020,Region,Y56,E40000003,London,GDS,35-44,F,Associates,557
+2019/2020,Region,Y56,E40000003,London,GDS,35-44,F,Provider/Performer,84
+2019/2020,Region,Y56,E40000003,London,GDS,35-44,F,Unknown,1
+2019/2020,Region,Y56,E40000003,London,GDS,35-44,M,Associates,292
+2019/2020,Region,Y56,E40000003,London,GDS,35-44,M,Provider/Performer,150
+2019/2020,Region,Y56,E40000003,London,GDS,45-54,F,Associates,259
+2019/2020,Region,Y56,E40000003,London,GDS,45-54,F,Provider/Performer,92
+2019/2020,Region,Y56,E40000003,London,GDS,45-54,F,Unknown,1
+2019/2020,Region,Y56,E40000003,London,GDS,45-54,M,Associates,172
+2019/2020,Region,Y56,E40000003,London,GDS,45-54,M,Provider/Performer,201
+2019/2020,Region,Y56,E40000003,London,GDS,45-54,M,Unknown,1
+2019/2020,Region,Y56,E40000003,London,GDS,55+,F,Associates,72
+2019/2020,Region,Y56,E40000003,London,GDS,55+,F,Provider/Performer,45
+2019/2020,Region,Y56,E40000003,London,GDS,55+,F,Unknown,1
+2019/2020,Region,Y56,E40000003,London,GDS,55+,M,Associates,133
+2019/2020,Region,Y56,E40000003,London,GDS,55+,M,Provider/Performer,253
+2019/2020,Region,Y56,E40000003,London,GDS,55+,M,Unknown,1
+2019/2020,Region,Y56,E40000003,London,Mixed,Under 35,F,Associates,36
+2019/2020,Region,Y56,E40000003,London,Mixed,Under 35,F,Provider/Performer,1
+2019/2020,Region,Y56,E40000003,London,Mixed,Under 35,M,Associates,24
+2019/2020,Region,Y56,E40000003,London,Mixed,Under 35,M,Provider/Performer,2
+2019/2020,Region,Y56,E40000003,London,Mixed,35-44,F,Associates,23
+2019/2020,Region,Y56,E40000003,London,Mixed,35-44,M,Associates,17
+2019/2020,Region,Y56,E40000003,London,Mixed,35-44,M,Provider/Performer,7
+2019/2020,Region,Y56,E40000003,London,Mixed,45-54,F,Associates,10
+2019/2020,Region,Y56,E40000003,London,Mixed,45-54,F,Provider/Performer,5
+2019/2020,Region,Y56,E40000003,London,Mixed,45-54,M,Associates,9
+2019/2020,Region,Y56,E40000003,London,Mixed,45-54,M,Provider/Performer,9
+2019/2020,Region,Y56,E40000003,London,Mixed,55+,F,Associates,1
+2019/2020,Region,Y56,E40000003,London,Mixed,55+,F,Provider/Performer,1
+2019/2020,Region,Y56,E40000003,London,Mixed,55+,M,Associates,6
+2019/2020,Region,Y56,E40000003,London,Mixed,55+,M,Provider/Performer,7
+2019/2020,Region,Y56,E40000003,London,PDS,Under 35,F,Associates,38
+2019/2020,Region,Y56,E40000003,London,PDS,Under 35,F,Provider/Performer,1
+2019/2020,Region,Y56,E40000003,London,PDS,Under 35,M,Associates,25
+2019/2020,Region,Y56,E40000003,London,PDS,Under 35,M,Provider/Performer,2
+2019/2020,Region,Y56,E40000003,London,PDS,35-44,F,Associates,47
+2019/2020,Region,Y56,E40000003,London,PDS,35-44,F,Provider/Performer,4
+2019/2020,Region,Y56,E40000003,London,PDS,35-44,M,Associates,24
+2019/2020,Region,Y56,E40000003,London,PDS,35-44,M,Provider/Performer,11
+2019/2020,Region,Y56,E40000003,London,PDS,45-54,F,Associates,27
+2019/2020,Region,Y56,E40000003,London,PDS,45-54,F,Provider/Performer,10
+2019/2020,Region,Y56,E40000003,London,PDS,45-54,M,Associates,13
+2019/2020,Region,Y56,E40000003,London,PDS,45-54,M,Provider/Performer,17
+2019/2020,Region,Y56,E40000003,London,PDS,55+,F,Associates,8
+2019/2020,Region,Y56,E40000003,London,PDS,55+,F,Provider/Performer,6
+2019/2020,Region,Y56,E40000003,London,PDS,55+,M,Associates,13
+2019/2020,Region,Y56,E40000003,London,PDS,55+,M,Provider/Performer,10
+2019/2020,Region,Y56,E40000003,London,TDS,Under 35,F,Associates,56
+2019/2020,Region,Y56,E40000003,London,TDS,Under 35,M,Associates,8
+2019/2020,Region,Y56,E40000003,London,TDS,35-44,F,Associates,39
+2019/2020,Region,Y56,E40000003,London,TDS,35-44,M,Associates,7
+2019/2020,Region,Y56,E40000003,London,TDS,35-44,M,Provider/Performer,1
+2019/2020,Region,Y56,E40000003,London,TDS,45-54,F,Associates,20
+2019/2020,Region,Y56,E40000003,London,TDS,45-54,M,Associates,10
+2019/2020,Region,Y56,E40000003,London,TDS,55+,F,Associates,21
+2019/2020,Region,Y56,E40000003,London,TDS,55+,F,Provider/Performer,1
+2019/2020,Region,Y56,E40000003,London,TDS,55+,M,Associates,5
+2019/2020,Region,Y56,E40000003,London,TDS,55+,M,Provider/Performer,2
+2019/2020,Region,Y58,E40000006,South West,GDS,Under 35,F,Associates,433
+2019/2020,Region,Y58,E40000006,South West,GDS,Under 35,F,Provider/Performer,7
+2019/2020,Region,Y58,E40000006,South West,GDS,Under 35,M,Associates,291
+2019/2020,Region,Y58,E40000006,South West,GDS,Under 35,M,Provider/Performer,7
+2019/2020,Region,Y58,E40000006,South West,GDS,Under 35,M,Unknown,3
+2019/2020,Region,Y58,E40000006,South West,GDS,35-44,F,Associates,329
+2019/2020,Region,Y58,E40000006,South West,GDS,35-44,F,Provider/Performer,38
+2019/2020,Region,Y58,E40000006,South West,GDS,35-44,M,Associates,258
+2019/2020,Region,Y58,E40000006,South West,GDS,35-44,M,Provider/Performer,63
+2019/2020,Region,Y58,E40000006,South West,GDS,35-44,M,Unknown,2
+2019/2020,Region,Y58,E40000006,South West,GDS,45-54,F,Associates,169
+2019/2020,Region,Y58,E40000006,South West,GDS,45-54,F,Provider/Performer,31
+2019/2020,Region,Y58,E40000006,South West,GDS,45-54,M,Associates,167
+2019/2020,Region,Y58,E40000006,South West,GDS,45-54,M,Provider/Performer,93
+2019/2020,Region,Y58,E40000006,South West,GDS,55+,F,Associates,86
+2019/2020,Region,Y58,E40000006,South West,GDS,55+,F,Provider/Performer,18
+2019/2020,Region,Y58,E40000006,South West,GDS,55+,M,Associates,156
+2019/2020,Region,Y58,E40000006,South West,GDS,55+,M,Provider/Performer,108
+2019/2020,Region,Y58,E40000006,South West,GDS,55+,M,Unknown,1
+2019/2020,Region,Y58,E40000006,South West,Mixed,Under 35,F,Associates,25
+2019/2020,Region,Y58,E40000006,South West,Mixed,Under 35,M,Associates,13
+2019/2020,Region,Y58,E40000006,South West,Mixed,35-44,F,Associates,25
+2019/2020,Region,Y58,E40000006,South West,Mixed,35-44,M,Associates,18
+2019/2020,Region,Y58,E40000006,South West,Mixed,35-44,M,Provider/Performer,3
+2019/2020,Region,Y58,E40000006,South West,Mixed,45-54,F,Associates,15
+2019/2020,Region,Y58,E40000006,South West,Mixed,45-54,F,Provider/Performer,5
+2019/2020,Region,Y58,E40000006,South West,Mixed,45-54,M,Associates,11
+2019/2020,Region,Y58,E40000006,South West,Mixed,45-54,M,Provider/Performer,5
+2019/2020,Region,Y58,E40000006,South West,Mixed,55+,F,Associates,2
+2019/2020,Region,Y58,E40000006,South West,Mixed,55+,M,Associates,2
+2019/2020,Region,Y58,E40000006,South West,Mixed,55+,M,Provider/Performer,4
+2019/2020,Region,Y58,E40000006,South West,PDS,Under 35,F,Associates,19
+2019/2020,Region,Y58,E40000006,South West,PDS,Under 35,F,Provider/Performer,1
+2019/2020,Region,Y58,E40000006,South West,PDS,Under 35,M,Associates,9
+2019/2020,Region,Y58,E40000006,South West,PDS,35-44,F,Associates,22
+2019/2020,Region,Y58,E40000006,South West,PDS,35-44,F,Provider/Performer,2
+2019/2020,Region,Y58,E40000006,South West,PDS,35-44,M,Associates,21
+2019/2020,Region,Y58,E40000006,South West,PDS,45-54,F,Associates,20
+2019/2020,Region,Y58,E40000006,South West,PDS,45-54,F,Provider/Performer,1
+2019/2020,Region,Y58,E40000006,South West,PDS,45-54,M,Associates,14
+2019/2020,Region,Y58,E40000006,South West,PDS,45-54,M,Provider/Performer,13
+2019/2020,Region,Y58,E40000006,South West,PDS,55+,F,Associates,20
+2019/2020,Region,Y58,E40000006,South West,PDS,55+,F,Provider/Performer,3
+2019/2020,Region,Y58,E40000006,South West,PDS,55+,M,Associates,20
+2019/2020,Region,Y58,E40000006,South West,PDS,55+,M,Provider/Performer,3
+2019/2020,Region,Y58,E40000006,South West,TDS,Under 35,F,Associates,27
+2019/2020,Region,Y58,E40000006,South West,TDS,Under 35,M,Associates,6
+2019/2020,Region,Y58,E40000006,South West,TDS,35-44,F,Associates,17
+2019/2020,Region,Y58,E40000006,South West,TDS,35-44,M,Associates,9
+2019/2020,Region,Y58,E40000006,South West,TDS,45-54,F,Associates,15
+2019/2020,Region,Y58,E40000006,South West,TDS,45-54,F,Provider/Performer,3
+2019/2020,Region,Y58,E40000006,South West,TDS,45-54,M,Associates,7
+2019/2020,Region,Y58,E40000006,South West,TDS,55+,F,Associates,10
+2019/2020,Region,Y58,E40000006,South West,TDS,55+,M,Associates,4
+2019/2020,Region,Y58,E40000006,South West,TDS,55+,M,Provider/Performer,2
+2019/2020,Region,Y59,E40000005,South East,GDS,Under 35,F,Associates,787
+2019/2020,Region,Y59,E40000005,South East,GDS,Under 35,F,Provider/Performer,32
+2019/2020,Region,Y59,E40000005,South East,GDS,Under 35,F,Unknown,3
+2019/2020,Region,Y59,E40000005,South East,GDS,Under 35,M,Associates,533
+2019/2020,Region,Y59,E40000005,South East,GDS,Under 35,M,Provider/Performer,59
+2019/2020,Region,Y59,E40000005,South East,GDS,35-44,F,Associates,560
+2019/2020,Region,Y59,E40000005,South East,GDS,35-44,F,Provider/Performer,91
+2019/2020,Region,Y59,E40000005,South East,GDS,35-44,F,Unknown,1
+2019/2020,Region,Y59,E40000005,South East,GDS,35-44,M,Associates,336
+2019/2020,Region,Y59,E40000005,South East,GDS,35-44,M,Provider/Performer,142
+2019/2020,Region,Y59,E40000005,South East,GDS,45-54,F,Associates,243
+2019/2020,Region,Y59,E40000005,South East,GDS,45-54,F,Provider/Performer,80
+2019/2020,Region,Y59,E40000005,South East,GDS,45-54,M,Associates,244
+2019/2020,Region,Y59,E40000005,South East,GDS,45-54,M,Provider/Performer,172
+2019/2020,Region,Y59,E40000005,South East,GDS,55+,F,Associates,113
+2019/2020,Region,Y59,E40000005,South East,GDS,55+,F,Provider/Performer,48
+2019/2020,Region,Y59,E40000005,South East,GDS,55+,F,Unknown,1
+2019/2020,Region,Y59,E40000005,South East,GDS,55+,M,Associates,233
+2019/2020,Region,Y59,E40000005,South East,GDS,55+,M,Provider/Performer,185
+2019/2020,Region,Y59,E40000005,South East,GDS,55+,M,Unknown,1
+2019/2020,Region,Y59,E40000005,South East,Mixed,Under 35,F,Associates,24
+2019/2020,Region,Y59,E40000005,South East,Mixed,Under 35,F,Provider/Performer,2
+2019/2020,Region,Y59,E40000005,South East,Mixed,Under 35,M,Associates,9
+2019/2020,Region,Y59,E40000005,South East,Mixed,Under 35,M,Provider/Performer,3
+2019/2020,Region,Y59,E40000005,South East,Mixed,35-44,F,Associates,23
+2019/2020,Region,Y59,E40000005,South East,Mixed,35-44,F,Provider/Performer,2
+2019/2020,Region,Y59,E40000005,South East,Mixed,35-44,M,Associates,20
+2019/2020,Region,Y59,E40000005,South East,Mixed,35-44,M,Provider/Performer,2
+2019/2020,Region,Y59,E40000005,South East,Mixed,45-54,F,Associates,13
+2019/2020,Region,Y59,E40000005,South East,Mixed,45-54,F,Provider/Performer,5
+2019/2020,Region,Y59,E40000005,South East,Mixed,45-54,M,Associates,8
+2019/2020,Region,Y59,E40000005,South East,Mixed,45-54,M,Provider/Performer,9
+2019/2020,Region,Y59,E40000005,South East,Mixed,55+,F,Associates,8
+2019/2020,Region,Y59,E40000005,South East,Mixed,55+,F,Provider/Performer,1
+2019/2020,Region,Y59,E40000005,South East,Mixed,55+,M,Associates,5
+2019/2020,Region,Y59,E40000005,South East,Mixed,55+,M,Provider/Performer,4
+2019/2020,Region,Y59,E40000005,South East,PDS,Under 35,F,Associates,59
+2019/2020,Region,Y59,E40000005,South East,PDS,Under 35,F,Provider/Performer,1
+2019/2020,Region,Y59,E40000005,South East,PDS,Under 35,M,Associates,28
+2019/2020,Region,Y59,E40000005,South East,PDS,Under 35,M,Provider/Performer,2
+2019/2020,Region,Y59,E40000005,South East,PDS,35-44,F,Associates,66
+2019/2020,Region,Y59,E40000005,South East,PDS,35-44,F,Provider/Performer,7
+2019/2020,Region,Y59,E40000005,South East,PDS,35-44,M,Associates,25
+2019/2020,Region,Y59,E40000005,South East,PDS,35-44,M,Provider/Performer,9
+2019/2020,Region,Y59,E40000005,South East,PDS,45-54,F,Associates,41
+2019/2020,Region,Y59,E40000005,South East,PDS,45-54,F,Provider/Performer,9
+2019/2020,Region,Y59,E40000005,South East,PDS,45-54,M,Associates,25
+2019/2020,Region,Y59,E40000005,South East,PDS,45-54,M,Provider/Performer,17
+2019/2020,Region,Y59,E40000005,South East,PDS,55+,F,Associates,27
+2019/2020,Region,Y59,E40000005,South East,PDS,55+,F,Provider/Performer,3
+2019/2020,Region,Y59,E40000005,South East,PDS,55+,M,Associates,20
+2019/2020,Region,Y59,E40000005,South East,PDS,55+,M,Provider/Performer,10
+2019/2020,Region,Y59,E40000005,South East,TDS,Under 35,F,Associates,23
+2019/2020,Region,Y59,E40000005,South East,TDS,Under 35,M,Associates,2
+2019/2020,Region,Y59,E40000005,South East,TDS,35-44,F,Associates,13
+2019/2020,Region,Y59,E40000005,South East,TDS,35-44,M,Associates,4
+2019/2020,Region,Y59,E40000005,South East,TDS,45-54,F,Associates,13
+2019/2020,Region,Y59,E40000005,South East,TDS,45-54,F,Provider/Performer,1
+2019/2020,Region,Y59,E40000005,South East,TDS,45-54,M,Associates,7
+2019/2020,Region,Y59,E40000005,South East,TDS,55+,F,Associates,14
+2019/2020,Region,Y59,E40000005,South East,TDS,55+,F,Provider/Performer,2
+2019/2020,Region,Y59,E40000005,South East,TDS,55+,F,Unknown,1
+2019/2020,Region,Y59,E40000005,South East,TDS,55+,M,Associates,4
+2019/2020,Region,Y59,E40000005,South East,TDS,55+,M,Provider/Performer,1
+2019/2020,Region,Y59,E40000005,South East,TDS,55+,M,Unknown,1
+2019/2020,Region,Y60,E40000011,Midlands,GDS,Under 35,F,Associates,810
+2019/2020,Region,Y60,E40000011,Midlands,GDS,Under 35,F,Provider/Performer,35
+2019/2020,Region,Y60,E40000011,Midlands,GDS,Under 35,F,Unknown,1
+2019/2020,Region,Y60,E40000011,Midlands,GDS,Under 35,M,Associates,650
+2019/2020,Region,Y60,E40000011,Midlands,GDS,Under 35,M,Provider/Performer,63
+2019/2020,Region,Y60,E40000011,Midlands,GDS,35-44,F,Associates,548
+2019/2020,Region,Y60,E40000011,Midlands,GDS,35-44,F,Provider/Performer,74
+2019/2020,Region,Y60,E40000011,Midlands,GDS,35-44,F,Unknown,2
+2019/2020,Region,Y60,E40000011,Midlands,GDS,35-44,M,Associates,351
+2019/2020,Region,Y60,E40000011,Midlands,GDS,35-44,M,Provider/Performer,163
+2019/2020,Region,Y60,E40000011,Midlands,GDS,35-44,M,Unknown,1
+2019/2020,Region,Y60,E40000011,Midlands,GDS,45-54,F,Associates,254
+2019/2020,Region,Y60,E40000011,Midlands,GDS,45-54,F,Provider/Performer,72
+2019/2020,Region,Y60,E40000011,Midlands,GDS,45-54,M,Associates,256
+2019/2020,Region,Y60,E40000011,Midlands,GDS,45-54,M,Provider/Performer,199
+2019/2020,Region,Y60,E40000011,Midlands,GDS,45-54,M,Unknown,1
+2019/2020,Region,Y60,E40000011,Midlands,GDS,55+,F,Associates,95
+2019/2020,Region,Y60,E40000011,Midlands,GDS,55+,F,Provider/Performer,25
+2019/2020,Region,Y60,E40000011,Midlands,GDS,55+,F,Unknown,1
+2019/2020,Region,Y60,E40000011,Midlands,GDS,55+,M,Associates,191
+2019/2020,Region,Y60,E40000011,Midlands,GDS,55+,M,Provider/Performer,172
+2019/2020,Region,Y60,E40000011,Midlands,GDS,55+,M,Unknown,1
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,Under 35,F,Associates,43
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,Under 35,F,Provider/Performer,1
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,Under 35,M,Associates,36
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,Under 35,M,Provider/Performer,2
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,35-44,F,Associates,30
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,35-44,F,Provider/Performer,6
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,35-44,M,Associates,27
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,35-44,M,Provider/Performer,13
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,45-54,F,Associates,6
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,45-54,F,Provider/Performer,2
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,45-54,M,Associates,9
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,45-54,M,Provider/Performer,14
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,55+,F,Associates,3
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,55+,M,Associates,6
+2019/2020,Region,Y60,E40000011,Midlands,Mixed,55+,M,Provider/Performer,7
+2019/2020,Region,Y60,E40000011,Midlands,PDS,Under 35,F,Associates,38
+2019/2020,Region,Y60,E40000011,Midlands,PDS,Under 35,M,Associates,20
+2019/2020,Region,Y60,E40000011,Midlands,PDS,Under 35,M,Provider/Performer,3
+2019/2020,Region,Y60,E40000011,Midlands,PDS,35-44,F,Associates,26
+2019/2020,Region,Y60,E40000011,Midlands,PDS,35-44,F,Provider/Performer,3
+2019/2020,Region,Y60,E40000011,Midlands,PDS,35-44,M,Associates,23
+2019/2020,Region,Y60,E40000011,Midlands,PDS,35-44,M,Provider/Performer,5
+2019/2020,Region,Y60,E40000011,Midlands,PDS,45-54,F,Associates,20
+2019/2020,Region,Y60,E40000011,Midlands,PDS,45-54,F,Provider/Performer,6
+2019/2020,Region,Y60,E40000011,Midlands,PDS,45-54,M,Associates,17
+2019/2020,Region,Y60,E40000011,Midlands,PDS,45-54,M,Provider/Performer,11
+2019/2020,Region,Y60,E40000011,Midlands,PDS,55+,F,Associates,15
+2019/2020,Region,Y60,E40000011,Midlands,PDS,55+,F,Provider/Performer,5
+2019/2020,Region,Y60,E40000011,Midlands,PDS,55+,M,Associates,14
+2019/2020,Region,Y60,E40000011,Midlands,PDS,55+,M,Provider/Performer,16
+2019/2020,Region,Y60,E40000011,Midlands,TDS,Under 35,F,Associates,47
+2019/2020,Region,Y60,E40000011,Midlands,TDS,Under 35,M,Associates,15
+2019/2020,Region,Y60,E40000011,Midlands,TDS,35-44,F,Associates,50
+2019/2020,Region,Y60,E40000011,Midlands,TDS,35-44,M,Associates,16
+2019/2020,Region,Y60,E40000011,Midlands,TDS,35-44,M,Provider/Performer,3
+2019/2020,Region,Y60,E40000011,Midlands,TDS,45-54,F,Associates,38
+2019/2020,Region,Y60,E40000011,Midlands,TDS,45-54,F,Provider/Performer,2
+2019/2020,Region,Y60,E40000011,Midlands,TDS,45-54,M,Associates,11
+2019/2020,Region,Y60,E40000011,Midlands,TDS,45-54,M,Provider/Performer,2
+2019/2020,Region,Y60,E40000011,Midlands,TDS,55+,F,Associates,22
+2019/2020,Region,Y60,E40000011,Midlands,TDS,55+,F,Provider/Performer,5
+2019/2020,Region,Y60,E40000011,Midlands,TDS,55+,M,Associates,20
+2019/2020,Region,Y60,E40000011,Midlands,TDS,55+,M,Provider/Performer,4
+2019/2020,Region,Y61,E40000013,East of England,GDS,Under 35,F,Associates,578
+2019/2020,Region,Y61,E40000013,East of England,GDS,Under 35,F,Provider/Performer,26
+2019/2020,Region,Y61,E40000013,East of England,GDS,Under 35,F,Unknown,1
+2019/2020,Region,Y61,E40000013,East of England,GDS,Under 35,M,Associates,388
+2019/2020,Region,Y61,E40000013,East of England,GDS,Under 35,M,Provider/Performer,37
+2019/2020,Region,Y61,E40000013,East of England,GDS,Under 35,M,Unknown,1
+2019/2020,Region,Y61,E40000013,East of England,GDS,35-44,F,Associates,336
+2019/2020,Region,Y61,E40000013,East of England,GDS,35-44,F,Provider/Performer,60
+2019/2020,Region,Y61,E40000013,East of England,GDS,35-44,M,Associates,217
+2019/2020,Region,Y61,E40000013,East of England,GDS,35-44,M,Provider/Performer,85
+2019/2020,Region,Y61,E40000013,East of England,GDS,45-54,F,Associates,172
+2019/2020,Region,Y61,E40000013,East of England,GDS,45-54,F,Provider/Performer,62
+2019/2020,Region,Y61,E40000013,East of England,GDS,45-54,M,Associates,169
+2019/2020,Region,Y61,E40000013,East of England,GDS,45-54,M,Provider/Performer,115
+2019/2020,Region,Y61,E40000013,East of England,GDS,55+,F,Associates,64
+2019/2020,Region,Y61,E40000013,East of England,GDS,55+,F,Provider/Performer,16
+2019/2020,Region,Y61,E40000013,East of England,GDS,55+,M,Associates,191
+2019/2020,Region,Y61,E40000013,East of England,GDS,55+,M,Provider/Performer,116
+2019/2020,Region,Y61,E40000013,East of England,Mixed,Under 35,F,Associates,38
+2019/2020,Region,Y61,E40000013,East of England,Mixed,Under 35,F,Provider/Performer,1
+2019/2020,Region,Y61,E40000013,East of England,Mixed,Under 35,M,Associates,24
+2019/2020,Region,Y61,E40000013,East of England,Mixed,Under 35,M,Provider/Performer,4
+2019/2020,Region,Y61,E40000013,East of England,Mixed,35-44,F,Associates,30
+2019/2020,Region,Y61,E40000013,East of England,Mixed,35-44,F,Provider/Performer,3
+2019/2020,Region,Y61,E40000013,East of England,Mixed,35-44,M,Associates,9
+2019/2020,Region,Y61,E40000013,East of England,Mixed,35-44,M,Provider/Performer,5
+2019/2020,Region,Y61,E40000013,East of England,Mixed,45-54,F,Associates,12
+2019/2020,Region,Y61,E40000013,East of England,Mixed,45-54,F,Provider/Performer,2
+2019/2020,Region,Y61,E40000013,East of England,Mixed,45-54,M,Associates,6
+2019/2020,Region,Y61,E40000013,East of England,Mixed,45-54,M,Provider/Performer,4
+2019/2020,Region,Y61,E40000013,East of England,Mixed,55+,F,Associates,2
+2019/2020,Region,Y61,E40000013,East of England,Mixed,55+,F,Provider/Performer,1
+2019/2020,Region,Y61,E40000013,East of England,Mixed,55+,M,Associates,6
+2019/2020,Region,Y61,E40000013,East of England,Mixed,55+,M,Provider/Performer,10
+2019/2020,Region,Y61,E40000013,East of England,PDS,Under 35,F,Associates,59
+2019/2020,Region,Y61,E40000013,East of England,PDS,Under 35,M,Associates,30
+2019/2020,Region,Y61,E40000013,East of England,PDS,Under 35,M,Provider/Performer,1
+2019/2020,Region,Y61,E40000013,East of England,PDS,35-44,F,Associates,61
+2019/2020,Region,Y61,E40000013,East of England,PDS,35-44,F,Provider/Performer,5
+2019/2020,Region,Y61,E40000013,East of England,PDS,35-44,M,Associates,28
+2019/2020,Region,Y61,E40000013,East of England,PDS,35-44,M,Provider/Performer,3
+2019/2020,Region,Y61,E40000013,East of England,PDS,45-54,F,Associates,26
+2019/2020,Region,Y61,E40000013,East of England,PDS,45-54,F,Provider/Performer,9
+2019/2020,Region,Y61,E40000013,East of England,PDS,45-54,M,Associates,17
+2019/2020,Region,Y61,E40000013,East of England,PDS,45-54,M,Provider/Performer,15
+2019/2020,Region,Y61,E40000013,East of England,PDS,55+,F,Associates,17
+2019/2020,Region,Y61,E40000013,East of England,PDS,55+,F,Provider/Performer,8
+2019/2020,Region,Y61,E40000013,East of England,PDS,55+,M,Associates,16
+2019/2020,Region,Y61,E40000013,East of England,PDS,55+,M,Provider/Performer,13
+2019/2020,Region,Y61,E40000013,East of England,TDS,Under 35,F,Associates,7
+2019/2020,Region,Y61,E40000013,East of England,TDS,35-44,F,Associates,2
+2019/2020,Region,Y61,E40000013,East of England,TDS,45-54,F,Associates,5
+2019/2020,Region,Y61,E40000013,East of England,TDS,45-54,M,Associates,2
+2019/2020,Region,Y61,E40000013,East of England,TDS,55+,F,Associates,2
+2019/2020,Region,Y61,E40000013,East of England,TDS,55+,F,Provider/Performer,1
+2019/2020,Region,Y61,E40000013,East of England,TDS,55+,M,Associates,2
+2019/2020,Region,Y62,E40000014,North West,GDS,Under 35,F,Associates,655
+2019/2020,Region,Y62,E40000014,North West,GDS,Under 35,F,Provider/Performer,12
+2019/2020,Region,Y62,E40000014,North West,GDS,Under 35,F,Unknown,1
+2019/2020,Region,Y62,E40000014,North West,GDS,Under 35,M,Associates,456
+2019/2020,Region,Y62,E40000014,North West,GDS,Under 35,M,Provider/Performer,42
+2019/2020,Region,Y62,E40000014,North West,GDS,35-44,F,Associates,375
+2019/2020,Region,Y62,E40000014,North West,GDS,35-44,F,Provider/Performer,56
+2019/2020,Region,Y62,E40000014,North West,GDS,35-44,F,Unknown,1
+2019/2020,Region,Y62,E40000014,North West,GDS,35-44,M,Associates,299
+2019/2020,Region,Y62,E40000014,North West,GDS,35-44,M,Provider/Performer,101
+2019/2020,Region,Y62,E40000014,North West,GDS,35-44,M,Unknown,1
+2019/2020,Region,Y62,E40000014,North West,GDS,45-54,F,Associates,157
+2019/2020,Region,Y62,E40000014,North West,GDS,45-54,F,Provider/Performer,47
+2019/2020,Region,Y62,E40000014,North West,GDS,45-54,M,Associates,180
+2019/2020,Region,Y62,E40000014,North West,GDS,45-54,M,Provider/Performer,126
+2019/2020,Region,Y62,E40000014,North West,GDS,55+,F,Associates,46
+2019/2020,Region,Y62,E40000014,North West,GDS,55+,F,Provider/Performer,29
+2019/2020,Region,Y62,E40000014,North West,GDS,55+,F,Unknown,1
+2019/2020,Region,Y62,E40000014,North West,GDS,55+,M,Associates,146
+2019/2020,Region,Y62,E40000014,North West,GDS,55+,M,Provider/Performer,127
+2019/2020,Region,Y62,E40000014,North West,Mixed,Under 35,F,Associates,66
+2019/2020,Region,Y62,E40000014,North West,Mixed,Under 35,M,Associates,32
+2019/2020,Region,Y62,E40000014,North West,Mixed,Under 35,M,Provider/Performer,3
+2019/2020,Region,Y62,E40000014,North West,Mixed,35-44,F,Associates,26
+2019/2020,Region,Y62,E40000014,North West,Mixed,35-44,F,Provider/Performer,1
+2019/2020,Region,Y62,E40000014,North West,Mixed,35-44,M,Associates,23
+2019/2020,Region,Y62,E40000014,North West,Mixed,35-44,M,Provider/Performer,8
+2019/2020,Region,Y62,E40000014,North West,Mixed,45-54,F,Associates,14
+2019/2020,Region,Y62,E40000014,North West,Mixed,45-54,F,Provider/Performer,2
+2019/2020,Region,Y62,E40000014,North West,Mixed,45-54,M,Associates,14
+2019/2020,Region,Y62,E40000014,North West,Mixed,45-54,M,Provider/Performer,10
+2019/2020,Region,Y62,E40000014,North West,Mixed,55+,F,Associates,5
+2019/2020,Region,Y62,E40000014,North West,Mixed,55+,M,Associates,7
+2019/2020,Region,Y62,E40000014,North West,Mixed,55+,M,Provider/Performer,5
+2019/2020,Region,Y62,E40000014,North West,PDS,Under 35,F,Associates,35
+2019/2020,Region,Y62,E40000014,North West,PDS,Under 35,M,Associates,11
+2019/2020,Region,Y62,E40000014,North West,PDS,35-44,F,Associates,29
+2019/2020,Region,Y62,E40000014,North West,PDS,35-44,F,Provider/Performer,1
+2019/2020,Region,Y62,E40000014,North West,PDS,35-44,M,Associates,16
+2019/2020,Region,Y62,E40000014,North West,PDS,35-44,M,Provider/Performer,3
+2019/2020,Region,Y62,E40000014,North West,PDS,45-54,F,Associates,33
+2019/2020,Region,Y62,E40000014,North West,PDS,45-54,F,Provider/Performer,12
+2019/2020,Region,Y62,E40000014,North West,PDS,45-54,M,Associates,15
+2019/2020,Region,Y62,E40000014,North West,PDS,45-54,M,Provider/Performer,15
+2019/2020,Region,Y62,E40000014,North West,PDS,55+,F,Associates,19
+2019/2020,Region,Y62,E40000014,North West,PDS,55+,F,Provider/Performer,4
+2019/2020,Region,Y62,E40000014,North West,PDS,55+,M,Associates,15
+2019/2020,Region,Y62,E40000014,North West,PDS,55+,M,Provider/Performer,12
+2019/2020,Region,Y62,E40000014,North West,TDS,Under 35,F,Associates,26
+2019/2020,Region,Y62,E40000014,North West,TDS,Under 35,M,Associates,5
+2019/2020,Region,Y62,E40000014,North West,TDS,35-44,F,Associates,29
+2019/2020,Region,Y62,E40000014,North West,TDS,35-44,M,Associates,7
+2019/2020,Region,Y62,E40000014,North West,TDS,35-44,M,Provider/Performer,1
+2019/2020,Region,Y62,E40000014,North West,TDS,45-54,F,Associates,19
+2019/2020,Region,Y62,E40000014,North West,TDS,45-54,F,Provider/Performer,2
+2019/2020,Region,Y62,E40000014,North West,TDS,45-54,M,Associates,6
+2019/2020,Region,Y62,E40000014,North West,TDS,55+,F,Associates,15
+2019/2020,Region,Y62,E40000014,North West,TDS,55+,F,Provider/Performer,1
+2019/2020,Region,Y62,E40000014,North West,TDS,55+,M,Associates,16
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,Under 35,F,Associates,728
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,Under 35,F,Provider/Performer,25
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,Under 35,M,Associates,584
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,Under 35,M,Provider/Performer,43
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,Under 35,M,Unknown,1
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,35-44,F,Associates,395
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,35-44,F,Provider/Performer,55
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,35-44,F,Unknown,1
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,35-44,M,Associates,328
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,35-44,M,Provider/Performer,131
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,35-44,M,Unknown,1
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,45-54,F,Associates,244
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,45-54,F,Provider/Performer,40
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,45-54,M,Associates,210
+2019/2020,Region,Y63,E40000012,North East and Yorkshire,GDS,45-54,M,Provider/Performer,113
+2019/2020,Region,Y63,E4

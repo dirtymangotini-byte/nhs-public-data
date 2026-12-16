@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "dental-new-patient-premium",
+  "period": "2019-04",
+  "url": "https://opendata.nhsbsa.net/dataset/8281d80d-6b51-42dc-a0cf-d0176c524e50/resource/1dea85cc-49de-4744-a885-062468de1d70/download/baseline_new_patient_premium_201904_202003.csv",
+  "fetched_at": "2026-12-15T22:45:50Z",
+  "sha256": "51b869828a9e5fec33698c132bc50c11f701ca9b27ce80b171368d4c63744944",
+  "bytes": 45276,
+  "published_sha256": "51b869828a9e5fec33698c132bc50c11f701ca9b27ce80b171368d4c63744944",
+  "published_bytes": 45276,
+  "kind": "original",
+  "note": "full original file"
+}

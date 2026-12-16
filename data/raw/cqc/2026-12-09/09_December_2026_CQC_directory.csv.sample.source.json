@@ -1,0 +1,13 @@
+{
+  "source": "cqc",
+  "area": "directory",
+  "period": "2026-12-09",
+  "url": "https://www.cqc.org.uk/system/files/2026-12/09_December_2026_CQC_directory.csv",
+  "fetched_at": "2026-12-15T22:42:34Z",
+  "sha256": "12b1d669ca833c7abc22b5580a60e78d1085546424ee5b8da2c9b9dfbfd01970",
+  "bytes": 18996502,
+  "published_sha256": "ecfd793cbc91485243d1326e9187dd0aee5c8d25eb6fa4d820f70b2644fdd8f2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 18996502 bytes and stays in the run cache"
+}

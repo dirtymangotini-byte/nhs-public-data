@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:49:53Z",
+  "updated_at": "2026-12-16T00:51:40Z",
   "sources": {
     "nhs-england": {
       "status": "ok",
-      "rows": 17368583,
+      "rows": 17450977,
       "datasets": 103
     },
     "cqc": {
@@ -19,8 +19,18 @@
     },
     "ons": {
       "status": "ok",
-      "rows": 95596,
-      "datasets": 11
+      "rows": 476136,
+      "datasets": 17
+    },
+    "ukhsa": {
+      "status": "ok",
+      "rows": 258649,
+      "datasets": 10
+    },
+    "ohid-fingertips": {
+      "status": "ok",
+      "rows": 86815,
+      "datasets": 108
     },
     "nhs-digital": {
       "status": "unsourceable",
@@ -148,9 +158,9 @@
       "area": "ae-waiting-times-and-activity",
       "dataset": "Monthly AE Time Series November 2026 GR37dc",
       "period": "2026-11",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 8470,
+      "rows_in": 573,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Monthly-AE-Time-Series-November-2026-GR37dc.xls": "4aa3f983d33b909cc2d38414220bdefc743ff45f69edf0789b76b3b9ae020e7a"
       },
@@ -160,7 +170,7 @@
       "file_sha256": [
         "4aa3f983d33b909cc2d38414220bdefc743ff45f69edf0789b76b3b9ae020e7a"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": "Charts: empty table"
     },
     "nhs-england|ae-waiting-times-and-activity|November 2026 Y76asW|2026-11": {
       "source": "nhs-england",
@@ -186,9 +196,9 @@
       "area": "ae-waiting-times-and-activity",
       "dataset": "November 26 AE by provider Lx3n7",
       "period": "2026-11",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 17420,
+      "rows_in": 996,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/November-26-AE-by-provider-Lx3n7.xls": "911725cc106a97c13e700a1f69eaef8fbdcb93915afce0d427a91265e010ed44"
       },
@@ -198,7 +208,7 @@
       "file_sha256": [
         "911725cc106a97c13e700a1f69eaef8fbdcb93915afce0d427a91265e010ed44"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": "System Mapping: no numeric metric columns"
     },
     "nhs-england|ambulance-quality-indicators|AmbSYS 2026 Nov sre04|2026-11": {
       "source": "nhs-england",
@@ -794,9 +804,9 @@
       "area": "critical-care-capacity",
       "dataset": "MSitRep Timeseries February 2020 alHTC",
       "period": "2020-02",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 1380,
+      "rows_in": 234,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/04/MSitRep-Timeseries-February-2020-alHTC.xls": "36d60e8e52b41e19646f872f10720682d5e28459d52e99b5eabc912170bed2b6"
       },
@@ -806,7 +816,7 @@
       "file_sha256": [
         "36d60e8e52b41e19646f872f10720682d5e28459d52e99b5eabc912170bed2b6"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": ""
     },
     "nhs-england|cyped-waiting-times|CYP ED Waiting Times Timeseries Q4 2022 23 England Imputed|2022-23 Q4": {
       "source": "nhs-england",
@@ -870,9 +880,9 @@
       "area": "delayed-transfers-of-care",
       "dataset": "DTOC England Timeseries February 2020 4W5PA",
       "period": "2020-02",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 10350,
+      "rows_in": 472,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/09/DTOC-England-Timeseries-February-2020-4W5PA.xls": "c0fccf12fa46594cb293cea5819872d20ff395cdd2317041100a9140cbc68c46"
       },
@@ -882,7 +892,7 @@
       "file_sha256": [
         "c0fccf12fa46594cb293cea5819872d20ff395cdd2317041100a9140cbc68c46"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": ""
     },
     "nhs-england|delayed-transfers-of-care|DTOC ratio February 2020 for publication|2020-02": {
       "source": "nhs-england",
@@ -1041,9 +1051,9 @@
       "area": "direct-access-audiology",
       "dataset": "ADWT Timeseries Feb20 59K",
       "period": "2020-02",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 971,
+      "rows_in": 145,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/04/ADWT-Timeseries-Feb20-XLS-59K.xls": "b85050b192bba81b7f49da8538cba8adbab51cd40c999186923b6413ea302323"
       },
@@ -1053,16 +1063,16 @@
       "file_sha256": [
         "b85050b192bba81b7f49da8538cba8adbab51cd40c999186923b6413ea302323"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": ""
     },
     "nhs-england|direct-access-audiology|Completed Pathways Commissioner Provider View Feb20 224K|2020-02": {
       "source": "nhs-england",
       "area": "direct-access-audiology",
       "dataset": "Completed Pathways Commissioner Provider View Feb20 224K",
       "period": "2020-02",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 19374,
+      "rows_in": 349,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/04/Completed-Pathways-Commissioner-Provider-View-Feb20-XLS-224K.xls": "db8f7c592608ddf88b34569263b3e18d78e82225fd132068184bf6b2acf0736c"
       },
@@ -1072,16 +1082,16 @@
       "file_sha256": [
         "db8f7c592608ddf88b34569263b3e18d78e82225fd132068184bf6b2acf0736c"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": ""
     },
     "nhs-england|direct-access-audiology|Incomplete Pathways Commissioner Provider View Feb20 219K|2020-02": {
       "source": "nhs-england",
       "area": "direct-access-audiology",
       "dataset": "Incomplete Pathways Commissioner Provider View Feb20 219K",
       "period": "2020-02",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 19372,
+      "rows_in": 349,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/04/Incomplete-Pathways-Commissioner-Provider-View-Feb20-XLS-219K.xls": "107a17bc9ad426a4618960618a3984b07627a58c67c37e8fc08910656688d993"
       },
@@ -1091,7 +1101,7 @@
       "file_sha256": [
         "107a17bc9ad426a4618960618a3984b07627a58c67c37e8fc08910656688d993"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": ""
     },
     "nhs-england|discharge-delays-acute-data|Daily discharge sitrep monthly webfile October2024|2024-10": {
       "source": "nhs-england",
@@ -1174,9 +1184,9 @@
       "area": "eip-waiting-times",
       "dataset": "EIP Publication Sep19",
       "period": "2019-09",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 2582,
+      "rows_in": 524,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2019/11/EIP-Publication-Sep19-XLS-.xls": "d65686f156e883be7b2f22f5fc6a35cabeadc25b316aae81eb817d0a49994890"
       },
@@ -1186,7 +1196,7 @@
       "file_sha256": [
         "d65686f156e883be7b2f22f5fc6a35cabeadc25b316aae81eb817d0a49994890"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": "Notes: empty table; Guidance: empty table"
     },
     "nhs-england|eip-waiting-times|EIP September 2019|2019-09": {
       "source": "nhs-england",
@@ -1345,9 +1355,9 @@
       "area": "integrated-performance-measures-monitoring",
       "dataset": "Diabetes Web file Q4 2012 13",
       "period": "2012-13 Q4",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 1334,
+      "rows_in": 169,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2013/04/Diabetes-Web-file-Q4-2012-13.xls": "f13df0c72ac686ad238fcf5337fed1f6a48467e21820375a51d0a0c3b1fafd73"
       },
@@ -1357,16 +1367,16 @@
       "file_sha256": [
         "f13df0c72ac686ad238fcf5337fed1f6a48467e21820375a51d0a0c3b1fafd73"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": ""
     },
     "nhs-england|integrated-performance-measures-monitoring|Health Checks web file Q4 2012 13|2012-13 Q4": {
       "source": "nhs-england",
       "area": "integrated-performance-measures-monitoring",
       "dataset": "Health Checks web file Q4 2012 13",
       "period": "2012-13 Q4",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 652,
+      "rows_in": 165,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2013/04/Health-Checks-web-file-Q4-2012-13.xls": "3f9265b28f6b3d58fce825593d80e2fe37e914059ca5083acf2f86a719ad2b3b"
       },
@@ -1376,16 +1386,16 @@
       "file_sha256": [
         "3f9265b28f6b3d58fce825593d80e2fe37e914059ca5083acf2f86a719ad2b3b"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": ""
     },
     "nhs-england|integrated-performance-measures-monitoring|Maternity Web file Q4 2012 13 v2|2012-13 Q4": {
       "source": "nhs-england",
       "area": "integrated-performance-measures-monitoring",
       "dataset": "Maternity Web file Q4 2012 13 v2",
       "period": "2012-13 Q4",
-      "status": "empty",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 489,
+      "rows_in": 165,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2013/04/Maternity-Web-file-Q4-2012-13-v2.xls": "1ab39de7475a55ab7587a8412036ea671b1059fc717af53ab473df48b5c98c1a"
       },
@@ -1395,7 +1405,7 @@
       "file_sha256": [
         "1ab39de7475a55ab7587a8412036ea671b1059fc717af53ab473df48b5c98c1a"
       ],
-      "note": "legacy .xls format is not supported; listed as a gap"
+      "note": ""
     },
     "nhs-england|intermediate-care|Intermediate care monthly November 2026|2026-11": {
       "source": "nhs-england",
@@ -3297,6 +3307,2077 @@
       ],
       "note": ""
     },
+    "ohid-fingertips|general-practice|amr-local-indicators|2026 Q2": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "amr-local-indicators",
+      "period": "2026 Q2",
+      "status": "ok",
+      "rows": 126,
+      "rows_in": 126,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938132970&area_type_id=221&parent_area_code=E92000001": "407bcc52c5be1d319e29c69525486d0617e988399cc16cedb773aae8eb222fb0"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938132970&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "407bcc52c5be1d319e29c69525486d0617e988399cc16cedb773aae8eb222fb0"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|cancer|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "cancer",
+      "period": "2024",
+      "status": "ok",
+      "rows": 210,
+      "rows_in": 210,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938132829&area_type_id=221&parent_area_code=E92000001": "bb8019c50861b6284e6d095acf98b34d5b03f8a2e645d8b43384a7a97826e82f"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938132829&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "bb8019c50861b6284e6d095acf98b34d5b03f8a2e645d8b43384a7a97826e82f"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|cancer|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "cancer",
+      "period": "2025",
+      "status": "ok",
+      "rows": 42,
+      "rows_in": 42,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938132829&area_type_id=221&parent_area_code=E92000001": "bb8019c50861b6284e6d095acf98b34d5b03f8a2e645d8b43384a7a97826e82f"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938132829&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "bb8019c50861b6284e6d095acf98b34d5b03f8a2e645d8b43384a7a97826e82f"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|cvd-coronary-heart-disease|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "cvd-coronary-heart-disease",
+      "period": "2025",
+      "status": "ok",
+      "rows": 210,
+      "rows_in": 210,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000008&area_type_id=221&parent_area_code=E92000001": "ff954f82559dc7c422782e592ff19595f5329707bcac83337d1ff03c1b90a96c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000008&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "ff954f82559dc7c422782e592ff19595f5329707bcac83337d1ff03c1b90a96c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|cvd-heart-failure-and-atrial-fibrillation|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "cvd-heart-failure-and-atrial-fibrillation",
+      "period": "2024",
+      "status": "ok",
+      "rows": 42,
+      "rows_in": 42,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000009&area_type_id=221&parent_area_code=E92000001": "2907e0d3218cb7e29cd16d9de3497a4afe572921cc99df50848d2322b82f5913"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000009&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2907e0d3218cb7e29cd16d9de3497a4afe572921cc99df50848d2322b82f5913"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|cvd-heart-failure-and-atrial-fibrillation|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "cvd-heart-failure-and-atrial-fibrillation",
+      "period": "2025",
+      "status": "ok",
+      "rows": 336,
+      "rows_in": 336,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000009&area_type_id=221&parent_area_code=E92000001": "2907e0d3218cb7e29cd16d9de3497a4afe572921cc99df50848d2322b82f5913"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000009&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2907e0d3218cb7e29cd16d9de3497a4afe572921cc99df50848d2322b82f5913"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|cvd-risk-factors-for-cvd|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "cvd-risk-factors-for-cvd",
+      "period": "2024",
+      "status": "ok",
+      "rows": 84,
+      "rows_in": 84,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000010&area_type_id=221&parent_area_code=E92000001": "cdec2cd33266ea8582a1f866cb1247e392580c0dfd9225817c91cf3b5b2066a1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000010&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "cdec2cd33266ea8582a1f866cb1247e392580c0dfd9225817c91cf3b5b2066a1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|cvd-risk-factors-for-cvd|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "cvd-risk-factors-for-cvd",
+      "period": "2025",
+      "status": "ok",
+      "rows": 378,
+      "rows_in": 378,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000010&area_type_id=221&parent_area_code=E92000001": "cdec2cd33266ea8582a1f866cb1247e392580c0dfd9225817c91cf3b5b2066a1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000010&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "cdec2cd33266ea8582a1f866cb1247e392580c0dfd9225817c91cf3b5b2066a1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|cvd-stroke-and-tia|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "cvd-stroke-and-tia",
+      "period": "2025",
+      "status": "ok",
+      "rows": 210,
+      "rows_in": 210,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000007&area_type_id=221&parent_area_code=E92000001": "226f9ce14df5088843529dc0b36e925a5dced449bb77bb913040e1fbdd4af40e"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=3000007&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "226f9ce14df5088843529dc0b36e925a5dced449bb77bb913040e1fbdd4af40e"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|diabetes|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "diabetes",
+      "period": "2024",
+      "status": "ok",
+      "rows": 42,
+      "rows_in": 42,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000002&area_type_id=221&parent_area_code=E92000001": "e522451808d69b1be3305859ac8fa207a15230d95d404948e6a5ec93f6e13f7c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000002&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "e522451808d69b1be3305859ac8fa207a15230d95d404948e6a5ec93f6e13f7c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|diabetes|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "diabetes",
+      "period": "2025",
+      "status": "ok",
+      "rows": 504,
+      "rows_in": 504,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000002&area_type_id=221&parent_area_code=E92000001": "e522451808d69b1be3305859ac8fa207a15230d95d404948e6a5ec93f6e13f7c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000002&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "e522451808d69b1be3305859ac8fa207a15230d95d404948e6a5ec93f6e13f7c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|gp-patient-survey|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "gp-patient-survey",
+      "period": "2024",
+      "status": "ok",
+      "rows": 798,
+      "rows_in": 798,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938133477&area_type_id=221&parent_area_code=E92000001": "a332cddb09fbf5483f1e11c4b7410c869fe0069e3da097d3c1e1540027771163"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938133477&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "a332cddb09fbf5483f1e11c4b7410c869fe0069e3da097d3c1e1540027771163"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|mental-health|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "mental-health",
+      "period": "2024",
+      "status": "ok",
+      "rows": 126,
+      "rows_in": 126,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000003&area_type_id=221&parent_area_code=E92000001": "668e8e9d921195518e4f1b4f19815e5d55b7a6bca360be6fe80b20285d07615d"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000003&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "668e8e9d921195518e4f1b4f19815e5d55b7a6bca360be6fe80b20285d07615d"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|mental-health|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "mental-health",
+      "period": "2025",
+      "status": "ok",
+      "rows": 462,
+      "rows_in": 462,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000003&area_type_id=221&parent_area_code=E92000001": "668e8e9d921195518e4f1b4f19815e5d55b7a6bca360be6fe80b20285d07615d"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000003&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "668e8e9d921195518e4f1b4f19815e5d55b7a6bca360be6fe80b20285d07615d"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|practice-summary|2019-2023": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "practice-summary",
+      "period": "2019-2023",
+      "status": "ok",
+      "rows": 84,
+      "rows_in": 84,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000005&area_type_id=221&parent_area_code=E92000001": "2d5cd5300b8664143458ddd3fb39c42bdfa48f61f5c57542e7b30193b5ab7dd9"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000005&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2d5cd5300b8664143458ddd3fb39c42bdfa48f61f5c57542e7b30193b5ab7dd9"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|practice-summary|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "practice-summary",
+      "period": "2024",
+      "status": "ok",
+      "rows": 42,
+      "rows_in": 42,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000005&area_type_id=221&parent_area_code=E92000001": "2d5cd5300b8664143458ddd3fb39c42bdfa48f61f5c57542e7b30193b5ab7dd9"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000005&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2d5cd5300b8664143458ddd3fb39c42bdfa48f61f5c57542e7b30193b5ab7dd9"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|practice-summary|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "practice-summary",
+      "period": "2025",
+      "status": "ok",
+      "rows": 252,
+      "rows_in": 252,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000005&area_type_id=221&parent_area_code=E92000001": "2d5cd5300b8664143458ddd3fb39c42bdfa48f61f5c57542e7b30193b5ab7dd9"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000005&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2d5cd5300b8664143458ddd3fb39c42bdfa48f61f5c57542e7b30193b5ab7dd9"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|qof-prevalences|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "qof-prevalences",
+      "period": "2025",
+      "status": "ok",
+      "rows": 966,
+      "rows_in": 966,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000004&area_type_id=221&parent_area_code=E92000001": "d3798504a905ab28f68b9eca0f49af8b160d986555de06572a0db78e70ac14c3"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000004&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "d3798504a905ab28f68b9eca0f49af8b160d986555de06572a0db78e70ac14c3"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|respiratory-disease|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "respiratory-disease",
+      "period": "2024",
+      "status": "ok",
+      "rows": 126,
+      "rows_in": 126,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000006&area_type_id=221&parent_area_code=E92000001": "1a833f9fbbec37d5ea53062eff2deb809c26b13fac452b7b103b250d1a163119"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000006&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "1a833f9fbbec37d5ea53062eff2deb809c26b13fac452b7b103b250d1a163119"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|respiratory-disease|2025": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "respiratory-disease",
+      "period": "2025",
+      "status": "ok",
+      "rows": 378,
+      "rows_in": 378,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000006&area_type_id=221&parent_area_code=E92000001": "1a833f9fbbec37d5ea53062eff2deb809c26b13fac452b7b103b250d1a163119"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=2000006&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "1a833f9fbbec37d5ea53062eff2deb809c26b13fac452b7b103b250d1a163119"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|general-practice|vaccinations|2024": {
+      "source": "ohid-fingertips",
+      "area": "general-practice",
+      "dataset": "vaccinations",
+      "period": "2024",
+      "status": "ok",
+      "rows": 168,
+      "rows_in": 168,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938133380&area_type_id=221&parent_area_code=E92000001": "47dba4056f4fff6efa4c806b70e82f4a4ad991691039c04e4d70b30154fe7676"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938133380&area_type_id=221&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "47dba4056f4fff6efa4c806b70e82f4a4ad991691039c04e4d70b30154fe7676"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|cancer|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "cancer",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 5202,
+      "rows_in": 5202,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133413&area_type_id=502&parent_area_code=E92000001": "7f0d7e03a9c048a3ec2eca0f9496bd0e37443bfb5cfc6484b4ed63119c23a74c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133413&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7f0d7e03a9c048a3ec2eca0f9496bd0e37443bfb5cfc6484b4ed63119c23a74c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|cancer|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "cancer",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133413&area_type_id=502&parent_area_code=E92000001": "7f0d7e03a9c048a3ec2eca0f9496bd0e37443bfb5cfc6484b4ed63119c23a74c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133413&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7f0d7e03a9c048a3ec2eca0f9496bd0e37443bfb5cfc6484b4ed63119c23a74c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|cancer|2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "cancer",
+      "period": "2025",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133413&area_type_id=502&parent_area_code=E92000001": "7f0d7e03a9c048a3ec2eca0f9496bd0e37443bfb5cfc6484b4ed63119c23a74c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133413&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7f0d7e03a9c048a3ec2eca0f9496bd0e37443bfb5cfc6484b4ed63119c23a74c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|cardiovascular-disease|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "cardiovascular-disease",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 3213,
+      "rows_in": 3213,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133056&area_type_id=502&parent_area_code=E92000001": "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133056&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|cardiovascular-disease|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "cardiovascular-disease",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133056&area_type_id=502&parent_area_code=E92000001": "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133056&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|cardiovascular-disease|2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "cardiovascular-disease",
+      "period": "2024",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133056&area_type_id=502&parent_area_code=E92000001": "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133056&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|cardiovascular-disease|2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "cardiovascular-disease",
+      "period": "2025",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133056&area_type_id=502&parent_area_code=E92000001": "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133056&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "5a629c31f252d0f1aec749678cc300d4186e0d34f6c6dc163f7e5e7cd1cd1d5c"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|child-mortality|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "child-mortality",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 765,
+      "rows_in": 765,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133436&area_type_id=502&parent_area_code=E92000001": "d23381c5b30b2e8ddb74145e8bd3fe3290964893c57a5e615503dcec2121e868"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133436&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "d23381c5b30b2e8ddb74145e8bd3fe3290964893c57a5e615503dcec2121e868"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|covid-19|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "covid-19",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 1836,
+      "rows_in": 1836,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133421&area_type_id=502&parent_area_code=E92000001": "f68bfb1a3f656965254b0f2f9c2a033c4f9453d28ecaf0717e07974f1f36bb97"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133421&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "f68bfb1a3f656965254b0f2f9c2a033c4f9453d28ecaf0717e07974f1f36bb97"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|covid-19|2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "covid-19",
+      "period": "2024",
+      "status": "ok",
+      "rows": 1836,
+      "rows_in": 1836,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133421&area_type_id=502&parent_area_code=E92000001": "f68bfb1a3f656965254b0f2f9c2a033c4f9453d28ecaf0717e07974f1f36bb97"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133421&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "f68bfb1a3f656965254b0f2f9c2a033c4f9453d28ecaf0717e07974f1f36bb97"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|dementia-and-alzheimer-s-disease|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "dementia-and-alzheimer-s-disease",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133422&area_type_id=502&parent_area_code=E92000001": "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133422&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|dementia-and-alzheimer-s-disease|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "dementia-and-alzheimer-s-disease",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133422&area_type_id=502&parent_area_code=E92000001": "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133422&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|dementia-and-alzheimer-s-disease|2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "dementia-and-alzheimer-s-disease",
+      "period": "2024",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133422&area_type_id=502&parent_area_code=E92000001": "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133422&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|dementia-and-alzheimer-s-disease|2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "dementia-and-alzheimer-s-disease",
+      "period": "2025",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133422&area_type_id=502&parent_area_code=E92000001": "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133422&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "937d64510188a32eb71b35855438bd59e6ac1444eda29487f5348ef1dd763a36"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|life-expectancy|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "life-expectancy",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133462&area_type_id=502&parent_area_code=E92000001": "7772e94cbaadc75cc323fb333ce7aab49d27e9973a65526cb98df27ce8921e26"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133462&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7772e94cbaadc75cc323fb333ce7aab49d27e9973a65526cb98df27ce8921e26"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|life-expectancy|2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "life-expectancy",
+      "period": "2025",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133462&area_type_id=502&parent_area_code=E92000001": "7772e94cbaadc75cc323fb333ce7aab49d27e9973a65526cb98df27ce8921e26"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133462&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7772e94cbaadc75cc323fb333ce7aab49d27e9973a65526cb98df27ce8921e26"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|liver-disease|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "liver-disease",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 1377,
+      "rows_in": 1377,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133423&area_type_id=502&parent_area_code=E92000001": "5cff4bcf3e14e0273187583b33430ff739009b9335f6ca28907b58328461c76a"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133423&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "5cff4bcf3e14e0273187583b33430ff739009b9335f6ca28907b58328461c76a"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|liver-disease|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "liver-disease",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133423&area_type_id=502&parent_area_code=E92000001": "5cff4bcf3e14e0273187583b33430ff739009b9335f6ca28907b58328461c76a"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133423&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "5cff4bcf3e14e0273187583b33430ff739009b9335f6ca28907b58328461c76a"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|liver-disease|2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "liver-disease",
+      "period": "2025",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133423&area_type_id=502&parent_area_code=E92000001": "5cff4bcf3e14e0273187583b33430ff739009b9335f6ca28907b58328461c76a"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133423&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "5cff4bcf3e14e0273187583b33430ff739009b9335f6ca28907b58328461c76a"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|mentions-of-cause-on-death-certificate|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "mentions-of-cause-on-death-certificate",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 2295,
+      "rows_in": 2295,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133426&area_type_id=502&parent_area_code=E92000001": "dc064fcdf98ba974dfb50c12b79b402e0447d8e0516fb2876e7e604aff0f47f6"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133426&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "dc064fcdf98ba974dfb50c12b79b402e0447d8e0516fb2876e7e604aff0f47f6"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|mentions-of-cause-on-death-certificate|2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "mentions-of-cause-on-death-certificate",
+      "period": "2024",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133426&area_type_id=502&parent_area_code=E92000001": "dc064fcdf98ba974dfb50c12b79b402e0447d8e0516fb2876e7e604aff0f47f6"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133426&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "dc064fcdf98ba974dfb50c12b79b402e0447d8e0516fb2876e7e604aff0f47f6"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|other-mortality|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "other-mortality",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 3213,
+      "rows_in": 3213,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133058&area_type_id=502&parent_area_code=E92000001": "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133058&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|other-mortality|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "other-mortality",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 1377,
+      "rows_in": 1377,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133058&area_type_id=502&parent_area_code=E92000001": "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133058&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|other-mortality|2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "other-mortality",
+      "period": "2024",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133058&area_type_id=502&parent_area_code=E92000001": "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133058&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|other-mortality|2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "other-mortality",
+      "period": "2025",
+      "status": "ok",
+      "rows": 1683,
+      "rows_in": 1683,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133058&area_type_id=502&parent_area_code=E92000001": "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133058&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "1d0e9557dc93d936a9403284723c3a5a5addcf412fdd2d17d20802a1dc60d7b6"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|preventable-mortality|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "preventable-mortality",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 2295,
+      "rows_in": 2295,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133425&area_type_id=502&parent_area_code=E92000001": "11244c52022b1140a516db7d74360a5de7aaaac7c956401a657d13235a7386b6"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133425&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "11244c52022b1140a516db7d74360a5de7aaaac7c956401a657d13235a7386b6"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|preventable-mortality|2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "preventable-mortality",
+      "period": "2024",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133425&area_type_id=502&parent_area_code=E92000001": "11244c52022b1140a516db7d74360a5de7aaaac7c956401a657d13235a7386b6"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133425&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "11244c52022b1140a516db7d74360a5de7aaaac7c956401a657d13235a7386b6"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|respiratory-disease|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "respiratory-disease",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 3213,
+      "rows_in": 3213,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133424&area_type_id=502&parent_area_code=E92000001": "7f30b52dd15d3829e7bcadc57ea313b25e473226e5fb33b58aa63151c99c819e"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133424&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7f30b52dd15d3829e7bcadc57ea313b25e473226e5fb33b58aa63151c99c819e"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|respiratory-disease|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "respiratory-disease",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133424&area_type_id=502&parent_area_code=E92000001": "7f30b52dd15d3829e7bcadc57ea313b25e473226e5fb33b58aa63151c99c819e"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133424&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7f30b52dd15d3829e7bcadc57ea313b25e473226e5fb33b58aa63151c99c819e"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|respiratory-disease|2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "respiratory-disease",
+      "period": "2025",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133424&area_type_id=502&parent_area_code=E92000001": "7f30b52dd15d3829e7bcadc57ea313b25e473226e5fb33b58aa63151c99c819e"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133424&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7f30b52dd15d3829e7bcadc57ea313b25e473226e5fb33b58aa63151c99c819e"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|summary|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "summary",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 5661,
+      "rows_in": 5661,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133009&area_type_id=502&parent_area_code=E92000001": "3409741d7f94d90eacfa2e2982a43a4c8790f0d8b2372932a852361af135c12e"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133009&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "3409741d7f94d90eacfa2e2982a43a4c8790f0d8b2372932a852361af135c12e"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|mortality-profile|summary|2025": {
+      "source": "ohid-fingertips",
+      "area": "mortality-profile",
+      "dataset": "summary",
+      "period": "2025",
+      "status": "ok",
+      "rows": 5661,
+      "rows_in": 5661,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133009&area_type_id=502&parent_area_code=E92000001": "3409741d7f94d90eacfa2e2982a43a4c8790f0d8b2372932a852361af135c12e"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=125&group_id=1938133009&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "3409741d7f94d90eacfa2e2982a43a4c8790f0d8b2372932a852361af135c12e"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|adult-obesity|2023": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "adult-obesity",
+      "period": "2023",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133368&area_type_id=502&parent_area_code=E92000001": "cfec9d117920c2dd32f9112eab977223e9d2af6558d8782cbbc89c3f81a7ab22"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133368&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "cfec9d117920c2dd32f9112eab977223e9d2af6558d8782cbbc89c3f81a7ab22"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|adult-obesity|2024": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "adult-obesity",
+      "period": "2024",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133368&area_type_id=502&parent_area_code=E92000001": "cfec9d117920c2dd32f9112eab977223e9d2af6558d8782cbbc89c3f81a7ab22"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133368&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "cfec9d117920c2dd32f9112eab977223e9d2af6558d8782cbbc89c3f81a7ab22"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|child-bmi-categories-small-area-data|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "child-bmi-categories-small-area-data",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133288&area_type_id=502&parent_area_code=E92000001": "3281b4bdee7c5fd575a99d6a6c71156d0748e0de0fbe8a3c63f1202ea5d58cf0"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133288&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "3281b4bdee7c5fd575a99d6a6c71156d0748e0de0fbe8a3c63f1202ea5d58cf0"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|child-bmi-categories|2021-2025": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "child-bmi-categories",
+      "period": "2021-2025",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=8000011&area_type_id=502&parent_area_code=E92000001": "47a88e528594c2fd69364886cacd25e371296067126d6cc66e4e8b1bcbaf950e"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=8000011&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "47a88e528594c2fd69364886cacd25e371296067126d6cc66e4e8b1bcbaf950e"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|child-bmi-categories|2025": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "child-bmi-categories",
+      "period": "2025",
+      "status": "ok",
+      "rows": 1836,
+      "rows_in": 1836,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=8000011&area_type_id=502&parent_area_code=E92000001": "47a88e528594c2fd69364886cacd25e371296067126d6cc66e4e8b1bcbaf950e"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=8000011&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "47a88e528594c2fd69364886cacd25e371296067126d6cc66e4e8b1bcbaf950e"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|child-bmi-tracking|2021-2023": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "child-bmi-tracking",
+      "period": "2021-2023",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133441&area_type_id=502&parent_area_code=E92000001": "afd46a01a92f801330aba92a12972fbba0704954fa0c3cdd0eebd916ce996b67"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133441&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "afd46a01a92f801330aba92a12972fbba0704954fa0c3cdd0eebd916ce996b67"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|child-height|2023": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "child-height",
+      "period": "2023",
+      "status": "ok",
+      "rows": 918,
+      "rows_in": 918,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133435&area_type_id=502&parent_area_code=E92000001": "4032d5bb5d0896334f8f7ae84ca89387f5d32fa8ad2c8b74fa142a84a6b70017"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133435&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "4032d5bb5d0896334f8f7ae84ca89387f5d32fa8ad2c8b74fa142a84a6b70017"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|child-measurement-data-quality-ncmp|2025": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "child-measurement-data-quality-ncmp",
+      "period": "2025",
+      "status": "ok",
+      "rows": 1224,
+      "rows_in": 1224,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=8000022&area_type_id=502&parent_area_code=E92000001": "2d673ad66eb94397f87fa39e4739752b64668536daac6c0361fa0cbbb612c948"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=8000022&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2d673ad66eb94397f87fa39e4739752b64668536daac6c0361fa0cbbb612c948"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|contextual-indicators|2019": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "contextual-indicators",
+      "period": "2019",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133449&area_type_id=502&parent_area_code=E92000001": "c6966d8c3c1ce574633401a94960f2f73e6393460cf0202e2a4dfd2b1c98ffbf"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133449&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "c6966d8c3c1ce574633401a94960f2f73e6393460cf0202e2a4dfd2b1c98ffbf"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|diet-and-nutrition|2024": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "diet-and-nutrition",
+      "period": "2024",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133448&area_type_id=502&parent_area_code=E92000001": "5909c188c2d79b2d192becb6e266390b0524da1d1df93ce60629e2abb8494993"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133448&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "5909c188c2d79b2d192becb6e266390b0524da1d1df93ce60629e2abb8494993"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|physical-activity|2022": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "physical-activity",
+      "period": "2022",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133219&area_type_id=502&parent_area_code=E92000001": "0df6e73c31d307a4bd3daca4827b18aeb3f3bdd935f29f0c94efd2755f9cf194"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133219&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "0df6e73c31d307a4bd3daca4827b18aeb3f3bdd935f29f0c94efd2755f9cf194"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|obesity-physical-activity-nutrition|physical-activity|2024": {
+      "source": "ohid-fingertips",
+      "area": "obesity-physical-activity-nutrition",
+      "dataset": "physical-activity",
+      "period": "2024",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133219&area_type_id=502&parent_area_code=E92000001": "0df6e73c31d307a4bd3daca4827b18aeb3f3bdd935f29f0c94efd2755f9cf194"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=32&group_id=1938133219&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "0df6e73c31d307a4bd3daca4827b18aeb3f3bdd935f29f0c94efd2755f9cf194"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|hiv|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "hiv",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 765,
+      "rows_in": 765,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=1938133286&area_type_id=502&parent_area_code=E92000001": "ec15d6beab634f6a124f302b2185a36ea83880fd49d0b5660d06487095e5aa57"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=1938133286&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "ec15d6beab634f6a124f302b2185a36ea83880fd49d0b5660d06487095e5aa57"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|hiv|2024": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "hiv",
+      "period": "2024",
+      "status": "ok",
+      "rows": 151,
+      "rows_in": 151,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=1938133286&area_type_id=502&parent_area_code=E92000001": "ec15d6beab634f6a124f302b2185a36ea83880fd49d0b5660d06487095e5aa57"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=1938133286&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "ec15d6beab634f6a124f302b2185a36ea83880fd49d0b5660d06487095e5aa57"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|hiv|2025": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "hiv",
+      "period": "2025",
+      "status": "ok",
+      "rows": 1530,
+      "rows_in": 1530,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=1938133286&area_type_id=502&parent_area_code=E92000001": "ec15d6beab634f6a124f302b2185a36ea83880fd49d0b5660d06487095e5aa57"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=1938133286&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "ec15d6beab634f6a124f302b2185a36ea83880fd49d0b5660d06487095e5aa57"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|key-indicators|2023": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "key-indicators",
+      "period": "2023",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000057&area_type_id=502&parent_area_code=E92000001": "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000057&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|key-indicators|2023-2025": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "key-indicators",
+      "period": "2023-2025",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000057&area_type_id=502&parent_area_code=E92000001": "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000057&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|key-indicators|2024": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "key-indicators",
+      "period": "2024",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000057&area_type_id=502&parent_area_code=E92000001": "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000057&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|key-indicators|2025": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "key-indicators",
+      "period": "2025",
+      "status": "ok",
+      "rows": 1377,
+      "rows_in": 1377,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000057&area_type_id=502&parent_area_code=E92000001": "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000057&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "4fbacef9ad7a03b80e7af014a72dc28f40162d88aeef430cb2ed3b7affc7cef1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|reproductive-health|2023": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "reproductive-health",
+      "period": "2023",
+      "status": "ok",
+      "rows": 1224,
+      "rows_in": 1224,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000059&area_type_id=502&parent_area_code=E92000001": "db30890f565c53ece8a0268de9c5902379224f1bced4a07205b4e8aee3f2fba4"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000059&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "db30890f565c53ece8a0268de9c5902379224f1bced4a07205b4e8aee3f2fba4"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|reproductive-health|2024": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "reproductive-health",
+      "period": "2024",
+      "status": "ok",
+      "rows": 1989,
+      "rows_in": 1989,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000059&area_type_id=502&parent_area_code=E92000001": "db30890f565c53ece8a0268de9c5902379224f1bced4a07205b4e8aee3f2fba4"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000059&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "db30890f565c53ece8a0268de9c5902379224f1bced4a07205b4e8aee3f2fba4"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|sti|2024": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "sti",
+      "period": "2024",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000035&area_type_id=502&parent_area_code=E92000001": "2bcabab222f624d48a81b317aa8e430bfee2f9329da5e08f0ea8bc0357a9b0a8"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000035&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2bcabab222f624d48a81b317aa8e430bfee2f9329da5e08f0ea8bc0357a9b0a8"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|sti|2025": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "sti",
+      "period": "2025",
+      "status": "ok",
+      "rows": 2601,
+      "rows_in": 2601,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000035&area_type_id=502&parent_area_code=E92000001": "2bcabab222f624d48a81b317aa8e430bfee2f9329da5e08f0ea8bc0357a9b0a8"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000035&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2bcabab222f624d48a81b317aa8e430bfee2f9329da5e08f0ea8bc0357a9b0a8"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|teenage-pregnancy|2023": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "teenage-pregnancy",
+      "period": "2023",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000036&area_type_id=502&parent_area_code=E92000001": "bbb4b049714ac51af741fc19061b46fd7dfa360d7f0f5b7b855a1798978b0975"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000036&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "bbb4b049714ac51af741fc19061b46fd7dfa360d7f0f5b7b855a1798978b0975"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|teenage-pregnancy|2024": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "teenage-pregnancy",
+      "period": "2024",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000036&area_type_id=502&parent_area_code=E92000001": "bbb4b049714ac51af741fc19061b46fd7dfa360d7f0f5b7b855a1798978b0975"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000036&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "bbb4b049714ac51af741fc19061b46fd7dfa360d7f0f5b7b855a1798978b0975"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|wider-determinants-of-health|2014": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "wider-determinants-of-health",
+      "period": "2014",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000037&area_type_id=502&parent_area_code=E92000001": "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000037&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|wider-determinants-of-health|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "wider-determinants-of-health",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000037&area_type_id=502&parent_area_code=E92000001": "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000037&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|wider-determinants-of-health|2024": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "wider-determinants-of-health",
+      "period": "2024",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000037&area_type_id=502&parent_area_code=E92000001": "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000037&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|sexualhealth|wider-determinants-of-health|2025": {
+      "source": "ohid-fingertips",
+      "area": "sexualhealth",
+      "dataset": "wider-determinants-of-health",
+      "period": "2025",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000037&area_type_id=502&parent_area_code=E92000001": "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=45&group_id=8000037&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "b740ac639c3b53f9d22f90c7a5967903519953c3ce284964d0221bfa75c92ffd"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|crime|2022": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "crime",
+      "period": "2022",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133073&area_type_id=502&parent_area_code=E92000001": "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133073&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|crime|2022-2024": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "crime",
+      "period": "2022-2024",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133073&area_type_id=502&parent_area_code=E92000001": "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133073&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|crime|2024": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "crime",
+      "period": "2024",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133073&area_type_id=502&parent_area_code=E92000001": "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133073&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|crime|2025": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "crime",
+      "period": "2025",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133073&area_type_id=502&parent_area_code=E92000001": "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133073&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "c09db672a8e244a61d40f089bd97ffb396aeed8f76522b6b4408187730e6dcf5"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|education|2020": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "education",
+      "period": "2020",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133071&area_type_id=502&parent_area_code=E92000001": "7ef4ea46aee00b67839f6d1436393ee6ded081f583e252a3057bdca16cfa51cf"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133071&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7ef4ea46aee00b67839f6d1436393ee6ded081f583e252a3057bdca16cfa51cf"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|education|2024": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "education",
+      "period": "2024",
+      "status": "ok",
+      "rows": 765,
+      "rows_in": 765,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133071&area_type_id=502&parent_area_code=E92000001": "7ef4ea46aee00b67839f6d1436393ee6ded081f583e252a3057bdca16cfa51cf"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133071&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7ef4ea46aee00b67839f6d1436393ee6ded081f583e252a3057bdca16cfa51cf"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|education|2025": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "education",
+      "period": "2025",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133071&area_type_id=502&parent_area_code=E92000001": "7ef4ea46aee00b67839f6d1436393ee6ded081f583e252a3057bdca16cfa51cf"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133071&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "7ef4ea46aee00b67839f6d1436393ee6ded081f583e252a3057bdca16cfa51cf"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|gambling|2024-25": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "gambling",
+      "period": "2024-25",
+      "status": "ok",
+      "rows": 1224,
+      "rows_in": 1224,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133490&area_type_id=502&parent_area_code=E92000001": "2e41f6371a8a7bd09f8c1b551b59de8ad9b16e7338e2b2f38e38c3a28f04aeb8"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133490&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "2e41f6371a8a7bd09f8c1b551b59de8ad9b16e7338e2b2f38e38c3a28f04aeb8"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|income-and-vulnerability|2022": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "income-and-vulnerability",
+      "period": "2022",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133045&area_type_id=502&parent_area_code=E92000001": "c2ff406d55d61bbad95926ef71f1f2c343b4b6c9bccb0370069c8418c4a80b03"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133045&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "c2ff406d55d61bbad95926ef71f1f2c343b4b6c9bccb0370069c8418c4a80b03"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|income-and-vulnerability|2024": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "income-and-vulnerability",
+      "period": "2024",
+      "status": "ok",
+      "rows": 1224,
+      "rows_in": 1224,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133045&area_type_id=502&parent_area_code=E92000001": "c2ff406d55d61bbad95926ef71f1f2c343b4b6c9bccb0370069c8418c4a80b03"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133045&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "c2ff406d55d61bbad95926ef71f1f2c343b4b6c9bccb0370069c8418c4a80b03"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|income-and-vulnerability|2025": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "income-and-vulnerability",
+      "period": "2025",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133045&area_type_id=502&parent_area_code=E92000001": "c2ff406d55d61bbad95926ef71f1f2c343b4b6c9bccb0370069c8418c4a80b03"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133045&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "c2ff406d55d61bbad95926ef71f1f2c343b4b6c9bccb0370069c8418c4a80b03"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|marmot-indicators|2023": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "marmot-indicators",
+      "period": "2023",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133119&area_type_id=502&parent_area_code=E92000001": "3f3469e0d46541e235f025e33a95c05848f58645a9ef5b365d09c31e62cd6de1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133119&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "3f3469e0d46541e235f025e33a95c05848f58645a9ef5b365d09c31e62cd6de1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|marmot-indicators|2024": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "marmot-indicators",
+      "period": "2024",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133119&area_type_id=502&parent_area_code=E92000001": "3f3469e0d46541e235f025e33a95c05848f58645a9ef5b365d09c31e62cd6de1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133119&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "3f3469e0d46541e235f025e33a95c05848f58645a9ef5b365d09c31e62cd6de1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|marmot-indicators|2025": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "marmot-indicators",
+      "period": "2025",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133119&area_type_id=502&parent_area_code=E92000001": "3f3469e0d46541e235f025e33a95c05848f58645a9ef5b365d09c31e62cd6de1"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133119&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "3f3469e0d46541e235f025e33a95c05848f58645a9ef5b365d09c31e62cd6de1"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|natural-and-built-environment|2021": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "natural-and-built-environment",
+      "period": "2021",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001": "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|natural-and-built-environment|2023": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "natural-and-built-environment",
+      "period": "2023",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001": "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|natural-and-built-environment|2024": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "natural-and-built-environment",
+      "period": "2024",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001": "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|natural-and-built-environment|2025": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "natural-and-built-environment",
+      "period": "2025",
+      "status": "ok",
+      "rows": 459,
+      "rows_in": 459,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001": "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|natural-and-built-environment|2026": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "natural-and-built-environment",
+      "period": "2026",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001": "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133043&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "46996800a921da6bbd1e0c02a85c8a2a69f9d059db65fd18f9de88ff6a3b5298"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|work-and-the-labour-market|2020": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "work-and-the-labour-market",
+      "period": "2020",
+      "status": "ok",
+      "rows": 302,
+      "rows_in": 302,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001": "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|work-and-the-labour-market|2021": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "work-and-the-labour-market",
+      "period": "2021",
+      "status": "ok",
+      "rows": 298,
+      "rows_in": 298,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001": "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|work-and-the-labour-market|2021-2023": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "work-and-the-labour-market",
+      "period": "2021-2023",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001": "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|work-and-the-labour-market|2022": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "work-and-the-labour-market",
+      "period": "2022",
+      "status": "ok",
+      "rows": 612,
+      "rows_in": 612,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001": "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|work-and-the-labour-market|2023": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "work-and-the-labour-market",
+      "period": "2023",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001": "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|work-and-the-labour-market|2024": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "work-and-the-labour-market",
+      "period": "2024",
+      "status": "ok",
+      "rows": 153,
+      "rows_in": 153,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001": "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ohid-fingertips|wider-determinants|work-and-the-labour-market|2025": {
+      "source": "ohid-fingertips",
+      "area": "wider-determinants",
+      "dataset": "work-and-the-labour-market",
+      "period": "2025",
+      "status": "ok",
+      "rows": 306,
+      "rows_in": 306,
+      "files": {
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001": "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      },
+      "source_urls": [
+        "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=130&group_id=1938133042&area_type_id=502&parent_area_code=E92000001"
+      ],
+      "file_sha256": [
+        "58c980dc44ca85d84a33119032d7a0462d9c8efceaf30cb0ca5c9582353be212"
+      ],
+      "note": "latest data point per indicator and area"
+    },
+    "ons|ons|ageing-population-estimates|2019": {
+      "source": "ons",
+      "area": "ons",
+      "dataset": "ageing-population-estimates",
+      "period": "2019",
+      "status": "ok",
+      "rows": 15800,
+      "rows_in": 18960,
+      "files": {
+        "https://download.ons.gov.uk/downloads/datasets/ageing-population-estimates/editions/time-series/versions/1.csv": "3f20b27deaee377ad9206a411c5ac96bda73b59300f614dcc872cd9d04101cfe"
+      },
+      "source_urls": [
+        "https://download.ons.gov.uk/downloads/datasets/ageing-population-estimates/editions/time-series/versions/1.csv"
+      ],
+      "file_sha256": [
+        "3f20b27deaee377ad9206a411c5ac96bda73b59300f614dcc872cd9d04101cfe"
+      ],
+      "note": "kept newest published period only (2019)"
+    },
     "ons|ons|ashe-tables-26|2023": {
       "source": "ons",
       "area": "ons",
@@ -3315,6 +5396,25 @@
         "77d7b16639d867fa771084dfe4291e87af0041f8128128521773fa49744c3f7c"
       ],
       "note": "kept newest published period only (2023)"
+    },
+    "ons|ons|avoidable-mortality|2025": {
+      "source": "ons",
+      "area": "ons",
+      "dataset": "avoidable-mortality",
+      "period": "2025",
+      "status": "ok",
+      "rows": 363269,
+      "rows_in": 94368,
+      "files": {
+        "https://ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityintheuk/2025/avoidablemortality2025.xlsx": "7b9d84e58eb152b0926643521c54dab503c82e607556ed687a28ea559dd6c205"
+      },
+      "source_urls": [
+        "https://ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityintheuk/2025/avoidablemortality2025.xlsx"
+      ],
+      "file_sha256": [
+        "7b9d84e58eb152b0926643521c54dab503c82e607556ed687a28ea559dd6c205"
+      ],
+      "note": "Cover_sheet: no header row found; Contents: no numeric metric columns; Notes: no numeric metric columns; Definitions: no numeric metric columns"
     },
     "ons|ons|childrens-wellbeing|2017": {
       "source": "ons",
@@ -3354,6 +5454,44 @@
       ],
       "note": "kept newest published period only (2019)"
     },
+    "ons|ons|healthy-life-expectancy-female|2022-01-01/2024-12-31": {
+      "source": "ons",
+      "area": "ons",
+      "dataset": "healthy-life-expectancy-female",
+      "period": "2022-01-01/2024-12-31",
+      "status": "ok",
+      "rows": 735,
+      "rows_in": 245,
+      "files": {
+        "https://ons.gov.uk/explore-local-statistics/api/v1/data/healthy-life-expectancy-female.csv?time=all": "6ebbc7dcd0eef7ca2601c40634c5ce8f1df031cab438caf76452ff5693670f2b"
+      },
+      "source_urls": [
+        "https://ons.gov.uk/explore-local-statistics/api/v1/data/healthy-life-expectancy-female.csv?time=all"
+      ],
+      "file_sha256": [
+        "6ebbc7dcd0eef7ca2601c40634c5ce8f1df031cab438caf76452ff5693670f2b"
+      ],
+      "note": "kept newest published period only (2022-01-01/2024-12-31)"
+    },
+    "ons|ons|healthy-life-expectancy-male|2022-01-01/2024-12-31": {
+      "source": "ons",
+      "area": "ons",
+      "dataset": "healthy-life-expectancy-male",
+      "period": "2022-01-01/2024-12-31",
+      "status": "ok",
+      "rows": 735,
+      "rows_in": 245,
+      "files": {
+        "https://ons.gov.uk/explore-local-statistics/api/v1/data/healthy-life-expectancy-male.csv?time=all": "ea59a8208dbed3db7b90d9fd64dc20e44f429455d915fce002fa01ba824878f7"
+      },
+      "source_urls": [
+        "https://ons.gov.uk/explore-local-statistics/api/v1/data/healthy-life-expectancy-male.csv?time=all"
+      ],
+      "file_sha256": [
+        "ea59a8208dbed3db7b90d9fd64dc20e44f429455d915fce002fa01ba824878f7"
+      ],
+      "note": "kept newest published period only (2022-01-01/2024-12-31)"
+    },
     "ons|ons|life-expectancy-by-local-authority|2017-2019": {
       "source": "ons",
       "area": "ons",
@@ -3372,6 +5510,40 @@
         "32d463133a8e9fe6f256c4ceef16951d454e1ff803670af538b583f0482b6647"
       ],
       "note": "kept newest published period only (2017-2019)"
+    },
+    "ons|ons|mid-year-pop-est|": {
+      "source": "ons",
+      "area": "ons",
+      "dataset": "mid-year-pop-est",
+      "period": "",
+      "status": "skipped_oversize",
+      "rows": 0,
+      "rows_in": 0,
+      "files": {},
+      "source_urls": [
+        "https://download.ons.gov.uk/downloads/datasets/mid-year-pop-est/editions/mid-2022-england-wales/versions/3.csv"
+      ],
+      "file_sha256": [],
+      "note": "CSV is 68413226 bytes, over the file guard"
+    },
+    "ons|ons|population-estimates-timeseries|2026": {
+      "source": "ons",
+      "area": "ons",
+      "dataset": "population-estimates-timeseries",
+      "period": "2026",
+      "status": "ok",
+      "rows": 1,
+      "rows_in": 1,
+      "files": {
+        "https://ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatestimeseriesdataset/current/pop.csv": "3154a8316b7f9f79189c2f4c338e77e4306f5dfc1a1cc4a3583a179a3dfdf541"
+      },
+      "source_urls": [
+        "https://ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatestimeseriesdataset/current/pop.csv"
+      ],
+      "file_sha256": [
+        "3154a8316b7f9f79189c2f4c338e77e4306f5dfc1a1cc4a3583a179a3dfdf541"
+      ],
+      "note": "kept newest published period only (2026)"
     },
     "ons|ons|suicides-in-the-uk|2023": {
       "source": "ons",
@@ -3505,6 +5677,235 @@
         "78149041c2cd50b7f8b8c84fa246559e87335648c2e28562a2b2e67acf232c68"
       ],
       "note": "kept newest published period only (2023 Q2)"
+    },
+    "ukhsa|breastfeeding-statistics|ukhsa-breastfeeding|2026": {
+      "source": "ukhsa",
+      "area": "breastfeeding-statistics",
+      "dataset": "ukhsa-breastfeeding",
+      "period": "2026",
+      "status": "ok",
+      "rows": 3697,
+      "rows_in": 490,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6b097000091d49d03c56c19d/quarter-1-to-quarter-2-2026-to-2027-breastfeeding-data-provisional.ods": "35797a1b48b50f7e686b7c942ae79df88b989a5d98982cd2399c78258a523984"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6b097000091d49d03c56c19d/quarter-1-to-quarter-2-2026-to-2027-breastfeeding-data-provisional.ods"
+      ],
+      "file_sha256": [
+        "35797a1b48b50f7e686b7c942ae79df88b989a5d98982cd2399c78258a523984"
+      ],
+      "note": "Cover_sheet: no header row found; Contents: no numeric metric columns; Background: no header row found; Validation_rules: no numeric metric columns; Definitions: no numeric metric columns"
+    },
+    "ukhsa|child-development-outcomes|ukhsa-child-development|2026": {
+      "source": "ukhsa",
+      "area": "child-development-outcomes",
+      "dataset": "ukhsa-child-development",
+      "period": "2026",
+      "status": "ok",
+      "rows": 13009,
+      "rows_in": 490,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6b0973f3c29db7468056c19e/quarter-1-to-quarter-2-2026-to-2027-child-development-data-provisional.ods": "1bcab5e6d076b0048b7bd3de41d07565240adddd0ed511c54c907f77b5545c1f"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6b0973f3c29db7468056c19e/quarter-1-to-quarter-2-2026-to-2027-child-development-data-provisional.ods"
+      ],
+      "file_sha256": [
+        "1bcab5e6d076b0048b7bd3de41d07565240adddd0ed511c54c907f77b5545c1f"
+      ],
+      "note": "Cover_sheet: no header row found; Contents: no numeric metric columns; Background: no header row found; Summary_of_results: no numeric metric columns; Validation_rules: no numeric metric columns; Definitions: no numeric metric columns"
+    },
+    "ukhsa|health-visitor-metrics|ukhsa-health-visitor|2026": {
+      "source": "ukhsa",
+      "area": "health-visitor-metrics",
+      "dataset": "ukhsa-health-visitor",
+      "period": "2026",
+      "status": "ok",
+      "rows": 16253,
+      "rows_in": 490,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6b09780a44b16eb36a9dc098/quarter-1-to-quarter-2-2026-to-2027-health-visitor-data-provisional.ods": "6ca1e22b5245afcacaac514d52ef526c9745185724d1e8150d099de28ef2205d"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6b09780a44b16eb36a9dc098/quarter-1-to-quarter-2-2026-to-2027-health-visitor-data-provisional.ods"
+      ],
+      "file_sha256": [
+        "6ca1e22b5245afcacaac514d52ef526c9745185724d1e8150d099de28ef2205d"
+      ],
+      "note": "Cover_sheet: no header row found; Contents: no numeric metric columns; Background: no header row found; Summary_of_results: no numeric metric columns; Validation_rules: no numeric metric columns; Definitions: no numeric metric columns"
+    },
+    "ukhsa|healthcare-associated-infections|ukhsa-hcai-monthly|2026-10": {
+      "source": "ukhsa",
+      "area": "healthcare-associated-infections",
+      "dataset": "ukhsa-hcai-monthly",
+      "period": "2026-10",
+      "status": "ok",
+      "rows": 116402,
+      "rows_in": 115958,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6b0726adc49f083f621bd70b/E-coli-monthly-table-2026-october.ods": "b83ae90772f396fc29653213b880f4de7ad705af318aa9dfcf28333a5c806b0d",
+        "https://assets.publishing.service.gov.uk/media/6b0726bf091d49d03c56c071/Klebsiella-monthly-table-2026-october.ods": "269fcf645560bfc1f960ce92a895a4fa11ce541453db0c25f0261871cdede442",
+        "https://assets.publishing.service.gov.uk/media/6b0726cf1467fac8f01bd719/P-aeruginosa-monthly-table-2026-october.ods": "0e45698392a2bc129912c35adfd05c68dbefc7de5b3415db517dcfdae5de827f",
+        "https://assets.publishing.service.gov.uk/media/6b0726de091d49d03c56c072/MRSA-monthly-table-2026-october.ods": "025031d8c872ce697e11df4d3f856c2176e71a3c3696c09cd92054b88e91ab94",
+        "https://assets.publishing.service.gov.uk/media/6b0726fa091d49d03c56c073/MSSA-monthly-table-2026-october.ods": "c163da75d4af42d2d6621e1e582a413692da57f22fac1f6d2c3f9ecc7a731f7c",
+        "https://assets.publishing.service.gov.uk/media/6b0727101467fac8f01bd71a/CDI-monthly-table-2026-october.ods": "01542855c0848506f1afdd45b1c98a726de1d0b219e19628d66f1b4d1949f663"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6b0726adc49f083f621bd70b/E-coli-monthly-table-2026-october.ods",
+        "https://assets.publishing.service.gov.uk/media/6b0726bf091d49d03c56c071/Klebsiella-monthly-table-2026-october.ods",
+        "https://assets.publishing.service.gov.uk/media/6b0726cf1467fac8f01bd719/P-aeruginosa-monthly-table-2026-october.ods",
+        "https://assets.publishing.service.gov.uk/media/6b0726de091d49d03c56c072/MRSA-monthly-table-2026-october.ods",
+        "https://assets.publishing.service.gov.uk/media/6b0726fa091d49d03c56c073/MSSA-monthly-table-2026-october.ods",
+        "https://assets.publishing.service.gov.uk/media/6b0727101467fac8f01bd71a/CDI-monthly-table-2026-october.ods"
+      ],
+      "file_sha256": [
+        "b83ae90772f396fc29653213b880f4de7ad705af318aa9dfcf28333a5c806b0d",
+        "269fcf645560bfc1f960ce92a895a4fa11ce541453db0c25f0261871cdede442",
+        "0e45698392a2bc129912c35adfd05c68dbefc7de5b3415db517dcfdae5de827f",
+        "025031d8c872ce697e11df4d3f856c2176e71a3c3696c09cd92054b88e91ab94",
+        "c163da75d4af42d2d6621e1e582a413692da57f22fac1f6d2c3f9ecc7a731f7c",
+        "01542855c0848506f1afdd45b1c98a726de1d0b219e19628d66f1b4d1949f663"
+      ],
+      "note": "Cover: no header row found"
+    },
+    "ukhsa|nhs-population-screening-kpis|ukhsa-screening-kpis|2026-27": {
+      "source": "ukhsa",
+      "area": "nhs-population-screening-kpis",
+      "dataset": "ukhsa-screening-kpis",
+      "period": "2026-27",
+      "status": "ok",
+      "rows": 12739,
+      "rows_in": 528,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6b0558705d1e916c09145975/2026-27_Q1_Publication_ANNB_KPI_Data_V1_2.ods": "18e137aec8af8d67803d8856bf454fc010b099da1a6af1bbc349a98b5dd3e823"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6b0558705d1e916c09145975/2026-27_Q1_Publication_ANNB_KPI_Data_V1_2.ods"
+      ],
+      "file_sha256": [
+        "18e137aec8af8d67803d8856bf454fc010b099da1a6af1bbc349a98b5dd3e823"
+      ],
+      "note": "Cover_sheet: no numeric metric columns; Links: no numeric metric columns; Notes_and_definitions: no numeric metric columns"
+    },
+    "ukhsa|notifiable-diseases|ukhsa-notifiable-diseases-52-weeks|2025": {
+      "source": "ukhsa",
+      "area": "notifiable-diseases",
+      "dataset": "ukhsa-notifiable-diseases-52-weeks",
+      "period": "2025",
+      "status": "ok",
+      "rows": 1322,
+      "rows_in": 134,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/67ed64e253fa8521c3248c1a/weekly-tables-revised-2025-week-13.xls": "701fe59af41ad746f496d917c9dfdb02cda6c11689e6f71be0e1038668d7811f"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/67ed64e253fa8521c3248c1a/weekly-tables-revised-2025-week-13.xls"
+      ],
+      "file_sha256": [
+        "701fe59af41ad746f496d917c9dfdb02cda6c11689e6f71be0e1038668d7811f"
+      ],
+      "note": ""
+    },
+    "ukhsa|oral-health-surveys|ukhsa-oral-health|2025": {
+      "source": "ukhsa",
+      "area": "oral-health-surveys",
+      "dataset": "ukhsa-oral-health",
+      "period": "2025",
+      "status": "ok",
+      "rows": 88302,
+      "rows_in": 12088,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6b117f08ca4cdd1152c69744/ndep-carehomes-2025-data-tables-clinical.ods": "534b7ea5c54b0a93c01b4967ef6d30ad04d40967bdc937f952d9e63dcd20313b",
+        "https://assets.publishing.service.gov.uk/media/6b117f08ca4cdd1152c69745/ndep-carehomes-2025-data-tables-participation.ods": "3fb8f791b7a9b043cc324b5b9682ca196f8816aa5f5f14365b1538396e07e89b",
+        "https://assets.publishing.service.gov.uk/media/6b117f08808f6b90580446ac/ndep-carehomes-2025-data-tables-questionnaire.ods": "3cc5617a8416f232e4843d551b2f10fe058506d3066e81cfceff310f1e5aeaa5",
+        "https://assets.publishing.service.gov.uk/media/6b117f08808f6b90580446ad/ndep-carehomes-2025-icb-data-tables-clinical.ods": "e42ad451ee96152f69f0ac2e10d8d3c6bf33d38e1899e205a0c451be99d64c00",
+        "https://assets.publishing.service.gov.uk/media/6b12ee87aff8a57535c69812/ndep-carehomes-2025-icb-data-tables-participation.ods": "7e0df9f926029929885e5d9fddc72285ec7c3dad7be34f8c6639b6bf498aab09",
+        "https://assets.publishing.service.gov.uk/media/6b117f09ca4cdd1152c69747/ndep-carehomes-2025-icb-data-tables-questionnaire.ods": "2091991112ccb3f3c66a78c20562034d9bb0de9998038aa9cd83a4a8b2786100",
+        "https://assets.publishing.service.gov.uk/media/6b117f09808f6b90580446ae/ndep-carehomes-2025-utla-data-tables-clinical.ods": "27dbefb8d73945b9463070d3efd97d2fb94d6dc724636fd361948cfdf15a4052",
+        "https://assets.publishing.service.gov.uk/media/6b117f09ca4cdd1152c69748/ndep-carehomes-2025-utla-data-tables-participation.ods": "503318b5a251b5f4aeaac98d48595e0661eb2dbad8992b49c7ca38b9e2f4c982",
+        "https://assets.publishing.service.gov.uk/media/6b117f09fa2e7c5afc3d190d/ndep-carehomes-2025-utla-data-tables-questionnaire.ods": "98e15093950c2d6489b1e655c2b58981c75874e9ea7238f1a8e42a2a5464bd79"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6b117f08ca4cdd1152c69744/ndep-carehomes-2025-data-tables-clinical.ods",
+        "https://assets.publishing.service.gov.uk/media/6b117f08ca4cdd1152c69745/ndep-carehomes-2025-data-tables-participation.ods",
+        "https://assets.publishing.service.gov.uk/media/6b117f08808f6b90580446ac/ndep-carehomes-2025-data-tables-questionnaire.ods",
+        "https://assets.publishing.service.gov.uk/media/6b117f08808f6b90580446ad/ndep-carehomes-2025-icb-data-tables-clinical.ods",
+        "https://assets.publishing.service.gov.uk/media/6b12ee87aff8a57535c69812/ndep-carehomes-2025-icb-data-tables-participation.ods",
+        "https://assets.publishing.service.gov.uk/media/6b117f09ca4cdd1152c69747/ndep-carehomes-2025-icb-data-tables-questionnaire.ods",
+        "https://assets.publishing.service.gov.uk/media/6b117f09808f6b90580446ae/ndep-carehomes-2025-utla-data-tables-clinical.ods",
+        "https://assets.publishing.service.gov.uk/media/6b117f09ca4cdd1152c69748/ndep-carehomes-2025-utla-data-tables-participation.ods",
+        "https://assets.publishing.service.gov.uk/media/6b117f09fa2e7c5afc3d190d/ndep-carehomes-2025-utla-data-tables-questionnaire.ods"
+      ],
+      "file_sha256": [
+        "534b7ea5c54b0a93c01b4967ef6d30ad04d40967bdc937f952d9e63dcd20313b",
+        "3fb8f791b7a9b043cc324b5b9682ca196f8816aa5f5f14365b1538396e07e89b",
+        "3cc5617a8416f232e4843d551b2f10fe058506d3066e81cfceff310f1e5aeaa5",
+        "e42ad451ee96152f69f0ac2e10d8d3c6bf33d38e1899e205a0c451be99d64c00",
+        "7e0df9f926029929885e5d9fddc72285ec7c3dad7be34f8c6639b6bf498aab09",
+        "2091991112ccb3f3c66a78c20562034d9bb0de9998038aa9cd83a4a8b2786100",
+        "27dbefb8d73945b9463070d3efd97d2fb94d6dc724636fd361948cfdf15a4052",
+        "503318b5a251b5f4aeaac98d48595e0661eb2dbad8992b49c7ca38b9e2f4c982",
+        "98e15093950c2d6489b1e655c2b58981c75874e9ea7238f1a8e42a2a5464bd79"
+      ],
+      "note": "Index: no numeric metric columns; Notes: no numeric metric columns"
+    },
+    "ukhsa|vaccine-coverage-hpv|ukhsa-hpv-vaccine-coverage|2024": {
+      "source": "ukhsa",
+      "area": "vaccine-coverage-hpv",
+      "dataset": "ukhsa-hpv-vaccine-coverage",
+      "period": "2024",
+      "status": "ok",
+      "rows": 4291,
+      "rows_in": 283,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6979e9c8128d9c1d09a98c8e/HPV-data-tables-2024-to-2025.ods": "27d3389b5230c3985fec407b253b695177e72a909301b8613b7919bfac5d0ead"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6979e9c8128d9c1d09a98c8e/HPV-data-tables-2024-to-2025.ods"
+      ],
+      "file_sha256": [
+        "27d3389b5230c3985fec407b253b695177e72a909301b8613b7919bfac5d0ead"
+      ],
+      "note": "Cover: no header row found; Contents: no numeric metric columns; Notes: no numeric metric columns"
+    },
+    "ukhsa|vaccine-coverage-menacwy|ukhsa-menacwy-vaccine-coverage|2025-08": {
+      "source": "ukhsa",
+      "area": "vaccine-coverage-menacwy",
+      "dataset": "ukhsa-menacwy-vaccine-coverage",
+      "period": "2025-08",
+      "status": "ok",
+      "rows": 1317,
+      "rows_in": 233,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6979f60c5da1fd4ddea98cb3/hpr0126-menacwy-vc-data-tables.xlsx": "42bd23f7657978dd63435c8d344834b90bb0bf8a0a742c678830584b736af2c1"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6979f60c5da1fd4ddea98cb3/hpr0126-menacwy-vc-data-tables.xlsx"
+      ],
+      "file_sha256": [
+        "42bd23f7657978dd63435c8d344834b90bb0bf8a0a742c678830584b736af2c1"
+      ],
+      "note": "Cover: no header row found; Contents: no numeric metric columns; Notes: no numeric metric columns"
+    },
+    "ukhsa|vaccine-coverage-td-ipv|ukhsa-td-ipv-vaccine-coverage|2025-08": {
+      "source": "ukhsa",
+      "area": "vaccine-coverage-td-ipv",
+      "dataset": "ukhsa-td-ipv-vaccine-coverage",
+      "period": "2025-08",
+      "status": "ok",
+      "rows": 1317,
+      "rows_in": 233,
+      "files": {
+        "https://assets.publishing.service.gov.uk/media/6979f6ebd6ab92f1d3a4d73b/hpr0126-tdipv-vc-data-tables.xlsx": "4ec9fe3cb98f61e78cdcd8c7891c6b581df662ee962a61909adca10a6101f0b7"
+      },
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/6979f6ebd6ab92f1d3a4d73b/hpr0126-tdipv-vc-data-tables.xlsx"
+      ],
+      "file_sha256": [
+        "4ec9fe3cb98f61e78cdcd8c7891c6b581df662ee962a61909adca10a6101f0b7"
+      ],
+      "note": "Cover: no header row found; Contents: no numeric metric columns; Notes: no numeric metric columns"
     }
   }
 }

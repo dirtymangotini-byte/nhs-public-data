@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "rtt-waiting-times",
+  "period": "2026-10",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Full-CSV-data-file-Oct26-ZIP-4M-OxlPCI.zip",
+  "fetched_at": "2026-12-15T22:39:21Z",
+  "sha256": "c68be28685fe9546813b61724a587063eb9da1ba2ffc60bd3b18b33327019860",
+  "bytes": 3517272,
+  "published_sha256": "2b745b39a771689db68738034b68e39740dd5f0a3fad031969bacd8fce9c90cb",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 3517272 bytes and stays in the run cache"
+}
