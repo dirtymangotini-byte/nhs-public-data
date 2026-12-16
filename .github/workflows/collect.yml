@@ -3,7 +3,7 @@ name: Collect NHS public data
 on:
   schedule:
     # 05:17 UTC every day (early morning UK time, after the previous day's
-    # NHS England / CQC / NHSBSA / ONS publications).
+    # NHS England / CQC / NHSBSA / ONS / UKHSA / OHID publications).
     - cron: "17 5 * * *"
   workflow_dispatch:
     inputs:
