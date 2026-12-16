@@ -1,30 +1,30 @@
 # NHS public data run report
 
-- Run started: 2026-12-16T02:19:17Z
-- Run finished: 2026-12-16T02:44:41Z
-- Duration: 1523.9 seconds
+- Run started: 2026-12-16T07:35:10Z
+- Run finished: 2026-12-16T08:36:31Z
+- Duration: 3681.3 seconds
 - Mode: collection
-- Rows in tidy dataset: 31,134,182
-- Raw files recorded: 388 (179 full, 209 samples, 0 metadata only)
-- Raw committed bytes: 31,658,889
+- Rows in tidy dataset: 63,748,598
+- Raw files recorded: 395 (179 full, 216 samples, 0 metadata only)
+- Raw committed bytes: 31,888,265
 
 ## Sources
 
 | Source | Status | Datasets | Files | Rows | Notes |
 | --- | --- | ---: | ---: | ---: | --- |
-| nhs-england | ok | 103 | 0 | 17,450,977 | cap 20,000,000; capped rows 0.  |
+| nhs-england | ok | 103 | 0 | 17,451,511 | cap 20,000,000; capped rows 0.  |
 | cqc | ok | 2 | 0 | 396,140 | cap 1,000,000; capped rows 0.  |
 | nhsbsa | ok | 67 | 0 | 8,465,465 | cap 10,000,000; capped rows 0.  |
 | ons | ok | 17 | 0 | 476,136 | cap 1,000,000; capped rows 0.  |
-| ukhsa | ok | 10 | 23 | 258,649 | cap 1,500,000; capped rows 0.  |
+| ukhsa | ok | 10 | 23 | 260,000 | cap 1,500,000; capped rows 0.  |
 | ohid-fingertips | ok | 108 | 0 | 86,815 | cap 1,500,000; capped rows 0.  |
-| nhs-digital | ok | 137 | 0 | 4,000,000 | cap 4,000,000; capped rows 260,205. Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
+| nhs-digital | ok | 137 | 0 | 36,612,531 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
+- `nhs-digital`: Per-file tidy row cap: 1,000,000 rows; no source row cap. 20 file(s) reached the per-file cap.
+- `nhs-digital`: 7 file(s) were downloaded through the plain HTTP streaming fallback after the browser download failed; see fallback_downloads.
 - `nhs-digital`: The direct Cloudflare challenge did not clear; discovery read 42 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs.
-- `nhs-digital`: 1 blocked item(s) recorded; see blocked list and docs/sources.md.
-- `nhs-digital`: row cap reached; 260,205 rows were not added
 
 
 ## NHS England statistical work areas
@@ -36,7 +36,7 @@
 | --- | --- | --- | ---: | ---: | --- |
 | `2-hour-urgent-community-response` | ok | 2026-27 | 5,838 | 1 | 4 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `acute-provider-table` | ok | 2026-12 | 13,644 | 1 | 1 file(s) from an older period were skipped. |
-| `ae-waiting-times-and-activity` | ok | 2026-11 | 104,106 | 5 | 96 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: Quarterly-Annual-Time-Series-Sw39Tc-Revised-12.11.26-XLS-178KB-after.xls |
+| `ae-waiting-times-and-activity` | ok | 2026-11 | 104,507 | 5 | 96 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: Quarterly-Annual-Time-Series-Sw39Tc-Revised-12.11.26-XLS-178KB-after.xls |
 | `ambulance-quality-indicators` | ok | 2026-11 | 260,386 | 3 | 51 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: 20260130-AmbSYS-AmbCO-indicator-list.xlsx, Handover-time-series-to-20261130-reh02.xlsx; XLSX-only area: 3 XLSX file(s), no CSV for this period. |
 | `bed-availability-and-occupancy` | ok | 2026-27 Q2 | 2,065 | 1 | 165 file(s) from an older period were skipped.; 6 file(s) have no stated or page period and were skipped: KH03-Occupied-by-Spec-Day-only.csv, KH03-Occupied-Day-only.csv, KH03-Available-Day-only.csv, KH03-Occupied-by-Spec-Overnight-only.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `cancelled-elective-operations` | ok | 2026 Q2 | 745 | 1 | 127 file(s) from an older period were skipped.; 42 file(s) have no stated or page period and were skipped: dh_134036.xls, dh_134035.xls, dh_134033.xls, dh_134030.xls; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
@@ -96,79 +96,88 @@
 | `vaccinations-rsv` | ok | 2026-12-10 | 866 | 1 | 111 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `virtual-ward` | ok | 2026-04-01/2027-03-31 | 32 | 1 | 44 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `vte` | ok | 2026-08-13 | 2,538 | 1 | 3 file(s) from an older period were skipped. |
-| `winter-daily-sitreps` | ok | 2020-02-24 | 21,237 | 1 | 29 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
+| `winter-daily-sitreps` | ok | 2020-02-24 | 21,370 | 1 | 29 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 
 ## NHS England Digital (Playwright Chromium)
 
 - Access method: playwright-chromium
 - Licence: Open Government Licence v3.0 (OGL)
 - Update rhythm: varies by series (monthly, quarterly and annual)
-- Browser requests: 311
-- Series: 18 with rows, 2 empty, 0 failed; blocked files: 1
+- Browser requests: 213
+- Series: 19 with rows, 1 empty, 0 failed; blocked files: 0
+- Per-file tidy row cap: 1,000,000 rows; files capped: 20; file-size guard: 1024.0 MB
 
 | Work area | Series | With rows | Datasets/files | Rows |
 | --- | ---: | ---: | ---: | ---: |
-| `hospital-activity` | 4 | 3 | 38 | 225,818 |
-| `mental-health` | 3 | 3 | 18 | 321,182 |
-| `community-primary-care` | 5 | 4 | 35 | 1,545,917 |
-| `prescribing-medicines` | 3 | 3 | 6 | 12,052 |
-| `workforce-earnings` | 2 | 2 | 18 | 918,879 |
-| `adult-social-care` | 1 | 1 | 5 | 50,981 |
-| `quality-outcomes` | 2 | 2 | 17 | 925,171 |
+| `hospital-activity` | 4 | 3 | 38 | 4,284,081 |
+| `mental-health` | 3 | 3 | 18 | 2,246,929 |
+| `community-primary-care` | 5 | 5 | 35 | 14,498,934 |
+| `prescribing-medicines` | 3 | 3 | 6 | 2,012,052 |
+| `workforce-earnings` | 2 | 2 | 18 | 4,362,797 |
+| `adult-social-care` | 1 | 1 | 5 | 1,051,392 |
+| `quality-outcomes` | 2 | 2 | 17 | 8,156,346 |
 
 | Series | Work area | Latest edition | Period | Status | Rows | Files | Notes |
 | --- | --- | --- | --- | --- | ---: | ---: | --- |
-| `hospital-admitted-patient-care-activity` | hospital-activity | Hospital Admitted Patient Care Activity, 2025-26 | 2025-26 | ok | 93,782 | 14 | selected first edition link outside Upcoming publications |
-| `hospital-outpatient-activity` | hospital-activity | Hospital Outpatient Activity 2025-26 | 2025-26 | ok | 124,839 | 15 | selected first edition link outside Upcoming publications |
-| `hospital-accident--emergency-activity` | hospital-activity | Hospital Accident & Emergency Activity, 2025-26 | 2025-26 | ok | 7,197 | 9 | selected first edition link outside Upcoming publications |
-| `nhse-ae-attendances-and-emergency-admissions` | hospital-activity | A&E attendances and emergency admissions for February 2026 | 2026-02 | empty | 0 | 0 | selected first edition link outside Upcoming publications; no CSV/XLSX/XLS/ODS/ZIP file links on the latest edition page |
-| `mental-health-services-monthly-statistics` | mental-health | Mental Health Services Monthly Statistics, Performance October 2026 | 2026-10 | ok | 210,924 | 11 | selected first edition link outside Upcoming publications |
-| `nhs-talking-therapies-monthly-statistics-including-employment-advisors` | mental-health | NHS Talking Therapies Monthly Statistics Including Employment Advisors, Performance October 2026 | 2026-10 | ok | 42,869 | 5 | selected first edition link outside Upcoming publications |
-| `out-of-area-placements-in-mental-health-services` | mental-health | Out of Area Placements in Mental Health Services, March 2024 | 2024-03 | ok | 67,389 | 2 | selected first edition link outside Upcoming publications |
-| `general-and-personal-medical-services` | community-primary-care | General Practice Workforce, 31 October 2026 | 2026-10-31 | ok | 105,184 | 3 | selected first edition link outside Upcoming publications |
-| `appointments-in-general-practice` | community-primary-care | Appointments in General Practice, October 2026 | 2026-10 | ok | 768,540 | 11 | selected first edition link outside Upcoming publications |
-| `nhs-dental-statistics` | community-primary-care | NHS Dental Statistics for England, 2022-23, Annual Report | 2022-23 | ok | 671,497 | 15 | selected first edition link outside Upcoming publications |
+| `hospital-admitted-patient-care-activity` | hospital-activity | Hospital Admitted Patient Care Activity, 2025-26 | 2025-26 | ok | 2,907,771 | 14 | selected first edition link outside Upcoming publications |
+| `hospital-outpatient-activity` | hospital-activity | Hospital Outpatient Activity 2025-26 | 2025-26 | ok | 237,608 | 15 | selected first edition link outside Upcoming publications |
+| `hospital-accident--emergency-activity` | hospital-activity | Hospital Accident & Emergency Activity, 2025-26 | 2025-26 | ok | 1,138,702 | 9 | selected first edition link outside Upcoming publications |
+| `nhse-ae-attendances-and-emergency-admissions` | hospital-activity | A&E attendances and emergency admissions for February 2026 | 2026-02 | empty | 0 | 0 | selected first edition link outside Upcoming publications; NHS England publishes this monthly series at https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ ; it is collected by the nhs-england source as area ae-waiting-times-and-activity. The NHS Digital edition page has no CSV/XLSX/XLS/ODS/ZIP data files. |
+| `mental-health-services-monthly-statistics` | mental-health | Mental Health Services Monthly Statistics, Performance October 2026 | 2026-10 | ok | 1,902,805 | 11 | selected first edition link outside Upcoming publications |
+| `nhs-talking-therapies-monthly-statistics-including-employment-advisors` | mental-health | NHS Talking Therapies Monthly Statistics Including Employment Advisors, Performance October 2026 | 2026-10 | ok | 210,299 | 5 | selected first edition link outside Upcoming publications |
+| `out-of-area-placements-in-mental-health-services` | mental-health | Out of Area Placements in Mental Health Services, March 2024 | 2024-03 | ok | 133,825 | 2 | selected first edition link outside Upcoming publications |
+| `general-and-personal-medical-services` | community-primary-care | General Practice Workforce, 31 October 2026 | 2026-10-31 | ok | 1,731,087 | 3 | selected first edition link outside Upcoming publications |
+| `appointments-in-general-practice` | community-primary-care | Appointments in General Practice, October 2026 | 2026-10 | ok | 5,835,745 | 11 | selected first edition link outside Upcoming publications |
+| `nhs-dental-statistics` | community-primary-care | NHS Dental Statistics for England, 2022-23, Annual Report | 2022-23 | ok | 4,758,590 | 15 | selected first edition link outside Upcoming publications |
 | `general-ophthalmic-services-activity-statistics` | community-primary-care | General Ophthalmic Services Activity Statistics England, year ending 31 March 2020 | 2020-03-31 | ok | 696 | 1 | selected first edition link outside Upcoming publications |
-| `community-services-statistics-for-children-young-people-and-adults` | community-primary-care | Community Services Statistics, September 2026 | 2026-09 | empty | 0 | 5 | selected first edition link outside Upcoming publications |
+| `community-services-statistics-for-children-young-people-and-adults` | community-primary-care | Community Services Statistics, September 2026 | 2026-09 | ok | 2,172,816 | 5 | selected first edition link outside Upcoming publications |
 | `prescribing-costs-in-hospitals-and-the-community` | prescribing-medicines | Prescribing Costs in Hospitals and the Community 2019-2020 | 2019-20 | ok | 141 | 1 | selected first edition link outside Upcoming publications |
 | `prescriptions-dispensed-in-the-community` | prescribing-medicines | Prescriptions Dispensed in the Community - Statistics for England, 2007-2017 | 2007-2017 | ok | 2,588 | 1 | selected first edition link outside Upcoming publications |
-| `practice-level-prescribing-data` | prescribing-medicines | Practice Level Prescribing December 2019 | 2019-12 | ok | 9,323 | 4 | selected first edition link outside Upcoming publications |
-| `nhs-workforce-statistics` | workforce-earnings | NHS Workforce Statistics - September 2026 | 2026-09 | ok | 693,745 | 10 | selected first edition link outside Upcoming publications |
-| `nhs-staff-earnings-estimates` | workforce-earnings | NHS Staff Earnings Estimates, September 2026 | 2026-09 | ok | 225,134 | 8 | selected first edition link outside Upcoming publications |
-| `adult-social-care-activity-and-finance-report` | adult-social-care | Adult Social Care Activity and Finance Report, England, 2023-24 | 2023-24 | ok | 50,981 | 5 | selected first edition link outside Upcoming publications |
-| `quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data` | quality-outcomes | Quality and Outcomes Framework, 2025-26 | 2025-26 | ok | 925,147 | 14 | selected first edition link outside Upcoming publications |
-| `nhs-outcomes-framework` | quality-outcomes | NHS Outcomes Framework Indicators, February 2025 release | 2025-02 | ok | 24 | 3 | selected first edition link outside Upcoming publications |
+| `practice-level-prescribing-data` | prescribing-medicines | Practice Level Prescribing December 2019 | 2019-12 | ok | 2,009,323 | 4 | selected first edition link outside Upcoming publications |
+| `nhs-workforce-statistics` | workforce-earnings | NHS Workforce Statistics - September 2026 | 2026-09 | ok | 3,585,143 | 10 | selected first edition link outside Upcoming publications |
+| `nhs-staff-earnings-estimates` | workforce-earnings | NHS Staff Earnings Estimates, September 2026 | 2026-09 | ok | 777,654 | 8 | selected first edition link outside Upcoming publications |
+| `adult-social-care-activity-and-finance-report` | adult-social-care | Adult Social Care Activity and Finance Report, England, 2023-24 | 2023-24 | ok | 1,051,392 | 5 | selected first edition link outside Upcoming publications |
+| `quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data` | quality-outcomes | Quality and Outcomes Framework, 2025-26 | 2025-26 | ok | 6,156,322 | 14 | selected first edition link outside Upcoming publications |
+| `nhs-outcomes-framework` | quality-outcomes | NHS Outcomes Framework Indicators, February 2025 release | 2025-02 | ok | 2,000,024 | 3 | selected first edition link outside Upcoming publications |
 
-### Blocked NHS Digital items
+### NHS Digital plain HTTP download fallback
 
-- `file` adult-social-care-activity-and-finance-report https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip: HTTP 503 browser challenge or access block for https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip
+- `practice-level-prescribing-data` https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip: browser download failed (browser download body failed for https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip: APIResponse.body: Response has been disposed); plain HTTP streaming fallback worked
+- `practice-level-prescribing-data` https://files.digital.nhs.uk/82/4A18B0/T201912PDPI%20BNFT.csv: browser download failed (browser request failed for https://files.digital.nhs.uk/82/4A18B0/T201912PDPI%20BNFT.csv: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/5B/94EA24/csds-sep26-exp-core-data.zip: browser download failed (browser request failed for https://files.digital.nhs.uk/5B/94EA24/csds-sep26-exp-core-data.zip: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/1D/98B480/csds-sep26-exp-hv-data.csv: browser download failed (browser request failed for https://files.digital.nhs.uk/1D/98B480/csds-sep26-exp-hv-data.csv: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/76/4B97AB/csds-sep26-exp-dq.csv: browser download failed (browser request failed for https://files.digital.nhs.uk/76/4B97AB/csds-sep26-exp-dq.csv: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/0C/7E779B/csds-exp-metadata-v3-2.xlsx: browser download failed (browser request failed for https://files.digital.nhs.uk/0C/7E779B/csds-exp-metadata-v3-2.xlsx: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/38/BA0840/csds-oct26-exp-prov-data.zip: browser download failed (browser request failed for https://files.digital.nhs.uk/38/BA0840/csds-oct26-exp-prov-data.zip: Playwright connection closed); plain HTTP streaming fallback worked
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 67
-- Failed files: 2
-- Blocked files: 1
-- Files over the size guard: 6
+- Empty or skipped datasets: 8
+- Failed files: 1
+- Blocked files: 0
+- Files at the per-file row cap: 20
+- Files with no numeric values: 4
+- Files over the size guard: 0
 - Files without a published period: 272
-- Reported gaps (cells left out, not zero): 7,389,832
+- Reported gaps (cells left out, not zero): 13,903,035
 
 | Gap reason | Count |
 | --- | ---: |
-| blank cell | 6,539,480 |
-| marker '*' in the source | 329,182 |
-| row cap reached | 260,205 |
-| not a number | 147,845 |
-| marker '-' in the source | 42,757 |
-| marker 'NONE' in the source | 29,693 |
-| marker 'c' in the source | 20,991 |
-| marker 'X' in the source | 5,582 |
+| blank cell | 6,677,600 |
+| marker '*' in the source | 5,515,991 |
+| not a number | 843,439 |
+| marker 'NONE' in the source | 755,585 |
+| marker '-' in the source | 45,201 |
+| marker 'c' in the source | 28,884 |
+| marker 'X' in the source | 12,514 |
+| marker '[x]' in the source | 5,250 |
 | blank or placeholder rating | 4,709 |
 | marker '..' in the source | 3,918 |
+| marker 'NA' in the source | 3,432 |
 | marker '[c]' in the source | 2,066 |
-| marker '[x]' in the source | 1,257 |
-| marker 'Unknown' in the source | 711 |
-| marker 'NULL' in the source | 402 |
-| marker '.' in the source | 379 |
+| marker 'z' in the source | 1,258 |
+| marker 'Unknown' in the source | 951 |
+| marker ':' in the source | 598 |
 
 ### Area, package and dataset notes
 
@@ -180,76 +189,37 @@ Please see the exception for more details.
 - `nhsbsa/prescription-cost-analysis-pca-annual-statistics`: empty No CSV resource fits the file guard for this package.
 - `nhsbsa/prescription-cost-analysis-pca-monthly-data`: empty 44 more unselected resources not listed; No CSV resource fits the file guard for this package.
 - `ons/mid-year-pop-est`: skipped CSV is 68413226 bytes, over the file guard
-- `nhs-digital` file hosp-epis-stat-admi-diag-imd-2025-26-tab.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file hosp-epis-stat-admi-proc-2025-26-tab.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file hosp-epis-stat-admi-diag-2025-26.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file hosp-epis-stat-admi-proc-2025-26.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file hosp-epis-stat-admi-pla-2025-26.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file hosp-epis-stat-outp-prim-diag-main-proc-2025-26-data.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file hosp-epis-stat-outp-pla-2025-26-tab.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file AE2526_ECDS_National_Data_Tables.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file AE2526_CQI_Open_Data_AR.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file AE_2526_ECDS_open_data_csv.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file AE_2526_ECDS_pla_output.csv: skipped_oversize file is 60846489 bytes, over the 52428800 byte limit
-- `nhs-digital` file AE_2526_Metadata.xlsx: empty Front Sheet: no header row found; Version History: no numeric metric columns; Table Descriptions: no numeric metric columns; Technical Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns; Measure Descriptions-PLA: no numeric metric columns; CQI Descriptions: no numeric metric columns
-- `nhs-digital` file MHSDS%20Data_OctPerf_2026.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file MHSDS%20Data_OAPs_OctPerf_2026.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file MHSDS%20Time_Series_data_Apr_2016_Oct_Perf_2026.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file MHSDS%20OAPs_Time_Series_Apr_2023_Oct_2026_Perf.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file DQ_coverage_OctPerf_2026.csv: empty csv: no numeric metric columns
-- `nhs-digital` file DQ_vodim_OctPerf_2026.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file MHSDS_DQ_prov_comms_Oct26.csv: empty csv: no numeric metric columns
-- `nhs-digital` file nhstalkingtherapies_month_oct_2026_activity_performance.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file nhstalkingtherapies_month_oct_2026_ea_performance.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file nhstalkingtherapies_time_series_oct_2025_oct_2026_key_measures.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file oaps-open-data-mar-2024.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file GPWIndividualCSV.102026.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file GPWPracticeCSV.102026.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file Appointments_GP_Daily_CSV_Oct_26.zip: skipped_oversize file is 55401449 bytes, over the 52428800 byte limit
-- `nhs-digital` file Appointments_GP_Regional_CSV_Oct_26.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file Appointments_GP_National_Categories_CSV_Oct_26.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file National_Overview.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file GPAD_Annex1_Practice_Level_Breakdown_Summary_October_2026.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file Practice_Level_Crosstab_Oct_26.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file PCN_GRANULAR.csv: skipped_oversize file is 64505577 bytes, over the 52428800 byte limit
-- `nhs-digital` file dental_activity_201819_202223.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file geo_dental_patients_seen_201819_202324_v2.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file dental_patients_seen_201819_202324_v2.zip: skipped_oversize file is 89202738 bytes, over the 52428800 byte limit
-- `nhs-digital` file geo_dental_clinical_201819_2022223_v2.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file dental_mapping_2023_v2.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file csds-sep26-exp-core-data.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file csds-sep26-exp-hv-data.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file csds-sep26-exp-dq.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file csds-exp-metadata-v3-2.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file csds-oct26-exp-prov-data.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file T201912PDPI%20BNFT.csv: skipped_oversize file is 776786604 bytes, over the 52428800 byte limit
-- `nhs-digital` file T201912CHEM%20SUBS.csv: empty csv: no numeric metric columns
-- `nhs-digital` file 2019_12_Dec.zip: skipped_oversize file is 214337948 bytes, over the 52428800 byte limit
-- `nhs-digital` file NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20data%20tables%2C%20September%202026.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20CSV%20data%20files%2C%20September%202026.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file NHS%20HCHS%20Workforce%20Statistics%2C%20Support%20organisations%20and%20central%20bodies%20-%20CSV%20data%20files%2C%20September%202026.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file NHS%20HCHS%20Workforce%20Statistics%20-%20Data%20Quality%20Annex%2C%20September%202026.xlsx: empty Title sheet: no header row found; Notes and definitions: no numeric metric columns; DQ Annex - Core NHS: no numeric metric columns; DQ Annex - Wider NHS: no numeric metric columns
-- `nhs-digital` file Monthly%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file Monthly%20Earnings%20Estimates%20to%20September%202026%2C%20NHS%20Support%20Orgs%20and%20Central%20Bodies%2C%20CSV.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file Monthly%20Non%20Basic%20Pay%20to%20September%202026%2C%20NHS%20Trusts%20and%20other%20core%20orgs%2C%20CSV.csv: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file Data%20Quality%20Summary%202023-24.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file CSV%20data%20pack%202023-24%20%28V2%29.zip: failed HTTP 503 browser challenge or access block for https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip
-- `nhs-digital` file qof-2526-prac-prev-ach-pca-cv-v2.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file qof-2526-prac-prev-ach-pca-resp.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file qof-2526-prac-prev-ach-pca-hd.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file qof-2526-prac-prev-ach-pca-neu.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file qof-2526-prac-dom-ach.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file qof-2526-prac-dom-pca-v2.xlsx: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file QOF_2526_v2.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file nhs-out-fram-feb-25-xlsx.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
-- `nhs-digital` file nhs-out-fram-feb-25-csv.zip: skipped_row_cap source row cap reached; raw file downloaded, rows not parsed
+- `nhs-digital` file hosp-epis-stat-admi-diag-imd-2025-26-tab.xlsx: capped Diagnosis Introduction: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file AE_2526_Metadata.xlsx: empty Front Sheet: no header row found; Version History: no numeric metric columns; Table Descriptions: no numeric metric columns; Technical Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns; Measure Descriptions-PLA: no numeric metric columns; CQI Descriptions: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
+- `nhs-digital` file MHSDS_DQ_prov_comms_Oct26.csv: empty csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
+- `nhs-digital` file GPWPracticeCSV.102026.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file Appointments_GP_Daily_CSV_Oct_26.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file Appointments_GP_National_Categories_CSV_Oct_26.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file Practice_Level_Crosstab_Oct_26.zip: capped Mapping.csv: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file dental_activity_201819_202223.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file geo_dental_patients_seen_201819_202324_v2.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file dental_patients_seen_201819_202324_v2.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file geo_dental_clinical_201819_2022223_v2.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file csds-sep26-exp-core-data.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file csds-oct26-exp-prov-data.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file T201912PDPI%20BNFT.csv: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file T201912CHEM%20SUBS.csv: empty csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
+- `nhs-digital` file 2019_12_Dec.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20data%20tables%2C%20September%202026.xlsx: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20CSV%20data%20files%2C%20September%202026.zip: capped Core 0. CSV data files description, notes and metadata.xlsx: CSV description: no numeric metric columns; Core 0. CSV data files description, notes and metadata.xlsx: CSV data items: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file NHS%20HCHS%20Workforce%20Statistics%20-%20Data%20Quality%20Annex%2C%20September%202026.xlsx: empty Title sheet: no header row found; Notes and definitions: no numeric metric columns; DQ Annex - Core NHS: no numeric metric columns; DQ Annex - Wider NHS: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
+- `nhs-digital` file CSV%20data%20pack%202023-24%20%28V2%29.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file qof-2526-prac-prev-ach-pca-cv-v2.xlsx: capped Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file QOF_2526_v2.zip: capped MAPPING_NHS_GEOGRAPHIES_2526.csv: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file nhs-out-fram-feb-25-xlsx.zip: capped NHSOF_3a_I00711_D.xlsx: Title sheet: no numeric metric columns; NHSOF_3a_I00711_D.xlsx: Notes and definitions: no header row found; NHSOF_5.1_I00675_D.xlsx: Title sheet: no numeric metric columns; NHSOF_5.1_I00675_D.xlsx: Notes and definitions: no numeric metric columns; NHSOF_2.3.i_I00708_D.xlsx: Title sheet: no numeric metric columns; NHSOF_2.3.i_I00708_D.xlsx: Notes and definitions: no header row found; stopped at the per-file row limit of 1,000,000; rest of file not parsed
+- `nhs-digital` file nhs-out-fram-feb-25-csv.zip: capped stopped at the per-file row limit of 1,000,000; rest of file not parsed
 
 ## Changes since the previous run
 
-- New datasets: 137
+- New datasets: 0
 - Datasets that disappeared: 0
-- Files with a new checksum: 0
-- Datasets with a row-count change: 0
+- Files with a new checksum: 7
+- Datasets with a row-count change: 68
 - Regressions: 0
 
 ## How another repo reads this
@@ -258,4 +228,4 @@ Please see the exception for more details.
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 31,134,182
+- Tidy rows: 63,748,598
