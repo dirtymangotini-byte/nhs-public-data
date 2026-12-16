@@ -155,6 +155,17 @@ def parse_period(text: object) -> Period | None:
         return None
     lowered = raw.lower()
 
+    # ISO interval used by ONS Explore Local Statistics: 2022-01-01/P3Y
+    m = re.search(r"\b(20\d{2})-(\d{2})-(\d{2})/P(\d+)Y\b", raw, re.I)
+    if m:
+        try:
+            start = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+            years = int(m.group(4))
+            end = date(start.year + years, start.month, start.day) - timedelta(days=1)
+            return Period("range", f"{start.isoformat()}/{end.isoformat()}", start, end)
+        except ValueError:
+            pass
+
     # ISO date: 2026-09-30
     m = re.search(r"\b(20\d{2})-(\d{2})-(\d{2})\b", raw)
     if m:

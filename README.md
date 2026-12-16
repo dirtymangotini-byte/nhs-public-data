@@ -2,7 +2,7 @@
 
 Python pipeline that collects publicly available NHS and health data into one normalised dataset with source links.
 
-It discovers and downloads published tables from NHS England statistical work areas, CQC ratings and locations, NHSBSA open data and ONS health releases, then writes one tidy long Parquet dataset, a JSON manifest, a state file and a run report. Every row keeps the source URL and the SHA-256 checksum of the file it came from. A GitHub Actions workflow runs it every morning (UK time) and commits updated outputs only when they change.
+It discovers and downloads published tables from NHS England statistical work areas, CQC ratings and locations, NHSBSA open data, ONS health releases, UKHSA publications on GOV.UK and OHID Fingertips profiles, then writes a raw layer and one tidy long Parquet dataset, a JSON manifest, a state file and a run report. Every tidy row keeps the source URL and the SHA-256 checksum of the file it came from. A GitHub Actions workflow runs it every morning (UK time) and commits updated outputs only when they change.
 
 This repo is the collection layer for [nhs-provider-atlas](https://github.com/dirtymangotini-byte/nhs-provider-atlas). The atlas stays a presentation app and reads the committed snapshot from here.
 
@@ -13,7 +13,9 @@ This repo is the collection layer for [nhs-provider-atlas](https://github.com/di
 | **NHS England** | Every statistical work area under [statistical-work-areas](https://www.england.nhs.uk/statistics/statistical-work-areas/): A&E, ambulance, beds, cancer waiting times, RTT, diagnostics, community services, discharge delays, vaccinations, mental health, maternity, screening and more. Latest published period per area. | WordPress JSON index (`/statistics/wp-json/wp/v2/pages`); data files downloaded directly. HTML pages are WAF-blocked and are not scraped. |
 | **CQC** | Care directory (locations) and latest ratings (locations and providers). | Newest directory CSV and ratings ODS linked from [using CQC data](https://www.cqc.org.uk/about-us/transparency/using-cqc-data). |
 | **NHSBSA** | Curated official statistics packages on the [NHSBSA open data portal](https://opendata.nhsbsa.net/): dental statistics and activity, dispensing data, prescription cost analysis, pharmacy vaccinations, overseas cost recovery, HRT PPC. | CKAN API and direct CSV downloads. |
-| **ONS** | Health-related releases: weekly deaths (region, local authority, health board, age and sex), personal well-being, life expectancy, suicides, health accounts, children's well-being, care-worker earnings. | ONS beta API, CSV + CSVW column metadata. Newest period per dataset. |
+| **ONS** | Health-related releases: weekly deaths (region, local authority, health board, age and sex), personal well-being, life expectancy, healthy life expectancy (male and female), avoidable mortality, suicides, population estimates, health accounts, children's well-being, care-worker earnings. | ONS beta API, CSV + CSVW column metadata, plus curated ONS CSV/XLSX releases. Newest period per dataset. |
+| **UKHSA** | Healthcare-associated infections (C. difficile, E. coli, MRSA, MSSA, Klebsiella, P. aeruginosa bacteraemia), notifiable diseases last 52 weeks, HPV / Td-IPV / MenACWY vaccine coverage, NHS population screening KPIs, breastfeeding, child development at 2 to 2.5 years, oral health surveys, health visitor service delivery metrics. | GOV.UK search and content APIs; newest matching publication and its data attachments. HCAI keeps the newest month per organism; other topics keep the newest year. |
+| **OHID Fingertips** | Mortality, obesity / physical activity / nutrition, sexual and reproductive health, wider determinants, National GP Profiles. | Fingertips API: profile groups, latest data for child areas, indicator names and metadata. Local authorities for the first four profiles; ICBs for National GP Profiles. |
 | **NHS England Digital / NHS Digital** | Statistical publications hub. | **Unsourceable unattended:** Cloudflare challenge returns HTTP 403 to scripted reads. Recorded as a gap in every run report; no workaround is used. |
 
 See [docs/sources.md](docs/sources.md) for the access method, selection rules and known gaps for each source.
@@ -22,10 +24,16 @@ See [docs/sources.md](docs/sources.md) for the access method, selection rules an
 
 Everything is written under `data/`:
 
-- `data/tidy/` - one tidy long Parquet dataset (zstd), partitioned by `source=.../area=.../part-NNN.parquet`. Parts rotate at 500,000 rows so no file grows unbounded. The folder is replaced only after a clean finish.
-- `data/manifest.json` - small index: run date, row counts, schema, source URLs, periods, checksums and `dataset_files` (path, source, area, rows, bytes, SHA-256 for every part).
+- `data/raw/` - the untouched record: original downloaded files, one folder per source and period, exactly as published and not parsed. Each file has a `.source.json` sidecar with its source URL, fetch date and SHA-256. `data/raw/index.json` lists every raw file. Small files are committed in full; large files are committed as a size-capped prefix sample so the repository stays small, while the full copy stays in the run cache and every raw file's URL and checksum is recorded in the manifest.
+- `data/tidy/` - the consistent schema built from the raw files: one tidy long Parquet dataset (zstd), partitioned by `source=.../area=.../part-NNN.parquet`. Parts rotate at 500,000 rows so no file grows unbounded. The folder is replaced only after a clean finish.
+- `data/manifest.json` - small index: run date, row counts, schema, source URLs, periods, checksums, `raw_files` (path, URL, fetch date, SHA-256, published bytes) and `dataset_files` (path, source, area, rows, bytes, SHA-256 for every part).
 - `data/state.json` - per-dataset state (source URLs, file checksums, rows, periods, status) used for change detection and regression checks.
 - `data/report.json` / `data/report.md` - what succeeded, what was empty and why, what failed, unsourceable sources and gaps.
+
+### Raw and tidy layers
+
+- **Raw** (`data/raw/...`) is the untouched record: the original file bytes exactly as downloaded, kept for provenance and re-parsing.
+- **Tidy** (`data/tidy/...`) is the consistent schema built from the raw files: the same 18 columns for every source, with gaps recorded rather than invented.
 
 ### Schema
 
@@ -35,7 +43,7 @@ There are 18 columns:
 
 | Column | Type | Meaning |
 | --- | --- | --- |
-| `source` | string | `nhs-england`, `cqc`, `nhsbsa`, `ons` |
+| `source` | string | `nhs-england`, `cqc`, `nhsbsa`, `ons`, `ukhsa`, `ohid-fingertips` |
 | `area` | string | Work area slug, CQC dataset name or NHSBSA package name |
 | `dataset` | string | Source table or file family |
 | `period` | string | Published period label, e.g. `2026-10`, `2026-27 Q2`, `2026-W25` |
@@ -54,12 +62,13 @@ There are 18 columns:
 
 ## How the atlas reads it
 
-Do not hard-code cell positions or scrape the source again. Read the manifest and the Parquet parts:
+Do not hard-code cell positions or scrape the source again. Read the manifest, the raw files and the Parquet parts:
 
 1. Fetch `data/manifest.json` (raw URL `https://raw.githubusercontent.com/dirtymangotini-byte/nhs-public-data/main/data/manifest.json`).
-2. Use `dataset_files` (or the `datasets` map) to choose parts. Each entry has `path`, `source`, `area`, `rows`, `bytes` and `sha256`.
-3. Use each `path` relative to the repo root (for example `data/tidy/source=.../part-000.parquet`), fetch it from `https://raw.githubusercontent.com/dirtymangotini-byte/nhs-public-data/main/<path>`, or read it directly when the repo is cloned.
-4. Read the Parquet parts and filter on `source`, `area`, `dataset`, `period`, `metric`, `org_code` or `geography_level`.
+2. Use `dataset_files` (or the `datasets` map) to choose tidy parts. Each entry has `path`, `source`, `area`, `rows`, `bytes` and `sha256`.
+3. Use `raw_files` to find the original file for a source and period. Each entry has `raw_path`, `url`, `fetched_at`, `sha256`, `bytes`, `kind` (`original` or `sample`) and `published_bytes`.
+4. Use each `path` relative to the repo root (for example `data/tidy/source=.../part-000.parquet` or `data/raw/...`), fetch it from `https://raw.githubusercontent.com/dirtymangotini-byte/nhs-public-data/main/<path>`, or read it directly when the repo is cloned.
+5. Read the Parquet parts and filter on `source`, `area`, `dataset`, `period`, `metric`, `org_code` or `geography_level`.
 
 ```python
 import json
@@ -76,8 +85,10 @@ df = pd.concat(tables, ignore_index=True)
 Useful manifest fields:
 
 - `run_date` - UTC date of the run.
-- `dataset_path` (`data/tidy`), `dataset_format`, `dataset_file_count`.
+- `dataset_path` (`data/tidy`), `raw_path` (`data/raw`), `raw_index_path`, `dataset_format`, `raw_format`, `dataset_file_count`, `raw_file_count`.
 - `dataset_files` - list of Parquet parts with `path`, `source`, `area`, `rows`, `bytes`, `sha256`.
+- `raw_files` - list of raw files with `raw_path`, `metadata_path`, `url`, `fetched_at`, `sha256`, `bytes`, `kind`, `published_bytes`, `published_sha256`.
+- `raw_summary` - counts of full files, samples and metadata-only entries, committed bytes and the raw policy.
 - `dataset_sha256` - fingerprint over all part checksums; changes when any published value changes.
 - `dataset_bytes`, `rows`.
 - `schema` - column names in order, with `schema_types`.
@@ -101,9 +112,12 @@ Useful options:
 
 ```bash
 python -m nhs_public_data collect --sources nhs-england,cqc --area-filter rtt
+python -m nhs_public_data collect --sources ukhsa,ohid-fingertips
+python -m nhs_public_data collect --source-row-cap ukhsa=1000000
 python -m nhs_public_data collect --dry-run
 python -m nhs_public_data collect --refresh          # ignore cache, download again
 python -m nhs_public_data collect --max-file-mb 0    # no file-size guard
+python -m nhs_public_data collect --raw-full-mb 1 --raw-total-mb 24 --raw-sample-kb 32 --raw-sample-total-mb 12
 ```
 
 Exit codes: `0` success, `1` fatal error, `2` regression detected (a dataset dropped sharply, a download failed, or rows disappeared). A regression prevents the workflow from committing the snapshot and fails the job visibly.
@@ -116,36 +130,41 @@ The download cache stores the body, SHA-256, ETag, Last-Modified, fetch time and
 python -m pytest -q
 ```
 
-Tests cover period parsing, value normalisation (zeros, null markers, numeric parsing), and source discovery/selection logic (NHS England work area parse, NHSBSA and ONS parsing, manifest/state round trip, Parquet writer).
+Tests cover period parsing, value normalisation (zeros, null markers, numeric parsing), raw publishing (full files, samples, sidecars), and source discovery/selection logic (NHS England work area parse, NHSBSA, ONS, UKHSA and OHID parsing, manifest/state round trip, Parquet writer).
 
 ## Schedule
 
-`.github/workflows/collect.yml` runs at **05:17 UTC every day** (early morning UK time, after the previous day's NHS England, CQC, NHSBSA and ONS publications) and on manual `workflow_dispatch`. It caches `.cache/downloads`, runs the collection, runs the tests, commits `data/` only when something changed using the repo's `GITHUB_TOKEN`, and uploads `report.json`/`report.md` as an artifact. No secrets are stored.
+`.github/workflows/collect.yml` runs at **05:17 UTC every day** (early morning UK time, after the previous day's NHS England, CQC, NHSBSA, ONS, UKHSA and OHID publications) and on manual `workflow_dispatch`. It caches `.cache/downloads`, runs the collection, runs the tests, commits `data/` only when something changed using the repo's `GITHUB_TOKEN`, and uploads `report.json`/`report.md` as an artifact. No secrets are stored.
 
 `.github/workflows/ci.yml` runs the test suite on pushes and pull requests to `main`.
 
 ## Current snapshot
 
-Snapshot from **15 December 2026** (run date `2026-12-15T22:49:53Z`, built by GitHub Actions run 49664749193):
+Snapshot from **16 December 2026** (run date `2026-12-16T00:13:16Z`, local full collection):
 
-- **26,325,784 rows** across **183 datasets** in **112 Parquet files** (51,910,073 bytes, about 49.5 MiB), with **0 regressions**.
-- Every row has its source URL, source file SHA-256 and fetch timestamp.
+- **27,134,182 rows** across **307 datasets** in **129 Parquet files** (56,082,904 bytes, about 53.5 MiB), with **0 regressions**.
+- **258 raw files** are published under `data/raw/`: **142 full originals** and **116 size-capped samples** (28,745,533 bytes, about 27.4 MiB). Every raw file is listed in `data/manifest.json` with its source URL, fetch date and SHA-256; the full original of every sample stays in the run cache.
+- Every tidy row has its source URL, source file SHA-256 and fetch timestamp.
 
-| Source | Status | Rows | Coverage |
-| --- | --- | ---: | --- |
-| NHS England | ok | 17,368,583 | 63 work areas: 50 with data, 13 empty; 103 datasets |
-| CQC | ok | 396,140 | 2 datasets: locations directory and latest ratings |
-| NHSBSA | ok | 8,465,465 | 20 curated packages: 17 with data, 3 empty; 67 datasets |
-| ONS | ok | 95,596 | 11 health-related datasets, all with data |
-| NHS England Digital / NHS Digital | unsourceable | 0 | HTTP 403 browser challenge; listed in `unsourceable` |
+| Source | Status | Rows | Datasets | Coverage |
+| --- | --- | ---: | ---: | --- |
+| NHS England | ok | 17,450,977 | 103 | 63 work areas: 50 with data, 13 empty |
+| CQC | ok | 396,140 | 2 | Locations directory and latest ratings |
+| NHSBSA | ok | 8,465,465 | 67 | 20 curated packages: 17 with data, 3 empty |
+| ONS | ok | 476,136 | 17 | 16 with data; mid-year population estimates CSV skipped by the 50 MB guard |
+| UKHSA | ok | 258,649 | 10 | HCAI monthly (6 organisms, October 2026), notifiable diseases, HPV, Td/IPV, MenACWY, screening KPIs, breastfeeding, child development, oral health, health visitors |
+| OHID Fingertips | ok | 86,815 | 108 | 5 profiles, 47 groups, latest data per indicator and area |
+| NHS England Digital / NHS Digital | unsourceable | 0 | 0 | HTTP 403 browser challenge; listed in `unsourceable` |
 
-Gap accounting for the same snapshot: **6,679,301 cells** were left out rather than invented. The largest reasons were blank cell (6,484,217), not a number (135,741), source marker `-` (40,110), source marker `*` (13,082), blank or placeholder CQC rating (4,709), and source marker `[x]` (800). Legacy `.xls` files, 272 files with no published period, three NHSBSA packages with no eligible CSV under the size guard, and one unreadable CYPED workbook are listed in `data/report.json` / `data/report.md`.
+Gap accounting for the same snapshot: **6,729,198 cells** were left out rather than invented. The largest reasons were blank cell (6,509,649), not a number (138,608), source marker `-` (40,625), source marker `c` (20,991), source marker `*` (13,082), blank or placeholder CQC rating (4,709), and source marker `[x]` (830). One unreadable CYPED workbook, one NHSBSA data dictionary with no numeric metric columns, one IUC glossary, the 68 MB ONS mid-year population estimates CSV, 272 files with no published period, and three NHSBSA packages with no eligible CSV under the size guard are listed in `data/report.json` / `data/report.md`.
 
 ## Limitations and gaps
 
 - **NHS Digital / NHS England Digital** cannot be reached unattended (Cloudflare 403) and is reported as unsourceable.
-- Legacy `.xls` files are not parsed; they are listed as gaps in the report. XLSX-only areas are reported as such and read with `openpyxl`.
-- Files larger than 50 MB are skipped by default and listed as gaps; pass `--max-file-mb 0` to try them (the 300 MB+ NHSBSA prescription cost analysis files remain a gap under the guard).
+- Legacy `.xls` files are parsed with `xlrd`; a file that still cannot be read is listed as a gap in the report. XLSX files are read with `openpyxl`.
+- Files larger than 50 MB are skipped by default and listed as gaps; pass `--max-file-mb 0` to try them (the 300 MB+ NHSBSA prescription cost analysis files and the 68 MB ONS mid-year population estimates CSV remain a gap under the guard).
+- Raw files above the full-file cap are committed as a prefix sample, not the whole file. The full original stays in the run cache and the manifest records its URL, SHA-256 and byte count. Use `--raw-full-mb` / `--raw-total-mb` to change the policy.
+- Fingertips keeps the latest data point for each indicator and area; older points remain on the API and are not in the snapshot. UKHSA keeps the newest publication and, for HCAI, the newest month per organism; older editions are listed as skipped.
 - Only the newest published period per area/dataset is collected into the snapshot; older periods remain on the source sites and are listed in the report as skipped.
 - No source behind a login, paywall or browser challenge is accessed.
 - Data licences: Open Government Licence v3.0 unless the publisher states otherwise. Keep the source URL and attribution when reusing rows.

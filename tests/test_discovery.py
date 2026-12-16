@@ -7,7 +7,7 @@ from nhs_public_data.http import Fetcher, FileCache
 from nhs_public_data.normalize import RowContext
 from nhs_public_data.periods import parse_period
 from nhs_public_data.report import build_state, compare_state
-from nhs_public_data.sources import cqc, nhs_digital, nhsbsa, nhse, ons
+from nhs_public_data.sources import cqc, nhs_digital, nhsbsa, nhse, ohid, ons, ukhsa
 from nhs_public_data.core import DatasetStat
 
 
@@ -292,7 +292,7 @@ def test_bsa_selection():
 def test_ons_health_filter_and_aliases():
     assert ons.is_health_dataset("weekly-deaths-region", "Deaths registered weekly in England and Wales by region")
     assert ons.is_health_dataset("wellbeing-quarterly", "Quarterly personal well-being estimates")
-    assert not ons.is_health_dataset("population-estimates", "Population estimates for England and Wales")
+    assert ons.is_health_dataset("population-estimates", "Population estimates for England and Wales")
     assert not ons.is_health_dataset("RM073", "Disability by sex by age")
     aliases = ons.csvw_aliases(
         {
@@ -331,6 +331,132 @@ def test_ons_latest_skips_placeholder_rows(tmp_path):
     assert latest is not None and latest.label == "2025-W52"
     rows = list(ons.filtered_rows(path, aliases, latest))
     assert len(rows) == 2  # header plus the published row, not the placeholder
+
+
+def test_ukhsa_selects_latest_hcai_month_and_year_files():
+    attachments = [
+        {"filename": "e-coli-monthly-table-2026-september.ods", "title": "", "url": "https://x/e-sep.ods"},
+        {"filename": "e-coli-monthly-table-2026-october.ods", "title": "", "url": "https://x/e-oct.ods"},
+        {"filename": "mrsa-monthly-table-2026-october.ods", "title": "", "url": "https://x/m-oct.ods"},
+        {"filename": "cdi-monthly-table-2026-october.ods", "title": "", "url": "https://x/c-oct.ods"},
+    ]
+    chosen, skipped = ukhsa.select_hcai_latest_month(attachments)
+    assert {item["url"] for item in chosen} == {"https://x/e-oct.ods", "https://x/m-oct.ods", "https://x/c-oct.ods"}
+    assert {item["url"] for item in skipped} == {"https://x/e-sep.ods"}
+    year_files = [
+        {"filename": "coverage-2024-to-2025.xlsx", "title": "", "url": "https://x/2025.xlsx"},
+        {"filename": "coverage-2023-to-2024.xlsx", "title": "", "url": "https://x/2024.xlsx"},
+    ]
+    chosen, skipped = ukhsa.select_latest_year_files(year_files, max_files=1)
+    assert [item["url"] for item in chosen] == ["https://x/2025.xlsx"]
+    assert [item["url"] for item in skipped] == ["https://x/2024.xlsx"]
+
+
+def test_ohid_latest_data_maps_to_long_schema():
+    payload = [
+        {
+            "IID": 108,
+            "Sex": {"Id": 4, "Name": "Persons"},
+            "Age": {"Id": 1, "Name": "All ages"},
+            "Category": {"Id": -1, "Name": "Undefined"},
+            "Data": [
+                {
+                    "AreaCode": "E06000001",
+                    "Val": "12.5",
+                    "Count": "10",
+                    "Denom": "100",
+                    "LoCI": "11.0",
+                    "UpCI": "14.0",
+                    "Year": 2024,
+                    "YearRange": 1,
+                }
+            ],
+        }
+    ]
+    emitted = []
+    result, periods = ohid.parse_latest_data(
+        payload,
+        profile_key="mortality-profile",
+        profile_name="Mortality Profile",
+        group_name="Life expectancy",
+        area_names={"E06000001": "Hartlepool"},
+        geography_level="local_authority",
+        summaries={"108": {"IndicatorName": "Rate", "Unit": {"Label": "per 100,000"}, "ValueType": {"Name": "Rate"}}},
+        source_url="https://fingertips.phe.org.uk/api/example",
+        sha256="abc",
+        fetched_at="2026-12-15T00:00:00Z",
+        emit=lambda row: emitted.append(row) or True,
+    )
+    assert result.rows_out == 1
+    assert periods == {"2024": 1}
+    row = emitted[0]
+    assert row["source"] == "ohid-fingertips"
+    assert row["org_code"] == "E06000001"
+    assert row["org_name"] == "Hartlepool"
+    assert row["metric"] == "Rate"
+    assert row["value"] == "12.5"
+    assert row["unit"] == "per 100,000"
+    assert row["period"] == "2024"
+    assert '"denominator":"100"' in row["dimensions"]
+
+
+def test_raw_publisher_full_sample_and_sidecar(tmp_path):
+    import hashlib
+    import json
+
+    from nhs_public_data.raw import publish_raw
+
+    cache = tmp_path / "cache"
+    cache.mkdir()
+    small = cache / "small.csv"
+    small.write_bytes(b"a,b\n1,2\n")
+    large = cache / "large.csv"
+    large.write_bytes(b"x" * 20)
+    entries = [
+        {
+            "source": "test",
+            "url": "https://example.test/small.csv",
+            "cache_path": str(small),
+            "sha256": hashlib.sha256(small.read_bytes()).hexdigest(),
+            "bytes": small.stat().st_size,
+            "fetched_at": "2026-12-15T00:00:00Z",
+            "area": "area",
+            "period": "2026-01",
+        },
+        {
+            "source": "test",
+            "url": "https://example.test/large.csv",
+            "cache_path": str(large),
+            "sha256": hashlib.sha256(large.read_bytes()).hexdigest(),
+            "bytes": large.stat().st_size,
+            "fetched_at": "2026-12-15T00:00:00Z",
+            "area": "area",
+            "period": "2026-01",
+        },
+    ]
+    published, summary = publish_raw(
+        tmp_path / "data",
+        entries,
+        full_max_bytes=10,
+        total_bytes=10,
+        sample_bytes=4,
+        sample_total_bytes=4,
+    )
+    assert summary["raw_files_total"] == 2
+    assert summary["raw_originals"] == 1
+    assert summary["raw_samples"] == 1
+    assert summary["raw_committed_bytes"] == 12
+    kinds = {item["url"]: item["kind"] for item in published}
+    assert kinds["https://example.test/small.csv"] == "original"
+    assert kinds["https://example.test/large.csv"] == "sample"
+    small_entry = next(item for item in published if item["kind"] == "original")
+    assert (tmp_path / small_entry["raw_path"]).read_bytes() == b"a,b\n1,2\n"
+    sidecar = json.loads((tmp_path / small_entry["metadata_path"]).read_text())
+    assert sidecar["url"] == "https://example.test/small.csv"
+    assert sidecar["sha256"] == small_entry["sha256"]
+    assert sidecar["fetched_at"] == "2026-12-15T00:00:00Z"
+    index = json.loads((tmp_path / "data" / "raw" / "index.json").read_text())
+    assert len(index["files"]) == 2
 
 
 def test_nhs_digital_unsourceable_is_reported():
