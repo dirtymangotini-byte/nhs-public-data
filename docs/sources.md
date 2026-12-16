@@ -185,6 +185,17 @@ every other source keeps plain HTTP.
   `~/.cache/ms-playwright` between runs. The collector uses one page at a time,
   a short delay between requests (the shared `--delay`, default 0.5 s), no
   logins and no CAPTCHA solving; it only waits for a normal page load.
+  - Direct `digital.nhs.uk` pages still sometimes show an interactive
+    Cloudflare Turnstile box from GitHub-hosted runners (their datacenter IP
+    is challenged, and Cloudflare's challenge host
+    `brunhild.challenges.cloudflare.com` publishes only IPv6 addresses). When
+    the direct challenge does not clear, the same Chromium session reads the
+    series and edition pages through OpenPrescribing's public NHS Digital
+    mirror at `https://nhsd-proxy.openprescribing.net`. The mirror preserves
+    the pages and their `files.digital.nhs.uk` file links; every recorded
+    source URL is rewritten back to the canonical `digital.nhs.uk` URL, file
+    downloads still go direct to `files.digital.nhs.uk`, and the run report
+    records how many pages used the mirror.
 - **Discovery:** for each series page the collector reads the
   **Latest statistics** link. If a series has no Latest statistics section (for
   example a discontinued series), it takes the first **Past publications**
@@ -219,10 +230,13 @@ every other source keeps plain HTTP.
   on GOV.UK), and NHS Outcomes Framework was last updated in February 2025.
 - **What still fails or is a gap:**
   - A page or file that stays on a Cloudflare/WAF challenge or returns an
-    access block is recorded per series or per file in the `blocked` list in
+    access block (including when the public NHSD mirror fallback also fails)
+    is recorded per series or per file in the `blocked` list in
     `data/report.json` and in the NHS Digital section of `data/report.md`, with
     the exact URL and reason. The source is not dropped; other series and files
-    still run.
+    still run. The OpenPrescribing mirror is a third-party convenience, not a
+    publisher API; if it is unavailable, the affected page is recorded as
+    blocked and the direct Playwright attempt still runs first each time.
   - Files over the 50 MB guard are skipped and listed as
     `skipped_oversize`; for example large GP appointments daily/PCN extracts
     and other very large open-data CSVs.
