@@ -19,7 +19,7 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
-from .http import utc_now
+from .http import FileCache, sha256_file, utc_now
 from .normalize import SCHEMA_COLUMNS, clean, format_number, iter_ods_tables, parse_number
 from .periods import parse_period
 
@@ -815,7 +815,32 @@ def _resolve_raw_path(out_dir: Path, raw_path: str, filename: str) -> Path | Non
     return matches[0] if matches else None
 
 
-def _find_mrsa_raw(out_dir: Path) -> tuple[Path | None, dict[str, object]]:
+def _cached_full_file(entry: dict[str, object], cache_dirs: list[Path]) -> Path | None:
+    url = str(entry.get("url") or "")
+    if not url:
+        return None
+    expected = str(entry.get("sha256") or "")
+    for cache_dir in cache_dirs:
+        candidate = FileCache(cache_dir).path_for("ukhsa", url)
+        if not candidate.exists() or not candidate.is_file():
+            continue
+        if expected and sha256_file(candidate) != expected:
+            continue
+        return candidate
+    return None
+
+
+def _find_mrsa_raw(
+    out_dir: Path, cache_dir: Path | str | None = None
+) -> tuple[Path | None, dict[str, object]]:
+    cache_dirs: list[Path] = []
+    for candidate in (
+        Path(cache_dir) if cache_dir else None,
+        out_dir.parent / ".cache" / "downloads",
+        Path(".cache/downloads"),
+    ):
+        if candidate is not None and candidate not in cache_dirs:
+            cache_dirs.append(candidate)
     raw_index = out_dir / "raw" / "index.json"
     if raw_index.exists():
         try:
@@ -835,6 +860,16 @@ def _find_mrsa_raw(out_dir: Path) -> tuple[Path | None, dict[str, object]]:
             raw_path = _resolve_raw_path(
                 out_dir, str(entry.get("raw_path") or ""), str(entry.get("filename") or "")
             )
+            is_sample = (
+                str(entry.get("kind") or "") == "sample"
+                or str(entry.get("raw_path") or "").endswith(".sample")
+                or (raw_path is not None and raw_path.name.endswith(".sample"))
+            )
+            if is_sample:
+                cached = _cached_full_file(entry, cache_dirs)
+                if cached is not None:
+                    return cached, entry
+                continue
             if raw_path is not None:
                 return raw_path, entry
     # Fallback: look for an MRSA ODS in the raw folder even without index resolution.
@@ -898,17 +933,18 @@ def _derive_mrsa(
     out_dir: Path,
     definitions: dict[str, dict[str, object]],
     published_rows: list[dict[str, object]],
+    cache_dir: Path | str | None = None,
 ) -> tuple[list[dict[str, object]], list[dict[str, object]], dict[str, dict[str, object]], list[dict[str, object]]]:
     derived_rows: list[dict[str, object]] = []
     comparisons: list[dict[str, object]] = []
     metric_periods: dict[str, dict[str, object]] = {}
     gaps: list[dict[str, object]] = []
-    raw_path, entry = _find_mrsa_raw(out_dir)
+    raw_path, entry = _find_mrsa_raw(out_dir, cache_dir)
     if raw_path is None:
         gaps.append(
             {
                 "metric_ids": ["OF0020"],
-                "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer; tidy HCAI rows do not retain the Month column",
+                "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column",
             }
         )
         return derived_rows, comparisons, metric_periods, gaps
@@ -1110,7 +1146,7 @@ def _metric_reason(mid: str) -> str:
     )
 
 
-def derive_nof(out_dir: Path) -> dict[str, object]:
+def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, object]:
     """Run the NOF derivation/comparison and write nof/ outputs."""
     out_dir = Path(out_dir)
     tidy_dir = out_dir / "tidy"
@@ -1126,7 +1162,7 @@ def derive_nof(out_dir: Path) -> dict[str, object]:
     derivation_gaps: list[dict[str, object]] = []
     for fn, ids in (
         (lambda: _derive_community(out_dir, tidy_dir, definitions, published_rows), ["OF0001", "OF0005"]),
-        (lambda: _derive_mrsa(out_dir, definitions, published_rows), ["OF0020"]),
+        (lambda: _derive_mrsa(out_dir, definitions, published_rows, cache_dir), ["OF0020"]),
     ):
         rows, comps, periods, gaps = fn()
         all_derived.extend(rows)

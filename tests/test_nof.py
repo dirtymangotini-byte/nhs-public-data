@@ -7,6 +7,7 @@ from pathlib import Path
 import pyarrow.parquet as pq
 
 from nhs_public_data.core import Collector, DatasetWriter, Options
+from nhs_public_data.http import FileCache
 from nhs_public_data.nof_derivation import ATLAS_NOF_METRICS, derive_nof
 from nhs_public_data.periods import parse_period
 from nhs_public_data.sources import nof
@@ -420,3 +421,85 @@ def test_nof_derivation_and_unverified_registry(tmp_path):
     assert all(item.get("reason") for item in unverified["atlas_measures"])
     # No invented derived row for an unverified metric.
     assert {row["metric"] for row in derived_rows} == {"OF0001", "OF0005", "OF0020"}
+
+
+def test_nof_mrsa_uses_full_cached_ods_when_raw_is_sample(tmp_path):
+    writer = DatasetWriter(tmp_path)
+    writer.write(
+        {
+            "source": "nhs-oversight-framework",
+            "area": "nhs-oversight-framework",
+            "dataset": "acute-trust-data",
+            "period": "2026-27 Q2",
+            "period_start": "2026-07-01",
+            "period_end": "2026-09-30",
+            "period_type": "quarter",
+            "org_code": "R0A",
+            "org_name": "Trust Alpha",
+            "geography_level": "trust",
+            "metric": "OF0020",
+            "dimensions": json.dumps(
+                {
+                    "Metric_ID": "OF0020",
+                    "Metric_description": "MRSA cases",
+                    "Reporting_date": "12 months to September 2026",
+                    "Units": "count",
+                }
+            ),
+            "value": "2",
+            "unit": "count",
+        }
+    )
+    writer.close()
+    raw_dir = tmp_path / "raw" / "ukhsa" / "2026-10"
+    raw_dir.mkdir(parents=True)
+    sample_path = raw_dir / "MRSA-monthly-table-2026-october.ods.sample"
+    sample_path.write_bytes(b"sample-only")
+    url = "https://example.test/MRSA-monthly-table-2026-october.ods"
+    cache_dir = tmp_path / "cache"
+    full_path = FileCache(cache_dir).path_for("ukhsa", url)
+    full_path.parent.mkdir(parents=True, exist_ok=True)
+    _mrsa_ods(full_path)
+    import hashlib
+
+    sha = hashlib.sha256(full_path.read_bytes()).hexdigest()
+    (tmp_path / "raw" / "index.json").write_text(
+        json.dumps(
+            {
+                "files": [
+                    {
+                        "source": "ukhsa",
+                        "area": "healthcare-associated-infections",
+                        "period": "2026-10",
+                        "url": url,
+                        "filename": "MRSA-monthly-table-2026-october.ods",
+                        "raw_path": str(sample_path),
+                        "kind": "sample",
+                        "sha256": sha,
+                        "fetched_at": "2026-12-16T00:00:00Z",
+                    }
+                ]
+            }
+        )
+    )
+    ref_dir = tmp_path / "reference"
+    ref_dir.mkdir()
+    (ref_dir / "nof_metrics.json").write_text(
+        json.dumps(
+            {
+                "method_manual_url": nof.METHOD_MANUAL_URL,
+                "metrics": [
+                    {"Metric_ID": "OF0020", "Description": "MRSA cases", "Domain": "Patient safety", "Sub-domain": "Safe outcomes", "Units": "count"}
+                ],
+            }
+        )
+    )
+    result = derive_nof(tmp_path, cache_dir=cache_dir)
+    summary = result["summary"]
+    assert summary["derived_metrics"] == ["OF0020"]
+    assert summary["compared"] == 1
+    assert summary["matched"] == 1
+    derived_rows = pq.read_table(tmp_path / "nof" / "derived.parquet").to_pylist()
+    assert len(derived_rows) == 1
+    assert derived_rows[0]["metric"] == "OF0020"
+    assert derived_rows[0]["value"] == 2.0

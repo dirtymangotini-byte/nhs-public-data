@@ -931,6 +931,46 @@ def test_state_manifest_and_writer(tmp_path):
     assert state["sources"]["nhs-england"]["rows"] == 2
 
 
+def test_compare_state_treats_quarter_within_year_as_superseded():
+    previous = {
+        "sources": {"ukhsa": {"status": "ok"}},
+        "datasets": {
+            "ukhsa|screening|kpis|2026-27": {
+                "source": "ukhsa",
+                "area": "screening",
+                "dataset": "kpis",
+                "period": "2026-27",
+                "status": "ok",
+                "rows": 100,
+                "files": {"https://x/kpis.ods": "abc"},
+            }
+        },
+    }
+    current = {
+        "sources": {"ukhsa": {"status": "ok"}},
+        "datasets": {
+            "ukhsa|screening|kpis|2026-27 Q1": {
+                "source": "ukhsa",
+                "area": "screening",
+                "dataset": "kpis",
+                "period": "2026-27 Q1",
+                "status": "ok",
+                "rows": 100,
+                "files": {"https://x/kpis.ods": "abc"},
+            }
+        },
+    }
+    changes = compare_state(previous, current)
+    assert changes["regressions"] == []
+    assert changes["disappeared_datasets"] == ["ukhsa|screening|kpis|2026-27"]
+    assert changes["superseded_datasets"] == [
+        {
+            "dataset": "ukhsa|screening|kpis|2026-27",
+            "replaced_by": ["ukhsa|screening|kpis|2026-27 Q1"],
+        }
+    ]
+
+
 def test_summary_counts_skipped_oversize_across_sources():
     files = [
         {"status": "ok"},

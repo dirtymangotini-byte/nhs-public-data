@@ -141,7 +141,7 @@ def run(options: Options) -> dict[str, object]:
     nof_derivation: dict[str, object] | None = None
     if not options.dry_run and "nhs-oversight-framework" in selected:
         try:
-            nof_derivation = derive_nof(out_dir).get("summary")  # type: ignore[union-attr]
+            nof_derivation = derive_nof(out_dir, cache_dir=options.cache_dir).get("summary")  # type: ignore[union-attr]
         except Exception as error:  # noqa: BLE001 - derivation must not hide the collection
             nof_derivation = {
                 "status": "failed",

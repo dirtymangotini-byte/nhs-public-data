@@ -70,6 +70,15 @@ def _period_order(value: str) -> tuple[str, int]:
     return (f"{end.isoformat()}|{start.isoformat()}|{weight:02d}", 1)
 
 
+def _period_within(current_value: str, previous_value: str) -> bool:
+    """True when a more granular period sits inside the previous period."""
+    current = parse_period(current_value)
+    previous = parse_period(previous_value)
+    if current is None or previous is None:
+        return False
+    return current.start >= previous.start and current.end <= previous.end
+
+
 def compare_state(previous: dict, current: dict) -> dict[str, object]:
     """Describe changes since the last run and list regressions."""
     previous_datasets: dict = previous.get("datasets") or {}
@@ -132,11 +141,11 @@ def compare_state(previous: dict, current: dict) -> dict[str, object]:
                 }
             )
 
-    current_ok_by_area: dict[tuple[str, str], list[tuple[tuple[str, int], str]]] = defaultdict(list)
+    current_ok_by_area: dict[tuple[str, str], list[tuple[tuple[str, int], str, str]]] = defaultdict(list)
     for key, now in current_datasets.items():
         if now.get("status") == "ok" and int(now.get("rows") or 0) > 0:
             source, area, period = _dataset_identity(key, now)
-            current_ok_by_area[(source, area)].append((_period_order(period), key))
+            current_ok_by_area[(source, area)].append((_period_order(period), period, key))
 
     for key in disappeared:
         before = previous_datasets[key]
@@ -147,8 +156,8 @@ def compare_state(previous: dict, current: dict) -> dict[str, object]:
         before_order = _period_order(period)
         replacements = [
             current_key
-            for current_order, current_key in current_ok_by_area.get((source, area), [])
-            if current_order >= before_order
+            for current_order, current_period, current_key in current_ok_by_area.get((source, area), [])
+            if current_order >= before_order or _period_within(current_period, period)
         ]
         if replacements:
             superseded_datasets.append(
