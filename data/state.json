@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T08:36:31Z",
+  "updated_at": "2026-12-17T15:11:43Z",
   "sources": {
     "nhs-england": {
       "status": "ok",
-      "rows": 17451511,
-      "datasets": 103
+      "rows": 17499385,
+      "datasets": 101
     },
     "cqc": {
       "status": "ok",
-      "rows": 396140,
+      "rows": 396190,
       "datasets": 2
     },
     "nhsbsa": {
       "status": "ok",
-      "rows": 8465465,
-      "datasets": 67
+      "rows": 7264986,
+      "datasets": 60
     },
     "ons": {
       "status": "ok",
@@ -34,27 +34,27 @@
     },
     "nhs-digital": {
       "status": "ok",
-      "rows": 36612531,
+      "rows": 167050768,
       "datasets": 137
     }
   },
   "datasets": {
-    "cqc|directory|cqc-care-directory|2026-12-09": {
+    "cqc|directory|cqc-care-directory|2026-12-16": {
       "source": "cqc",
       "area": "directory",
       "dataset": "cqc-care-directory",
-      "period": "2026-12-09",
+      "period": "2026-12-16",
       "status": "ok",
-      "rows": 57213,
-      "rows_in": 57213,
+      "rows": 57263,
+      "rows_in": 57263,
       "files": {
-        "https://www.cqc.org.uk/system/files/2026-12/09_December_2026_CQC_directory.csv": "12b1d669ca833c7abc22b5580a60e78d1085546424ee5b8da2c9b9dfbfd01970"
+        "https://www.cqc.org.uk/system/files/2026-12/16_December_2026_CQC_directory.csv": "8757fea0f966deefcd7dfb720d90f1b7611cd025ca10e574eeed8597217f2ccd"
       },
       "source_urls": [
-        "https://www.cqc.org.uk/system/files/2026-12/09_December_2026_CQC_directory.csv"
+        "https://www.cqc.org.uk/system/files/2026-12/16_December_2026_CQC_directory.csv"
       ],
       "file_sha256": [
-        "12b1d669ca833c7abc22b5580a60e78d1085546424ee5b8da2c9b9dfbfd01970"
+        "8757fea0f966deefcd7dfb720d90f1b7611cd025ca10e574eeed8597217f2ccd"
       ],
       "note": ""
     },
@@ -121,8 +121,8 @@
       "dataset": "csv-data-pack-2023-24-v2",
       "period": "2023-24",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 344565,
+      "rows": 9801578,
+      "rows_in": 2075714,
       "files": {
         "https://files.digital.nhs.uk/4D/088189/CSV%20data%20pack%202023-24%20%28V2%29.zip": "349a5caf7662823f3f3e2275e96eb6317a07588afc4557447b7f160b274a38e8"
       },
@@ -132,7 +132,7 @@
       "file_sha256": [
         "349a5caf7662823f3f3e2275e96eb6317a07588afc4557447b7f160b274a38e8"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "ASC-FR UUIDS 2023-24.xlsx: Title: no numeric metric columns; SALT and ASCFR Metadata 2023-24.xlsx: Title: no numeric metric columns; SALT and ASCFR Metadata 2023-24.xlsx: SALT comp: no numeric metric columns; SALT and ASCFR Metadata 2023-24.xlsx: ASC-FR comp: no numeric metric columns; SALT and ASCFR Metadata 2023-24.xlsx: LA List: no numeric metric columns; SALT UUIDS 2023-24.xlsx: Title: no numeric metric columns"
     },
     "nhs-digital|adult-social-care-activity-and-finance-report|data-quality-summary-2023-24|2023-24": {
       "source": "nhs-digital",
@@ -197,8 +197,8 @@
       "dataset": "appointments-gp-daily-csv-oct-26",
       "period": "2026-10",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 1000001,
+      "rows": 10248360,
+      "rows_in": 10238820,
       "files": {
         "https://files.digital.nhs.uk/ED/E0EA85/Appointments_GP_Daily_CSV_Oct_26.zip": "028d628bc26ec7fa24ca0193faeecce4f52ce161feda0d36dbdbebfda33f5cc3"
       },
@@ -208,7 +208,7 @@
       "file_sha256": [
         "028d628bc26ec7fa24ca0193faeecce4f52ce161feda0d36dbdbebfda33f5cc3"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|appointments-in-general-practice|appointments-gp-national-categories-csv-oct-26|2026-10": {
       "source": "nhs-digital",
@@ -216,8 +216,8 @@
       "dataset": "appointments-gp-national-categories-csv-oct-26",
       "period": "2026-10",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 1000001,
+      "rows": 2657468,
+      "rows_in": 2657468,
       "files": {
         "https://files.digital.nhs.uk/3A/5C65B7/Appointments_GP_National_Categories_CSV_Oct_26.zip": "256d48f47bba1f1242eb8ccbd3863e70dc5f8aacf17a4fd1e30ed09ba8da9684"
       },
@@ -227,7 +227,7 @@
       "file_sha256": [
         "256d48f47bba1f1242eb8ccbd3863e70dc5f8aacf17a4fd1e30ed09ba8da9684"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|appointments-in-general-practice|appointments-gp-regional-csv-oct-26|2026-10": {
       "source": "nhs-digital",
@@ -368,8 +368,8 @@
       "dataset": "practice-level-crosstab-oct-26",
       "period": "2026-10",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 1000001,
+      "rows": 3136527,
+      "rows_in": 3136527,
       "files": {
         "https://files.digital.nhs.uk/83/F0D40D/Practice_Level_Crosstab_Oct_26.zip": "7e610953459eb63106a4f2656463ae037f5e60a3089299553c48fff2380d9882"
       },
@@ -379,7 +379,7 @@
       "file_sha256": [
         "7e610953459eb63106a4f2656463ae037f5e60a3089299553c48fff2380d9882"
       ],
-      "note": "Mapping.csv: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "Mapping.csv: no numeric metric columns"
     },
     "nhs-digital|community-services-statistics-for-children-young-people-and-adults|csds-exp-metadata-v3-2|2026-09": {
       "source": "nhs-digital",
@@ -406,8 +406,8 @@
       "dataset": "csds-oct26-exp-prov-data",
       "period": "2026-09",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 210672,
+      "rows": 1276522,
+      "rows_in": 269042,
       "files": {
         "https://files.digital.nhs.uk/38/BA0840/csds-oct26-exp-prov-data.zip": "a6a50d3e104c7e09ec1b0303631a566cf74a0d5e00be0040916db371d47e7116"
       },
@@ -417,7 +417,7 @@
       "file_sha256": [
         "a6a50d3e104c7e09ec1b0303631a566cf74a0d5e00be0040916db371d47e7116"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|community-services-statistics-for-children-young-people-and-adults|csds-sep26-exp-core-data|2026-09": {
       "source": "nhs-digital",
@@ -425,8 +425,8 @@
       "dataset": "csds-sep26-exp-core-data",
       "period": "2026-09",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 210315,
+      "rows": 1309191,
+      "rows_in": 275933,
       "files": {
         "https://files.digital.nhs.uk/5B/94EA24/csds-sep26-exp-core-data.zip": "b6b0bf57b9fe0a4f66f17cfa50548591766d4606bb9d775db851629981ad03fb"
       },
@@ -436,7 +436,7 @@
       "file_sha256": [
         "b6b0bf57b9fe0a4f66f17cfa50548591766d4606bb9d775db851629981ad03fb"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|community-services-statistics-for-children-young-people-and-adults|csds-sep26-exp-dq|2026-09": {
       "source": "nhs-digital",
@@ -476,62 +476,62 @@
       ],
       "note": ""
     },
-    "nhs-digital|general-and-personal-medical-services|gpw-bulletin-tables-october-2026|2026-10-31": {
+    "nhs-digital|general-and-personal-medical-services|gpw-bulletin-tables-november-2026|2026-11-30": {
       "source": "nhs-digital",
       "area": "general-and-personal-medical-services",
-      "dataset": "gpw-bulletin-tables-october-2026",
-      "period": "2026-10-31",
+      "dataset": "gpw-bulletin-tables-november-2026",
+      "period": "2026-11-30",
       "status": "ok",
-      "rows": 105184,
+      "rows": 106468,
       "rows_in": 1743,
       "files": {
-        "https://files.digital.nhs.uk/6D/D106A3/GPW%20Bulletin%20Tables%20-%20October%202026.xlsx": "3f368a13ca241ee4307e9a3e0240bdac190b85696fe3b15b34c379b72139736b"
+        "https://files.digital.nhs.uk/80/990BA8/GPW%20Bulletin%20Tables%20-%20November%202026.xlsx": "ff3b292b9fba5a037cfe578dee7c4ce5bb142138a3c966f7d30bdf2fde0eb584"
       },
       "source_urls": [
-        "https://files.digital.nhs.uk/6D/D106A3/GPW%20Bulletin%20Tables%20-%20October%202026.xlsx"
+        "https://files.digital.nhs.uk/80/990BA8/GPW%20Bulletin%20Tables%20-%20November%202026.xlsx"
       ],
       "file_sha256": [
-        "3f368a13ca241ee4307e9a3e0240bdac190b85696fe3b15b34c379b72139736b"
+        "ff3b292b9fba5a037cfe578dee7c4ce5bb142138a3c966f7d30bdf2fde0eb584"
       ],
       "note": "Title and Contents: no numeric metric columns"
     },
-    "nhs-digital|general-and-personal-medical-services|gpwindividualcsv-102026|2026-10-31": {
+    "nhs-digital|general-and-personal-medical-services|gpwindividualcsv-112026|2026-11-30": {
       "source": "nhs-digital",
       "area": "general-and-personal-medical-services",
-      "dataset": "gpwindividualcsv-102026",
-      "period": "2026-10-31",
+      "dataset": "gpwindividualcsv-112026",
+      "period": "2026-11-30",
       "status": "ok",
-      "rows": 625903,
-      "rows_in": 210037,
+      "rows": 625412,
+      "rows_in": 209861,
       "files": {
-        "https://files.digital.nhs.uk/D1/49505A/GPWIndividualCSV.102026.zip": "a7294acb7c94a2468e55acb6c080f17a0719ab68e9cb432ac69c0761c14f3eaf"
+        "https://files.digital.nhs.uk/20/69C75E/GPWIndividualCSV.112026.zip": "2a6f2c309ea41ce69910a5520ca9df1e9843f8fb04d0cc561f6eb59f25c93506"
       },
       "source_urls": [
-        "https://files.digital.nhs.uk/D1/49505A/GPWIndividualCSV.102026.zip"
+        "https://files.digital.nhs.uk/20/69C75E/GPWIndividualCSV.112026.zip"
       ],
       "file_sha256": [
-        "a7294acb7c94a2468e55acb6c080f17a0719ab68e9cb432ac69c0761c14f3eaf"
+        "2a6f2c309ea41ce69910a5520ca9df1e9843f8fb04d0cc561f6eb59f25c93506"
       ],
       "note": "0.General Practice Individual-Level CSV. Overall Definitions.xlsx: Individual-level CSV Definition: no numeric metric columns"
     },
-    "nhs-digital|general-and-personal-medical-services|gpwpracticecsv-102026|2026-10-31": {
+    "nhs-digital|general-and-personal-medical-services|gpwpracticecsv-112026|2026-11-30": {
       "source": "nhs-digital",
       "area": "general-and-personal-medical-services",
-      "dataset": "gpwpracticecsv-102026",
-      "period": "2026-10-31",
+      "dataset": "gpwpracticecsv-112026",
+      "period": "2026-11-30",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 5395,
+      "rows": 1961341,
+      "rows_in": 851262,
       "files": {
-        "https://files.digital.nhs.uk/4E/5C99DF/GPWPracticeCSV.102026.zip": "f35673ea9fb6b3a4e4cab7be90d1577f2c856977266bb26a9847ce1a866102cc"
+        "https://files.digital.nhs.uk/D9/A76753/GPWPracticeCSV.112026.zip": "25ca70e89610d2a6877a6d1f7d661d84a9cbbede996700d6fe0dbf8733ce8509"
       },
       "source_urls": [
-        "https://files.digital.nhs.uk/4E/5C99DF/GPWPracticeCSV.102026.zip"
+        "https://files.digital.nhs.uk/D9/A76753/GPWPracticeCSV.112026.zip"
       ],
       "file_sha256": [
-        "f35673ea9fb6b3a4e4cab7be90d1577f2c856977266bb26a9847ce1a866102cc"
+        "25ca70e89610d2a6877a6d1f7d661d84a9cbbede996700d6fe0dbf8733ce8509"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "2 General Practice High-level Practice-Level CSV. Overall Definitions.xlsx: Individual-level CSV Definition: no numeric metric columns; 0 General Practice Detailed Practice-Level CSV. Overall Definitions.xlsx: Practice-Level CSV Definitions: no numeric metric columns"
     },
     "nhs-digital|general-ophthalmic-services-activity-statistics|gene-opht-serv-acti-eng-year-eng-mar-20-ann-a|2020-03-31": {
       "source": "nhs-digital",
@@ -786,8 +786,8 @@
       "dataset": "hosp-epis-stat-admi-diag-imd-2025-26-tab",
       "period": "2025-26",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 20875,
+      "rows": 1106132,
+      "rows_in": 23339,
       "files": {
         "https://files.digital.nhs.uk/93/0AF1FC/hosp-epis-stat-admi-diag-imd-2025-26-tab.xlsx": "bac11bdad87fc3f229c3eecfe1cbf49d66ec84a64d6fa3386377f38396836812"
       },
@@ -797,7 +797,7 @@
       "file_sha256": [
         "bac11bdad87fc3f229c3eecfe1cbf49d66ec84a64d6fa3386377f38396836812"
       ],
-      "note": "Diagnosis Introduction: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "Diagnosis Introduction: no numeric metric columns"
     },
     "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-ext-cause-2025-26-tab|2025-26": {
       "source": "nhs-digital",
@@ -1445,41 +1445,41 @@
       ],
       "note": "csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)"
     },
-    "nhs-digital|mental-health-services-monthly-statistics|mhsds-oaps-time-series-apr-2023-oct-2026-perf|2026-10": {
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-oaps-time-series-apr-23-mar-final-2026-april-oct-26-perf|2026-10": {
       "source": "nhs-digital",
       "area": "mental-health-services-monthly-statistics",
-      "dataset": "mhsds-oaps-time-series-apr-2023-oct-2026-perf",
+      "dataset": "mhsds-oaps-time-series-apr-23-mar-final-2026-april-oct-26-perf",
       "period": "2026-10",
       "status": "ok",
-      "rows": 440554,
-      "rows_in": 590301,
+      "rows": 521566,
+      "rows_in": 691709,
       "files": {
-        "https://files.digital.nhs.uk/DE/F96AD6/MHSDS%20OAPs_Time_Series_Apr_2023_Oct_2026_Perf.zip": "45ea127916a79671dc435725eb5c38ace3fcb9f209a62564f1263944cf77f8e7"
+        "https://files.digital.nhs.uk/B5/8379EB/MHSDS%20OAPs_Time_Series_Apr_23_Mar_Final_2026_April_Oct_26_Perf.zip": "07dd22ce52b500af9e6d75fe23a1e13cc9f54d3a470a9335990d732f9810e461"
       },
       "source_urls": [
-        "https://files.digital.nhs.uk/DE/F96AD6/MHSDS%20OAPs_Time_Series_Apr_2023_Oct_2026_Perf.zip"
+        "https://files.digital.nhs.uk/B5/8379EB/MHSDS%20OAPs_Time_Series_Apr_23_Mar_Final_2026_April_Oct_26_Perf.zip"
       ],
       "file_sha256": [
-        "45ea127916a79671dc435725eb5c38ace3fcb9f209a62564f1263944cf77f8e7"
+        "07dd22ce52b500af9e6d75fe23a1e13cc9f54d3a470a9335990d732f9810e461"
       ],
       "note": ""
     },
-    "nhs-digital|mental-health-services-monthly-statistics|mhsds-time-series-data-apr-2016-oct-perf-2026|2026-10": {
+    "nhs-digital|mental-health-services-monthly-statistics|mhsds-time-series-data-april-2016-mar-final-2026-apr-oct-26-perf|2026-10": {
       "source": "nhs-digital",
       "area": "mental-health-services-monthly-statistics",
-      "dataset": "mhsds-time-series-data-apr-2016-oct-perf-2026",
+      "dataset": "mhsds-time-series-data-april-2016-mar-final-2026-apr-oct-26-perf",
       "period": "2026-10",
       "status": "ok",
-      "rows": 907513,
-      "rows_in": 3351934,
+      "rows": 961235,
+      "rows_in": 3591618,
       "files": {
-        "https://files.digital.nhs.uk/99/9DFB5B/MHSDS%20Time_Series_data_Apr_2016_Oct_Perf_2026.zip": "b5ee31ffb7e4c9e8e49be9a708a9018729916f0ad6de96bb08a4c7d97120b762"
+        "https://files.digital.nhs.uk/56/B5F2EE/MHSDS%20Time_Series_data_April_2016_Mar_Final_2026_Apr_Oct_26_Perf.zip": "766af30edd29a51dc40832ac8bc219b560b59ae9b665f6addd42ee8a6e0861b7"
       },
       "source_urls": [
-        "https://files.digital.nhs.uk/99/9DFB5B/MHSDS%20Time_Series_data_Apr_2016_Oct_Perf_2026.zip"
+        "https://files.digital.nhs.uk/56/B5F2EE/MHSDS%20Time_Series_data_April_2016_Mar_Final_2026_Apr_Oct_26_Perf.zip"
       ],
       "file_sha256": [
-        "b5ee31ffb7e4c9e8e49be9a708a9018729916f0ad6de96bb08a4c7d97120b762"
+        "766af30edd29a51dc40832ac8bc219b560b59ae9b665f6addd42ee8a6e0861b7"
       ],
       "note": ""
     },
@@ -1508,8 +1508,8 @@
       "dataset": "dental-activity-201819-202223",
       "period": "2022-23",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 500001,
+      "rows": 9207594,
+      "rows_in": 4603797,
       "files": {
         "https://files.digital.nhs.uk/F0/8E411F/dental_activity_201819_202223.zip": "cc8a5a5a6873182a624d881261c53236db998feb40ecd936766df5daf8d22b71"
       },
@@ -1519,7 +1519,7 @@
       "file_sha256": [
         "cc8a5a5a6873182a624d881261c53236db998feb40ecd936766df5daf8d22b71"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|nhs-dental-statistics|dental-geographical-breakdown-22-23-v2-0|2022-23": {
       "source": "nhs-digital",
@@ -1603,8 +1603,8 @@
       "dataset": "dental-patients-seen-201819-202324-v2",
       "period": "2022-23",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 515785,
+      "rows": 18580950,
+      "rows_in": 9602764,
       "files": {
         "https://files.digital.nhs.uk/80/CC5AD6/dental_patients_seen_201819_202324_v2.zip": "068191b8a24230c86d9337f48208497cf744db8ea826c4d5cf3c89a3288d485b"
       },
@@ -1614,7 +1614,7 @@
       "file_sha256": [
         "068191b8a24230c86d9337f48208497cf744db8ea826c4d5cf3c89a3288d485b"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|nhs-dental-statistics|dental-workforce-201819-202223|2022-23": {
       "source": "nhs-digital",
@@ -1679,8 +1679,8 @@
       "dataset": "geo-dental-clinical-201819-2022223-v2",
       "period": "2022-23",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 1000001,
+      "rows": 2386372,
+      "rows_in": 2386372,
       "files": {
         "https://files.digital.nhs.uk/23/087109/geo_dental_clinical_201819_2022223_v2.zip": "2631b351a9eb6c7e70aa24996af6fb1b8d1e84dca86650205ffcf673b42ce993"
       },
@@ -1690,7 +1690,7 @@
       "file_sha256": [
         "2631b351a9eb6c7e70aa24996af6fb1b8d1e84dca86650205ffcf673b42ce993"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|nhs-dental-statistics|geo-dental-orthodontic-201819-202223-v2|2022-23": {
       "source": "nhs-digital",
@@ -1717,8 +1717,8 @@
       "dataset": "geo-dental-patients-seen-201819-202324-v2",
       "period": "2022-23",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 353761,
+      "rows": 1399401,
+      "rows_in": 497418,
       "files": {
         "https://files.digital.nhs.uk/D4/F683BC/geo_dental_patients_seen_201819_202324_v2.zip": "e1f616c1ee56340e8fd9cea7482692efc1e5c48596a820503dce1e24239d6799"
       },
@@ -1728,7 +1728,7 @@
       "file_sha256": [
         "e1f616c1ee56340e8fd9cea7482692efc1e5c48596a820503dce1e24239d6799"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|nhs-dental-statistics|geo-dental-population-2019-2020|2022-23": {
       "source": "nhs-digital",
@@ -1793,8 +1793,8 @@
       "dataset": "nhs-out-fram-feb-25-csv",
       "period": "2025-02",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 108293,
+      "rows": 2124673,
+      "rows_in": 225515,
       "files": {
         "https://files.digital.nhs.uk/F8/54FE91/nhs-out-fram-feb-25-csv.zip": "127d9472bffadf81ea58627c12ea267890e9d102dc6eee4ec16732b3b308bbf2"
       },
@@ -1804,7 +1804,7 @@
       "file_sha256": [
         "127d9472bffadf81ea58627c12ea267890e9d102dc6eee4ec16732b3b308bbf2"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|nhs-outcomes-framework|nhs-out-fram-feb-25-xlsx|2025-02": {
       "source": "nhs-digital",
@@ -1812,8 +1812,8 @@
       "dataset": "nhs-out-fram-feb-25-xlsx",
       "period": "2025-02",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 102631,
+      "rows": 2124673,
+      "rows_in": 225515,
       "files": {
         "https://files.digital.nhs.uk/03/3E72A7/nhs-out-fram-feb-25-xlsx.zip": "8cc4d166fb1d83df6538aa1431c4b4f5396b97bdaa0c35f98d268c3b1d423cb1"
       },
@@ -1823,7 +1823,7 @@
       "file_sha256": [
         "8cc4d166fb1d83df6538aa1431c4b4f5396b97bdaa0c35f98d268c3b1d423cb1"
       ],
-      "note": "NHSOF_3a_I00711_D.xlsx: Title sheet: no numeric metric columns; NHSOF_3a_I00711_D.xlsx: Notes and definitions: no header row found; NHSOF_5.1_I00675_D.xlsx: Title sheet: no numeric metric columns; NHSOF_5.1_I00675_D.xlsx: Notes and definitions: no numeric metric columns; NHSOF_2.3.i_I00708_D.xlsx: Title sheet: no numeric metric columns; NHSOF_2.3.i_I00708_D.xlsx: Notes and definitions: no header row found; stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "NHSOF_3a_I00711_D.xlsx: Title sheet: no numeric metric columns; NHSOF_3a_I00711_D.xlsx: Notes and definitions: no header row found; NHSOF_5.1_I00675_D.xlsx: Title sheet: no numeric metric columns; NHSOF_5.1_I00675_D.xlsx: Notes and definitions: no numeric metric columns; NHSOF_2.3.i_I00708_D.xlsx: Title sheet: no numeric metric columns; NHSOF_2.3.i_I00708_D.xlsx: Notes and definitions: no header row found; NHSOF_2.3.ii_I00671_D.xlsx: Title sheet: no numeric metric columns; NHSOF_2.3.ii_I00671_D.xlsx: Notes and definitions: no header row found; NHSOF_3.2_I00714_D.xlsx: Title sheet: no numeric metric columns; NHSOF_3.2_I00714_D.xlsx: Notes and definitions: no header row found"
     },
     "nhs-digital|nhs-staff-earnings-estimates|monthly-earnings-by-afc-band-and-grade-step-to-september-2026-nhs-support-organisations-and-central-bodies-csv|2026-09": {
       "source": "nhs-digital",
@@ -2154,8 +2154,8 @@
       "dataset": "nhs-hchs-workforce-statistics-trusts-and-core-organisations-csv-data-files-september-2026",
       "period": "2026-09",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 500004,
+      "rows": 3771692,
+      "rows_in": 2573754,
       "files": {
         "https://files.digital.nhs.uk/47/42926B/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20CSV%20data%20files%2C%20September%202026.zip": "977139e67aac7e85c1fa3494be29fd954d3896212df4b9b8791155f8cf189066"
       },
@@ -2165,7 +2165,7 @@
       "file_sha256": [
         "977139e67aac7e85c1fa3494be29fd954d3896212df4b9b8791155f8cf189066"
       ],
-      "note": "Core 0. CSV data files description, notes and metadata.xlsx: CSV description: no numeric metric columns; Core 0. CSV data files description, notes and metadata.xlsx: CSV data items: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "Core 0. CSV data files description, notes and metadata.xlsx: CSV description: no numeric metric columns; Core 0. CSV data files description, notes and metadata.xlsx: CSV data items: no numeric metric columns"
     },
     "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-trusts-and-core-organisations-data-tables-september-2026|2026-09": {
       "source": "nhs-digital",
@@ -2173,8 +2173,8 @@
       "dataset": "nhs-hchs-workforce-statistics-trusts-and-core-organisations-data-tables-september-2026",
       "period": "2026-09",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 5648,
+      "rows": 1225641,
+      "rows_in": 11708,
       "files": {
         "https://files.digital.nhs.uk/A7/3B8037/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20data%20tables%2C%20September%202026.xlsx": "2a939a2b7012f7970601defba6415d7b6eaad29b3cb77044c462e3be0710cfd9"
       },
@@ -2184,7 +2184,7 @@
       "file_sha256": [
         "2a939a2b7012f7970601defba6415d7b6eaad29b3cb77044c462e3be0710cfd9"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|nhs-workforce-statistics|nhs-hchs-workforce-statistics-turnover-benchmarking-csv-data-files-september-2026|2026-09": {
       "source": "nhs-digital",
@@ -2306,8 +2306,8 @@
       "dataset": "2019-12-dec",
       "period": "2019-12",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 250001,
+      "rows": 37424051,
+      "rows_in": 9363005,
       "files": {
         "https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip": "95c8a2e8761c5d84596e4260901f117516bc01f3ea33b2dcafb0b1bdb921f567"
       },
@@ -2317,7 +2317,7 @@
       "file_sha256": [
         "95c8a2e8761c5d84596e4260901f117516bc01f3ea33b2dcafb0b1bdb921f567"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "T201912CHEM SUBS.csv: no numeric metric columns"
     },
     "nhs-digital|practice-level-prescribing-data|t201912addr-bnft|2019-12": {
       "source": "nhs-digital",
@@ -2363,8 +2363,8 @@
       "dataset": "t201912pdpi-bnft",
       "period": "2019-12",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 250001,
+      "rows": 37414728,
+      "rows_in": 9353682,
       "files": {
         "https://files.digital.nhs.uk/82/4A18B0/T201912PDPI%20BNFT.csv": "bfbc63abede381633fb607a5a20b3fe24155911e425871729aa785d4c0cdd719"
       },
@@ -2374,7 +2374,7 @@
       "file_sha256": [
         "bfbc63abede381633fb607a5a20b3fe24155911e425871729aa785d4c0cdd719"
       ],
-      "note": "stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": ""
     },
     "nhs-digital|prescribing-costs-in-hospitals-and-the-community|hosp-pres-eng-201920-tables|2019-20": {
       "source": "nhs-digital",
@@ -2496,8 +2496,8 @@
       "dataset": "qof-2526-prac-prev-ach-pca-cv-v2",
       "period": "2025-26",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 30205,
+      "rows": 1548017,
+      "rows_in": 49176,
       "files": {
         "https://files.digital.nhs.uk/95/4E4F5A/qof-2526-prac-prev-ach-pca-cv-v2.xlsx": "73a749ed0ccf5220d645e72d76540ad07ad2894c8c215a7e3f80280281da870b"
       },
@@ -2507,7 +2507,7 @@
       "file_sha256": [
         "73a749ed0ccf5220d645e72d76540ad07ad2894c8c215a7e3f80280281da870b"
       ],
-      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "Title sheet: no numeric metric columns; Notes and definitions: no numeric metric columns"
     },
     "nhs-digital|quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data|qof-2526-prac-prev-ach-pca-gyn|2025-26": {
       "source": "nhs-digital",
@@ -2667,8 +2667,8 @@
       "dataset": "qof-2526-v2",
       "period": "2025-26",
       "status": "ok",
-      "rows": 1000000,
-      "rows_in": 864811,
+      "rows": 1597799,
+      "rows_in": 1462609,
       "files": {
         "https://files.digital.nhs.uk/05/37C52B/QOF_2526_v2.zip": "669deb1ce560386d48e1d1407899eb24bde73445a7a27640060e45e44c08107f"
       },
@@ -2678,7 +2678,7 @@
       "file_sha256": [
         "669deb1ce560386d48e1d1407899eb24bde73445a7a27640060e45e44c08107f"
       ],
-      "note": "MAPPING_NHS_GEOGRAPHIES_2526.csv: no numeric metric columns; stopped at the per-file row limit of 1,000,000; rest of file not parsed"
+      "note": "MAPPING_NHS_GEOGRAPHIES_2526.csv: no numeric metric columns"
     },
     "nhs-england|2-hour-urgent-community-response|Urgent Community Response Performance Metrics 2026 27 October|2026-27": {
       "source": "nhs-england",
@@ -2908,79 +2908,79 @@
       ],
       "note": ""
     },
-    "nhs-england|cancer-waiting-times|September 2026 Monthly Combined Workbook|2026-09": {
+    "nhs-england|cancer-waiting-times|October 2026 Monthly Combined Workbook 1|2026-10": {
       "source": "nhs-england",
       "area": "cancer-waiting-times",
-      "dataset": "September 2026 Monthly Combined Workbook",
-      "period": "2026-09",
+      "dataset": "October 2026 Monthly Combined Workbook 1",
+      "period": "2026-10",
       "status": "ok",
-      "rows": 417838,
-      "rows_in": 26164,
+      "rows": 418487,
+      "rows_in": 26208,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-Workbook-Provisional.xlsx": "4fc13aaa7b480fdd384cd40d70923d9e30c469daa5e59b24617d45af2de80c6d"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Combined-Workbook-Provisional-1.xlsx": "cb59e5ed40e13ecdf7a9fa29137c330b5959643dbcb319e935f963ec7319771f"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-Workbook-Provisional.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Combined-Workbook-Provisional-1.xlsx"
       ],
       "file_sha256": [
-        "4fc13aaa7b480fdd384cd40d70923d9e30c469daa5e59b24617d45af2de80c6d"
+        "cb59e5ed40e13ecdf7a9fa29137c330b5959643dbcb319e935f963ec7319771f"
       ],
       "note": ""
     },
-    "nhs-england|cancer-waiting-times|September 2026 Monthly Combined|2026-09": {
+    "nhs-england|cancer-waiting-times|October 2026 Monthly Combined|2026-10": {
       "source": "nhs-england",
       "area": "cancer-waiting-times",
-      "dataset": "September 2026 Monthly Combined",
-      "period": "2026-09",
+      "dataset": "October 2026 Monthly Combined",
+      "period": "2026-10",
       "status": "ok",
-      "rows": 545748,
-      "rows_in": 25988,
+      "rows": 546756,
+      "rows_in": 26036,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-CSV-Provisional.csv": "1c36158986dfcac999d836c86ce9ba933ca9ea410a9eba813c4952a4c88163a8"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Combined-CSV-Provisional.csv": "6020f91ed6594648e914baa04702c2e2ebaf84d3199f705def5a82f5050a5357"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-CSV-Provisional.csv"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Combined-CSV-Provisional.csv"
       ],
       "file_sha256": [
-        "1c36158986dfcac999d836c86ce9ba933ca9ea410a9eba813c4952a4c88163a8"
+        "6020f91ed6594648e914baa04702c2e2ebaf84d3199f705def5a82f5050a5357"
       ],
       "note": ""
     },
-    "nhs-england|cancer-waiting-times|September 2026 Monthly Time Series with Revisions|2026-09": {
+    "nhs-england|cancer-waiting-times|October 2026 Monthly Time Series 1|2026-10": {
       "source": "nhs-england",
       "area": "cancer-waiting-times",
-      "dataset": "September 2026 Monthly Time Series with Revisions",
-      "period": "2026-09",
+      "dataset": "October 2026 Monthly Time Series 1",
+      "period": "2026-10",
       "status": "ok",
-      "rows": 427213,
-      "rows_in": 10839,
+      "rows": 449724,
+      "rows_in": 10796,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Time-Series-with-Revisions.xlsx": "a033c85dcbd8a3b43b8861e32ea9b2ddf48f1e000b9c75ad0d01e0e10ccb302f"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Time-Series-Provisional-1.xlsx": "065e4a655dd307be050e3838c8ba0e9e6e5f16d6a958ebb831a0154b5313d91b"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Time-Series-with-Revisions.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Time-Series-Provisional-1.xlsx"
       ],
       "file_sha256": [
-        "a033c85dcbd8a3b43b8861e32ea9b2ddf48f1e000b9c75ad0d01e0e10ccb302f"
+        "065e4a655dd307be050e3838c8ba0e9e6e5f16d6a958ebb831a0154b5313d91b"
       ],
       "note": ""
     },
-    "nhs-england|cancer-waiting-times|September 2026 Monthly Time Series|2026-09": {
+    "nhs-england|cancer-waiting-times|October 2026 Monthly Time Series with Revisions 1|2026-10": {
       "source": "nhs-england",
       "area": "cancer-waiting-times",
-      "dataset": "September 2026 Monthly Time Series",
-      "period": "2026-09",
+      "dataset": "October 2026 Monthly Time Series with Revisions 1",
+      "period": "2026-10",
       "status": "ok",
-      "rows": 426055,
-      "rows_in": 10773,
+      "rows": 450882,
+      "rows_in": 10861,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Time-Series-Provisional.xlsx": "1cfab5d1f07fb8dfd6c66f9dab2b499fb802eeb2988ae279f80da19d2d97c2a6"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Time-Series-with-Revisions-1.xlsx": "c222be49da615650b01b17bcab3265b7cc962256aa0a757f11f84a0166c033e6"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Time-Series-Provisional.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/October-2026-Monthly-Time-Series-with-Revisions-1.xlsx"
       ],
       "file_sha256": [
-        "1cfab5d1f07fb8dfd6c66f9dab2b499fb802eeb2988ae279f80da19d2d97c2a6"
+        "c222be49da615650b01b17bcab3265b7cc962256aa0a757f11f84a0166c033e6"
       ],
       "note": ""
     },
@@ -3345,41 +3345,22 @@
       ],
       "note": "2.1 Glossary: no numeric metric columns"
     },
-    "nhs-england|covid-19-vaccinations|Autumn Winter 2026 27 Monthly COVID Flu vaccinations 10 December 2026|2026-12-10": {
+    "nhs-england|covid-19-vaccinations|COVID 19 weekly vaccinations 17 December 2026|2026-12-17": {
       "source": "nhs-england",
       "area": "covid-19-vaccinations",
-      "dataset": "Autumn Winter 2026 27 Monthly COVID Flu vaccinations 10 December 2026",
-      "period": "2026-12-10",
+      "dataset": "COVID 19 weekly vaccinations 17 December 2026",
+      "period": "2026-12-17",
       "status": "ok",
-      "rows": 1005,
-      "rows_in": 454,
+      "rows": 673,
+      "rows_in": 385,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Autumn-Winter-2026-27-Monthly-COVID-Flu-vaccinations-10-December-2026.xlsx": "3bf15dcd9bc9eebb2da5af267b3b042222883d06217c7097ec07252b2ba3a51c"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/COVID-19-weekly-vaccinations-17-December-2026.xlsx": "3031c3600e254f72e63532f8940caf78c007c530833209e9eab36567e58a1a8c"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Autumn-Winter-2026-27-Monthly-COVID-Flu-vaccinations-10-December-2026.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/COVID-19-weekly-vaccinations-17-December-2026.xlsx"
       ],
       "file_sha256": [
-        "3bf15dcd9bc9eebb2da5af267b3b042222883d06217c7097ec07252b2ba3a51c"
-      ],
-      "note": "Definitions: no numeric metric columns"
-    },
-    "nhs-england|covid-19-vaccinations|COVID 19 weekly vaccinations 10 December 2026|2026-12-10": {
-      "source": "nhs-england",
-      "area": "covid-19-vaccinations",
-      "dataset": "COVID 19 weekly vaccinations 10 December 2026",
-      "period": "2026-12-10",
-      "status": "ok",
-      "rows": 669,
-      "rows_in": 383,
-      "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/COVID-19-weekly-vaccinations-10-December-2026.xlsx": "18c473a5b3ce80ac3eff0dd9439bfd46ed58312519fa19d63742652a0b3422bf"
-      },
-      "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/COVID-19-weekly-vaccinations-10-December-2026.xlsx"
-      ],
-      "file_sha256": [
-        "18c473a5b3ce80ac3eff0dd9439bfd46ed58312519fa19d63742652a0b3422bf"
+        "3031c3600e254f72e63532f8940caf78c007c530833209e9eab36567e58a1a8c"
       ],
       "note": "Contents: no numeric metric columns; Definitions: no numeric metric columns; COVID vaccinations by cohort: no numeric metric columns"
     },
@@ -3464,9 +3445,9 @@
       "area": "cyped-waiting-times",
       "dataset": "CYPED Publication Q4 2022 23 Provider SubICB new codes V2 1",
       "period": "2022-23 Q4",
-      "status": "failed",
-      "rows": 0,
-      "rows_in": 0,
+      "status": "ok",
+      "rows": 2353,
+      "rows_in": 217,
       "files": {
         "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2023/06/CYPED-Publication-Q4-2022-23-Provider-SubICB-new-codes-V2-1.xlsx": "ce2aa1422dd4ccdfa423a384508642ade8d74cdd516d9a7eee553bbd2ce9a1d5"
       },
@@ -3476,7 +3457,7 @@
       "file_sha256": [
         "ce2aa1422dd4ccdfa423a384508642ade8d74cdd516d9a7eee553bbd2ce9a1d5"
       ],
-      "note": "ValueError: Unable to read workbook: could not assign names from .cache/downloads/nhs-england/fb61d8898ee3/CYPED-Publication-Q4-2022-23-Provider-SubICB-new-codes-V2-1.xlsx.\nThis is most probably because the workbook source files contain some invalid XML.\nPlease see the exception for more details."
+      "note": "Notes: empty table; Guidance: empty table"
     },
     "nhs-england|delayed-transfers-of-care|DTOC England Timeseries February 2020 4W5PA|2020-02": {
       "source": "nhs-england",
@@ -3573,41 +3554,41 @@
       ],
       "note": "Contents: no numeric metric columns; Notes: no header row found; 19 Supplementary Intelligence: no numeric metric columns; Links to related information: no header row found"
     },
-    "nhs-england|diagnostic-imaging-dataset|Coverage Completeness Quality Summary 2026 11 26 1|2026-11-26": {
+    "nhs-england|diagnostic-imaging-dataset|Coverage Completeness Quality Summary 2026 12 17|2026-12-17": {
       "source": "nhs-england",
       "area": "diagnostic-imaging-dataset",
-      "dataset": "Coverage Completeness Quality Summary 2026 11 26 1",
-      "period": "2026-11-26",
+      "dataset": "Coverage Completeness Quality Summary 2026 12 17",
+      "period": "2026-12-17",
       "status": "ok",
-      "rows": 3185,
-      "rows_in": 855,
+      "rows": 3990,
+      "rows_in": 860,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Coverage-Completeness-Data-Quality-Summary-2026-11-26-XLSX-248KB-1.xlsx": "abb11d8b6525534225bf4c40eb9e15a88fbde011c758b075ef8f03f1e406289a"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Coverage-Completeness-Data-Quality-Summary-2026-12-17-XLSX-256KB.xlsx": "f029c284968a4095fc4c2b91f57c0a338f79f16871dc3acce40ff792d182f711"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Coverage-Completeness-Data-Quality-Summary-2026-11-26-XLSX-248KB-1.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Coverage-Completeness-Data-Quality-Summary-2026-12-17-XLSX-256KB.xlsx"
       ],
       "file_sha256": [
-        "abb11d8b6525534225bf4c40eb9e15a88fbde011c758b075ef8f03f1e406289a"
+        "f029c284968a4095fc4c2b91f57c0a338f79f16871dc3acce40ff792d182f711"
       ],
       "note": "Cover page: no header row found"
     },
-    "nhs-england|diagnostic-imaging-dataset|Table 1 Modality Provider Counts 2026 11 26|2026-11-26": {
+    "nhs-england|diagnostic-imaging-dataset|Table 1 Modality Provider Counts 2026 12 17|2026-12-17": {
       "source": "nhs-england",
       "area": "diagnostic-imaging-dataset",
-      "dataset": "Table 1 Modality Provider Counts 2026 11 26",
-      "period": "2026-11-26",
+      "dataset": "Table 1 Modality Provider Counts 2026 12 17",
+      "period": "2026-12-17",
       "status": "ok",
-      "rows": 4784,
-      "rows_in": 978,
+      "rows": 5939,
+      "rows_in": 1084,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Table-1-Modality-Provider-Counts-2026-11-26-XLSX-156KB.xlsx": "0a1bfc0fa41f3fe2f9776d806327961ba15e41aa16e5d56d1bc0fc812e1d65f1"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Table-1-Modality-Provider-Counts-2026-12-17-XLSX-174KB.xlsx": "21239e819273c63704ff6e82c1d406f024a5d4c083fb2fbec644dd87b721f4c0"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Table-1-Modality-Provider-Counts-2026-11-26-XLSX-156KB.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Table-1-Modality-Provider-Counts-2026-12-17-XLSX-174KB.xlsx"
       ],
       "file_sha256": [
-        "0a1bfc0fa41f3fe2f9776d806327961ba15e41aa16e5d56d1bc0fc812e1d65f1"
+        "21239e819273c63704ff6e82c1d406f024a5d4c083fb2fbec644dd87b721f4c0"
       ],
       "note": "Cover page: no numeric metric columns"
     },
@@ -3744,25 +3725,6 @@
       ],
       "note": "Cover Sheet: no numeric metric columns; Contents: no numeric metric columns"
     },
-    "nhs-england|discharge-delays|Daily discharge sitrep monthly webfile 08 nov26|2026-11": {
-      "source": "nhs-england",
-      "area": "discharge-delays",
-      "dataset": "Daily discharge sitrep monthly webfile 08 nov26",
-      "period": "2026-11",
-      "status": "ok",
-      "rows": 41152,
-      "rows_in": 42343,
-      "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Daily-discharge-sitrep-monthly-data-webfile-08-CSV-nov26.csv": "77af2b484d964b9560e0e2c6f20c36f445addec364db75c01561dc72b3ccf3b3"
-      },
-      "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Daily-discharge-sitrep-monthly-data-webfile-08-CSV-nov26.csv"
-      ],
-      "file_sha256": [
-        "77af2b484d964b9560e0e2c6f20c36f445addec364db75c01561dc72b3ccf3b3"
-      ],
-      "note": ""
-    },
     "nhs-england|discharge-delays|Daily discharge sitrep monthly webfile 11 November2026 v2|2026-11": {
       "source": "nhs-england",
       "area": "discharge-delays",
@@ -3877,41 +3839,41 @@
       ],
       "note": "Cover Sheet: no numeric metric columns; 6 - Data notes and definitions: no numeric metric columns"
     },
-    "nhs-england|flu-vaccinations|Flu vaccinations 10 December 2026|2026-12-10": {
+    "nhs-england|flu-vaccinations|Flu vaccinations 17 December 2026 1|2026-12-17": {
       "source": "nhs-england",
       "area": "flu-vaccinations",
-      "dataset": "Flu vaccinations 10 December 2026",
-      "period": "2026-12-10",
+      "dataset": "Flu vaccinations 17 December 2026 1",
+      "period": "2026-12-17",
       "status": "ok",
-      "rows": 109,
-      "rows_in": 112,
+      "rows": 111,
+      "rows_in": 113,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-10-December-2026.xlsx": "38b616b61f10261e4841bf05869f427b4e69dff16929882442ef8616047bf45f"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-17-December-2026-1.xlsx": "cbb2e65d185bb1493b3da50beb26445cdfe6e9d6e62bc460dad8acfbd768d09d"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-10-December-2026.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-17-December-2026-1.xlsx"
       ],
       "file_sha256": [
-        "38b616b61f10261e4841bf05869f427b4e69dff16929882442ef8616047bf45f"
+        "cbb2e65d185bb1493b3da50beb26445cdfe6e9d6e62bc460dad8acfbd768d09d"
       ],
       "note": "Contents: no numeric metric columns; Definitions: no numeric metric columns; Flu vaccinations by cohort: no numeric metric columns"
     },
-    "nhs-england|flu-vaccinations|Flu vaccinations for frontline healthcare workers 10 December 2026|2026-12-10": {
+    "nhs-england|flu-vaccinations|Flu vaccinations for frontline healthcare workers 17 December 2026|2026-12-17": {
       "source": "nhs-england",
       "area": "flu-vaccinations",
-      "dataset": "Flu vaccinations for frontline healthcare workers 10 December 2026",
-      "period": "2026-12-10",
+      "dataset": "Flu vaccinations for frontline healthcare workers 17 December 2026",
+      "period": "2026-12-17",
       "status": "ok",
       "rows": 630,
       "rows_in": 237,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-for-frontline-healthcare-workers-10-December-2026.xlsx": "b0083f6089a5d1fb6ae97bc6d066cac498dd056069a990421dba957320168346"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-for-frontline-healthcare-workers-17-December-2026.xlsx": "21419e8ecc634a3fa3aeb9fb0a730aad38f1ef9eaf92268c56363dc2cfbd4cdf"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-for-frontline-healthcare-workers-10-December-2026.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-for-frontline-healthcare-workers-17-December-2026.xlsx"
       ],
       "file_sha256": [
-        "b0083f6089a5d1fb6ae97bc6d066cac498dd056069a990421dba957320168346"
+        "21419e8ecc634a3fa3aeb9fb0a730aad38f1ef9eaf92268c56363dc2cfbd4cdf"
       ],
       "note": "Definitions: no numeric metric columns"
     },
@@ -4447,79 +4409,79 @@
       ],
       "note": ""
     },
-    "nhs-england|uec-sitrep|Web FIle Timeseries UEC Daily SitRep Acute Web File 20261210 29hpw|2026-27": {
+    "nhs-england|uec-sitrep|Web FIle Timeseries UEC Daily SitRep 56twA|2026-27": {
       "source": "nhs-england",
       "area": "uec-sitrep",
-      "dataset": "Web FIle Timeseries UEC Daily SitRep Acute Web File 20261210 29hpw",
+      "dataset": "Web FIle Timeseries UEC Daily SitRep 56twA",
       "period": "2026-27",
       "status": "ok",
-      "rows": 58590,
+      "rows": 87882,
       "rows_in": 2297,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-FIle-Timeseries-UEC-Daily-SitRep-Acute-Web-File-20261210-29hpw.xlsx": "b35f29e852b0ac801ac836a717f996a820d2d7082f6bbeac9dea1ada1c6d8466"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-FIle-Timeseries-UEC-Daily-SitRep-56twA.xlsx": "aff4518fedde2d2952586d7d6e594e74e89365db30c2f45a9491e9b648047fb3"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-FIle-Timeseries-UEC-Daily-SitRep-Acute-Web-File-20261210-29hpw.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-FIle-Timeseries-UEC-Daily-SitRep-56twA.xlsx"
       ],
       "file_sha256": [
-        "b35f29e852b0ac801ac836a717f996a820d2d7082f6bbeac9dea1ada1c6d8466"
+        "aff4518fedde2d2952586d7d6e594e74e89365db30c2f45a9491e9b648047fb3"
       ],
       "note": ""
     },
-    "nhs-england|uec-sitrep|Web File Timeseries Acute Discharges Sd86th|2026-27": {
+    "nhs-england|uec-sitrep|Web File Timeseries Acute Discharges 72PKt1|2026-27": {
       "source": "nhs-england",
       "area": "uec-sitrep",
-      "dataset": "Web File Timeseries Acute Discharges Sd86th",
+      "dataset": "Web File Timeseries Acute Discharges 72PKt1",
       "period": "2026-27",
       "status": "ok",
-      "rows": 14042,
-      "rows_in": 348,
+      "rows": 21063,
+      "rows_in": 355,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Acute-Discharges-Sd86th.xlsx": "6078a3f54a93c31d1b75b377b514a16fe354be30b13e5a29509fc4829cf1b191"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Acute-Discharges-72PKt1.xlsx": "56f161fdc2c9eb5ca35abe0238019b646a68a32f4b7325d5bbb8b9a4b3972812"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Acute-Discharges-Sd86th.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Acute-Discharges-72PKt1.xlsx"
       ],
       "file_sha256": [
-        "6078a3f54a93c31d1b75b377b514a16fe354be30b13e5a29509fc4829cf1b191"
+        "56f161fdc2c9eb5ca35abe0238019b646a68a32f4b7325d5bbb8b9a4b3972812"
       ],
       "note": "Cover Sheet: no numeric metric columns; Contents: no numeric metric columns; Notes: no numeric metric columns"
     },
-    "nhs-england|uec-sitrep|Web File Timeseries Ambulance Collection z350x|2026-27": {
+    "nhs-england|uec-sitrep|Web File Timeseries Ambulance Collection 72PKt1|2026-27": {
       "source": "nhs-england",
       "area": "uec-sitrep",
-      "dataset": "Web File Timeseries Ambulance Collection z350x",
+      "dataset": "Web File Timeseries Ambulance Collection 72PKt1",
       "period": "2026-27",
       "status": "ok",
-      "rows": 25657,
+      "rows": 25807,
       "rows_in": 161,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Ambulance-Collection-z350x.xlsx": "b48be4944edcbfeaedf883d26b6c099a6d8ce6ebe4908a5773c51e7bb6dc776e"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Ambulance-Collection-72PKt1.xlsx": "1d05c65cdb5edd336bece694711f670a6ef423ae35220ff2449c726956054e52"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Ambulance-Collection-z350x.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Ambulance-Collection-72PKt1.xlsx"
       ],
       "file_sha256": [
-        "b48be4944edcbfeaedf883d26b6c099a6d8ce6ebe4908a5773c51e7bb6dc776e"
+        "1d05c65cdb5edd336bece694711f670a6ef423ae35220ff2449c726956054e52"
       ],
       "note": ""
     },
-    "nhs-england|uec-sitrep|Web File Timeseries NHS111 fn45g|2026-27": {
+    "nhs-england|uec-sitrep|Web File Timeseries NHS111 ER25wd|2026-27": {
       "source": "nhs-england",
       "area": "uec-sitrep",
-      "dataset": "Web File Timeseries NHS111 fn45g",
+      "dataset": "Web File Timeseries NHS111 ER25wd",
       "period": "2026-27",
       "status": "ok",
-      "rows": 40708,
+      "rows": 40953,
       "rows_in": 3794,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-NHS111-fn45g.xlsx": "d10ccc8c41d6c70a3f2f517f6e710609658feff02db126678d7db24a40501314"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-NHS111-ER25wd.xlsx": "ba963d8a17f4f19a6f2a5953625dd7c6be1c6082a64a1d682b49e45b5258b172"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-NHS111-fn45g.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-NHS111-ER25wd.xlsx"
       ],
       "file_sha256": [
-        "d10ccc8c41d6c70a3f2f517f6e710609658feff02db126678d7db24a40501314"
+        "ba963d8a17f4f19a6f2a5953625dd7c6be1c6082a64a1d682b49e45b5258b172"
       ],
       "note": "Summary: no numeric metric columns; Refs: no numeric metric columns"
     },
@@ -4561,22 +4523,22 @@
       ],
       "note": "Contents: no numeric metric columns; Definitions: no numeric metric columns"
     },
-    "nhs-england|vaccinations-rsv|RSV vaccinations 10 December 2026|2026-12-10": {
+    "nhs-england|vaccinations-rsv|RSV vaccinations 17 December 2026|2026-12-17": {
       "source": "nhs-england",
       "area": "vaccinations-rsv",
-      "dataset": "RSV vaccinations 10 December 2026",
-      "period": "2026-12-10",
+      "dataset": "RSV vaccinations 17 December 2026",
+      "period": "2026-12-17",
       "status": "ok",
-      "rows": 866,
-      "rows_in": 220,
+      "rows": 875,
+      "rows_in": 222,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/RSV-vaccinations-10-December-2026.xlsx": "53d75ba9251f740a6822d760ac3a98cd5781f50345816e3074901e1465ceb4fc"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/RSV-vaccinations-17-December-2026.xlsx": "c2a3e260f90efe721cddc0da11859c460cc1eb0e9d111b296fc278974b9eb0ec"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/RSV-vaccinations-10-December-2026.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/RSV-vaccinations-17-December-2026.xlsx"
       ],
       "file_sha256": [
-        "53d75ba9251f740a6822d760ac3a98cd5781f50345816e3074901e1465ceb4fc"
+        "c2a3e260f90efe721cddc0da11859c460cc1eb0e9d111b296fc278974b9eb0ec"
       ],
       "note": "Contents: no numeric metric columns; Definitions: no numeric metric columns"
     },
@@ -4808,155 +4770,22 @@
       ],
       "note": ""
     },
-    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202511|2025-11": {
+    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202609|2026-09": {
       "source": "nhsbsa",
       "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors",
-      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202511",
-      "period": "2025-11",
+      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202609",
+      "period": "2026-09",
       "status": "ok",
-      "rows": 144912,
-      "rows_in": 24152,
+      "rows": 7278,
+      "rows_in": 1213,
       "files": {
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/6516f09e-7228-49ac-8990-b74bd340d39a/download/pharmacy_adult_flu_pay_current_202511.csv": "5f893e160844259773c0fe10ea4979b50569fbb49a03b486454f01367aa179ba"
+        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/537de20a-b2e0-404c-9a1d-d84c8fa2866e/download/pharmacy_adult_flu_pay_current_202609.csv": "b07223ddb4535957151aa2ad7a1d3c55286a76d931c07f0d5c782a8b465285ba"
       },
       "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/6516f09e-7228-49ac-8990-b74bd340d39a/download/pharmacy_adult_flu_pay_current_202511.csv"
+        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/537de20a-b2e0-404c-9a1d-d84c8fa2866e/download/pharmacy_adult_flu_pay_current_202609.csv"
       ],
       "file_sha256": [
-        "5f893e160844259773c0fe10ea4979b50569fbb49a03b486454f01367aa179ba"
-      ],
-      "note": ""
-    },
-    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202512|2025-12": {
-      "source": "nhsbsa",
-      "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors",
-      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202512",
-      "period": "2025-12",
-      "status": "ok",
-      "rows": 151656,
-      "rows_in": 25276,
-      "files": {
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/07afbfad-0dd4-4e41-bf6a-24ae34b7a4a3/download/pharmacy_adult_flu_pay_current_202512.csv": "1dc75a8fa8872281a50818104afb2222523156edbd09429f42a9d09a4dc6f16c"
-      },
-      "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/07afbfad-0dd4-4e41-bf6a-24ae34b7a4a3/download/pharmacy_adult_flu_pay_current_202512.csv"
-      ],
-      "file_sha256": [
-        "1dc75a8fa8872281a50818104afb2222523156edbd09429f42a9d09a4dc6f16c"
-      ],
-      "note": ""
-    },
-    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202601|2026-01": {
-      "source": "nhsbsa",
-      "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors",
-      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202601",
-      "period": "2026-01",
-      "status": "ok",
-      "rows": 152778,
-      "rows_in": 25463,
-      "files": {
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/02390d24-90e7-4106-ab05-4d3ac51c83ec/download/pharmacy_adult_flu_pay_current_202601.csv": "584d682208e71fe33412b073e30dd30505939c9be1cdc491507bd7ee863669c2"
-      },
-      "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/02390d24-90e7-4106-ab05-4d3ac51c83ec/download/pharmacy_adult_flu_pay_current_202601.csv"
-      ],
-      "file_sha256": [
-        "584d682208e71fe33412b073e30dd30505939c9be1cdc491507bd7ee863669c2"
-      ],
-      "note": ""
-    },
-    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202602|2026-02": {
-      "source": "nhsbsa",
-      "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors",
-      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202602",
-      "period": "2026-02",
-      "status": "ok",
-      "rows": 153060,
-      "rows_in": 25510,
-      "files": {
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/63b65f45-070b-4aeb-b03d-3a6822d34ed6/download/pharmacy_adult_flu_pay_current_202602.csv": "8f7c0bbd9d235fd093d3d758453f28069297332649970120ee5787466e5e9b3d"
-      },
-      "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/63b65f45-070b-4aeb-b03d-3a6822d34ed6/download/pharmacy_adult_flu_pay_current_202602.csv"
-      ],
-      "file_sha256": [
-        "8f7c0bbd9d235fd093d3d758453f28069297332649970120ee5787466e5e9b3d"
-      ],
-      "note": ""
-    },
-    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202603|2026-03": {
-      "source": "nhsbsa",
-      "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors",
-      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202603",
-      "period": "2026-03",
-      "status": "ok",
-      "rows": 153108,
-      "rows_in": 25518,
-      "files": {
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/36c3d21d-dc60-484e-992a-d3af0b50bd9c/download/pharmacy_adult_flu_pay_current_202603.csv": "e05658d286dfd2fdc633d4ead4780e165fe8f6de13d0e4c9f26e8221d33dce29"
-      },
-      "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/36c3d21d-dc60-484e-992a-d3af0b50bd9c/download/pharmacy_adult_flu_pay_current_202603.csv"
-      ],
-      "file_sha256": [
-        "e05658d286dfd2fdc633d4ead4780e165fe8f6de13d0e4c9f26e8221d33dce29"
-      ],
-      "note": ""
-    },
-    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202604|2026-04": {
-      "source": "nhsbsa",
-      "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors",
-      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202604",
-      "period": "2026-04",
-      "status": "ok",
-      "rows": 153132,
-      "rows_in": 25522,
-      "files": {
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/bbf1fcb1-1d6c-442d-9976-424cf1d2513c/download/pharmacy_adult_flu_pay_current_202604.csv": "8cbb1d9ebee85c9f257c2469583d200a43261bedca0e611629dcbeb40c852ece"
-      },
-      "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/bbf1fcb1-1d6c-442d-9976-424cf1d2513c/download/pharmacy_adult_flu_pay_current_202604.csv"
-      ],
-      "file_sha256": [
-        "8cbb1d9ebee85c9f257c2469583d200a43261bedca0e611629dcbeb40c852ece"
-      ],
-      "note": ""
-    },
-    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202605|2026-05": {
-      "source": "nhsbsa",
-      "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors",
-      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202605",
-      "period": "2026-05",
-      "status": "ok",
-      "rows": 153138,
-      "rows_in": 25523,
-      "files": {
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/792613ac-7561-4757-8c05-71e850445f04/download/pharmacy_adult_flu_pay_current_202605.csv": "21c844c0e78371a0f9b4a47de4a7f86cc65705437d5b3bb0e21f10694d1d7913"
-      },
-      "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/792613ac-7561-4757-8c05-71e850445f04/download/pharmacy_adult_flu_pay_current_202605.csv"
-      ],
-      "file_sha256": [
-        "21c844c0e78371a0f9b4a47de4a7f86cc65705437d5b3bb0e21f10694d1d7913"
-      ],
-      "note": ""
-    },
-    "nhsbsa|community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors|PHARMACY_ADULT_FLU_PAY_CURRENT_202606|2026-06": {
-      "source": "nhsbsa",
-      "area": "community-pharmacy-adult-seasonal-influenza-vaccination-service-report-pharmacy-contractors",
-      "dataset": "PHARMACY_ADULT_FLU_PAY_CURRENT_202606",
-      "period": "2026-06",
-      "status": "ok",
-      "rows": 153138,
-      "rows_in": 25523,
-      "files": {
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/f6f309cb-5fbe-4097-8598-7d057de42275/download/pharmacy_adult_flu_pay_current_202606.csv": "5b2997986a67f14829c2b4b6770e161634ec0ced792dc925863bf35c29cc7cfe"
-      },
-      "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/58e11495-ab58-4071-9dee-a4bfcb11277a/resource/f6f309cb-5fbe-4097-8598-7d057de42275/download/pharmacy_adult_flu_pay_current_202606.csv"
-      ],
-      "file_sha256": [
-        "5b2997986a67f14829c2b4b6770e161634ec0ced792dc925863bf35c29cc7cfe"
+        "b07223ddb4535957151aa2ad7a1d3c55286a76d931c07f0d5c782a8b465285ba"
       ],
       "note": ""
     },
@@ -5739,22 +5568,22 @@
       ],
       "note": ""
     },
-    "nhsbsa|hospital-prescribing-dispensed-in-the-community|HOSPITAL_DISP_COMMUNITY_202609|2026-09": {
+    "nhsbsa|hospital-prescribing-dispensed-in-the-community|HOSPITAL_DISP_COMMUNITY_202610|2026-10": {
       "source": "nhsbsa",
       "area": "hospital-prescribing-dispensed-in-the-community",
-      "dataset": "HOSPITAL_DISP_COMMUNITY_202609",
-      "period": "2026-09",
+      "dataset": "HOSPITAL_DISP_COMMUNITY_202610",
+      "period": "2026-10",
       "status": "ok",
-      "rows": 896015,
-      "rows_in": 179203,
+      "rows": 903180,
+      "rows_in": 180636,
       "files": {
-        "https://opendata.nhsbsa.net/dataset/a436f2d3-e6c8-46bd-b730-4f4d7af7ca56/resource/f164831e-1725-40ca-8d02-d4968a368911/download/hospital_disp_community_202609.csv": "bdd77bea2da541a75e8e5062e0348124f9c1752c02b767644ecb3f06f4b17ba0"
+        "https://opendata.nhsbsa.net/dataset/a436f2d3-e6c8-46bd-b730-4f4d7af7ca56/resource/77ab50a7-68a8-42bd-8e83-adf29ebaeb89/download/hospital_disp_community_202610.csv": "9ca929614c01b3118004a217100985d8ce8b21f29947a03a64cf6214bd275503"
       },
       "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/a436f2d3-e6c8-46bd-b730-4f4d7af7ca56/resource/f164831e-1725-40ca-8d02-d4968a368911/download/hospital_disp_community_202609.csv"
+        "https://opendata.nhsbsa.net/dataset/a436f2d3-e6c8-46bd-b730-4f4d7af7ca56/resource/77ab50a7-68a8-42bd-8e83-adf29ebaeb89/download/hospital_disp_community_202610.csv"
       ],
       "file_sha256": [
-        "bdd77bea2da541a75e8e5062e0348124f9c1752c02b767644ecb3f06f4b17ba0"
+        "9ca929614c01b3118004a217100985d8ce8b21f29947a03a64cf6214bd275503"
       ],
       "note": ""
     },

@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "diagnostic-imaging-dataset",
+  "period": "2026-12-17",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Table-1-Modality-Provider-Counts-2026-12-17-XLSX-174KB.xlsx",
+  "fetched_at": "2026-12-17T13:52:20Z",
+  "sha256": "21239e819273c63704ff6e82c1d406f024a5d4c083fb2fbec644dd87b721f4c0",
+  "bytes": 177997,
+  "published_sha256": "21239e819273c63704ff6e82c1d406f024a5d4c083fb2fbec644dd87b721f4c0",
+  "published_bytes": 177997,
+  "kind": "original",
+  "note": "full original file"
+}
