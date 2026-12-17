@@ -242,6 +242,15 @@ def parse_period(text: object) -> Period | None:
         y2 = int(m.group(3)) + 2000
         if 2000 <= y1 <= 2035 and y2 == y1 + 1:
             return _quarter_period(y1, q, financial=True)
+    # Financial-year label written year first: 2026-27 Q2 / 2026/27 Q2
+    m = re.search(r"\b(20\d{2})\s*[-/]\s*(20\d{2}|\d{2})\s+q([1-4])\b", lowered)
+    if m:
+        y1 = int(m.group(1))
+        y2 = int(m.group(2))
+        if y2 < 100:
+            y2 += 2000
+        if y2 == y1 + 1:
+            return _quarter_period(y1, int(m.group(3)), financial=True)
     # Calendar quarter: Q2 2026 or 2026 Q2 or 2026-q2
     m = re.search(r"\bq([1-4])\s*[-/ ]?\s*(20\d{2})\b", lowered)
     if m:

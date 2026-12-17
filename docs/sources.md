@@ -141,6 +141,57 @@ every other source keeps plain HTTP.
 - **Gaps:** blank or non-numeric values, missing periods and duplicate
   indicator/area/period rows are counted as gaps, never filled in.
 
+## NHS Oversight Framework (NOF)
+
+- **URL:** current metadata page
+  <https://www.england.nhs.uk/long-read/nhs-oversight-framework-csv-metadata-file/>;
+  archive
+  <https://www.england.nhs.uk/publication/nhs-trust-performance-league-tables-process-and-results-archive/>;
+  methodology manual
+  <https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/>.
+- **What:** quarterly NOF trust data and trust league tables for acute,
+  ambulance and mental health/community trusts. Older quarters use
+  `non-acute-hospital` in file names. Trust data carries `Quarter`, region,
+  trust type/subtype, trust code/name, domain, sub-domain, `Metric_ID`,
+  description, reporting date, units, value, median, quartiles and rank.
+  League tables carry average score, likely range, segment, financial deficit
+  flag, rank and likely rank range.
+- **Access method:** the HTML pages return an AWS WAF browser challenge
+  (HTTP 202) to scripted reads, so discovery uses the public WordPress REST
+  JSON fallback (`/wp-json/wp/v2/long-read`, `/documents` and `/search`) in the
+  same way as the NHS England statistics source. CSV files under
+  `/wp-content/uploads/YYYY/MM/` are plain downloads. Any page or file that
+  fails is recorded by URL and reason in the source report.
+- **Quarters and files:** every quarter linked from the current page, archive
+  and search results is collected. The current set is Q1 2025/26, Q2 2025/26,
+  Q3 2025/26, Q4 2025/26, Q1 2026/27 and Q2 2026/27, with six CSV files per
+  quarter (trust data and league table for acute, ambulance and
+  mental-health-and-community; older files use `non-acute-hospital`).
+- **Missing Quarter column:** older files (for example Q4 2025/26 acute and
+  ambulance files and the Q1 2025/26 baseline files) omit `Quarter`. Their
+  rows take the quarter stated on the linking page; the quarter is never
+  guessed from the publication folder date.
+- **Repeated quarters:** a newer cumulative file can include earlier quarters
+  (for example the Q2 2026/27 file includes Q1 2026/27). Files are processed
+  newest quarter first; a quarter already covered by a newer published CSV
+  vintage is not duplicated in tidy. The older file is still downloaded and
+  kept in raw, and its report entry is marked `skipped_duplicate`.
+- **Tidy mapping:** trust data emits one tidy row for `Value` (metric =
+  `Metric_ID`) and one for each numeric context field (`Median_value`,
+  `Lower_quartile`, `Upper_quartile`, `Rank`). League tables emit
+  `Average_score`, `Segment` and `Rank`. Metric definitions and reporting
+  dates are in `dimensions`; the full definition table is written to
+  `data/reference/nof_metrics.json` with the methodology manual URL.
+- **Derived NOF metrics:** `nhs_public_data/nof_derivation.py` compares derived
+  values with published NOF values only for the same trust and period and
+  writes them separately to `data/nof/derived.parquet` with
+  `source=nhs-oversight-framework-derived`. Each derivation records its
+  formula, numerator, denominator, period mapping and source dataset/file.
+  Measures that cannot be derived from the pipeline data, or whose input
+  period/definition does not match, are listed in
+  `data/nof/unverified_metrics.json` with reasons; no value is invented.
+- **Update rhythm:** quarterly.
+
 ## Raw layer
 
 - **What:** the original downloaded files, one folder per source and period,

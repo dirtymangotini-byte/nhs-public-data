@@ -14,10 +14,34 @@ from .http import sha256_bytes as sha256_file_bytes, utc_now
 from .normalize import SCHEMA_COLUMNS
 from .raw import publish_raw
 from .report import build_manifest, build_state, compare_state, markdown_report
-from .sources import cqc, nhs_digital, nhsbsa, nhse, ohid, ons, ukhsa
+from .sources import cqc, nhs_digital, nhsbsa, nhse, nof, ohid, ons, ukhsa
+from .nof_derivation import derive_nof
 
-SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital")
+SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework")
 ALL_REPORT_SOURCES = SOURCE_ORDER
+
+
+def _count_skipped_oversize(source_reports: list[dict[str, object]], files: list[dict[str, object]]) -> int:
+    """Count files and resources left out by the file-size guard across all sources."""
+    count = sum(1 for item in files if item.get("status") == "skipped_oversize")
+    for report in source_reports:
+        source = report.get("source")
+        if source == "ons":
+            for dataset in report.get("datasets") or []:
+                if dataset.get("status") != "skipped":
+                    continue
+                dataset_files = dataset.get("files") or []
+                if any(item.get("status") == "skipped_oversize" for item in dataset_files):
+                    continue
+                notes = dataset.get("notes") or []
+                if any("over the file guard" in str(note) for note in notes):
+                    count += 1
+        elif source == "nhsbsa":
+            for package in report.get("packages") or []:
+                for item in package.get("skipped_resources") or []:
+                    if "over the file guard" in str(item.get("reason") or ""):
+                        count += 1
+    return count
 
 
 def _run_source(collector: Collector, source: str) -> dict[str, object]:
@@ -35,6 +59,8 @@ def _run_source(collector: Collector, source: str) -> dict[str, object]:
         return ohid.collect(collector)
     if source == "nhs-digital":
         return nhs_digital.collect(collector)
+    if source == "nhs-oversight-framework":
+        return nof.collect(collector)
     raise ValueError(f"unknown source {source}")
 
 
@@ -112,6 +138,17 @@ def run(options: Options) -> dict[str, object]:
             sample_total_bytes=int(options.raw_sample_total_mb * 1024 * 1024),
         )
 
+    nof_derivation: dict[str, object] | None = None
+    if not options.dry_run and "nhs-oversight-framework" in selected:
+        try:
+            nof_derivation = derive_nof(out_dir).get("summary")  # type: ignore[union-attr]
+        except Exception as error:  # noqa: BLE001 - derivation must not hide the collection
+            nof_derivation = {
+                "status": "failed",
+                "error": f"{type(error).__name__}: {error}",
+            }
+            collector.log(f"nof derivation: FAILED {nof_derivation['error']}")
+
     datasets = list(collector.datasets.values())
     for report in source_reports:
         source = str(report.get("source"))
@@ -140,7 +177,7 @@ def run(options: Options) -> dict[str, object]:
         if source == "nhs-england":
             for area in report.get("areas") or []:
                 files.extend(area.get("files") or [])
-        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital"):
+        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework"):
             if source == "nhsbsa":
                 for package in report.get("packages") or []:
                     files.extend(package.get("files") or [])
@@ -151,6 +188,7 @@ def run(options: Options) -> dict[str, object]:
                 files.extend(report.get("files") or [])
     file_statuses = Counter(str(item.get("status")) for item in files)
     files_failed = sum(1 for item in files if item.get("status") == "failed")
+    files_skipped_oversize = _count_skipped_oversize(source_reports, files)
     summary = {
         "sources_total": len(source_reports),
         "sources_ok": sum(1 for item in source_reports if item.get("status") == "ok"),
@@ -170,7 +208,7 @@ def run(options: Options) -> dict[str, object]:
         "files_failed": files_failed,
         "files_blocked": sum(1 for item in files if item.get("blocked")),
         "files_empty": file_statuses.get("empty", 0),
-        "files_skipped_oversize": file_statuses.get("skipped_oversize", 0),
+        "files_skipped_oversize": files_skipped_oversize,
         "files_skipped_no_period": skipped_no_period,
         "requests_made": collector.fetcher.requests_made,
         "gaps_total": sum(gaps.values()),
@@ -185,6 +223,10 @@ def run(options: Options) -> dict[str, object]:
         "raw_metadata_only": raw_summary.get("raw_metadata_only", 0),
         "raw_committed_bytes": raw_summary.get("raw_committed_bytes", 0),
     }
+    nof_source_report = next(
+        (item for item in source_reports if item.get("source") == "nhs-oversight-framework"),
+        None,
+    )
     regressions = changes.get("regressions") or []
     report: dict[str, object] = {
         "run_started_at": started_at,
@@ -219,6 +261,12 @@ def run(options: Options) -> dict[str, object]:
             for stat in datasets
             if stat.gaps
         ],
+        "nof_reference": {
+            "reference_path": nof_source_report.get("reference_path") if nof_source_report else "",
+            "method_manual_url": nof_source_report.get("method_manual_url") if nof_source_report else "",
+            "metric_definitions_count": len(nof_source_report.get("metric_definitions") or []) if nof_source_report else 0,
+        },
+        "nof_derivation": nof_derivation or {},
         "files": [
             {
                 "source": item.get("source"),
@@ -279,7 +327,7 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--delay", type=float, default=0.5, help="seconds between HTTP requests")
         sub.add_argument("--timeout", type=int, default=60, help="HTTP timeout in seconds")
         sub.add_argument("--attempts", type=int, default=4, help="HTTP attempts per request")
-        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital")
+        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework")
         sub.add_argument("--area-filter", default=None, help="only NHS England areas whose slug contains this text")
         sub.add_argument("--source-row-cap", action="append", default=None, metavar="SOURCE=ROWS", help="override a per-source row cap; repeat for more sources")
         sub.add_argument("--nhs-digital-max-file-mb", type=float, default=1024.0, help="file-size guard for NHS Digital downloads in MB (default 1024; 0 = no guard)")

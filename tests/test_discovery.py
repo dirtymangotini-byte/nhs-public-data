@@ -9,6 +9,7 @@ from nhs_public_data.periods import parse_period
 from nhs_public_data.report import build_state, compare_state
 from nhs_public_data.sources import cqc, nhs_digital, nhsbsa, nhse, ohid, ons, ukhsa
 from nhs_public_data.core import DatasetStat
+from nhs_public_data.cli import _count_skipped_oversize
 
 
 class FakeFetcher:
@@ -928,6 +929,48 @@ def test_state_manifest_and_writer(tmp_path):
     state = build_state([stat], [{"source": "nhs-england", "status": "ok", "rows": 2}], updated_at="now")
     assert state["datasets"]["nhs-england|ae|ae|2026-09"]["files"] == {"https://x/ae.csv": "abc"}
     assert state["sources"]["nhs-england"]["rows"] == 2
+
+
+def test_summary_counts_skipped_oversize_across_sources():
+    files = [
+        {"status": "ok"},
+        {"status": "skipped_oversize"},
+        {"status": "failed"},
+    ]
+    source_reports = [
+        {
+            "source": "ons",
+            "datasets": [
+                {
+                    "dataset": "mid-year-pop-est",
+                    "status": "skipped",
+                    "notes": ["CSV is 68413226 bytes, over the file guard"],
+                    "files": [],
+                },
+                {
+                    "dataset": "already-listed",
+                    "status": "skipped",
+                    "notes": ["CSV is 68413226 bytes, over the file guard"],
+                    "files": [{"status": "skipped_oversize"}],
+                },
+            ],
+        },
+        {
+            "source": "nhsbsa",
+            "packages": [
+                {
+                    "skipped_resources": [
+                        {"reason": "size 438009921 bytes is over the file guard"},
+                        {"reason": "size 999 bytes is over the file guard"},
+                        {"reason": "older resource; newest per series is used"},
+                    ]
+                }
+            ],
+        },
+    ]
+    # 1 file-status skipped_oversize (also referenced by an ONS dataset, not double-counted)
+    # + 1 ONS skipped dataset + 2 NHSBSA resources over the guard = 4.
+    assert _count_skipped_oversize(source_reports, files) == 4
 
 
 def test_file_cache_checksum_and_conditional_reuse(tmp_path):

@@ -483,6 +483,13 @@ def markdown_report(report: dict[str, object]) -> str:
                         f"- `{source}` file {file.get('file_name')}: {file.get('status')} "
                         f"{file.get('error') or file.get('note') or ''}"
                     )
+        elif source == "nhs-oversight-framework":
+            for file in report_item.get("files") or []:
+                if file.get("status") not in ("ok", "discovered", "skipped_duplicate"):
+                    more_notes.append(
+                        f"- `{source}` file {file.get('file_name')}: {file.get('status')} "
+                        f"{file.get('error') or file.get('note') or ''}"
+                    )
     if more_notes:
         lines.append("### Area, package and dataset notes")
         lines.append("")
@@ -503,6 +510,30 @@ def markdown_report(report: dict[str, object]) -> str:
     for item in (changes.get("regressions") or [])[:50]:
         lines.append(f"  - `{item.get('dataset') or item.get('source')}`: {item.get('reason')}")
     lines.append("")
+    nof_derivation = report.get("nof_derivation") or {}
+    if nof_derivation:
+        lines.append("## NHS Oversight Framework derivation")
+        lines.append("")
+        lines.append(f"- Status: {nof_derivation.get('status')}")
+        lines.append(f"- Derived Metric_IDs: {', '.join(nof_derivation.get('derived_metrics') or []) or 'none'}")
+        lines.append(f"- Derived rows: {_fmt(nof_derivation.get('derived_rows', 0))}")
+        lines.append(f"- Compared rows: {_fmt(nof_derivation.get('compared', 0))}; matched: {_fmt(nof_derivation.get('matched', 0))}")
+        rate = nof_derivation.get("match_rate")
+        lines.append(f"- Match rate: {rate:.4%}" if isinstance(rate, (int, float)) else "- Match rate: n/a")
+        lines.append(f"- Published Metric_IDs: {nof_derivation.get('published_metric_ids_total', 0)} total, {nof_derivation.get('published_metric_ids_derived', 0)} derived, {nof_derivation.get('published_metric_ids_unverified', 0)} unverified/not built")
+        lines.append(f"- Atlas measures: {nof_derivation.get('atlas_measures_total', 0)} total, {nof_derivation.get('atlas_measures_derived', 0)} derived, {nof_derivation.get('atlas_measures_unverified', 0)} unverified/not built")
+        if nof_derivation.get("error"):
+            lines.append(f"- Error: {nof_derivation.get('error')}")
+        lines.append("")
+    nof_reference = report.get("nof_reference") or {}
+    if nof_reference.get("method_manual_url") or nof_reference.get("reference_path"):
+        lines.append("## NHS Oversight Framework reference")
+        lines.append("")
+        if nof_reference.get("reference_path"):
+            lines.append(f"- Metric definitions: `{nof_reference.get('reference_path')}` ({nof_reference.get('metric_definitions_count', 0)} Metric_IDs)")
+        if nof_reference.get("method_manual_url"):
+            lines.append(f"- Methodology manual: {nof_reference.get('method_manual_url')}")
+        lines.append("")
     lines.append("## How another repo reads this")
     lines.append("")
     lines.append("- Raw: `data/raw/` (original files, one folder per source and period, with `.source.json` sidecars).")
