@@ -18,7 +18,7 @@ jobs:
       - name: Download and apply NOF changes
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 --max-time 120 -o /tmp/nof_changes.tar.xz "https://tmpfiles.org/dl/w8AZG9Fv5Fof/nof_changes2.tar.xz"
+          curl -fsSL --retry 3 --max-time 120 -o /tmp/nof_changes.tar.xz "https://tmpfiles.org/dl/1797544517.c77642b6af2e5181/w8AZG9Fv5Fof/nof_changes2.tar.xz"
           echo "775cae7c3a660a3947fca58c7d12c41114945ea60840963b776e0cb076437af1  /tmp/nof_changes.tar.xz" | sha256sum -c -
           tar -xJf /tmp/nof_changes.tar.xz
           git config user.name "github-actions[bot]"
