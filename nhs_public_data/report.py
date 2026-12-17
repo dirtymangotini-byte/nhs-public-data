@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .core import DatasetStat
 from .normalize import SCHEMA_COLUMNS
+from .periods import parse_period
 
 STATE_VERSION = 1
 
@@ -53,6 +54,22 @@ def build_state(
     }
 
 
+def _dataset_identity(key: str, meta: dict) -> tuple[str, str, str]:
+    parts = key.split("|", 3)
+    source = str(meta.get("source") or (parts[0] if len(parts) > 0 else ""))
+    area = str(meta.get("area") or (parts[1] if len(parts) > 1 else ""))
+    period = str(meta.get("period") or (parts[3] if len(parts) > 3 else ""))
+    return source, area, period
+
+
+def _period_order(value: str) -> tuple[str, int]:
+    parsed = parse_period(value)
+    if parsed is None:
+        return ("", 0)
+    end, start, weight = parsed.sort_key()
+    return (f"{end.isoformat()}|{start.isoformat()}|{weight:02d}", 1)
+
+
 def compare_state(previous: dict, current: dict) -> dict[str, object]:
     """Describe changes since the last run and list regressions."""
     previous_datasets: dict = previous.get("datasets") or {}
@@ -62,6 +79,7 @@ def compare_state(previous: dict, current: dict) -> dict[str, object]:
     changed_files: list[dict[str, str]] = []
     row_changes: list[dict[str, object]] = []
     status_changes: list[dict[str, object]] = []
+    superseded_datasets: list[dict[str, object]] = []
     regressions: list[dict[str, object]] = []
 
     for key in sorted(set(previous_datasets) & set(current_datasets)):
@@ -114,18 +132,37 @@ def compare_state(previous: dict, current: dict) -> dict[str, object]:
                 }
             )
 
+    current_ok_by_area: dict[tuple[str, str], list[tuple[tuple[str, int], str]]] = defaultdict(list)
+    for key, now in current_datasets.items():
+        if now.get("status") == "ok" and int(now.get("rows") or 0) > 0:
+            source, area, period = _dataset_identity(key, now)
+            current_ok_by_area[(source, area)].append((_period_order(period), key))
+
     for key in disappeared:
         before = previous_datasets[key]
         before_rows = int(before.get("rows") or 0)
-        if before.get("status") == "ok" and before_rows > 0:
-            regressions.append(
-                {
-                    "dataset": key,
-                    "reason": f"disappeared from the output (previously {before_rows} rows)",
-                    "previous_rows": before_rows,
-                    "current_rows": 0,
-                }
+        if before.get("status") != "ok" or before_rows <= 0:
+            continue
+        source, area, period = _dataset_identity(key, before)
+        before_order = _period_order(period)
+        replacements = [
+            current_key
+            for current_order, current_key in current_ok_by_area.get((source, area), [])
+            if current_order >= before_order
+        ]
+        if replacements:
+            superseded_datasets.append(
+                {"dataset": key, "replaced_by": sorted(replacements)}
             )
+            continue
+        regressions.append(
+            {
+                "dataset": key,
+                "reason": f"disappeared from the output (previously {before_rows} rows)",
+                "previous_rows": before_rows,
+                "current_rows": 0,
+            }
+        )
 
     previous_sources: dict = previous.get("sources") or {}
     current_sources: dict = current.get("sources") or {}
@@ -146,6 +183,7 @@ def compare_state(previous: dict, current: dict) -> dict[str, object]:
     return {
         "new_datasets": new_datasets,
         "disappeared_datasets": disappeared,
+        "superseded_datasets": superseded_datasets,
         "changed_files": changed_files,
         "row_changes": row_changes,
         "status_changes": status_changes,
@@ -458,6 +496,7 @@ def markdown_report(report: dict[str, object]) -> str:
     lines.append("")
     lines.append(f"- New datasets: {len(changes.get('new_datasets') or [])}")
     lines.append(f"- Datasets that disappeared: {len(changes.get('disappeared_datasets') or [])}")
+    lines.append(f"- Superseded datasets (same source and area, same or later period): {len(changes.get('superseded_datasets') or [])}")
     lines.append(f"- Files with a new checksum: {len(changes.get('changed_files') or [])}")
     lines.append(f"- Datasets with a row-count change: {len(changes.get('row_changes') or [])}")
     lines.append(f"- Regressions: {len(changes.get('regressions') or [])}")
