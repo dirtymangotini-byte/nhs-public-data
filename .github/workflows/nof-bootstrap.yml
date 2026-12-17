@@ -1,0 +1,29 @@
+name: Apply NOF code changes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download and apply NOF changes
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 120 -o /tmp/nof_changes.tar.xz "https://tmpfiles.org/dl/w8AZG9Fv5Fof/nof_changes2.tar.xz"
+          echo "775cae7c3a660a3947fca58c7d12c41114945ea60840963b776e0cb076437af1  /tmp/nof_changes.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/nof_changes.tar.xz
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git status --short
+          git add README.md docs/sources.md nhs_public_data/cli.py nhs_public_data/periods.py nhs_public_data/report.py nhs_public_data/sources/nof.py nhs_public_data/nof_derivation.py tests/test_nof.py tests/test_discovery.py
+          git commit -m "Fix NOF MRSA cache lookup and period replacement regression"
+          git push
