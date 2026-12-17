@@ -10,14 +10,15 @@ from collections import Counter
 from pathlib import Path
 
 from .core import PROJECT_ROOT, Collector, DatasetWriter, Options
+from . import fad
 from .http import sha256_bytes as sha256_file_bytes, utc_now
 from .normalize import SCHEMA_COLUMNS
 from .raw import publish_raw
 from .report import build_manifest, build_state, compare_state, markdown_report
-from .sources import cqc, nhs_digital, nhsbsa, nhse, nof, ohid, ons, ukhsa
+from .sources import cqc, nhs_digital, nhsbsa, nhse, nof, nof_inputs, ohid, ons, ukhsa
 from .nof_derivation import derive_nof
 
-SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework")
+SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework", "nof-inputs")
 ALL_REPORT_SOURCES = SOURCE_ORDER
 
 
@@ -61,6 +62,8 @@ def _run_source(collector: Collector, source: str) -> dict[str, object]:
         return nhs_digital.collect(collector)
     if source == "nhs-oversight-framework":
         return nof.collect(collector)
+    if source == "nof-inputs":
+        return nof_inputs.collect(collector)
     raise ValueError(f"unknown source {source}")
 
 
@@ -281,6 +284,16 @@ def run(options: Options) -> dict[str, object]:
         "exit_code": 2 if regressions else 0,
     }
 
+    fad_coverage: dict[str, object] | None = None
+    if not options.dry_run:
+        fad_coverage = fad.write_coverage(
+            out_dir / "reference" / "facts_and_dimensions_catalogue.json",
+            out_dir / "reference" / "facts_and_dimensions_coverage.json",
+            report,
+        )
+        if fad_coverage is not None:
+            report["fad_coverage"] = fad_coverage.get("summary") or {}
+
     if not options.dry_run:
         manifest = build_manifest(
             run_date=run_date,
@@ -297,7 +310,10 @@ def run(options: Options) -> dict[str, object]:
         (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
         state_path.write_text(json.dumps(current_state, indent=2), encoding="utf-8")
     (out_dir / "report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
-    (out_dir / "report.md").write_text(markdown_report(report), encoding="utf-8")
+    report_md = markdown_report(report)
+    if fad_coverage is not None:
+        report_md += fad.coverage_markdown(fad_coverage)
+    (out_dir / "report.md").write_text(report_md, encoding="utf-8")
 
     collector.log(
         f"Finished in {report['duration_seconds']}s: {collector.rows:,} rows, "
@@ -321,13 +337,13 @@ def build_parser() -> argparse.ArgumentParser:
         sub = subparsers.add_parser(name, help="run the collection (default)")
         sub.add_argument("--out-dir", default=str(PROJECT_ROOT / "data"), help="output folder")
         sub.add_argument("--cache-dir", default=str(PROJECT_ROOT / ".cache" / "downloads"), help="download cache folder")
-        sub.add_argument("--max-file-mb", type=float, default=50.0, help="skip files above this size and report them (0 = no guard)")
+        sub.add_argument("--max-file-mb", type=float, default=100.0, help="skip files above this size and report them (0 = no guard)")
         sub.add_argument("--refresh", action="store_true", help="ignore the cache and fetch every file again")
         sub.add_argument("--no-revalidate", action="store_true", help="trust cached URLs without a conditional GET")
         sub.add_argument("--delay", type=float, default=0.5, help="seconds between HTTP requests")
         sub.add_argument("--timeout", type=int, default=60, help="HTTP timeout in seconds")
         sub.add_argument("--attempts", type=int, default=4, help="HTTP attempts per request")
-        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework")
+        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework,nof-inputs")
         sub.add_argument("--area-filter", default=None, help="only NHS England areas whose slug contains this text")
         sub.add_argument("--source-row-cap", action="append", default=None, metavar="SOURCE=ROWS", help="override a per-source row cap; repeat for more sources")
         sub.add_argument("--nhs-digital-max-file-mb", type=float, default=1024.0, help="file-size guard for NHS Digital downloads in MB (default 1024; 0 = no guard)")

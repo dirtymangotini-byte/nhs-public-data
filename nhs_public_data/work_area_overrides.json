@@ -17,8 +17,25 @@
   ],
   "areas": {
     "rtt-waiting-times": {
-      "reason": "The latest month publishes a full CSV ZIP that holds all RTT tables. The separate provider and commissioner extracts repeat those rows, so the complete CSV file is preferred and the extracts are reported as skipped duplicates.",
-      "file_pattern": "(?i)^Full[-_ ]?CSV"
+      "reason": "The full CSV ZIP holds all RTT tables. The separate provider and commissioner extracts repeat those rows, so the complete CSV file is preferred and the extracts are reported as skipped duplicates. Jun-26 and Sep-26 are kept for NOF Q1/Q2 comparisons as well as the latest month.",
+      "file_pattern": "(?i)^Full[-_ ]?CSV",
+      "keep_periods": ["2026-06", "2026-09", "2026-10"]
+    },
+    "ae-waiting-times-and-activity": {
+      "reason": "Keep the Jul-Sep 2026 months needed for NOF Q2 2026/27 alongside the latest month.",
+      "keep_periods": ["2026-07", "2026-08", "2026-09", "2026-11"]
+    },
+    "cancer-waiting-times": {
+      "reason": "Keep the Apr-Oct 2026 months so the NOF Q1/Q2 2026/27 reporting windows are present alongside the latest month.",
+      "keep_periods": ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10"]
+    },
+    "ambulance-quality-indicators": {
+      "reason": "Keep the Apr-Sep 2026 months needed for NOF 2026/27 cumulative ambulance measures alongside the latest month.",
+      "keep_periods": ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-11"]
+    },
+    "intermediate-care": {
+      "reason": "Keep the Jul-Sep 2026 months needed for NOF Q2 2026/27 alongside the latest month.",
+      "keep_periods": ["2026-07", "2026-08", "2026-09", "2026-11"]
     }
   }
 }
