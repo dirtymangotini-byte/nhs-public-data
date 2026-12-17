@@ -1,0 +1,59 @@
+﻿Quarter,Region,Trust_type,Trust_subtype,Trust_code,Trust_name,Average_score,Likely_range_of_average_score,Segment,Trust_in_financial_deficit,Rank,Likely_range_of_rank
+Q2 26/27,East,Mental health and community trust,Community,RY4,Hertfordshire Community NHS Trust,1.45,1.21 to 1.75,1.0,No,1.0,1 to 6
+Q2 26/27,South East,Mental health and community trust,Mental Health and Learning Disability,RWX,Berkshire Healthcare NHS Foundation Trust,1.62,1.33 to 1.97,1.0,No,2.0,1 to 13
+Q2 26/27,London,Mental health and community trust,Mental Health and Learning Disability,RV3,Central and North West London NHS Foundation Trust,1.68,1.42 to 1.96,1.0,No,3.0,1 to 13
+Q2 26/27,London,Mental health and community trust,Mental Health and Learning Disability,RKL,West London NHS Trust,1.75,1.48 to 2.06,1.0,No,4.0,2 to 17
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Mental Health and Learning Disability,RXG,South West Yorkshire Partnership Teaching NHS Foundation Trust,1.78,1.43 to 2.15,1.0,No,5.0,1 to 22
+Q2 26/27,Midlands,Mental health and community trust,Community,RY8,Derbyshire Community Health Services NHS Foundation Trust,1.84,1.45 to 2.28,1.0,No,6.0,1 to 28
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RRE,Midlands Partnership University NHS Foundation Trust,1.89,1.55 to 2.25,1.0,No,7.0,2 to 27
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RLY,North Staffordshire Combined Healthcare NHS Trust,1.9,1.52 to 2.32,1.0,No,8.0,2 to 31
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Mental Health and Learning Disability,RV9,Humber Teaching NHS Foundation Trust,1.94,1.6 to 2.31,2.0,No,9.0,3 to 31
+Q2 26/27,East,Mental health and community trust,Mental Health and Learning Disability,RWR,Hertfordshire Partnership University NHS Foundation Trust,1.97,1.6 to 2.38,2.0,No,10.0,3 to 37
+Q2 26/27,South East,Mental health and community trust,Community,RYY,Kent Community Health NHS Foundation Trust,1.97,1.54 to 2.44,2.0,No,10.0,2 to 40
+Q2 26/27,Midlands,Mental health and community trust,Community,RY5,Lincolnshire Community Health Services NHS Trust,1.97,1.5 to 2.46,2.0,No,10.0,2 to 42
+Q2 26/27,South East,Mental health and community trust,Community,RDR,Sussex Community NHS Foundation Trust,1.99,1.56 to 2.45,2.0,No,13.0,2 to 41
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RT5,Leicestershire Partnership NHS Trust,2.03,1.72 to 2.34,2.0,No,14.0,5 to 35
+Q2 26/27,London,Mental health and community trust,Mental Health and Learning Disability,RPG,Oxleas NHS Foundation Trust,2.06,1.69 to 2.44,2.0,No,15.0,4 to 41
+Q2 26/27,London,Mental health and community trust,Mental Health and Learning Disability,RQY,South West London and St George's Mental Health NHS Trust,2.08,1.77 to 2.4,2.0,No,16.0,6 to 38
+Q2 26/27,North West,Mental health and community trust,Mental Health and Learning Disability,RXA,Cheshire and Wirral Partnership NHS Foundation Trust,2.09,1.79 to 2.41,2.0,No,17.0,7 to 39
+Q2 26/27,London,Mental health and community trust,Mental Health and Learning Disability,RAT,North East London NHS Foundation Trust,2.11,1.8 to 2.43,2.0,No,18.0,7 to 40
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Mental Health and Learning Disability,RXE,Rotherham Doncaster and South Humber NHS Foundation Trust,2.11,1.69 to 2.55,2.0,No,18.0,4 to 46
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Mental Health and Learning Disability,RX3,"Tees, Esk and Wear Valleys NHS Foundation Trust",2.13,1.7 to 2.58,2.0,No,20.0,5 to 47
+Q2 26/27,Midlands,Mental health and community trust,Community,R1D,Shropshire Community Health NHS Trust,2.14,1.63 to 2.65,2.0,No,21.0,4 to 50
+Q2 26/27,South East,Mental health and community trust,Mental Health and Learning Disability,RNU,Oxford Health NHS Foundation Trust,2.16,1.81 to 2.53,2.0,No,22.0,7 to 45
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RP1,Northamptonshire Healthcare NHS Foundation Trust,2.17,1.79 to 2.57,2.0,No,23.0,7 to 47
+Q2 26/27,South East,Mental health and community trust,Mental Health and Learning Disability,RW1,Hampshire and Isle of Wight Healthcare NHS Foundation Trust,2.19,1.84 to 2.56,2.0,No,24.0,8 to 47
+Q2 26/27,London,Mental health and community trust,Community,RYX,Central London Community Healthcare NHS Trust,2.21,1.66 to 2.78,2.0,No,25.0,4 to 54
+Q2 26/27,North West,Mental health and community trust,Community,RY7,Wirral Community Health and Care NHS Foundation Trust,2.21,1.74 to 2.7,2.0,No,25.0,5 to 52
+Q2 26/27,North West,Mental health and community trust,Mental Health and Learning Disability,RW4,Mersey Care NHS Foundation Trust,2.22,1.85 to 2.6,2.0,No,27.0,9 to 48
+Q2 26/27,London,Mental health and community trust,Mental Health and Learning Disability,RV5,South London and Maudsley NHS Foundation Trust,2.23,1.78 to 2.69,2.0,No,28.0,7 to 51
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Care Trust,TAD,Bradford District Care NHS Foundation Trust,2.25,1.8 to 2.71,2.0,No,29.0,7 to 52
+Q2 26/27,South West,Mental health and community trust,Mental Health and Learning Disability,RTQ,Gloucestershire Health and Care NHS Foundation Trust,2.27,1.84 to 2.7,2.0,No,30.0,8 to 52
+Q2 26/27,London,Mental health and community trust,Mental Health and Learning Disability,RWK,East London NHS Foundation Trust,2.29,1.92 to 2.66,2.0,No,31.0,11 to 51
+Q2 26/27,Midlands,Mental health and community trust,Community,R1A,Herefordshire and Worcestershire Health and Care NHS Trust,2.31,1.94 to 2.69,2.0,No,32.0,12 to 52
+Q2 26/27,East,Mental health and community trust,Community,RY3,East of England Community Health and Care NHS Trust,1.69,1.26 to 2.2,3.0,Yes,33.0,26 to 36
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RP7,Lincolnshire Partnership NHS Foundation Trust,2.16,1.84 to 2.47,3.0,Yes,34.0,28 to 42
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Mental Health and Learning Disability,RX4,"Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",2.28,1.83 to 2.75,3.0,Yes,35.0,28 to 53
+Q2 26/27,East,Mental health and community trust,Mental Health and Learning Disability,RT1,Cambridgeshire and Peterborough NHS Foundation Trust,2.3,1.93 to 2.65,3.0,Yes,36.0,29 to 50
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Care Trust,TAH,Sheffield Health Partnership University NHS Foundation Trust,2.35,1.91 to 2.81,3.0,Yes,37.0,29 to 55
+Q2 26/27,South East,Mental health and community trust,Mental Health and Learning Disability,RXX,Surrey and Borders Partnership NHS Foundation Trust,2.35,2.03 to 2.67,3.0,No,37.0,15 to 51
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RXM,Derbyshire Healthcare NHS Foundation Trust,2.43,2.05 to 2.81,3.0,No,39.0,17 to 55
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Community,RY6,Leeds Community Healthcare NHS Trust,2.45,1.93 to 2.96,3.0,No,40.0,12 to 57
+Q2 26/27,North East and Yorkshire,Mental health and community trust,Mental Health and Learning Disability,RGD,Leeds and York Partnership NHS Foundation Trust,2.46,2.1 to 2.81,3.0,No,41.0,19 to 55
+Q2 26/27,North West,Mental health and community trust,Mental Health and Learning Disability,RT2,Pennine Care NHS Foundation Trust,2.49,2.05 to 2.92,3.0,No,42.0,17 to 57
+Q2 26/27,London,Mental health and community trust,Mental Health and Learning Disability,G6V2S,North London NHS Foundation Trust,2.52,2.02 to 3.01,3.0,Yes,43.0,30 to 58
+Q2 26/27,South West,Mental health and community trust,Mental Health and Learning Disability,RVN,Avon and Wiltshire Mental Health Partnership NHS Trust,2.53,2.2 to 2.87,3.0,No,44.0,24 to 56
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RHA,Nottinghamshire Healthcare NHS Foundation Trust,2.54,2.11 to 2.97,3.0,Yes,45.0,31 to 57
+Q2 26/27,Midlands,Mental health and community trust,Community,RYW,Birmingham Community Healthcare NHS Foundation Trust,2.55,2.02 to 3.03,3.0,Yes,46.0,30 to 58
+Q2 26/27,South West,Mental health and community trust,Mental Health and Learning Disability,RJ8,Cornwall Partnership NHS Foundation Trust,2.55,2.16 to 2.93,3.0,No,46.0,22 to 57
+Q2 26/27,South West,Mental health and community trust,Mental Health and Learning Disability,RDY,Dorset Healthcare University NHS Foundation Trust,2.55,2.14 to 2.97,3.0,No,46.0,21 to 57
+Q2 26/27,East,Mental health and community trust,Mental Health and Learning Disability,RMY,Norfolk and Suffolk NHS Foundation Trust,2.55,2.07 to 3.04,3.0,No,46.0,18 to 58
+Q2 26/27,South East,Mental health and community trust,Mental Health and Learning Disability,RXY,Kent and Medway Mental Health NHS Trust,2.56,2.09 to 3.04,3.0,No,50.0,18 to 58
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RXT,Birmingham and Solihull Mental Health NHS Foundation Trust,2.57,2.12 to 3.02,3.0,No,51.0,20 to 58
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,TAJ,Black Country Healthcare NHS Foundation Trust,2.59,2.16 to 3.01,3.0,No,52.0,22 to 58
+Q2 26/27,North West,Mental health and community trust,Mental Health and Learning Disability,RW5,Lancashire & South Cumbria NHS Foundation Trust,2.6,2.18 to 3.03,3.0,Yes,53.0,32 to 58
+Q2 26/27,South West,Mental health and community trust,Mental Health and Learning Disability,RWV,Devon Partnership NHS Trust,2.69,2.25 to 3.11,3.0,No,54.0,26 to 58
+Q2 26/27,East,Mental health and community trust,Mental Health and Learning Disability,R1L,Essex Partnership University NHS Foundation Trust,2.69,2.31 to 3.06,3.0,Yes,54.0,34 to 58
+Q2 26/27,South East,Mental health and community trust,Mental Health and Learning Disability,RX2,Sussex Partnership NHS Foundation Trust,2.69,2.23 to 3.13,3.0,No,54.0,26 to 58
+Q2 26/27,Midlands,Mental health and community trust,Mental Health and Learning Disability,RYG,Coventry and Warwickshire Partnership NHS Trust,2.77,2.37 to 3.16,3.0,No,57.0,36 to 58
+Q2 26/27,North West,Mental health and community trust,Mental Health and Learning Disability,RXV,Greater Manchester Mental Health NHS Foundation Trust,2.82,2.32 to 3.27,4.0,Yes,58.0,35 to 58

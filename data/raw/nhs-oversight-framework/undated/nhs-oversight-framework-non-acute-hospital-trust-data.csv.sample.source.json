@@ -1,0 +1,13 @@
+{
+  "source": "nhs-oversight-framework",
+  "area": "",
+  "period": "",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2025/09/nhs-oversight-framework-non-acute-hospital-trust-data.csv",
+  "fetched_at": "2026-12-17T23:06:24Z",
+  "sha256": "c5070c6a50c14835b589f80913455fd016418b3f8efbfbdb55edd03d0b2ba358",
+  "bytes": 528742,
+  "published_sha256": "fb3620381adbcd81463b7d11f4d9e7068d2edc09c5b0ce07c1b9062cee3a6108",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 528742 bytes and stays in the run cache"
+}

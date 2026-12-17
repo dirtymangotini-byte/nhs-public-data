@@ -1,0 +1,11 @@
+﻿Quarter,Region,Trust_type,Trust_subtype,Trust_code,Trust_name,Average_score,Likely_range_of_average_score,Segment,Trust_in_financial_deficit,Rank,Likely_range_of_rank
+Q2 26/27,North East and Yorkshire,Ambulance trust,Ambulance,RX6,North East Ambulance Service NHS Foundation Trust,1.86,1.3 to 2.47,1.0,No,1.0,1 to 8
+Q2 26/27,North East and Yorkshire,Ambulance trust,Ambulance,RX8,Yorkshire Ambulance Service NHS Trust,1.91,1.23 to 2.62,1.0,No,2.0,1 to 9
+Q2 26/27,North West,Ambulance trust,Ambulance,RX7,North West Ambulance Service NHS Trust,1.93,1.46 to 2.46,1.0,No,3.0,1 to 8
+Q2 26/27,South East,Ambulance trust,Ambulance,RYD,South East Coast Ambulance Service NHS Foundation Trust,2.13,1.67 to 2.61,2.0,No,4.0,1 to 9
+Q2 26/27,Midlands,Ambulance trust,Ambulance,RYA,West Midlands Ambulance Service University NHS Foundation Trust,2.13,1.48 to 2.8,2.0,No,4.0,1 to 9
+Q2 26/27,London,Ambulance trust,Ambulance,RRU,London Ambulance Service NHS Trust,2.22,1.85 to 2.6,2.0,No,6.0,2 to 9
+Q2 26/27,Midlands,Ambulance trust,Ambulance,RX9,East Midlands Ambulance Service NHS Trust,2.25,1.75 to 2.72,2.0,No,7.0,2 to 9
+Q2 26/27,South West,Ambulance trust,Ambulance,RYF,South Western Ambulance Service NHS Foundation Trust,2.49,1.92 to 3.04,3.0,No,8.0,3 to 10
+Q2 26/27,East,Ambulance trust,Ambulance,RYC,East of England Ambulance Service NHS Trust,2.68,2.01 to 3.28,3.0,No,9.0,4 to 10
+Q2 26/27,South East,Ambulance trust,Ambulance,RYE,South Central Ambulance Service NHS Foundation Trust,2.78,2.19 to 3.35,4.0,No,10.0,5 to 10

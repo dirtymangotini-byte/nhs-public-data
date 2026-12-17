@@ -1,29 +1,31 @@
 # NHS public data run report
 
-- Run started: 2026-12-17T13:50:23Z
-- Run finished: 2026-12-17T15:11:43Z
-- Duration: 4880.2 seconds
+- Run started: 2026-12-17T21:52:58Z
+- Run finished: 2026-12-17T23:06:38Z
+- Duration: 4420.6 seconds
 - Mode: collection
-- Rows in tidy dataset: 193,034,280
-- Raw files recorded: 386 (178 full, 208 samples, 0 metadata only)
-- Raw committed bytes: 31,746,239
+- Rows in tidy dataset: 193,081,069
+- Raw files recorded: 421 (199 full, 222 samples, 0 metadata only)
+- Raw committed bytes: 32,061,462
 
 ## Sources
 
 | Source | Status | Datasets | Files | Rows | Notes |
 | --- | --- | ---: | ---: | ---: | --- |
-| nhs-england | ok | 101 | 0 | 17,499,385 | cap 20,000,000; capped rows 0.  |
+| nhs-england | ok | 100 | 0 | 17,367,370 | cap 20,000,000; capped rows 0.  |
 | cqc | ok | 2 | 0 | 396,190 | cap 1,000,000; capped rows 0.  |
 | nhsbsa | ok | 60 | 0 | 7,264,986 | cap 10,000,000; capped rows 0.  |
 | ons | ok | 17 | 0 | 476,136 | cap 1,000,000; capped rows 0.  |
 | ukhsa | ok | 10 | 23 | 260,000 | cap 1,500,000; capped rows 0.  |
 | ohid-fingertips | ok | 108 | 0 | 86,815 | cap 1,500,000; capped rows 0.  |
 | nhs-digital | ok | 137 | 0 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
+| nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
 - `nhs-digital`: No source row cap and no per-file row cap.
 - `nhs-digital`: The direct Cloudflare challenge did not clear; discovery read 42 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs.
+- `nhs-oversight-framework`: 14 older file(s) repeated a quarter already covered by a newer CSV vintage
 
 
 ## NHS England statistical work areas
@@ -73,8 +75,8 @@
 | `intermediate-care` | ok | 2026-11 | 86,011 | 1 | 28 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `iucadc-new-from-april-2021` | empty | 2026-04-01/2027-03-31 | 0 | 1 | 38 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `marthas-rule` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
-| `maternity-and-breastfeeding` | ok | 2016-17 | 172,990 | 3 | 8 file(s) from an older period were skipped.; XLSX-only area: 3 XLSX file(s), no CSV for this period. |
-| `mental-health-community-teams-activity` | ok | 2017-08 | 3,328 | 2 | 45 file(s) from an older period were skipped.; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
+| `maternity-and-breastfeeding` | ok | 2016-17 Q4 | 40,982 | 2 | 9 file(s) from an older period were skipped.; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
+| `mental-health-community-teams-activity` | ok | 2019-20 Q3 | 3,321 | 2 | 44 file(s) from an older period were skipped.; 1 non-CSV duplicate file(s) skipped in favour of CSV. |
 | `mixed-sex-accommodation` | ok | 2026-10 | 1,728 | 1 | 106 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `national-wheelchair` | ok | 2026-09 | 3,008 | 2 | 10 file(s) from an older period were skipped. |
 | `nhs-chc-fnc` | ok | 2026-11-12 | 12,607 | 1 | 41 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: CHC-and-FNC-Metadata.xlsx; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
@@ -102,7 +104,7 @@
 - Access method: playwright-chromium
 - Licence: Open Government Licence v3.0 (OGL)
 - Update rhythm: varies by series (monthly, quarterly and annual)
-- Browser requests: 185
+- Browser requests: 180
 - Series: 19 with rows, 1 empty, 0 failed; blocked files: 0
 - No row cap; file-size guard: 1024.0 MB
 
@@ -145,27 +147,27 @@
 - Failed files: 0
 - Blocked files: 0
 - Files with no numeric values: 4
-- Files over the size guard: 0
+- Files over the size guard: 84
 - Files without a published period: 273
-- Reported gaps (cells left out, not zero): 21,529,629
+- Reported gaps (cells left out, not zero): 21,674,302
 
 | Gap reason | Count |
 | --- | ---: |
-| blank cell | 10,459,262 |
-| marker '*' in the source | 5,828,600 |
+| blank cell | 10,454,997 |
+| marker '*' in the source | 5,823,409 |
 | not a number | 3,595,717 |
 | marker 'NONE' in the source | 755,585 |
 | marker '[c]' in the source | 692,077 |
 | marker '[x]' in the source | 68,855 |
+| Median_value blank or placeholder | 44,980 |
+| Lower_quartile blank or placeholder | 44,980 |
+| Upper_quartile blank or placeholder | 44,980 |
 | marker '-' in the source | 44,576 |
 | marker 'c' in the source | 28,884 |
 | marker 'NA' in the source | 23,208 |
+| Rank blank or placeholder | 19,191 |
 | marker 'X' in the source | 14,456 |
 | marker ':' in the source | 5,614 |
-| blank or placeholder rating | 4,709 |
-| marker '..' in the source | 4,082 |
-| marker 'z' in the source | 1,393 |
-| marker 'Unknown' in the source | 953 |
 
 ### Area, package and dataset notes
 
@@ -181,12 +183,27 @@
 
 ## Changes since the previous run
 
-- New datasets: 22
-- Datasets that disappeared: 31
-- Superseded datasets (same source and area, same or later period): 31
+- New datasets: 39
+- Datasets that disappeared: 6
+- Superseded datasets (same source and area, same or later period): 6
 - Files with a new checksum: 0
-- Datasets with a row-count change: 20
+- Datasets with a row-count change: 0
 - Regressions: 0
+
+## NHS Oversight Framework derivation
+
+- Status: ok
+- Derived Metric_IDs: OF0001, OF0005, OF0020
+- Derived rows: 621
+- Compared rows: 621; matched: 621
+- Match rate: 100.0000%
+- Published Metric_IDs: 154 total, 3 derived, 151 unverified/not built
+- Atlas measures: 86 total, 2 derived, 84 unverified/not built
+
+## NHS Oversight Framework reference
+
+- Metric definitions: `reference/nof_metrics.json` (154 Metric_IDs)
+- Methodology manual: https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/
 
 ## How another repo reads this
 
@@ -194,4 +211,4 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 193,034,280
+- Tidy rows: 193,081,069

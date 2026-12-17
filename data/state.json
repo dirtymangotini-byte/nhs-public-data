@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:11:43Z",
+  "updated_at": "2026-12-17T23:06:38Z",
   "sources": {
     "nhs-england": {
       "status": "ok",
-      "rows": 17499385,
-      "datasets": 101
+      "rows": 17367370,
+      "datasets": 100
     },
     "cqc": {
       "status": "ok",
@@ -36,6 +36,11 @@
       "status": "ok",
       "rows": 167050768,
       "datasets": 137
+    },
+    "nhs-oversight-framework": {
+      "status": "ok",
+      "rows": 178804,
+      "datasets": 34
     }
   },
   "datasets": {
@@ -4010,11 +4015,11 @@
       ],
       "note": "IUC ADC Glossary: no numeric metric columns"
     },
-    "nhs-england|maternity-and-breastfeeding|12 Week Risk Assessment 201617 Q4|2016-17": {
+    "nhs-england|maternity-and-breastfeeding|12 Week Risk Assessment 201617 Q4|2016-17 Q4": {
       "source": "nhs-england",
       "area": "maternity-and-breastfeeding",
       "dataset": "12 Week Risk Assessment 201617 Q4",
-      "period": "2016-17",
+      "period": "2016-17 Q4",
       "status": "ok",
       "rows": 26510,
       "rows_in": 1373,
@@ -4029,30 +4034,11 @@
       ],
       "note": "Frontsheet: empty table; TitlePage: no header row found; Context: empty table; Summary: empty table; Data Quality: empty table; 12WRA Definitions: empty table; Contacts: empty table"
     },
-    "nhs-england|maternity-and-breastfeeding|Breastfeeding 12 Week Risk Assessment 201617 GP|2016-17": {
-      "source": "nhs-england",
-      "area": "maternity-and-breastfeeding",
-      "dataset": "Breastfeeding 12 Week Risk Assessment 201617 GP",
-      "period": "2016-17",
-      "status": "ok",
-      "rows": 132008,
-      "rows_in": 16643,
-      "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2014/03/Breastfeeding-12-Week-Risk-Assessment-201617-GP.xlsx": "d4dee9b68ef90d2d341a69200dbdbd81606cf3cc857499c8adf94e203e172898"
-      },
-      "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2014/03/Breastfeeding-12-Week-Risk-Assessment-201617-GP.xlsx"
-      ],
-      "file_sha256": [
-        "d4dee9b68ef90d2d341a69200dbdbd81606cf3cc857499c8adf94e203e172898"
-      ],
-      "note": "Frontsheet: empty table"
-    },
-    "nhs-england|maternity-and-breastfeeding|Breastfeeding 201617 Q4|2016-17": {
+    "nhs-england|maternity-and-breastfeeding|Breastfeeding 201617 Q4|2016-17 Q4": {
       "source": "nhs-england",
       "area": "maternity-and-breastfeeding",
       "dataset": "Breastfeeding 201617 Q4",
-      "period": "2016-17",
+      "period": "2016-17 Q4",
       "status": "ok",
       "rows": 14472,
       "rows_in": 1162,
@@ -4067,41 +4053,41 @@
       ],
       "note": "Frontsheet: empty table; TitlePage: no header row found; Context: empty table; Summary: empty table; Data Quality: empty table; InitDefinitions: empty table; Contacts: empty table"
     },
-    "nhs-england|mental-health-community-teams-activity|MH Community Teams Activity 2016 17 Q3 oxeqf|2017-08": {
+    "nhs-england|mental-health-community-teams-activity|England Time Series 2019 20 Q3|2019-20 Q3": {
       "source": "nhs-england",
       "area": "mental-health-community-teams-activity",
-      "dataset": "MH Community Teams Activity 2016 17 Q3 oxeqf",
-      "period": "2017-08",
+      "dataset": "England Time Series 2019 20 Q3",
+      "period": "2019-20 Q3",
       "status": "ok",
-      "rows": 1667,
-      "rows_in": 278,
+      "rows": 273,
+      "rows_in": 39,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2017/08/MH-Community-Teams-Activity-2016-17-Q3-oxeqf-XLS-63KB.xlsx": "bcf05ad3fe22e9daf1eeea590a2ac352ac47aab3523ba8016dafce260d8b2a16"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/02/England-Time-Series-2019-20-Q3-XLS-16KB.xlsx": "1caab940caae4c6c781ab0fd41511a5e31495945dfd73d5cc19389132af5c52a"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2017/08/MH-Community-Teams-Activity-2016-17-Q3-oxeqf-XLS-63KB.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/02/England-Time-Series-2019-20-Q3-XLS-16KB.xlsx"
       ],
       "file_sha256": [
-        "bcf05ad3fe22e9daf1eeea590a2ac352ac47aab3523ba8016dafce260d8b2a16"
+        "1caab940caae4c6c781ab0fd41511a5e31495945dfd73d5cc19389132af5c52a"
       ],
       "note": ""
     },
-    "nhs-england|mental-health-community-teams-activity|MH Community Teams Activity 2016 17 Q4 xargy|2017-08": {
+    "nhs-england|mental-health-community-teams-activity|MH Community Teams Activity 2019 20 Q3|2019-20 Q3": {
       "source": "nhs-england",
       "area": "mental-health-community-teams-activity",
-      "dataset": "MH Community Teams Activity 2016 17 Q4 xargy",
-      "period": "2017-08",
+      "dataset": "MH Community Teams Activity 2019 20 Q3",
+      "period": "2019-20 Q3",
       "status": "ok",
-      "rows": 1661,
-      "rows_in": 277,
+      "rows": 3048,
+      "rows_in": 762,
       "files": {
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2017/08/MH-Community-Teams-Activity-2016-17-Q4-xargy-XLS-63KB.xlsx": "43206b49a66f437ff7fccdcf32a9b600fb802f81307a6986cedaa6a13153ee0b"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/02/MH-Community-Teams-Activity-2019-20-Q3-CSV-149KB.csv": "9b404eb97a578abf6282cbd0d2590ad4c930b3fe052301c9ad7be1e9b6e79228"
       },
       "source_urls": [
-        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2017/08/MH-Community-Teams-Activity-2016-17-Q4-xargy-XLS-63KB.xlsx"
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/02/MH-Community-Teams-Activity-2019-20-Q3-CSV-149KB.csv"
       ],
       "file_sha256": [
-        "43206b49a66f437ff7fccdcf32a9b600fb802f81307a6986cedaa6a13153ee0b"
+        "9b404eb97a578abf6282cbd0d2590ad4c930b3fe052301c9ad7be1e9b6e79228"
       ],
       "note": ""
     },
@@ -4596,6 +4582,652 @@
       ],
       "file_sha256": [
         "884478165b59cd3907b7c18b8d5b858a6dd5dc86ff933aa4ec364770e721c84b"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-league-table|2025-26 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-league-table",
+      "period": "2025-26 Q1",
+      "status": "ok",
+      "rows": 183,
+      "rows_in": 183,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2025/09/nhs-oversight-framework-non-acute-hospital-trust-league-table.csv": "70590f8c4bb8359fdc3780810c8ced8f1e029cbb2c15376528f094e635c84286"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2025/09/nhs-oversight-framework-non-acute-hospital-trust-league-table.csv"
+      ],
+      "file_sha256": [
+        "70590f8c4bb8359fdc3780810c8ced8f1e029cbb2c15376528f094e635c84286"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-league-table|2025-26 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-league-table",
+      "period": "2025-26 Q2",
+      "status": "ok",
+      "rows": 183,
+      "rows_in": 183,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2025/12/nhs-oversight-framework-non-acute-hospital-trust-league-table-q2.csv": "daa0ab709830b2e1b6cdab582c07ca67bab6b0c565aafe9649423d3364227871"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2025/12/nhs-oversight-framework-non-acute-hospital-trust-league-table-q2.csv"
+      ],
+      "file_sha256": [
+        "daa0ab709830b2e1b6cdab582c07ca67bab6b0c565aafe9649423d3364227871"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-league-table|2025-26 Q3": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-league-table",
+      "period": "2025-26 Q3",
+      "status": "ok",
+      "rows": 402,
+      "rows_in": 402,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/04/nhs-oversight-framework-acute-trust-league-table-q3-25-26-v2.csv": "fd146b9b567bfcd7d89be9fa2fc226f0e2359a6cf98c7c0af3c29aee5f9d2743"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/04/nhs-oversight-framework-acute-trust-league-table-q3-25-26-v2.csv"
+      ],
+      "file_sha256": [
+        "fd146b9b567bfcd7d89be9fa2fc226f0e2359a6cf98c7c0af3c29aee5f9d2743"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-league-table|2025-26 Q4": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-league-table",
+      "period": "2025-26 Q4",
+      "status": "ok",
+      "rows": 402,
+      "rows_in": 402,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-league-table.csv": "5095e48da0021345f1daf2d9512a4f16a80f36beb847902f5f3b582c050a9339"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-league-table.csv"
+      ],
+      "file_sha256": [
+        "5095e48da0021345f1daf2d9512a4f16a80f36beb847902f5f3b582c050a9339"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-league-table|2026-27 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-league-table",
+      "period": "2026-27 Q1",
+      "status": "ok",
+      "rows": 402,
+      "rows_in": 402,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/10/nhs-oversight-framework-acute-trust-league-table-q1-2026-27-v3.csv": "48b24e6bffa6fee9a3472569e1051db2befa335b057297f66eecd4a7a108b022"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/10/nhs-oversight-framework-acute-trust-league-table-q1-2026-27-v3.csv"
+      ],
+      "file_sha256": [
+        "48b24e6bffa6fee9a3472569e1051db2befa335b057297f66eecd4a7a108b022"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-league-table|2026-27 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-league-table",
+      "period": "2026-27 Q2",
+      "status": "ok",
+      "rows": 399,
+      "rows_in": 399,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-acute-trust-league-table.csv": "b828ab8fdd8022a68756bd59fd16d46a1892032e197c7710938d5c20d76ee0cd"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-acute-trust-league-table.csv"
+      ],
+      "file_sha256": [
+        "b828ab8fdd8022a68756bd59fd16d46a1892032e197c7710938d5c20d76ee0cd"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-trust-data|2025-26 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-trust-data",
+      "period": "2025-26 Q1",
+      "status": "ok",
+      "rows": 19216,
+      "rows_in": 19216,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-data.csv": "871ebb3d499fa1eb4c66ac25f9fc3426b0d0084ea41c6d4796e9bc59062e6c7f"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-data.csv"
+      ],
+      "file_sha256": [
+        "871ebb3d499fa1eb4c66ac25f9fc3426b0d0084ea41c6d4796e9bc59062e6c7f"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-trust-data|2025-26 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-trust-data",
+      "period": "2025-26 Q2",
+      "status": "ok",
+      "rows": 19172,
+      "rows_in": 19172,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-data.csv": "871ebb3d499fa1eb4c66ac25f9fc3426b0d0084ea41c6d4796e9bc59062e6c7f"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-data.csv"
+      ],
+      "file_sha256": [
+        "871ebb3d499fa1eb4c66ac25f9fc3426b0d0084ea41c6d4796e9bc59062e6c7f"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-trust-data|2025-26 Q3": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-trust-data",
+      "period": "2025-26 Q3",
+      "status": "ok",
+      "rows": 18904,
+      "rows_in": 18904,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-data.csv": "871ebb3d499fa1eb4c66ac25f9fc3426b0d0084ea41c6d4796e9bc59062e6c7f"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-data.csv"
+      ],
+      "file_sha256": [
+        "871ebb3d499fa1eb4c66ac25f9fc3426b0d0084ea41c6d4796e9bc59062e6c7f"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-trust-data|2025-26 Q4": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-trust-data",
+      "period": "2025-26 Q4",
+      "status": "ok",
+      "rows": 18894,
+      "rows_in": 18894,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-data.csv": "871ebb3d499fa1eb4c66ac25f9fc3426b0d0084ea41c6d4796e9bc59062e6c7f"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-acute-trust-data.csv"
+      ],
+      "file_sha256": [
+        "871ebb3d499fa1eb4c66ac25f9fc3426b0d0084ea41c6d4796e9bc59062e6c7f"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-trust-data|2026-27 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-trust-data",
+      "period": "2026-27 Q1",
+      "status": "ok",
+      "rows": 25842,
+      "rows_in": 25842,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-acute-trust-data.csv": "a19422850d9b00f85655021107937fb40f468e98feae571131b2351160811947"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-acute-trust-data.csv"
+      ],
+      "file_sha256": [
+        "a19422850d9b00f85655021107937fb40f468e98feae571131b2351160811947"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|acute-trust-trust-data|2026-27 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "acute-trust-trust-data",
+      "period": "2026-27 Q2",
+      "status": "ok",
+      "rows": 25797,
+      "rows_in": 25797,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-acute-trust-data.csv": "a19422850d9b00f85655021107937fb40f468e98feae571131b2351160811947"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-acute-trust-data.csv"
+      ],
+      "file_sha256": [
+        "a19422850d9b00f85655021107937fb40f468e98feae571131b2351160811947"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-league-table|2025-26 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-league-table",
+      "period": "2025-26 Q1",
+      "status": "ok",
+      "rows": 30,
+      "rows_in": 30,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2025/09/nhs-oversight-framework-ambulance-trust-league-table.csv": "0b7867bbce5e33377582fb1e6fd23b4eb5b901bef21b16fbf2af14b2d48b2746"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2025/09/nhs-oversight-framework-ambulance-trust-league-table.csv"
+      ],
+      "file_sha256": [
+        "0b7867bbce5e33377582fb1e6fd23b4eb5b901bef21b16fbf2af14b2d48b2746"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-league-table|2025-26 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-league-table",
+      "period": "2025-26 Q2",
+      "status": "ok",
+      "rows": 30,
+      "rows_in": 30,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2025/12/nhs-oversight-framework-ambulance-trust-league-table-q2.csv": "d3b98ca21ff8c3539bb87eb6d497bb014e3c8a88edec8d4c9c87b068cecd0171"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2025/12/nhs-oversight-framework-ambulance-trust-league-table-q2.csv"
+      ],
+      "file_sha256": [
+        "d3b98ca21ff8c3539bb87eb6d497bb014e3c8a88edec8d4c9c87b068cecd0171"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-league-table|2025-26 Q3": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-league-table",
+      "period": "2025-26 Q3",
+      "status": "ok",
+      "rows": 30,
+      "rows_in": 30,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/04/nhs-oversight-framework-ambulance-trust-league-table-q3-25-26-v2.csv": "13cea8eff96b0cff0c9faf64362543db7cc30f622fdc4164620d15a466c7aa56"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/04/nhs-oversight-framework-ambulance-trust-league-table-q3-25-26-v2.csv"
+      ],
+      "file_sha256": [
+        "13cea8eff96b0cff0c9faf64362543db7cc30f622fdc4164620d15a466c7aa56"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-league-table|2025-26 Q4": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-league-table",
+      "period": "2025-26 Q4",
+      "status": "ok",
+      "rows": 30,
+      "rows_in": 30,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-league-table.csv": "33dfd9f516fdee152fd81a802f783235627425a9e9064880df9182d6c15327f0"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-league-table.csv"
+      ],
+      "file_sha256": [
+        "33dfd9f516fdee152fd81a802f783235627425a9e9064880df9182d6c15327f0"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-league-table|2026-27 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-league-table",
+      "period": "2026-27 Q1",
+      "status": "ok",
+      "rows": 30,
+      "rows_in": 30,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/10/nhs-oversight-framework-ambulance-trust-league-table-q1-2026-27.csv": "e7410bfbe0503b1101d0fdf617c1b1429f33b94519503d4f1db29591dbdd03e2"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/10/nhs-oversight-framework-ambulance-trust-league-table-q1-2026-27.csv"
+      ],
+      "file_sha256": [
+        "e7410bfbe0503b1101d0fdf617c1b1429f33b94519503d4f1db29591dbdd03e2"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-league-table|2026-27 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-league-table",
+      "period": "2026-27 Q2",
+      "status": "ok",
+      "rows": 30,
+      "rows_in": 30,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-ambulance_trust_league_table.csv": "38cbdb3e767d2607546712457f8f5c70dbab2a3b7d34090783ad5bae5c7ff729"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-ambulance_trust_league_table.csv"
+      ],
+      "file_sha256": [
+        "38cbdb3e767d2607546712457f8f5c70dbab2a3b7d34090783ad5bae5c7ff729"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-trust-data|2025-26 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-trust-data",
+      "period": "2025-26 Q1",
+      "status": "ok",
+      "rows": 871,
+      "rows_in": 871,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-data.csv": "bbd6e47f0743e6a42a987e3c65ea3a9f4f829199d69574e2faae2dae7bb778d7"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-data.csv"
+      ],
+      "file_sha256": [
+        "bbd6e47f0743e6a42a987e3c65ea3a9f4f829199d69574e2faae2dae7bb778d7"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-trust-data|2025-26 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-trust-data",
+      "period": "2025-26 Q2",
+      "status": "ok",
+      "rows": 871,
+      "rows_in": 871,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-data.csv": "bbd6e47f0743e6a42a987e3c65ea3a9f4f829199d69574e2faae2dae7bb778d7"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-data.csv"
+      ],
+      "file_sha256": [
+        "bbd6e47f0743e6a42a987e3c65ea3a9f4f829199d69574e2faae2dae7bb778d7"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-trust-data|2025-26 Q3": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-trust-data",
+      "period": "2025-26 Q3",
+      "status": "ok",
+      "rows": 851,
+      "rows_in": 851,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-data.csv": "bbd6e47f0743e6a42a987e3c65ea3a9f4f829199d69574e2faae2dae7bb778d7"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-data.csv"
+      ],
+      "file_sha256": [
+        "bbd6e47f0743e6a42a987e3c65ea3a9f4f829199d69574e2faae2dae7bb778d7"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-trust-data|2025-26 Q4": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-trust-data",
+      "period": "2025-26 Q4",
+      "status": "ok",
+      "rows": 850,
+      "rows_in": 850,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-data.csv": "bbd6e47f0743e6a42a987e3c65ea3a9f4f829199d69574e2faae2dae7bb778d7"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-ambulance-trust-data.csv"
+      ],
+      "file_sha256": [
+        "bbd6e47f0743e6a42a987e3c65ea3a9f4f829199d69574e2faae2dae7bb778d7"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-trust-data|2026-27 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-trust-data",
+      "period": "2026-27 Q1",
+      "status": "ok",
+      "rows": 1211,
+      "rows_in": 1211,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-ambulance-trust-data.csv": "d6c21e6c1cae97d39d36c2a6a3fb0c12383a48910516039ede702b0e5933a509"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-ambulance-trust-data.csv"
+      ],
+      "file_sha256": [
+        "d6c21e6c1cae97d39d36c2a6a3fb0c12383a48910516039ede702b0e5933a509"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|ambulance-trust-trust-data|2026-27 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "ambulance-trust-trust-data",
+      "period": "2026-27 Q2",
+      "status": "ok",
+      "rows": 1211,
+      "rows_in": 1211,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-ambulance-trust-data.csv": "d6c21e6c1cae97d39d36c2a6a3fb0c12383a48910516039ede702b0e5933a509"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-ambulance-trust-data.csv"
+      ],
+      "file_sha256": [
+        "d6c21e6c1cae97d39d36c2a6a3fb0c12383a48910516039ede702b0e5933a509"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-league-table|2025-26 Q3": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-league-table",
+      "period": "2025-26 Q3",
+      "status": "ok",
+      "rows": 183,
+      "rows_in": 183,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/04/nhs-oversight-framework-mental-health-and-community-trust-league-table-q3-25-26-v2.csv": "be25c4bcb79f4ab000f3e0e82cd4bb5001fcf377cee9f68f89381ac85920ea78"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/04/nhs-oversight-framework-mental-health-and-community-trust-league-table-q3-25-26-v2.csv"
+      ],
+      "file_sha256": [
+        "be25c4bcb79f4ab000f3e0e82cd4bb5001fcf377cee9f68f89381ac85920ea78"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-league-table|2025-26 Q4": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-league-table",
+      "period": "2025-26 Q4",
+      "status": "ok",
+      "rows": 183,
+      "rows_in": 183,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-league-table.csv": "d06dcf5e5f99f134fd27d195699e3b08b71ebabf04e562dd986da2927e89cbaf"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-league-table.csv"
+      ],
+      "file_sha256": [
+        "d06dcf5e5f99f134fd27d195699e3b08b71ebabf04e562dd986da2927e89cbaf"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-league-table|2026-27 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-league-table",
+      "period": "2026-27 Q1",
+      "status": "ok",
+      "rows": 174,
+      "rows_in": 174,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/10/nhs-oversight-framework-mental-health-and-community-trust-league-table-q1-2026-27.csv": "2752465fb65e6ba906c7d21474e54eb506fe0185896d54d8b02bd64cb1a3ac71"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/10/nhs-oversight-framework-mental-health-and-community-trust-league-table-q1-2026-27.csv"
+      ],
+      "file_sha256": [
+        "2752465fb65e6ba906c7d21474e54eb506fe0185896d54d8b02bd64cb1a3ac71"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-league-table|2026-27 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-league-table",
+      "period": "2026-27 Q2",
+      "status": "ok",
+      "rows": 174,
+      "rows_in": 174,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-mental-health-and-community-trust-league-table.csv": "e88068c3899562e3054b23dc2465bd52426f67978f37ba71185b7f383fa1ced7"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-mental-health-and-community-trust-league-table.csv"
+      ],
+      "file_sha256": [
+        "e88068c3899562e3054b23dc2465bd52426f67978f37ba71185b7f383fa1ced7"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-trust-data|2025-26 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-trust-data",
+      "period": "2025-26 Q1",
+      "status": "ok",
+      "rows": 5569,
+      "rows_in": 5569,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-data.csv": "435ae98ca66f80359f69c52ff3a6962d7aa7e63ed203fc11fe10584824a41145"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-data.csv"
+      ],
+      "file_sha256": [
+        "435ae98ca66f80359f69c52ff3a6962d7aa7e63ed203fc11fe10584824a41145"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-trust-data|2025-26 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-trust-data",
+      "period": "2025-26 Q2",
+      "status": "ok",
+      "rows": 5628,
+      "rows_in": 5628,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-data.csv": "435ae98ca66f80359f69c52ff3a6962d7aa7e63ed203fc11fe10584824a41145"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-data.csv"
+      ],
+      "file_sha256": [
+        "435ae98ca66f80359f69c52ff3a6962d7aa7e63ed203fc11fe10584824a41145"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-trust-data|2025-26 Q3": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-trust-data",
+      "period": "2025-26 Q3",
+      "status": "ok",
+      "rows": 5511,
+      "rows_in": 5511,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-data.csv": "435ae98ca66f80359f69c52ff3a6962d7aa7e63ed203fc11fe10584824a41145"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-data.csv"
+      ],
+      "file_sha256": [
+        "435ae98ca66f80359f69c52ff3a6962d7aa7e63ed203fc11fe10584824a41145"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-trust-data|2025-26 Q4": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-trust-data",
+      "period": "2025-26 Q4",
+      "status": "ok",
+      "rows": 5496,
+      "rows_in": 5496,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-data.csv": "435ae98ca66f80359f69c52ff3a6962d7aa7e63ed203fc11fe10584824a41145"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/06/nhs-oversight-framework-mental-health-and-community-trust-data.csv"
+      ],
+      "file_sha256": [
+        "435ae98ca66f80359f69c52ff3a6962d7aa7e63ed203fc11fe10584824a41145"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-trust-data|2026-27 Q1": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-trust-data",
+      "period": "2026-27 Q1",
+      "status": "ok",
+      "rows": 10003,
+      "rows_in": 10003,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-mental-health-and-community-trust-data.csv": "2b3a69f4c73a4eb905370b8a2768bdb3d26b1998347ba4c734220c661cc0b1cb"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-mental-health-and-community-trust-data.csv"
+      ],
+      "file_sha256": [
+        "2b3a69f4c73a4eb905370b8a2768bdb3d26b1998347ba4c734220c661cc0b1cb"
+      ],
+      "note": ""
+    },
+    "nhs-oversight-framework|nhs-oversight-framework|mental-health-and-community-trust-trust-data|2026-27 Q2": {
+      "source": "nhs-oversight-framework",
+      "area": "nhs-oversight-framework",
+      "dataset": "mental-health-and-community-trust-trust-data",
+      "period": "2026-27 Q2",
+      "status": "ok",
+      "rows": 10042,
+      "rows_in": 10042,
+      "files": {
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-mental-health-and-community-trust-data.csv": "2b3a69f4c73a4eb905370b8a2768bdb3d26b1998347ba4c734220c661cc0b1cb"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-mental-health-and-community-trust-data.csv"
+      ],
+      "file_sha256": [
+        "2b3a69f4c73a4eb905370b8a2768bdb3d26b1998347ba4c734220c661cc0b1cb"
       ],
       "note": ""
     },
@@ -8201,11 +8833,11 @@
       ],
       "note": "Cover: no header row found"
     },
-    "ukhsa|nhs-population-screening-kpis|ukhsa-screening-kpis|2026-27": {
+    "ukhsa|nhs-population-screening-kpis|ukhsa-screening-kpis|2026-27 Q1": {
       "source": "ukhsa",
       "area": "nhs-population-screening-kpis",
       "dataset": "ukhsa-screening-kpis",
-      "period": "2026-27",
+      "period": "2026-27 Q1",
       "status": "ok",
       "rows": 12739,
       "rows_in": 528,
