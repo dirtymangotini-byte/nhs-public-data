@@ -852,6 +852,16 @@ def test_compare_state_detects_changes_and_regressions():
                 "rows": 50,
                 "files": {"https://x/beds.csv": "sha2"},
             },
+            "nhs-england|weekly|weekly|2026-11": {
+                "status": "ok",
+                "rows": 10,
+                "files": {"https://x/weekly-old.csv": "sha3"},
+            },
+            "nhs-england|retired|retired|2026-09": {
+                "status": "ok",
+                "rows": 10,
+                "files": {"https://x/retired.csv": "sha4"},
+            },
         },
     }
     current = {
@@ -867,6 +877,11 @@ def test_compare_state_detects_changes_and_regressions():
                 "rows": 0,
                 "files": {},
             },
+            "nhs-england|weekly|weekly|2026-12": {
+                "status": "ok",
+                "rows": 10,
+                "files": {"https://x/weekly-new.csv": "sha5"},
+            },
         },
     }
     changes = compare_state(previous, current)
@@ -875,6 +890,11 @@ def test_compare_state_detects_changes_and_regressions():
     reasons = [item["reason"] for item in changes["regressions"]]
     assert any("dropped" in reason for reason in reasons)
     assert any("now failed" in reason for reason in reasons)
+    assert any("retired|retired" in item["dataset"] for item in changes["regressions"])
+    assert not any("weekly|weekly" in item["dataset"] for item in changes["regressions"])
+    assert [item["dataset"] for item in changes["superseded_datasets"]] == [
+        "nhs-england|weekly|weekly|2026-11"
+    ]
 
 
 def test_state_manifest_and_writer(tmp_path):
