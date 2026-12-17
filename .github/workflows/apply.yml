@@ -1,0 +1,25 @@
+name: Apply regression rollover fix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply patch
+        run: |
+          echo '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' | base64 -d | gunzip | git apply -
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nhs_public_data/report.py tests/test_discovery.py
+          git commit -m "Treat period rollovers as superseded datasets, not regressions"
+          git push
