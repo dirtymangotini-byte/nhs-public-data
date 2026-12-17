@@ -1,6 +1,8 @@
 import io
 import zipfile
 
+import pytest
+
 from nhs_public_data.normalize import (
     SCHEMA_COLUMNS,
     RowContext,
@@ -212,20 +214,41 @@ def test_zip_xlsx_member_is_parsed(tmp_path):
     assert emitted[0]["value"] == "4"
 
 
-def test_process_file_max_rows_stops_early(tmp_path):
-    path = tmp_path / "sample.csv"
-    path.write_text(
-        "Org Code,Org Name,Value\n"
-        + "".join(f"R{i:03d},Trust {i},{i}\n" for i in range(1, 21)),
-        encoding="utf-8",
-    )
+def test_xlsx_with_broken_print_titles_name_is_parsed(tmp_path):
+    from openpyxl import Workbook, load_workbook
+
+    workbook = Workbook()
+    sheet = workbook.active
+    sheet.title = "Data"
+    sheet.append(["Org Code", "Org Name", "Value"])
+    sheet.append(["R1A", "Alpha", 4])
+    buffer = io.BytesIO()
+    workbook.save(buffer)
+    workbook.close()
+    broken_xml = '<definedNames><definedName name="_xlnm.Print_Titles" localSheetId="0">#N/A</definedName></definedNames>'
+    patched = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(buffer.getvalue())) as source, zipfile.ZipFile(
+        patched, "w", zipfile.ZIP_DEFLATED
+    ) as target:
+        for info in source.infolist():
+            payload = source.read(info)
+            if info.filename == "xl/workbook.xml":
+                xml = payload.decode("utf-8")
+                if "<calcPr" in xml:
+                    xml = xml.replace("<calcPr", broken_xml + "<calcPr", 1)
+                else:
+                    xml = xml.replace("</workbook>", broken_xml + "</workbook>")
+                payload = xml.encode("utf-8")
+            target.writestr(info, payload)
+    path = tmp_path / "broken.xlsx"
+    path.write_bytes(patched.getvalue())
+    with pytest.raises(ValueError):
+        load_workbook(path, read_only=True, data_only=True)
     emitted = []
-    result = process_file(path, context(), emitted.append, max_rows=5)
+    result = process_file(path, context(), emitted.append)
     assert result.error is None
-    assert result.rows_out == 5
-    assert result.capped is True
-    assert len(emitted) == 5
-    assert any("per-file row limit of 5" in note for note in result.notes)
+    assert result.rows_out == 1
+    assert emitted[0]["value"] == "4"
 
 
 def test_large_csv_field_is_accepted(tmp_path):

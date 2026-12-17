@@ -337,12 +337,9 @@ def markdown_report(report: dict[str, object]) -> str:
             f"{digital.get('series_failed', 0)} failed; "
             f"blocked files: {_fmt(digital.get('files_blocked', 0))}"
         )
-        if digital.get("file_row_cap"):
-            lines.append(
-                f"- Per-file tidy row cap: {_fmt(digital.get('file_row_cap', 0))} rows; "
-                f"files capped: {_fmt(digital.get('files_capped', 0))}; "
-                f"file-size guard: {digital.get('file_size_guard_mb')} MB"
-            )
+        lines.append(
+            f"- No row cap; file-size guard: {digital.get('file_size_guard_mb')} MB"
+        )
         if digital.get("work_areas"):
             lines.append("")
             lines.append("| Work area | Series | With rows | Datasets/files | Rows |")
@@ -392,7 +389,6 @@ def markdown_report(report: dict[str, object]) -> str:
     lines.append(f"- Empty or skipped datasets: {_fmt(summary.get('datasets_not_ok', 0))}")
     lines.append(f"- Failed files: {_fmt(summary.get('files_failed', 0))}")
     lines.append(f"- Blocked files: {_fmt(summary.get('files_blocked', 0))}")
-    lines.append(f"- Files at the per-file row cap: {_fmt(summary.get('files_capped', 0))}")
     lines.append(f"- Files with no numeric values: {_fmt(summary.get('files_empty', 0))}")
     lines.append(f"- Files over the size guard: {_fmt(summary.get('files_skipped_oversize', 0))}")
     lines.append(f"- Files without a published period: {_fmt(summary.get('files_skipped_no_period', 0))}")

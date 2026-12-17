@@ -1074,7 +1074,6 @@ def collect(
             )
         )
         max_mb = collector.options.nhs_digital_max_file_mb
-        max_rows = int(collector.options.nhs_digital_file_row_cap or 0) or None
         for item in pending:
             series_entry = item["series"]
             assert isinstance(series_entry, dict)
@@ -1205,24 +1204,6 @@ def collect(
                     }
                 )
             file_entry["download_route"] = route
-            if collector.cap_reached("nhs-digital"):
-                note = "source row cap reached; raw file downloaded, rows not parsed"
-                file_entry.update(
-                    {"status": "skipped_row_cap", "note": note, "metrics": 0}
-                )
-                collector.record_file(
-                    source="nhs-digital",
-                    area=str(item["series_slug"]),
-                    dataset=str(item["dataset"]),
-                    period_label=str(item["period_label"]),
-                    url=url_file,
-                    area_url=str(item["edition_url"]),
-                    cached=cached,
-                    status="empty",
-                    note=note,
-                )
-                series_files_tmp.append((item["order"], file_entry))  # type: ignore[union-attr]
-                continue
             period = item["period"]
             context = RowContext(
                 source="nhs-digital",
@@ -1233,14 +1214,12 @@ def collect(
                 sha256=cached.sha256,
                 fetched_at=cached.fetched_at,
             )
-            result = process_file(cached.path, context, collector.emit, max_rows=max_rows)
+            result = process_file(cached.path, context, collector.emit)
             rows_total += result.rows_out
             if result.error:
                 status = "partial" if result.rows_out else "failed"
             elif result.rows_out == 0:
                 status = "empty"
-            elif result.capped:
-                status = "capped"
             else:
                 status = "ok"
             note = "; ".join(result.notes)
@@ -1259,7 +1238,6 @@ def collect(
                     "metrics": len(result.metrics),
                     "note": note,
                     "error": result.error,
-                    "capped": bool(result.capped),
                 }
             )
             collector.record_file(
@@ -1271,7 +1249,7 @@ def collect(
                 area_url=str(item["edition_url"]),
                 cached=cached,
                 result=result,
-                status=status if status not in ("ok", "capped") else None,
+                status=status if status != "ok" else None,
                 note=note,
             )
             series_files_tmp.append((item["order"], file_entry))  # type: ignore[union-attr]
@@ -1327,9 +1305,7 @@ def collect(
     report["series_empty"] = sum(1 for entry in report_series if entry.get("status") == "empty")
     report["series_blocked"] = blocked_series
     report["files_blocked"] = sum(1 for item in all_files if item.get("blocked"))
-    report["files_capped"] = sum(1 for item in all_files if item.get("status") == "capped")
     report["files_empty"] = sum(1 for item in all_files if item.get("status") == "empty")
-    report["file_row_cap"] = int(collector.options.nhs_digital_file_row_cap or 0)
     report["file_size_guard_mb"] = float(collector.options.nhs_digital_max_file_mb)
     report["browser_requests"] = int(getattr(browser_obj, "requests_made", 0) or 0)
     proxy_pages = int(getattr(browser_obj, "proxy_pages", 0) or 0)
@@ -1362,11 +1338,7 @@ def collect(
         "other sources keep the plain HTTP fetcher."
     )
     notes.append("Data is published under the Open Government Licence v3.0 (OGL).")
-    if max_rows:
-        notes.append(
-            f"Per-file tidy row cap: {max_rows:,} rows; no source row cap. "
-            f"{report['files_capped']} file(s) reached the per-file cap."
-        )
+    notes.append("No source row cap and no per-file row cap.")
     if fallback_downloads:
         notes.append(
             f"{len(fallback_downloads)} file(s) were downloaded through the plain "

@@ -217,19 +217,15 @@ every other source keeps plain HTTP.
   1024 MB (1 GiB) by default (`--nhs-digital-max-file-mb`), so the six largest
   files on the current editions (up to 777 MB) are downloaded; other sources
   keep the shared 50 MB guard (`--max-file-mb`). XLSX workbooks are opened with
-  openpyxl; ZIP archives are read for both CSV and XLSX members. CSV field
-  size is raised above the Python default 128 KiB so tables with long
-  free-text fields parse without a field-size error.
-  - **Row cap:** there is no NHS Digital source row cap. Each NHS Digital file
-    has a stated per-file tidy row cap of **1,000,000 rows** by default
-    (`--nhs-digital-file-row-cap`; 0 = no cap). Parsing stops at the cap and
-    the file is marked `capped` with the note "stopped at the per-file row
-    limit of 1,000,000; rest of file not parsed". All files on the latest
-    editions are attempted, sorted smallest first; a capped file never blocks
-    another file. An uncapped probe of 52 of the 58 gap files produced
-    37,251,438 rows and the six largest files were much larger still, so the
-    per-file cap keeps the snapshot and run bounded while every file reaches
-    the tidy layer. Any cell that is blank, a marker or not a number is
+  openpyxl; ZIP archives are read for both CSV and XLSX members. If a
+  published XLSX has an error-valued defined name such as `#N/A` in
+  `Print_Titles` or `Print_Area`, the collector retries with only those broken
+  name entries removed; cell values are unchanged. CSV field size is raised
+  above the Python default 128 KiB so tables with long free-text fields parse
+  without a field-size error.
+  - **Row cap:** there is no NHS Digital source row cap and no per-file row
+    cap. Every row in every file on the latest editions is parsed and written
+    to the tidy layer. Any cell that is blank, a marker or not a number is
     recorded as a gap, never filled in. A column whose name is numeric (for
     example `COVERAGE_COUNT`) is treated as a metric when it has numbers even
     if most cells are markers such as `*`. A file with no readable metric
@@ -261,10 +257,6 @@ every other source keeps plain HTTP.
     blocked and the direct Playwright attempt still runs first each time.
   - Files above the 1024 MB NHS Digital file guard are skipped and listed as
     `skipped_oversize` (none on the current editions; the largest is 777 MB).
-  - Files that reach the per-file cap (1,000,000 tidy rows) are listed as
-    `capped` with the cap note. The largest files are partially parsed by
-    design; the cap is stated per file and no value is guessed. Rows beyond
-    the cap are an honest gap in `data/report.json` / `data/report.md`.
   - Some old or discontinued series have no data files on the NHS Digital
     edition page. The monthly A&E attendances and emergency admissions series
     moved to NHS England: its NHS Digital edition page links to
@@ -286,8 +278,7 @@ every other source keeps plain HTTP.
   - The `2019_12_Dec.zip` archive on the Practice Level Prescribing edition
     contains a second copy of `T201912PDPI BNFT.csv` (same CSV as the
     standalone link) plus address and chemical reference CSVs; both file URLs
-    are parsed and capped separately, so this table appears from two source
-    URLs.
+    are parsed separately, so this table appears from two source URLs.
   - If Chromium cannot start (for example Playwright is not installed or the
     browser cannot launch), the source is reported as `failed` with the exact
     launch error and each series is listed as blocked with that reason.

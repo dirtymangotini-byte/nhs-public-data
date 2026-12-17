@@ -300,7 +300,6 @@ class TableResult:
     metrics: set[str] = field(default_factory=set)
     ignored_columns: list[str] = field(default_factory=list)
     skipped_reason: str | None = None
-    capped: bool = False
 
     def add_gap(self, reason: str, count: int = 1) -> None:
         self.gaps[reason] = self.gaps.get(reason, 0) + count
@@ -317,14 +316,11 @@ class FileResult:
     ignored_columns: list[str] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
     error: str | None = None
-    capped: bool = False
 
     def merge(self, result: TableResult) -> None:
         self.tables += 1
         self.rows_in += result.rows_in
         self.rows_out += result.rows_out
-        if result.capped:
-            self.capped = True
         for key, value in result.gaps.items():
             self.gaps[key] = self.gaps.get(key, 0) + value
         self.metrics.update(result.metrics)
@@ -417,14 +413,8 @@ def process_table(
     profile_rows: int = 250,
     keep_periods: set[str] | None = None,
     use_context_period: bool = False,
-    max_rows: int | None = None,
 ) -> TableResult:
-    """Turn one table into tidy long rows, streaming where possible.
-
-    ``max_rows`` stops reading the table once that many tidy rows have been
-    emitted. It is a per-file cap chosen by the caller and reported as a gap;
-    it never fills in or guesses values.
-    """
+    """Turn one table into tidy long rows, streaming where possible."""
     result = TableResult(table=table_name)
     iterator = iter(rows)
     header_buffer: list[list[object]] = []
@@ -613,9 +603,6 @@ def process_table(
             dimensions["sheet"] = table_name
         dims_json = json.dumps(dimensions, ensure_ascii=False, sort_keys=True, separators=(",", ":")) if dimensions else ""
         for index in metric_columns:
-            if max_rows is not None and result.rows_out >= max_rows:
-                result.capped = True
-                return
             raw_value = _cell(row, index)
             number = parse_number(raw_value)
             if number is None:
@@ -662,16 +649,11 @@ def process_table(
                 result.metrics.add(metric_name)
 
     for row in data_buffer:
-        if result.capped:
-            break
         handle(row)
-    if not result.capped:
-        for row in iterator:
-            if result.capped:
-                break
-            if not _row_filled(row):
-                continue
-            handle(row)
+    for row in iterator:
+        if not _row_filled(row):
+            continue
+        handle(row)
     return result
 
 
@@ -686,10 +668,66 @@ def iter_csv_rows(stream: io.TextIOBase) -> Iterator[list[object]]:
         yield row
 
 
-def iter_xlsx_tables(path: Path):
+BROKEN_DEFINED_NAME_RE = re.compile(
+    rb"<(?:[A-Za-z_][\w.-]*:)?definedName\b[^>]*>\s*#[^<]*</(?:[A-Za-z_][\w.-]*:)?definedName>"
+)
+
+
+def _sanitize_xlsx_defined_names(data: bytes) -> bytes | None:
+    """Remove error-valued defined names that openpyxl cannot parse.
+
+    Some published workbooks contain a Print_Titles or Print_Area defined
+    name with a value such as #N/A. Excel ignores it, but openpyxl rejects the
+    whole workbook while reading names. Cell values do not use defined names,
+    so dropping only those broken entries is safe.
+    """
+    try:
+        with zipfile.ZipFile(io.BytesIO(data)) as archive:
+            if "xl/workbook.xml" not in archive.namelist():
+                return None
+            xml = archive.read("xl/workbook.xml")
+            cleaned = BROKEN_DEFINED_NAME_RE.sub(b"", xml)
+            if cleaned == xml:
+                return None
+            target = io.BytesIO()
+            with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as rebuilt:
+                for info in archive.infolist():
+                    payload = archive.read(info)
+                    if info.filename == "xl/workbook.xml":
+                        payload = cleaned
+                    rebuilt.writestr(info, payload)
+            return target.getvalue()
+    except (OSError, zipfile.BadZipFile):
+        return None
+
+
+def _load_workbook(source: Path | bytes):
+    """Open an XLSX workbook, retrying once with broken defined names removed."""
     from openpyxl import load_workbook
 
-    workbook = load_workbook(filename=path, read_only=True, data_only=True)
+    filename: Path | io.BytesIO
+    if isinstance(source, (bytes, bytearray)):
+        filename = io.BytesIO(source)
+    else:
+        filename = source
+    try:
+        return load_workbook(filename=filename, read_only=True, data_only=True)
+    except Exception as first_error:
+        try:
+            data = bytes(source) if isinstance(source, (bytes, bytearray)) else Path(source).read_bytes()
+        except OSError:
+            raise first_error
+        cleaned = _sanitize_xlsx_defined_names(data)
+        if cleaned is None:
+            raise
+        try:
+            return load_workbook(filename=io.BytesIO(cleaned), read_only=True, data_only=True)
+        except Exception:
+            raise first_error
+
+
+def iter_xlsx_tables(path: Path):
+    workbook = _load_workbook(path)
     try:
         for sheet in workbook.worksheets:
             # Some NHS England XLSX files declare dimension A1 even when the
@@ -807,12 +845,8 @@ def iter_zip_tables(path: Path):
                     )
                     yield Path(name).name, iter_csv_rows(stream), False
             elif lower.endswith(".xlsx"):
-                from openpyxl import load_workbook
-
                 data = archive.read(info)
-                workbook = load_workbook(
-                    filename=io.BytesIO(data), read_only=True, data_only=True
-                )
+                workbook = _load_workbook(data)
                 try:
                     sheets = list(workbook.worksheets)
                     include_sheet = len(sheets) > 1
@@ -829,32 +863,21 @@ def iter_zip_tables(path: Path):
                     workbook.close()
 
 
-def _note_row_cap(result: FileResult, max_rows: int) -> None:
-    if result.capped and not any("per-file row limit" in note for note in result.notes):
-        result.notes.append(
-            f"stopped at the per-file row limit of {max_rows:,}; rest of file not parsed"
-        )
-
-
 def process_file(
     path: Path,
     context: RowContext,
     emit: Callable[[dict[str, object]], None],
-    *,
-    max_rows: int | None = None,
 ) -> FileResult:
-    """Parse one downloaded file and emit tidy rows."""
+    """Parse one downloaded file and emit all tidy rows."""
     result = FileResult(path=str(path))
     suffix = path.suffix.lower()
     try:
         if suffix == ".csv":
             with path.open("r", encoding="utf-8-sig", errors="replace", newline="") as handle:
-                table = process_table("csv", iter_csv_rows(handle), context, emit, max_rows=max_rows)
+                table = process_table("csv", iter_csv_rows(handle), context, emit)
             result.merge(table)
-            _note_row_cap(result, max_rows or 0)
         elif suffix == ".zip":
             tables = 0
-            remaining = max_rows
             for table_name, rows, include_sheet in iter_zip_tables(path):
                 tables += 1
                 table = process_table(
@@ -863,26 +886,15 @@ def process_file(
                     context,
                     emit,
                     include_sheet=include_sheet,
-                    max_rows=remaining,
                 )
                 result.merge(table)
-                if remaining is not None:
-                    remaining -= table.rows_out
-                    if remaining <= 0:
-                        result.capped = True
-                if result.capped:
-                    _note_row_cap(result, max_rows or 0)
-                    break
             if tables == 0:
                 result.notes.append("zip file holds no CSV or XLSX member; not parsed")
         elif suffix == ".xlsx":
-            from openpyxl import load_workbook
-
-            workbook = load_workbook(filename=path, read_only=True, data_only=True)
+            workbook = _load_workbook(path)
             try:
                 sheets = list(workbook.worksheets)
                 include_sheet = len(sheets) > 1
-                remaining = max_rows
                 for sheet in sheets:
                     if hasattr(sheet, "reset_dimensions"):
                         sheet.reset_dimensions()
@@ -897,23 +909,14 @@ def process_file(
                         context,
                         emit,
                         include_sheet=include_sheet,
-                        max_rows=remaining,
                     )
                     result.merge(table)
-                    if remaining is not None:
-                        remaining -= table.rows_out
-                        if remaining <= 0:
-                            result.capped = True
-                    if result.capped:
-                        _note_row_cap(result, max_rows or 0)
-                        break
             finally:
                 workbook.close()
         elif suffix == ".ods":
             names = [sheet for kind, sheet, _ in iter_ods_events(path) if kind == "start"]
             include_sheet = len(names) > 1
             events = iter_ods_events(path)
-            remaining = max_rows
             for kind, sheet, values in events:
                 if kind != "start":
                     continue
@@ -931,16 +934,8 @@ def process_file(
                     context,
                     emit,
                     include_sheet=include_sheet,
-                    max_rows=remaining,
                 )
                 result.merge(table)
-                if remaining is not None:
-                    remaining -= table.rows_out
-                    if remaining <= 0:
-                        result.capped = True
-                if result.capped:
-                    _note_row_cap(result, max_rows or 0)
-                    break
         elif suffix == ".xls":
             try:
                 import xlrd
@@ -951,7 +946,6 @@ def process_file(
                 try:
                     sheets = workbook.sheets()
                     include_sheet = len(sheets) > 1
-                    remaining = max_rows
                     for sheet in sheets:
                         def rows(sheet=sheet):
                             for row_index in range(sheet.nrows):
@@ -973,16 +967,8 @@ def process_file(
                             context,
                             emit,
                             include_sheet=include_sheet,
-                            max_rows=remaining,
                         )
                         result.merge(table)
-                        if remaining is not None:
-                            remaining -= table.rows_out
-                            if remaining <= 0:
-                                result.capped = True
-                        if result.capped:
-                            _note_row_cap(result, max_rows or 0)
-                            break
                 finally:
                     workbook.release_resources()
         else:

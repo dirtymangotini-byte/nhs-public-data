@@ -169,7 +169,6 @@ def run(options: Options) -> dict[str, object]:
         "files_cached": collector.files_cached,
         "files_failed": files_failed,
         "files_blocked": sum(1 for item in files if item.get("blocked")),
-        "files_capped": file_statuses.get("capped", 0),
         "files_empty": file_statuses.get("empty", 0),
         "files_skipped_oversize": file_statuses.get("skipped_oversize", 0),
         "files_skipped_no_period": skipped_no_period,
@@ -283,7 +282,6 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital")
         sub.add_argument("--area-filter", default=None, help="only NHS England areas whose slug contains this text")
         sub.add_argument("--source-row-cap", action="append", default=None, metavar="SOURCE=ROWS", help="override a per-source row cap; repeat for more sources")
-        sub.add_argument("--nhs-digital-file-row-cap", type=int, default=1_000_000, help="tidy row cap per NHS Digital file (default 1,000,000; 0 = no cap)")
         sub.add_argument("--nhs-digital-max-file-mb", type=float, default=1024.0, help="file-size guard for NHS Digital downloads in MB (default 1024; 0 = no guard)")
         sub.add_argument("--no-nhs-digital-http-fallback", dest="nhs_digital_http_fallback", action="store_false", default=True, help="do not fall back to plain HTTP streaming for a failed NHS Digital file download")
         sub.add_argument("--raw-full-mb", type=float, default=1.0, help="commit raw files up to this size in full")
@@ -328,7 +326,6 @@ def main(argv: list[str] | None = None) -> int:
         sources=sources,
         area_filter=args.area_filter,
         source_row_caps=source_row_caps or None,
-        nhs_digital_file_row_cap=args.nhs_digital_file_row_cap,
         nhs_digital_max_file_mb=args.nhs_digital_max_file_mb,
         nhs_digital_http_fallback=args.nhs_digital_http_fallback,
         raw_full_max_mb=args.raw_full_mb,
