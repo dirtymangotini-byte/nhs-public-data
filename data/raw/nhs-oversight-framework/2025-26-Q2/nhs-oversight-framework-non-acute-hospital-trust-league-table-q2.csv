@@ -1,0 +1,62 @@
+﻿Quarter,Region,Trust_type,Trust_subtype,Trust_code,Trust_name,Average_score,Likely_range_of_average_score,Segment,Trust_in_financial_deficit,Rank,Likely_range_of_rank
+Q2 2025/26,East,Non-acute hospital trust,Community,RYV,Cambridgeshire Community Services NHS Trust,1.8,1.21 to 2.51,1.0,No,1.0,1 to 39
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RLY,North Staffordshire Combined Healthcare NHS Trust,1.8,1.43 to 2.24,1.0,No,1.0,1 to 22
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RRE,Midlands Partnership University NHS Foundation Trust,1.81,1.39 to 2.28,1.0,No,3.0,1 to 23
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Mental Health and Learning Disability,RXG,South West Yorkshire Partnership NHS Foundation Trust,1.82,1.43 to 2.21,1.0,No,4.0,1 to 21
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,RKL,West London NHS Trust,1.82,1.53 to 2.12,1.0,No,4.0,1 to 18
+Q2 2025/26,London,Non-acute hospital trust,Community,RYX,Central London Community Healthcare NHS Trust,1.84,1.41 to 2.3,1.0,No,6.0,1 to 24
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,RV3,Central and North West London NHS Foundation Trust,1.85,1.47 to 2.24,1.0,No,7.0,1 to 22
+Q2 2025/26,South East,Non-acute hospital trust,Community,RYY,Kent Community Health NHS Foundation Trust,1.91,1.4 to 2.57,1.0,No,8.0,1 to 41
+Q2 2025/26,South East,Non-acute hospital trust,Mental Health and Learning Disability,RWX,Berkshire Healthcare NHS Foundation Trust,1.92,1.45 to 2.45,1.0,No,9.0,1 to 36
+Q2 2025/26,North West,Non-acute hospital trust,Community,RY7,Wirral Community Health and Care NHS Foundation Trust,1.92,1.35 to 2.6,1.0,No,9.0,1 to 43
+Q2 2025/26,South East,Non-acute hospital trust,Mental Health and Learning Disability,RXY,Kent and Medway Mental Health NHS Trust,1.94,1.37 to 2.6,1.0,No,11.0,1 to 43
+Q2 2025/26,East,Non-acute hospital trust,Community,RY3,Norfolk Community Health and Care NHS Trust,1.99,1.52 to 2.45,1.0,No,12.0,1 to 37
+Q2 2025/26,Midlands,Non-acute hospital trust,Community,RY8,Derbyshire Community Health Services NHS Foundation Trust,2.02,1.44 to 2.62,1.0,No,13.0,1 to 44
+Q2 2025/26,South East,Non-acute hospital trust,Community,RDR,Sussex Community NHS Foundation Trust,2.05,1.61 to 2.47,1.0,No,14.0,2 to 37
+Q2 2025/26,South East,Non-acute hospital trust,Mental Health and Learning Disability,RNU,Oxford Health NHS Foundation Trust,2.06,1.67 to 2.48,1.0,No,15.0,3 to 38
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RP1,Northamptonshire Healthcare NHS Foundation Trust,2.07,1.55 to 2.63,2.0,No,16.0,2 to 44
+Q2 2025/26,Midlands,Non-acute hospital trust,Community,R1D,Shropshire Community Health NHS Trust,2.11,1.61 to 2.61,2.0,No,17.0,3 to 43
+Q2 2025/26,South West,Non-acute hospital trust,Mental Health and Learning Disability,RDY,Dorset Healthcare University NHS Foundation Trust,2.15,1.73 to 2.58,2.0,No,18.0,5 to 42
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Mental Health and Learning Disability,RV9,Humber Teaching NHS Foundation Trust,2.21,1.73 to 2.72,2.0,No,19.0,5 to 47
+Q2 2025/26,South West,Non-acute hospital trust,Mental Health and Learning Disability,RTQ,Gloucestershire Health and Care NHS Foundation Trust,2.23,1.77 to 2.67,2.0,No,20.0,6 to 46
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RT5,Leicestershire Partnership NHS Trust,2.24,1.82 to 2.71,2.0,No,21.0,7 to 48
+Q2 2025/26,North West,Non-acute hospital trust,Mental Health and Learning Disability,RW4,Mersey Care NHS Foundation Trust,2.25,1.73 to 2.79,2.0,No,22.0,5 to 50
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,RQY,South West London and St George's Mental Health NHS Trust,2.29,1.88 to 2.65,2.0,No,23.0,8 to 45
+Q2 2025/26,South East,Non-acute hospital trust,Mental Health and Learning Disability,RXX,Surrey and Borders Partnership NHS Foundation Trust,2.32,1.77 to 2.93,2.0,No,24.0,6 to 54
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,RPG,Oxleas NHS Foundation Trust,2.34,1.78 to 2.92,2.0,No,25.0,6 to 54
+Q2 2025/26,East,Non-acute hospital trust,Mental Health and Learning Disability,RWR,Hertfordshire Partnership University NHS Foundation Trust,1.97,1.7 to 2.24,3.0,Yes,26.0,24 to 34
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Mental Health and Learning Disability,RXE,Rotherham Doncaster and South Humber NHS Foundation Trust,2.0,1.55 to 2.47,3.0,Yes,27.0,24 to 38
+Q2 2025/26,East,Non-acute hospital trust,Community,RY4,Hertfordshire Community NHS Trust,2.03,1.59 to 2.48,3.0,Yes,28.0,24 to 38
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,RAT,North East London NHS Foundation Trust,2.07,1.81 to 2.36,3.0,Yes,29.0,25 to 35
+Q2 2025/26,North West,Non-acute hospital trust,Community,RY2,Bridgewater Community Healthcare NHS Foundation Trust,2.2,1.54 to 2.94,3.0,Yes,30.0,24 to 54
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RP7,Lincolnshire Partnership NHS Foundation Trust,2.2,1.64 to 2.77,3.0,Yes,30.0,25 to 49
+Q2 2025/26,Midlands,Non-acute hospital trust,Community,R1A,Herefordshire and Worcestershire Health and Care NHS Trust,2.35,1.89 to 2.8,3.0,No,32.0,9 to 50
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,RWK,East London NHS Foundation Trust,2.36,1.97 to 2.73,3.0,No,33.0,11 to 48
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Mental Health and Learning Disability,RX3,"Tees, Esk and Wear Valleys NHS Foundation Trust",2.38,1.75 to 2.99,3.0,No,34.0,5 to 55
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,RV5,South London and Maudsley NHS Foundation Trust,2.4,1.84 to 2.95,3.0,No,35.0,8 to 54
+Q2 2025/26,South East,Non-acute hospital trust,Mental Health and Learning Disability,RW1,Hampshire and Isle of Wight Healthcare NHS Foundation Trust,2.41,1.94 to 2.88,3.0,No,36.0,11 to 53
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Mental Health and Learning Disability,RGD,Leeds and York Partnership NHS Foundation Trust,2.41,1.82 to 3.01,3.0,No,36.0,7 to 56
+Q2 2025/26,East,Non-acute hospital trust,Mental Health and Learning Disability,RT1,Cambridgeshire and Peterborough NHS Foundation Trust,2.48,2.02 to 2.9,3.0,No,38.0,13 to 53
+Q2 2025/26,North West,Non-acute hospital trust,Mental Health and Learning Disability,RT2,Pennine Care NHS Foundation Trust,2.49,1.83 to 3.16,3.0,No,39.0,7 to 59
+Q2 2025/26,East,Non-acute hospital trust,Mental Health and Learning Disability,R1L,Essex Partnership University NHS Foundation Trust,2.5,2.03 to 3.0,3.0,Yes,40.0,28 to 56
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RXM,Derbyshire Healthcare NHS Foundation Trust,2.55,1.97 to 3.08,3.0,No,41.0,12 to 57
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,G6V2S,North London NHS Foundation Trust,2.61,2.01 to 3.19,3.0,Yes,42.0,28 to 59
+Q2 2025/26,South West,Non-acute hospital trust,Mental Health and Learning Disability,RVN,Avon and Wiltshire Mental Health Partnership NHS Trust,2.62,2.04 to 3.18,3.0,No,43.0,14 to 59
+Q2 2025/26,North West,Non-acute hospital trust,Mental Health and Learning Disability,RXA,Cheshire and Wirral Partnership NHS Foundation Trust,2.64,2.02 to 3.24,3.0,No,44.0,14 to 60
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Mental Health and Learning Disability,RX4,"Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",2.69,2.09 to 3.22,4.0,No,45.0,17 to 59
+Q2 2025/26,Midlands,Non-acute hospital trust,Community,RY5,Lincolnshire Community Health Services NHS Trust,2.7,1.98 to 3.38,4.0,No,46.0,12 to 61
+Q2 2025/26,South West,Non-acute hospital trust,Mental Health and Learning Disability,RJ8,Cornwall Partnership NHS Foundation Trust,2.71,2.25 to 3.12,4.0,No,47.0,22 to 58
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Community,RY6,Leeds Community Healthcare NHS Trust,2.71,1.96 to 3.37,4.0,No,47.0,12 to 61
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RYG,Coventry and Warwickshire Partnership NHS Trust,2.73,2.06 to 3.33,4.0,Yes,49.0,29 to 60
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Care Trust,TAD,Bradford District Care NHS Foundation Trust,2.74,2.26 to 3.18,4.0,No,50.0,23 to 59
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RXT,Birmingham and Solihull Mental Health NHS Foundation Trust,2.76,2.21 to 3.31,4.0,No,51.0,21 to 60
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,TAJ,Black Country Healthcare NHS Foundation Trust,2.76,2.04 to 3.39,4.0,Yes,51.0,29 to 61
+Q2 2025/26,North East and Yorkshire,Non-acute hospital trust,Care Trust,TAH,Sheffield Health Partnership University NHS Foundation Trust,2.76,2.2 to 3.28,4.0,Yes,51.0,30 to 60
+Q2 2025/26,South West,Non-acute hospital trust,Mental Health and Learning Disability,RWV,Devon Partnership NHS Trust,2.78,2.08 to 3.38,4.0,No,54.0,16 to 61
+Q2 2025/26,North West,Non-acute hospital trust,Mental Health and Learning Disability,RW5,Lancashire & South Cumbria NHS Foundation Trust,2.83,2.33 to 3.32,4.0,Yes,55.0,32 to 60
+Q2 2025/26,Midlands,Non-acute hospital trust,Mental Health and Learning Disability,RHA,Nottinghamshire Healthcare NHS Foundation Trust,2.85,2.27 to 3.41,4.0,Yes,56.0,31 to 61
+Q2 2025/26,North West,Non-acute hospital trust,Mental Health and Learning Disability,RXV,Greater Manchester Mental Health NHS Foundation Trust,2.94,2.33 to 3.45,4.0,Yes,57.0,33 to 61
+Q2 2025/26,Midlands,Non-acute hospital trust,Community,RYW,Birmingham Community Healthcare NHS Foundation Trust,2.97,2.35 to 3.49,4.0,Yes,58.0,34 to 61
+Q2 2025/26,East,Non-acute hospital trust,Mental Health and Learning Disability,RMY,Norfolk and Suffolk NHS Foundation Trust,3.0,2.52 to 3.45,4.0,Yes,59.0,39 to 61
+Q2 2025/26,South East,Non-acute hospital trust,Mental Health and Learning Disability,RX2,Sussex Partnership NHS Foundation Trust,3.07,2.52 to 3.57,4.0,Yes,60.0,40 to 61
+Q2 2025/26,London,Non-acute hospital trust,Mental Health and Learning Disability,RNK,Tavistock and Portman NHS Foundation Trust,3.14,2.18 to 3.8,4.0,Yes,61.0,31 to 61

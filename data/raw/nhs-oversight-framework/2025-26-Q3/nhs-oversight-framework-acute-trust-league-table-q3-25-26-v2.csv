@@ -1,0 +1,135 @@
+﻿Quarter,Region,Trust_type,Trust_subtype,Trust_code,Trust_name,Average_score,Likely_range_of_average_score,Segment,Trust_in_financial_deficit,Rank,Likely_range_of_rank
+Q3 2025/26,London,Acute trust,Acute - Specialist,RPY,The Royal Marsden NHS Foundation Trust,1.29,1.06 to 1.58,1.0,No,1.0,1 to 8
+Q3 2025/26,East,Acute trust,Acute - Specialist,RGM,Royal Papworth Hospital NHS Foundation Trust,1.32,1.06 to 1.67,1.0,No,2.0,1 to 10
+Q3 2025/26,North West,Acute trust,Acute - Specialist,RBV,The Christie NHS Foundation Trust,1.36,1.07 to 1.72,1.0,No,3.0,1 to 11
+Q3 2025/26,London,Acute trust,Acute - Specialist,RAN,Royal National Orthopaedic Hospital NHS Trust,1.4,1.15 to 1.7,1.0,No,4.0,1 to 11
+Q3 2025/26,North West,Acute trust,Acute - Specialist,RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,1.48,1.06 to 2.03,1.0,No,5.0,1 to 18
+Q3 2025/26,London,Acute trust,Acute - Specialist,RP6,Moorfields Eye Hospital NHS Foundation Trust,1.58,1.16 to 2.05,1.0,No,6.0,1 to 19
+Q3 2025/26,North West,Acute trust,Acute - Specialist,REN,The Clatterbridge Cancer Centre NHS Foundation Trust,1.62,1.13 to 2.16,1.0,No,7.0,1 to 22
+Q3 2025/26,London,Acute trust,Acute - Teaching,RYJ,Imperial College Healthcare NHS Trust,1.66,1.36 to 1.99,1.0,No,8.0,3 to 18
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Large,RTF,Northumbria Healthcare NHS Foundation Trust,1.66,1.34 to 2.02,1.0,No,8.0,3 to 18
+Q3 2025/26,London,Acute trust,Acute - Teaching,RJ1,Guy's and St Thomas' NHS Foundation Trust,1.67,1.32 to 2.09,1.0,No,10.0,3 to 20
+Q3 2025/26,London,Acute trust,Acute - Teaching,RQM,Chelsea and Westminster Hospital NHS Foundation Trust,1.71,1.39 to 2.04,1.0,No,11.0,4 to 19
+Q3 2025/26,Midlands,Acute trust,Acute - Specialist,RRJ,The Royal Orthopaedic Hospital NHS Foundation Trust,1.76,1.34 to 2.2,1.0,No,12.0,3 to 23
+Q3 2025/26,North West,Acute trust,Acute - Specialist,RET,The Walton Centre NHS Foundation Trust,1.78,1.23 to 2.4,1.0,No,13.0,2 to 68
+Q3 2025/26,North West,Acute trust,Acute - Specialist,RBS,Alder Hey Children's NHS Foundation Trust,1.83,1.38 to 2.3,1.0,No,14.0,4 to 26
+Q3 2025/26,London,Acute trust,Acute - Teaching,RRV,University College London Hospitals NHS Foundation Trust,1.84,1.45 to 2.25,1.0,No,15.0,5 to 24
+Q3 2025/26,London,Acute trust,Acute - Teaching,R1K,London North West University Healthcare NHS Trust,1.85,1.51 to 2.19,1.0,No,16.0,6 to 23
+Q3 2025/26,South West,Acute trust,Acute - Teaching,RA7,University Hospitals Bristol and Weston NHS Foundation Trust,1.99,1.64 to 2.38,1.0,No,17.0,9 to 64
+Q3 2025/26,South West,Acute trust,Acute - Large,REF,Royal Cornwall Hospitals NHS Trust,2.01,1.61 to 2.43,1.0,No,18.0,8 to 72
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Medium,RVW,North Tees and Hartlepool NHS Foundation Trust,2.06,1.68 to 2.46,1.0,No,19.0,10 to 75
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Large,R0B,South Tyneside and Sunderland NHS Foundation Trust,2.06,1.66 to 2.48,1.0,No,19.0,9 to 76
+Q3 2025/26,East,Acute trust,Acute - Large,RWH,East and North Hertfordshire Teaching NHS Trust,2.13,1.78 to 2.5,2.0,No,21.0,13 to 79
+Q3 2025/26,East,Acute trust,Acute - Teaching,RGT,Cambridge University Hospitals NHS Foundation Trust,2.19,1.82 to 2.58,2.0,No,22.0,13 to 87
+Q3 2025/26,Midlands,Acute trust,Acute - Specialist,RL1,The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,2.19,1.53 to 2.89,2.0,No,22.0,7 to 113
+Q3 2025/26,South West,Acute trust,Acute - Multi-Service,RH5,Somerset NHS Foundation Trust,2.2,1.91 to 2.5,2.0,No,24.0,15 to 79
+Q3 2025/26,South West,Acute trust,Acute - Large,RVJ,North Bristol NHS Trust,2.3,1.92 to 2.69,2.0,No,25.0,16 to 97
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,2.32,1.95 to 2.7,2.0,No,26.0,16 to 98
+Q3 2025/26,London,Acute trust,Acute - Small,RAS,The Hillingdon Hospitals NHS Foundation Trust,2.35,2.05 to 2.65,2.0,No,27.0,19 to 93
+Q3 2025/26,South East,Acute trust,Acute - Large,RHW,Royal Berkshire NHS Foundation Trust,1.5,1.21 to 1.83,3.0,Yes,28.0,25 to 34
+Q3 2025/26,South East,Acute trust,Acute - Specialist,RPC,Queen Victoria Hospital NHS Foundation Trust,1.69,1.28 to 2.14,3.0,Yes,29.0,26 to 46
+Q3 2025/26,London,Acute trust,Acute - Teaching,RQX,Homerton Healthcare NHS Foundation Trust,1.7,1.38 to 2.06,3.0,Yes,30.0,26 to 42
+Q3 2025/26,South East,Acute trust,Acute - Medium,RA2,Royal Surrey NHS Foundation Trust,1.83,1.48 to 2.2,3.0,Yes,31.0,27 to 51
+Q3 2025/26,South East,Acute trust,Acute - Large,RWF,Maidstone and Tunbridge Wells NHS Trust,1.85,1.47 to 2.27,3.0,Yes,32.0,27 to 56
+Q3 2025/26,East,Acute trust,Acute - Teaching,RWG,West Hertfordshire Teaching Hospitals NHS Trust,1.9,1.58 to 2.23,3.0,Yes,33.0,28 to 54
+Q3 2025/26,London,Acute trust,Acute - Medium,RAX,Kingston and Richmond NHS Foundation Trust,1.91,1.56 to 2.3,3.0,Yes,34.0,28 to 58
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Large,RWY,Calderdale and Huddersfield NHS Foundation Trust,1.98,1.63 to 2.35,3.0,Yes,35.0,29 to 63
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Small,RCD,Harrogate and District NHS Foundation Trust,2.03,1.61 to 2.48,3.0,Yes,36.0,29 to 76
+Q3 2025/26,Midlands,Acute trust,Acute - Specialist,RQ3,Birmingham Women's and Children's NHS Foundation Trust,2.05,1.68 to 2.41,3.0,Yes,37.0,30 to 69
+Q3 2025/26,South West,Acute trust,Acute - Large,RTE,Gloucestershire Hospitals NHS Foundation Trust,2.07,1.65 to 2.53,3.0,Yes,38.0,29 to 82
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Specialist,RCU,Sheffield Children's NHS Foundation Trust,2.07,1.62 to 2.52,3.0,Yes,38.0,29 to 81
+Q3 2025/26,North West,Acute trust,Acute - Small,RMP,Tameside and Glossop Integrated Care NHS Foundation Trust,2.09,1.67 to 2.53,3.0,Yes,40.0,30 to 81
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Small,RFF,Barnsley Hospital NHS Foundation Trust,2.1,1.65 to 2.58,3.0,Yes,41.0,29 to 87
+Q3 2025/26,Midlands,Acute trust,Acute - Multi-Service,RLQ,Wye Valley NHS Trust,2.15,1.78 to 2.53,3.0,Yes,42.0,31 to 82
+Q3 2025/26,South East,Acute trust,Acute - Large,RXC,East Sussex Healthcare NHS Trust,2.16,1.78 to 2.56,3.0,Yes,43.0,31 to 84
+Q3 2025/26,South East,Acute trust,Acute - Teaching,RTH,Oxford University Hospitals NHS Foundation Trust,2.18,1.83 to 2.54,3.0,Yes,44.0,32 to 82
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,2.2,1.86 to 2.53,3.0,Yes,45.0,33 to 82
+Q3 2025/26,South East,Acute trust,Acute - Large,RDU,Frimley Health NHS Foundation Trust,2.2,1.81 to 2.57,3.0,Yes,45.0,32 to 85
+Q3 2025/26,North West,Acute trust,Acute - Medium,RWJ,Stockport NHS Foundation Trust,2.2,1.83 to 2.57,3.0,Yes,45.0,33 to 86
+Q3 2025/26,Midlands,Acute trust,Acute - Small,RLT,George Eliot Hospital NHS Trust,2.23,1.84 to 2.62,3.0,Yes,48.0,33 to 90
+Q3 2025/26,London,Acute trust,Acute - Multi-Service,RKE,Whittington Health NHS Trust,2.23,1.83 to 2.64,3.0,Yes,48.0,33 to 92
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Small,RCF,Airedale NHS Foundation Trust,2.26,1.9 to 2.64,3.0,Yes,50.0,34 to 92
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Small,RFR,The Rotherham NHS Foundation Trust,2.26,1.9 to 2.66,3.0,Yes,50.0,34 to 94
+Q3 2025/26,East,Acute trust,Acute - Medium,RC9,Bedfordshire Hospitals NHS Foundation Trust,2.27,1.9 to 2.61,3.0,Yes,52.0,35 to 90
+Q3 2025/26,London,Acute trust,Acute - Specialist,RP4,Great Ormond Street Hospital for Children NHS Foundation Trust,2.27,1.7 to 2.84,3.0,Yes,52.0,30 to 110
+Q3 2025/26,South East,Acute trust,Acute - Medium,RTK,Ashford and St Peter's Hospitals NHS Foundation Trust,2.28,1.93 to 2.64,3.0,Yes,54.0,35 to 92
+Q3 2025/26,South West,Acute trust,Acute - Large,RH8,Royal Devon University Healthcare NHS Foundation Trust,2.28,1.95 to 2.62,3.0,Yes,54.0,36 to 90
+Q3 2025/26,Midlands,Acute trust,Acute - Teaching,RJC,South Warwickshire University NHS Foundation Trust,2.29,1.94 to 2.65,3.0,Yes,56.0,36 to 93
+Q3 2025/26,London,Acute trust,Acute - Teaching,RJ7,St George's University Hospitals NHS Foundation Trust,2.29,1.97 to 2.59,3.0,Yes,56.0,37 to 88
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RAE,Bradford Teaching Hospitals NHS Foundation Trust,2.3,1.93 to 2.7,3.0,Yes,58.0,36 to 98
+Q3 2025/26,East,Acute trust,Acute - Large,RGN,North West Anglia NHS Foundation Trust,2.3,1.92 to 2.67,3.0,Yes,58.0,36 to 95
+Q3 2025/26,Midlands,Acute trust,Acute - Medium,RK5,Sherwood Forest Hospitals NHS Foundation Trust,2.31,1.88 to 2.76,3.0,Yes,60.0,34 to 103
+Q3 2025/26,Midlands,Acute trust,Acute - Small,RBK,Walsall Healthcare NHS Trust,2.32,1.93 to 2.73,3.0,Yes,61.0,35 to 100
+Q3 2025/26,London,Acute trust,Acute - Teaching,RAL,Royal Free London NHS Foundation Trust,2.33,2.03 to 2.62,3.0,Yes,62.0,40 to 90
+Q3 2025/26,South East,Acute trust,Acute - Multi-Service,RXQ,Buckinghamshire Healthcare NHS Trust,2.35,1.97 to 2.74,3.0,Yes,63.0,37 to 100
+Q3 2025/26,South East,Acute trust,Acute - Medium,RTP,Surrey and Sussex Healthcare NHS Trust,2.35,1.88 to 2.82,3.0,Yes,63.0,34 to 108
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Medium,RR7,Gateshead Health NHS Foundation Trust,2.36,1.96 to 2.76,3.0,Yes,65.0,37 to 103
+Q3 2025/26,North West,Acute trust,Acute - Teaching,R0A,Manchester University NHS Foundation Trust,2.36,2.07 to 2.64,3.0,No,65.0,19 to 93
+Q3 2025/26,South West,Acute trust,Acute - Small,RNZ,Salisbury NHS Foundation Trust,2.37,1.91 to 2.84,3.0,Yes,67.0,35 to 110
+Q3 2025/26,South West,Acute trust,Acute - Small,RBD,Dorset County Hospital NHS Foundation Trust,2.39,2.05 to 2.74,3.0,Yes,68.0,41 to 101
+Q3 2025/26,London,Acute trust,Acute - Large,RJ2,Lewisham and Greenwich NHS Trust,2.39,2.01 to 2.78,3.0,No,68.0,18 to 105
+Q3 2025/26,Midlands,Acute trust,Acute - Medium,RNA,The Dudley Group NHS Foundation Trust,2.39,2.01 to 2.76,3.0,Yes,68.0,39 to 103
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RTD,The Newcastle Upon Tyne Hospitals NHS Foundation Trust,2.39,2.01 to 2.77,3.0,No,68.0,18 to 103
+Q3 2025/26,East,Acute trust,Acute - Small,RGR,West Suffolk NHS Foundation Trust,2.39,2.01 to 2.78,3.0,Yes,68.0,39 to 104
+Q3 2025/26,South East,Acute trust,Acute - Teaching,RHM,University Hospital Southampton NHS Foundation Trust,2.43,1.99 to 2.88,3.0,Yes,73.0,38 to 112
+Q3 2025/26,London,Acute trust,Acute - Teaching,R1H,Barts Health NHS Trust,2.44,2.05 to 2.84,3.0,Yes,74.0,40 to 109
+Q3 2025/26,Midlands,Acute trust,Acute - Large,RXK,Sandwell and West Birmingham Hospitals NHS Trust,2.44,2.05 to 2.85,3.0,Yes,74.0,41 to 110
+Q3 2025/26,North West,Acute trust,Acute - Medium,RMC,Bolton NHS Foundation Trust,2.45,2.03 to 2.85,3.0,Yes,76.0,40 to 110
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RTR,South Tees Hospitals NHS Foundation Trust,2.46,2.16 to 2.72,3.0,Yes,77.0,47 to 100
+Q3 2025/26,North West,Acute trust,Acute - Large,RXR,East Lancashire Hospitals NHS Trust,2.47,2.06 to 2.87,3.0,Yes,78.0,41 to 112
+Q3 2025/26,East,Acute trust,Acute - Teaching,RD8,Milton Keynes University Hospital NHS Foundation Trust,2.47,2.1 to 2.87,3.0,No,78.0,20 to 111
+Q3 2025/26,Midlands,Acute trust,Acute - Medium,RXW,The Shrewsbury and Telford Hospital NHS Trust,2.47,1.97 to 2.98,3.0,Yes,78.0,38 to 119
+Q3 2025/26,Midlands,Acute trust,Acute - Teaching,RJE,University Hospitals of North Midlands NHS Trust,2.47,2.04 to 2.89,3.0,No,78.0,19 to 113
+Q3 2025/26,South East,Acute trust,Acute - Multi-Service,R1F,Isle of Wight NHS Trust,2.48,1.98 to 2.97,3.0,Yes,82.0,38 to 119
+Q3 2025/26,North West,Acute trust,Acute - Teaching,RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,2.49,2.08 to 2.89,3.0,Yes,83.0,42 to 114
+Q3 2025/26,South West,Acute trust,Acute - Multi-Service,RA9,Torbay and South Devon NHS Foundation Trust,2.49,2.09 to 2.88,3.0,Yes,83.0,43 to 113
+Q3 2025/26,South West,Acute trust,Acute - Medium,RN3,Great Western Hospitals NHS Foundation Trust,2.5,2.16 to 2.87,3.0,Yes,85.0,47 to 112
+Q3 2025/26,Midlands,Acute trust,Acute - Teaching,RRK,University Hospitals Birmingham NHS Foundation Trust,2.5,2.02 to 2.98,3.0,Yes,85.0,39 to 120
+Q3 2025/26,South West,Acute trust,Acute - Teaching,R0D,University Hospitals Dorset NHS Foundation Trust,2.51,2.15 to 2.89,3.0,No,87.0,21 to 114
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RR8,Leeds Teaching Hospitals NHS Trust,2.56,2.28 to 2.86,3.0,Yes,88.0,56 to 111
+Q3 2025/26,London,Acute trust,Acute - Teaching,RJZ,King's College Hospital NHS Foundation Trust,2.59,2.19 to 2.99,3.0,Yes,89.0,49 to 120
+Q3 2025/26,South East,Acute trust,Acute - Small,RN7,Dartford and Gravesham NHS Trust,2.61,2.21 to 3.02,3.0,Yes,90.0,51 to 122
+Q3 2025/26,East,Acute trust,Acute - Teaching,RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,2.62,2.15 to 3.09,3.0,Yes,91.0,47 to 126
+Q3 2025/26,Midlands,Acute trust,Acute - Teaching,RKB,University Hospitals Coventry and Warwickshire NHS Trust,2.63,2.25 to 2.99,3.0,Yes,92.0,54 to 120
+Q3 2025/26,London,Acute trust,Acute - Teaching,RVR,Epsom and St Helier University Hospitals NHS Trust,2.64,2.31 to 2.96,3.0,Yes,93.0,59 to 118
+Q3 2025/26,North West,Acute trust,Acute - Specialist,REP,Liverpool Women's NHS Foundation Trust,2.64,2.01 to 3.24,3.0,Yes,93.0,39 to 131
+Q3 2025/26,North West,Acute trust,Acute - Teaching,RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,2.66,2.25 to 3.05,3.0,Yes,95.0,54 to 124
+Q3 2025/26,East,Acute trust,Acute - Small,RQW,The Princess Alexandra Hospital NHS Trust,2.68,2.17 to 3.17,3.0,Yes,96.0,48 to 129
+Q3 2025/26,London,Acute trust,Acute - Medium,RJ6,Croydon Health Services NHS Trust,2.69,2.33 to 3.07,3.0,Yes,97.0,61 to 124
+Q3 2025/26,Midlands,Acute trust,Acute - Teaching,RTG,University Hospitals of Derby and Burton NHS Foundation Trust,2.69,2.33 to 3.03,3.0,Yes,97.0,60 to 122
+Q3 2025/26,London,Acute trust,Acute - Teaching,RF4,"Barking, Havering and Redbridge University Hospitals NHS Trust",2.71,2.27 to 3.15,4.0,Yes,99.0,56 to 128
+Q3 2025/26,Midlands,Acute trust,Acute - Large,RL4,The Royal Wolverhampton NHS Trust,2.71,2.35 to 3.07,4.0,Yes,99.0,63 to 125
+Q3 2025/26,Midlands,Acute trust,Acute - Teaching,RWE,University Hospitals of Leicester NHS Trust,2.71,2.28 to 3.14,4.0,Yes,99.0,56 to 128
+Q3 2025/26,East,Acute trust,Acute - Large,RDE,East Suffolk and North Essex NHS Foundation Trust,2.73,2.38 to 3.06,4.0,Yes,102.0,65 to 124
+Q3 2025/26,South West,Acute trust,Acute - Medium,RD1,Royal United Hospitals Bath NHS Foundation Trust,2.73,2.47 to 3.02,4.0,Yes,102.0,75 to 122
+Q3 2025/26,Midlands,Acute trust,Acute - Small,RNQ,Kettering General Hospital NHS Foundation Trust,2.76,2.31 to 3.2,4.0,Yes,104.0,60 to 130
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Multi-Service,RXP,County Durham and Darlington NHS Foundation Trust,2.78,2.45 to 3.1,4.0,Yes,105.0,74 to 126
+Q3 2025/26,North West,Acute trust,Acute - Teaching,RXL,Blackpool Teaching Hospitals NHS Foundation Trust,2.79,2.39 to 3.18,4.0,Yes,106.0,66 to 129
+Q3 2025/26,North West,Acute trust,Acute - Teaching,RWW,Warrington and Halton Teaching Hospitals NHS Foundation Trust,2.79,2.37 to 3.2,4.0,Yes,106.0,65 to 130
+Q3 2025/26,Midlands,Acute trust,Acute - Large,RWP,Worcestershire Acute Hospitals NHS Trust,2.79,2.49 to 3.12,4.0,Yes,106.0,77 to 127
+Q3 2025/26,Midlands,Acute trust,Acute - Large,RWD,United Lincolnshire Teaching Hospitals NHS Trust,2.8,2.42 to 3.16,4.0,Yes,109.0,71 to 129
+Q3 2025/26,Midlands,Acute trust,Acute - Small,RFS,Chesterfield Royal Hospital NHS Foundation Trust,2.81,2.37 to 3.24,4.0,Yes,110.0,65 to 131
+Q3 2025/26,South East,Acute trust,Acute - Large,RN5,Hampshire Hospitals NHS Foundation Trust,2.81,2.41 to 3.21,4.0,Yes,110.0,69 to 130
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RXF,Mid Yorkshire Teaching NHS Trust,2.82,2.34 to 3.27,4.0,Yes,112.0,62 to 131
+Q3 2025/26,North West,Acute trust,Acute - Teaching,REM,Liverpool University Hospitals NHS Foundation Trust,2.85,2.51 to 3.17,4.0,Yes,113.0,80 to 129
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Medium,RJL,Northern Lincolnshire and Goole NHS Foundation Trust,2.86,2.47 to 3.22,4.0,Yes,114.0,76 to 131
+Q3 2025/26,North West,Acute trust,Acute - Teaching,RM3,Northern Care Alliance NHS Foundation Trust,2.87,2.52 to 3.18,4.0,Yes,115.0,81 to 130
+Q3 2025/26,South East,Acute trust,Acute - Medium,RPA,Medway NHS Foundation Trust,2.88,2.5 to 3.25,4.0,Yes,116.0,78 to 131
+Q3 2025/26,North West,Acute trust,Acute - Medium,RRF,"Wrightington, Wigan and Leigh NHS Foundation Trust",2.89,2.56 to 3.18,4.0,Yes,117.0,85 to 130
+Q3 2025/26,North West,Acute trust,Acute - Small,RBT,Mid Cheshire Hospitals NHS Foundation Trust,2.92,2.49 to 3.33,4.0,Yes,118.0,78 to 133
+Q3 2025/26,South East,Acute trust,Acute - Large,RHU,Portsmouth Hospitals University NHS Trust,2.93,2.47 to 3.34,4.0,Yes,119.0,76 to 133
+Q3 2025/26,South West,Acute trust,Acute - Teaching,RK9,University Hospitals Plymouth NHS Trust,2.93,2.57 to 3.24,4.0,Yes,119.0,86 to 131
+Q3 2025/26,South East,Acute trust,Acute - Teaching,RYR,University Hospitals Sussex NHS Foundation Trust,2.95,2.61 to 3.27,4.0,Yes,121.0,89 to 132
+Q3 2025/26,North West,Acute trust,Acute - Small,RJR,Countess of Chester Hospital NHS Foundation Trust,2.98,2.58 to 3.37,4.0,Yes,122.0,86 to 133
+Q3 2025/26,North West,Acute trust,Acute - Small,RJN,East Cheshire NHS Trust,2.98,2.6 to 3.36,4.0,Yes,122.0,89 to 133
+Q3 2025/26,South East,Acute trust,Acute - Teaching,RVV,East Kent Hospitals University NHS Foundation Trust,3.0,2.51 to 3.44,4.0,Yes,124.0,80 to 134
+Q3 2025/26,North West,Acute trust,Acute - Teaching,RBL,Wirral University Teaching Hospital NHS Foundation Trust,3.0,2.68 to 3.31,4.0,Yes,124.0,95 to 133
+Q3 2025/26,Midlands,Acute trust,Acute - Medium,RNS,Northampton General Hospital NHS Trust,3.01,2.63 to 3.38,4.0,Yes,126.0,91 to 134
+Q3 2025/26,East,Acute trust,Acute - Teaching,RGP,James Paget University Hospitals NHS Foundation Trust,3.03,2.72 to 3.33,4.0,Yes,127.0,99 to 133
+Q3 2025/26,East,Acute trust,Acute - Large,RAJ,Mid and South Essex NHS Foundation Trust,3.05,2.54 to 3.54,4.0,Yes,128.0,83 to 134
+Q3 2025/26,North West,Acute trust,Acute - Teaching,RXN,Lancashire Teaching Hospitals NHS Foundation Trust,3.06,2.7 to 3.39,4.0,Yes,129.0,98 to 134
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Medium,RNN,North Cumbria Integrated Care NHS Foundation Trust,3.11,2.77 to 3.42,4.0,Yes,130.0,104 to 134
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,3.12,2.77 to 3.46,4.0,Yes,131.0,103 to 134
+Q3 2025/26,Midlands,Acute trust,Acute - Teaching,RX1,Nottingham University Hospitals NHS Trust,3.21,2.91 to 3.49,4.0,Yes,132.0,115 to 134
+Q3 2025/26,East,Acute trust,Acute - Small,RCX,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",3.22,2.82 to 3.58,4.0,Yes,133.0,108 to 134
+Q3 2025/26,North East and Yorkshire,Acute trust,Acute - Teaching,RWA,Hull University Teaching Hospitals NHS Trust,3.23,2.78 to 3.6,4.0,Yes,134.0,104 to 134

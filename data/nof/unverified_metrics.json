@@ -1,0 +1,2055 @@
+{
+  "generated_at": "2026-12-17T23:06:38Z",
+  "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+  "published_metric_ids": [
+    {
+      "metric_id": "OF0003",
+      "description": "Percentage of cases where a patient is waiting more than 52 weeks for elective treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "%",
+      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+    },
+    {
+      "metric_id": "OF0004",
+      "description": "Average time to answer 999 calls",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "seconds",
+      "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September cumulative 999 answer-time definition was evidenced, so it is not built."
+    },
+    {
+      "metric_id": "OF0008",
+      "description": "Percentage of referrals where the patient is waiting six weeks or longer for a test or procedure",
+      "domain": "Access to services",
+      "sub_domain": "Diagnostics",
+      "units": "%",
+      "reason": "NOF needs the main provider diagnostics waiting list; the pipeline's diagnostics area holds only 139 CDC test-type rows, and the reporting period is Sep-26. Required input is missing."
+    },
+    {
+      "metric_id": "OF0010",
+      "description": "Percentage of cases meeting the 28 day faster diagnosis standard",
+      "domain": "Access to services",
+      "sub_domain": "Cancer care",
+      "units": "%",
+      "reason": "Input exists in nhs-england/cancer-waiting-times, but the snapshot holds September 2026 monthly rows while NOF reports Q2 26/27; values differ (e.g. R0A local Sep 80.22 vs published 80.43), so period and definition alignment are not verified."
+    },
+    {
+      "metric_id": "OF0011",
+      "description": "Percentage of cases treated within 62 days of referral",
+      "domain": "Access to services",
+      "sub_domain": "Cancer care",
+      "units": "%",
+      "reason": "Input exists in nhs-england/cancer-waiting-times, but the snapshot holds September 2026 monthly rows while NOF reports Q2 26/27; the quarterly cohort/definition was not verified against published values."
+    },
+    {
+      "metric_id": "OF0013",
+      "description": "Percentage of A&E patients admitted, transferred or discharged within four hours of arrival",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "%",
+      "reason": "Input exists in nhs-england/ae-waiting-times-and-activity, but the provider activity snapshot is November 2026 while NOF Q2 2026/27 is Jul-Sep 2026. Period mismatch."
+    },
+    {
+      "metric_id": "OF0014",
+      "description": "Percentage of patients spending 12 hours or longer in an emergency department without being admitted, discharged or transferred",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "%",
+      "reason": "Input exists in nhs-england/ae-waiting-times-and-activity, but the provider activity snapshot is November 2026 while NOF Q2 2026/27 is Jul-Sep 2026. Period mismatch."
+    },
+    {
+      "metric_id": "OF0015",
+      "description": "Percentage of all ambulance incidents with an outcome of \"see and treat\" or \"hear and treat\"",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Outcomes",
+      "units": "%",
+      "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September hear-and-treat / see-and-treat definition was evidenced."
+    },
+    {
+      "metric_id": "OF0016",
+      "description": "Urgent crisis response within 24 hours",
+      "domain": "Patient safety",
+      "sub_domain": "High quality care",
+      "units": "%",
+      "reason": "Urgent crisis response within 24 hours is not held in the current snapshot (mental health community teams activity is historical); only 2 trusts publish this NOF metric. Required input is missing."
+    },
+    {
+      "metric_id": "OF0017",
+      "description": "Mean response time to category 2 calls",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "mins",
+      "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September category 2 mean response definition was evidenced."
+    },
+    {
+      "metric_id": "OF0023",
+      "description": "Percentage of cases where a patient is waiting 18 weeks or less for elective treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "%",
+      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+    },
+    {
+      "metric_id": "OF0025",
+      "description": "Average number of days from discharge ready date to actual discharge date (including zero days)",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effective flow and discharge",
+      "units": "days",
+      "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
+    },
+    {
+      "metric_id": "OF0028",
+      "description": "Percentage of ambulance patients conveyed to emergency departments",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effective out of hospital care",
+      "units": "%",
+      "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
+    },
+    {
+      "metric_id": "OF0029",
+      "description": "Percentage of people discharged from community mental health services with a paired outcome score recorded (children and young people)",
+      "domain": "Access to services",
+      "sub_domain": "Mental health care",
+      "units": "%",
+      "reason": "MHSDS paired-outcome cohort data are not held in the current local snapshot (no NHS Digital tidy parts) and the pipeline tables do not expose the NOF paired-outcome eligible discharge definition."
+    },
+    {
+      "metric_id": "OF0030",
+      "description": "Percentage of people discharged from community mental health services with a paired outcome score recorded (adult and older adult)",
+      "domain": "Access to services",
+      "sub_domain": "Mental health care",
+      "units": "%",
+      "reason": "MHSDS paired-outcome cohort data are not held in the current local snapshot (no NHS Digital tidy parts) and the pipeline tables do not expose the NOF paired-outcome eligible discharge definition."
+    },
+    {
+      "metric_id": "OF0036",
+      "description": "Percentage of total Children and Young People’s mental health waits for help that are over 104 weeks",
+      "domain": "Access to services",
+      "sub_domain": "Mental health care",
+      "units": "%",
+      "reason": "nhs-england/cyped-waiting-times holds only 802 rows and does not provide the NOF 104-week wait cohort for Sep-26/Q2 2026/27. Required input/definition mapping is missing."
+    },
+    {
+      "metric_id": "OF0041",
+      "description": "Annual change in the number of children and young people accessing NHS-funded MH services",
+      "domain": "Access to services",
+      "sub_domain": "Mental health care",
+      "units": "percentage points",
+      "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
+    },
+    {
+      "metric_id": "OF0043",
+      "description": "Mental health 14-day readmission rate",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Effective discharge",
+      "units": "%",
+      "reason": "MHSDS 14-day readmission cohort data are not held in the current local snapshot and the exact NOF readmission cohort is not exposed in the pipeline tables."
+    },
+    {
+      "metric_id": "OF0047",
+      "description": "NHS staff survey advocacy sub-score",
+      "domain": "Experience of care",
+      "sub_domain": "Experience",
+      "units": "out of 10",
+      "reason": "NHS Staff Survey data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0048",
+      "description": "Proportion of E. coli bacteraemia",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "rate",
+      "reason": "Published for earlier quarters (e.g. Jul 24-Jun 25), but the current UKHSA HCAI monthly tables cover Oct 2025-Oct 2026 and the Q2 2026/27 raw trust CSV does not include OF0048. No same-period input window."
+    },
+    {
+      "metric_id": "OF0057",
+      "description": "Urgent Community Response 2-hour performance",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effective out of hospital care",
+      "units": "%",
+      "reason": "Input exists in nhs-england/2-hour-urgent-community-response (monthly provider ratios Apr-Oct 2026), but OF0057 is not published in the 2026/27 Q1/Q2 trust CSVs and the last published NOF row is Q1 2025/26; no same-period published comparison is available."
+    },
+    {
+      "metric_id": "OF0060",
+      "description": "Percentage of inpatients referred to and seen by an in-house tobacco treatment service who make a supported attempt to stop smoking",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Preventing ill health",
+      "units": "%",
+      "reason": "Inpatient tobacco treatment service data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0061",
+      "description": "NHS Staff survey - raising concerns sub-score",
+      "domain": "Patient safety",
+      "sub_domain": "Safe culture",
+      "units": "out of 10",
+      "reason": "NHS Staff Survey data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0063",
+      "description": "Percentage of inpatients with >60 day length of stay",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effective flow and discharge",
+      "units": "%",
+      "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
+    },
+    {
+      "metric_id": "OF0077",
+      "description": "Percentage of intermediate care beds occupied by patients without criteria to reside",
+      "domain": "Experience of care",
+      "sub_domain": "Patient flow",
+      "units": "%",
+      "reason": "Input exists in nhs-england/intermediate-care, but the snapshot is November 2026 monthly while NOF reports Q2 2026/27; the tidy table also lacks trust-level codes for the required numerator/denominator. Period and structure do not align."
+    },
+    {
+      "metric_id": "OF0079",
+      "description": "Planned surplus/deficit",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance",
+      "units": "%",
+      "reason": "Finance plan/surplus data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0081",
+      "description": "Variance to plan year-to-date",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance",
+      "units": "%",
+      "reason": "Finance plan variance data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0082",
+      "description": "Sickness absence rate",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "%",
+      "reason": "The NHS staff sickness absence publication is not collected; the NHS Workforce Statistics snapshot (September 2026) contains no sickness absence measures."
+    },
+    {
+      "metric_id": "OF0084",
+      "description": "NHS staff survey engagement theme sub-score",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "out of 10",
+      "reason": "NHS Staff Survey data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0085",
+      "description": "Implied productivity level",
+      "domain": "Finance and productivity",
+      "sub_domain": "Productivity",
+      "units": "%",
+      "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
+    },
+    {
+      "metric_id": "OF0086",
+      "description": "Relative cost difference (National Cost Collection Index)",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Productivity",
+      "units": "%",
+      "reason": "National Cost Collection / relative cost data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0088",
+      "description": "Proportion of C. difficile infections",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "rate",
+      "reason": "Published for earlier quarters (e.g. Jul 24-Jun 25), but the current UKHSA HCAI monthly tables cover Oct 2025-Oct 2026 and the Q2 2026/27 raw trust CSV does not include OF0088. No same-period input window."
+    },
+    {
+      "metric_id": "OF0093",
+      "description": "Mean length of stay for adult acute and psychiatric intensive care unit patients",
+      "domain": "Experience of care",
+      "sub_domain": "Patient flow",
+      "units": "days",
+      "reason": "MHSDS length-of-stay cohort data are not held in the current local snapshot and the NOF adult acute/PICU definition is not exposed in the pipeline tables."
+    },
+    {
+      "metric_id": "OF0094",
+      "description": "Percentage of clinical trials set up within 90 days",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Innovation",
+      "units": "%",
+      "reason": "Clinical trials setup data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0095",
+      "description": "Mean length of stay for older adult acute mental health patients",
+      "domain": "Experience of care",
+      "sub_domain": "Patient flow",
+      "units": "days",
+      "reason": "MHSDS length-of-stay cohort data are not held in the current local snapshot and the NOF older adult definition is not exposed in the pipeline tables."
+    },
+    {
+      "metric_id": "OF0096",
+      "description": "Overall Data Quality Maturity Index",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Innovation",
+      "units": "index",
+      "reason": "Data Quality Maturity Index data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0101",
+      "description": "Percentage of frontline healthcare workers to receive a flu vaccination",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "%",
+      "reason": "Input exists in nhs-england/flu-vaccinations, but it is the 10 December 2026 cumulative snapshot while NOF reports 'To 08/11/26'; values differ (e.g. R0A local 46.88 vs published 39.3). Period mismatch."
+    },
+    {
+      "metric_id": "OF0102",
+      "description": "National Education and Training Survey overall experience sub-score",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "%",
+      "reason": "National Education and Training Survey data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF0106",
+      "description": "Difference between planned and actual 18 week performance",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "percentage points",
+      "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
+    },
+    {
+      "metric_id": "OF0113",
+      "description": "Adult acute and rehabilitation mental health, learning disability and autism discharges followed up within 72 hours",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Outcomes",
+      "units": "%",
+      "reason": "MHSDS 72-hour follow-up cohort data are not held in the current local snapshot and the NOF definition is not exposed in the pipeline tables."
+    },
+    {
+      "metric_id": "OF0116",
+      "description": "Delayed inductions rate",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Outcomes",
+      "units": "per 1,000 deliveries",
+      "reason": "No current maternity delayed-induction dataset with the NOF Q2 2026/27 denominator is held in the snapshot (maternity-and-breastfeeding is historical). Required input/definition mapping is missing."
+    },
+    {
+      "metric_id": "OF0120",
+      "description": "NHS staff standards sub-score",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "out of 10",
+      "reason": "NHS Staff Survey data are not collected by the pipeline."
+    },
+    {
+      "metric_id": "OF1003",
+      "description": "Percentage of patients waiting over 52 weeks for elective treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1005",
+      "description": "Percentage of patients waiting over 52 weeks for community services",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1010",
+      "description": "Percentage of patients with cancer diagnosed or ruled out within 28 days of an urgent referral",
+      "domain": "Access to services",
+      "sub_domain": "Cancer care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1011",
+      "description": "Percentage of patients treated for cancer within 62 days of referral",
+      "domain": "Access to services",
+      "sub_domain": "Cancer care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1013",
+      "description": "Percentage of emergency department attendances admitted, transferred or discharged within four hours",
+      "domain": "Access to services",
+      "sub_domain": "Urgent and emergency care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1014",
+      "description": "Percentage of emergency department attendances spending over 12 hours in the department",
+      "domain": "Access to services",
+      "sub_domain": "Urgent and emergency care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1016",
+      "description": "Percentage of patients in mental health crisis to receive face-to-face contact within 24 hours",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1017",
+      "description": "Average Category 2 ambulance response time",
+      "domain": "Access to services",
+      "sub_domain": "Urgent and emergency care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1020",
+      "description": "Number of MRSA bacteraemia cases (12 months)",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1023",
+      "description": "Percentage of cases where a patient is waiting 18 weeks or less for elective treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1025",
+      "description": "Average number of days from discharge ready date to actual discharge date (including zero days)",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effective flow and discharge",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1028",
+      "description": "Percentage of ambulance patients conveyed to emergency departments",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effective out of hospital care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1035",
+      "description": "CQC community mental health survey satisfaction rate",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Patient experience",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1041",
+      "description": "Annual change in the number of children and young people accessing NHS-funded MH services",
+      "domain": "Access to services",
+      "sub_domain": "Mental health care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1046",
+      "description": "Summary Hospital-level Mortality Indicator",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Patient experience",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1047",
+      "description": "NHS staff survey advocacy score",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Patient experience",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1048",
+      "description": "Proportion of E. coli bacteraemia",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1057",
+      "description": "Urgent Community Response 2-hour performance",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effective out of hospital care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1061",
+      "description": "NHS Staff survey - raising concerns sub-score",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1063",
+      "description": "Percentage of inpatients with >60 day length of stay",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effective flow and discharge",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1067",
+      "description": "CQC safe inspection",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1069",
+      "description": "CQC inpatient survey satisfaction rate",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Patient experience",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1079",
+      "description": "Planned surplus/deficit",
+      "domain": "Finance and productivity",
+      "sub_domain": "Finance",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1080",
+      "description": "Combined finance",
+      "domain": "Finance and productivity",
+      "sub_domain": "Finance",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1081",
+      "description": "Variance year-to-date to financial plan",
+      "domain": "Finance and productivity",
+      "sub_domain": "Finance",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1082",
+      "description": "Sickness absence rate",
+      "domain": "People and workforce",
+      "sub_domain": "Retention and culture",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1084",
+      "description": "NHS staff survey engagement theme sub-score",
+      "domain": "People and workforce",
+      "sub_domain": "Retention and culture",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1085",
+      "description": "Implied productivity level",
+      "domain": "Finance and productivity",
+      "sub_domain": "Productivity",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1086",
+      "description": "Relative difference in costs",
+      "domain": "Finance and productivity",
+      "sub_domain": "Productivity",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1088",
+      "description": "Proportion of C. difficile infections",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF1106",
+      "description": "Difference between planned and actual 18 week performance",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2001",
+      "description": "Percentage of cases where a patient is waiting less than 18 weeks for community treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2003",
+      "description": "Percentage of cases where a patient is waiting more than 52 weeks for elective treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2004",
+      "description": "Average time to answer 999 calls",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2005",
+      "description": "Percentage of cases where a patient is waiting more than 52 weeks for community treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2008",
+      "description": "Percentage of referrals where the patient is waiting six weeks or longer for a test or procedure",
+      "domain": "Access to services",
+      "sub_domain": "Diagnostics",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2010",
+      "description": "Percentage of cases meeting the 28 day faster diagnosis standard",
+      "domain": "Access to services",
+      "sub_domain": "Cancer care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2011",
+      "description": "Percentage of cases treated within 62 days of referral",
+      "domain": "Access to services",
+      "sub_domain": "Cancer care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2013",
+      "description": "Percentage of A&E patients admitted, transferred or discharged within four hours of arrival",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2014",
+      "description": "Percentage of patients spending 12 hours or longer in an emergency department without being admitted, discharged or transferred",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2015",
+      "description": "Percentage of all ambulance incidents with an outcome of \"see and treat\" or \"hear and treat\"",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Outcomes",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2016",
+      "description": "Urgent crisis response within 24 hours",
+      "domain": "Patient safety",
+      "sub_domain": "High quality care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2017",
+      "description": "Mean response time to category 2 calls",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2020",
+      "description": "Number of cases of MRSA in the last 12 months",
+      "domain": "Patient safety",
+      "sub_domain": "Safe outcomes",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2023",
+      "description": "Percentage of cases where a patient is waiting 18 weeks or less for elective treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2029",
+      "description": "Combined CYP and adult CMH paired outcome completeness",
+      "domain": "Access to services",
+      "sub_domain": "Mental health care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2035",
+      "description": "CQC community mental health survey satisfaction rate",
+      "domain": "Experience of care",
+      "sub_domain": "Experience",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2036",
+      "description": "Percentage of total Children and Young People’s mental health waits for help that are over 104 weeks",
+      "domain": "Access to services",
+      "sub_domain": "Mental health care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2043",
+      "description": "Mental health 14-day readmission rate",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Effective discharge",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2045",
+      "description": "Percentage of patients readmitted within 30 days of discharge",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Effective discharge",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2046",
+      "description": "Summary Hospital Mortality Indicator",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Outcomes",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2047",
+      "description": "NHS staff survey advocacy sub-score",
+      "domain": "Experience of care",
+      "sub_domain": "Experience",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2048",
+      "description": "Rate of e-coli",
+      "domain": "Patient safety",
+      "sub_domain": "Safe outcomes",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2060",
+      "description": "Percentage of inpatients referred to and seen by an in-house tobacco treatment service who make a supported attempt to stop smoking",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Preventing ill health",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2061",
+      "description": "NHS Staff survey - raising concerns sub-score",
+      "domain": "Patient safety",
+      "sub_domain": "Safe culture",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2069",
+      "description": "CQC inpatient survey satisfaction rate",
+      "domain": "Experience of care",
+      "sub_domain": "Experience",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2077",
+      "description": "Percentage of intermediate care beds occupied by patients without criteria to reside",
+      "domain": "Experience of care",
+      "sub_domain": "Patient flow",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2079",
+      "description": "Planned surplus/deficit",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2080",
+      "description": "Combined finance",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2081",
+      "description": "Variance to plan year-to-date",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2082",
+      "description": "Sickness absence rate",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2084",
+      "description": "NHS staff survey engagement theme sub-score",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2086",
+      "description": "Relative cost difference (National Cost Collection Index)",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Productivity",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2088",
+      "description": "Rate of c-difficile",
+      "domain": "Patient safety",
+      "sub_domain": "Safe outcomes",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2093",
+      "description": "Mean length of stay for adult acute and psychiatric intensive care unit patients",
+      "domain": "Experience of care",
+      "sub_domain": "Patient flow",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2094",
+      "description": "Percentage of clinical trials set up within 90 days",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Innovation",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2095",
+      "description": "Mean length of stay for older adult acute mental health patients",
+      "domain": "Experience of care",
+      "sub_domain": "Patient flow",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2096",
+      "description": "Overall Data Quality Maturity Index",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Innovation",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2097",
+      "description": "Clinical audit outlier",
+      "domain": "Patient safety",
+      "sub_domain": "High quality care",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2101",
+      "description": "Percentage of frontline healthcare workers to receive a flu vaccination",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2102",
+      "description": "National Education and Training Survey overall experience sub-score",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2108",
+      "description": "Temporary staffing cost relative band",
+      "domain": "People",
+      "sub_domain": "Workforce",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2113",
+      "description": "Adult acute and rehabilitation mental health, learning disability and autism discharges followed up within 72 hours",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Outcomes",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2116",
+      "description": "Delayed inductions rate",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Outcomes",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2120",
+      "description": "NHS staff standards sub-score",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2207",
+      "description": "Temporary staffing bank",
+      "domain": "People",
+      "sub_domain": "Workforce",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF2208",
+      "description": "Temporary staffing agency",
+      "domain": "People",
+      "sub_domain": "Workforce",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4000",
+      "description": "Access to services domain score",
+      "domain": "Access to services",
+      "sub_domain": "Access to services domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4002",
+      "description": "Patient safety domain score",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4003",
+      "description": "Finance and productivity domain score",
+      "domain": "Finance and productivity",
+      "sub_domain": "Finance and productivity domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4004",
+      "description": "People and workforce domain score",
+      "domain": "People and workforce",
+      "sub_domain": "People and workforce domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4005",
+      "description": "Effectiveness and experience domain score",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effectiveness and experience domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4100",
+      "description": "Access to services domain segment",
+      "domain": "Access to services",
+      "sub_domain": "Access to services domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4102",
+      "description": "Patient safety domain segment",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4103",
+      "description": "Finance and productivity domain segment",
+      "domain": "Finance and productivity",
+      "sub_domain": "Finance and productivity domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4104",
+      "description": "People and workforce domain segment",
+      "domain": "People and workforce",
+      "sub_domain": "People and workforce domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4105",
+      "description": "Effectiveness and experience domain segment",
+      "domain": "Effectiveness and experience",
+      "sub_domain": "Effectiveness and experience domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4200",
+      "description": "Access to services domain score",
+      "domain": "Access to services",
+      "sub_domain": "Access to services domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4202",
+      "description": "Patient safety domain score",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4203",
+      "description": "Finance, productivity and innovation domain score",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance, productivity and innovation domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4204",
+      "description": "People domain score",
+      "domain": "People",
+      "sub_domain": "People domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4205",
+      "description": "Experience of care domain score",
+      "domain": "Experience of care",
+      "sub_domain": "Experience of care domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4209",
+      "description": "Effectiveness of care and population health domain score",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Effectiveness of care and population health domain score",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4300",
+      "description": "Access to services domain segment",
+      "domain": "Access to services",
+      "sub_domain": "Access to services domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4302",
+      "description": "Patient safety domain segment",
+      "domain": "Patient safety",
+      "sub_domain": "Patient safety domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4303",
+      "description": "Finance, productivity and innovation domain segment",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance, productivity and innovation domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4304",
+      "description": "People domain segment",
+      "domain": "People",
+      "sub_domain": "People domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4305",
+      "description": "Experience of care domain segment",
+      "domain": "Experience of care",
+      "sub_domain": "Experience of care domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF4309",
+      "description": "Effectiveness of care and population health domain segment",
+      "domain": "Effectiveness of care and population health",
+      "sub_domain": "Effectiveness of care and population health domain segment",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5000",
+      "description": "Adjusted segment",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5002",
+      "description": "Average metric score",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5003",
+      "description": "Unadjusted segment",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5004",
+      "description": "Financial override",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "flag",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5005",
+      "description": "Final segment score override",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5007",
+      "description": "Is the organisation in the Recovery Support Programme?",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "flag",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5200",
+      "description": "Adjusted segment",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5202",
+      "description": "Average metric score",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "score",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5203",
+      "description": "Unadjusted segment",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "segment",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "metric_id": "OF5204",
+      "description": "Financial override",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "flag",
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    }
+  ],
+  "atlas_measures": [
+    {
+      "key": "under75_cancer_mortality",
+      "id": "nof.under75_cancer_mortality",
+      "label": "Under-75 cancer mortality rate",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "under75_cvd_mortality",
+      "id": "nof.under75_cvd_mortality",
+      "label": "Under-75 cardiovascular disease mortality rate",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "cervical_screening",
+      "id": "nof.cervical_screening",
+      "label": "Cervical screening rate",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "bowel_screening",
+      "id": "nof.bowel_screening",
+      "label": "Bowel screening rate",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "breast_screening",
+      "id": "nof.breast_screening",
+      "label": "Breast screening rate",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "mmrv_uptake",
+      "id": "nof.mmrv_uptake",
+      "label": "MMRV uptake rate",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "obesity_prevention",
+      "id": "nof.obesity_prevention",
+      "label": "People supported by obesity prevention programmes",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "inpatient_smoking_quit",
+      "id": "nof.inpatient_smoking_quit",
+      "label": "Inpatients making a supported quit attempt",
+      "domain": "population",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0060"
+      ],
+      "reason": "Inpatient tobacco treatment service data are not collected by the pipeline."
+    },
+    {
+      "key": "pregnant_smoking_quit",
+      "id": "nof.pregnant_smoking_quit",
+      "label": "Pregnant women who quit smoking",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "cancer_deprivation_gap",
+      "id": "nof.cancer_deprivation_gap",
+      "label": "Deprivation gap in early cancer diagnosis",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "preterm_birth_gap",
+      "id": "nof.preterm_birth_gap",
+      "label": "Deprivation and ethnicity gap in pre-term births",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "lipid_management_gap",
+      "id": "nof.lipid_management_gap",
+      "label": "Deprivation gap in lipid management",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "hypertension_management_gap",
+      "id": "nof.hypertension_management_gap",
+      "label": "Deprivation gap in hypertension management",
+      "domain": "population",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "waiting_list_change",
+      "id": "nof.waiting_list_change",
+      "label": "Change in overall waiting list size",
+      "domain": "access",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "community_contacts_growth",
+      "id": "nof.community_contacts_growth",
+      "label": "Growth in community care contacts",
+      "domain": "access",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "cancer_stage_12",
+      "id": "nof.cancer_stage_12",
+      "label": "Cancers diagnosed at stage 1 or 2",
+      "domain": "access",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "mh_admission_no_community",
+      "id": "nof.mh_admission_no_community",
+      "label": "Acute adult mental health admissions with no community contact",
+      "domain": "access",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "occupied_bed_days_100k",
+      "id": "nof.occupied_bed_days_100k",
+      "label": "Occupied bed days per 100,000 people",
+      "domain": "access",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "same_day_urgent",
+      "id": "nof.same_day_urgent",
+      "label": "Clinically urgent appointments on the same day",
+      "domain": "access",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "dental_uda",
+      "id": "nof.dental_uda",
+      "label": "Units of dental activity delivered",
+      "domain": "access",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "ld_autism_longest_stay",
+      "id": "nof.ld_autism_longest_stay",
+      "label": "People with a learning disability and autistic people in mental health hospital",
+      "domain": "access",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "rtt_18_weeks",
+      "id": "nof.rtt_18_weeks",
+      "label": "Patients waiting up to 18 weeks for care",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0023"
+      ],
+      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+    },
+    {
+      "key": "rtt_18_target",
+      "id": "nof.rtt_18_target",
+      "label": "Cases waiting up to 18 weeks versus target",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0023"
+      ],
+      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+    },
+    {
+      "key": "rtt_52_weeks",
+      "id": "nof.rtt_52_weeks",
+      "label": "Patients waiting over 52 weeks for care",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0003"
+      ],
+      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+    },
+    {
+      "key": "diagnostics_6_weeks",
+      "id": "nof.diagnostics_6_weeks",
+      "label": "Diagnostic referrals waiting over 6 weeks",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0008"
+      ],
+      "reason": "NOF needs the main provider diagnostics waiting list; the pipeline's diagnostics area holds only 139 CDC test-type rows, and the reporting period is Sep-26. Required input is missing."
+    },
+    {
+      "key": "cancer_28_days",
+      "id": "nof.cancer_28_days",
+      "label": "Cases meeting the 28-day faster diagnosis standard",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0010"
+      ],
+      "reason": "Input exists in nhs-england/cancer-waiting-times, but the snapshot holds September 2026 monthly rows while NOF reports Q2 26/27; values differ (e.g. R0A local Sep 80.22 vs published 80.43), so period and definition alignment are not verified."
+    },
+    {
+      "key": "cancer_62_days",
+      "id": "nof.cancer_62_days",
+      "label": "Cases treated within 62 days of referral",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0011"
+      ],
+      "reason": "Input exists in nhs-england/cancer-waiting-times, but the snapshot holds September 2026 monthly rows while NOF reports Q2 26/27; the quarterly cohort/definition was not verified against published values."
+    },
+    {
+      "key": "ae_4_hours",
+      "id": "nof.ae_4_hours",
+      "label": "Patients admitted, discharged or transferred within 4 hours",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0013"
+      ],
+      "reason": "Input exists in nhs-england/ae-waiting-times-and-activity, but the provider activity snapshot is November 2026 while NOF Q2 2026/27 is Jul-Sep 2026. Period mismatch."
+    },
+    {
+      "key": "ae_12_hours",
+      "id": "nof.ae_12_hours",
+      "label": "Patients spending over 12 hours in the department",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0014"
+      ],
+      "reason": "Input exists in nhs-england/ae-waiting-times-and-activity, but the provider activity snapshot is November 2026 while NOF Q2 2026/27 is Jul-Sep 2026. Period mismatch."
+    },
+    {
+      "key": "ambulance_cat2",
+      "id": "nof.ambulance_cat2",
+      "label": "Mean response time to category 2 calls",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0017"
+      ],
+      "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September category 2 mean response definition was evidenced."
+    },
+    {
+      "key": "ambulance_999",
+      "id": "nof.ambulance_999",
+      "label": "Mean 999 call response time",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0004"
+      ],
+      "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September cumulative 999 answer-time definition was evidenced, so it is not built."
+    },
+    {
+      "key": "cyp_mh_104_weeks",
+      "id": "nof.cyp_mh_104_weeks",
+      "label": "Children and young people's mental health waits over 104 weeks",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0036"
+      ],
+      "reason": "nhs-england/cyped-waiting-times holds only 802 rows and does not provide the NOF 104-week wait cohort for Sep-26/Q2 2026/27. Required input/definition mapping is missing."
+    },
+    {
+      "key": "mh_paired_outcome",
+      "id": "nof.mh_paired_outcome",
+      "label": "People discharged from community mental health services with a paired outcome score",
+      "domain": "access",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0029",
+        "OF0030"
+      ],
+      "reason": "MHSDS paired-outcome cohort data are not held in the current local snapshot (no NHS Digital tidy parts) and the pipeline tables do not expose the NOF paired-outcome eligible discharge definition."
+    },
+    {
+      "key": "cqc_inpatient_survey",
+      "id": "nof.cqc_inpatient_survey",
+      "label": "CQC inpatient survey satisfaction rate",
+      "domain": "experience",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF1069"
+      ],
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "key": "cqc_community_mh_survey",
+      "id": "nof.cqc_community_mh_survey",
+      "label": "CQC community mental health survey satisfaction rate",
+      "domain": "experience",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF1035"
+      ],
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "key": "gp_access_easy",
+      "id": "nof.gp_access_easy",
+      "label": "Patients rating GP access as easy",
+      "domain": "experience",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "preferred_gp",
+      "id": "nof.preferred_gp",
+      "label": "Patients able to see their preferred GP professional",
+      "domain": "experience",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "staff_advocacy",
+      "id": "nof.staff_advocacy",
+      "label": "NHS staff survey advocacy rate",
+      "domain": "experience",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF0047"
+      ],
+      "reason": "NHS Staff Survey data are not collected by the pipeline."
+    },
+    {
+      "key": "complaints_6_months",
+      "id": "nof.complaints_6_months",
+      "label": "Complaints open beyond 6 months",
+      "domain": "experience",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "ld_autism_admission_rate",
+      "id": "nof.ld_autism_admission_rate",
+      "label": "12-month adult admission rate for people with a learning disability and autistic people",
+      "domain": "experience",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "corridor_care",
+      "id": "nof.corridor_care",
+      "label": "Patients cared for in corridors",
+      "domain": "experience",
+      "applies_to": "Trusts",
+      "metric_ids": [],
+      "reason": "No published trust-level NOF Metric_ID in the downloaded quarters, and the pipeline's corridor-care area does not reproduce the NOF definition/period."
+    },
+    {
+      "key": "ooa_placement",
+      "id": "nof.ooa_placement",
+      "label": "Adult inappropriate out-of-area placement bed days",
+      "domain": "experience",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "mh_los_adult",
+      "id": "nof.mh_los_adult",
+      "label": "Mean length of stay for adult acute mental health patients",
+      "domain": "experience",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0093"
+      ],
+      "reason": "MHSDS length-of-stay cohort data are not held in the current local snapshot and the NOF adult acute/PICU definition is not exposed in the pipeline tables."
+    },
+    {
+      "key": "mh_los_older",
+      "id": "nof.mh_los_older",
+      "label": "Mean length of stay for older adult acute mental health patients",
+      "domain": "experience",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0095"
+      ],
+      "reason": "MHSDS length-of-stay cohort data are not held in the current local snapshot and the NOF older adult definition is not exposed in the pipeline tables."
+    },
+    {
+      "key": "intermediate_care_no_criteria",
+      "id": "nof.intermediate_care_no_criteria",
+      "label": "Intermediate care beds occupied by patients without criteria to reside",
+      "domain": "experience",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0077"
+      ],
+      "reason": "Input exists in nhs-england/intermediate-care, but the snapshot is November 2026 monthly while NOF reports Q2 2026/27; the tidy table also lacks trust-level codes for the required numerator/denominator. Period and structure do not align."
+    },
+    {
+      "key": "discharge_ready_days",
+      "id": "nof.discharge_ready_days",
+      "label": "Days between discharge ready and actual discharge",
+      "domain": "experience",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "shmi",
+      "id": "nof.shmi",
+      "label": "Summary Hospital-level Mortality Indicator",
+      "domain": "effectiveness",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF1046"
+      ],
+      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+    },
+    {
+      "key": "delayed_induction",
+      "id": "nof.delayed_induction",
+      "label": "Delayed planned induction per 1,000 deliveries",
+      "domain": "effectiveness",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0116"
+      ],
+      "reason": "No current maternity delayed-induction dataset with the NOF Q2 2026/27 denominator is held in the snapshot (maternity-and-breastfeeding is historical). Required input/definition mapping is missing."
+    },
+    {
+      "key": "talking_therapies",
+      "id": "nof.talking_therapies",
+      "label": "NHS Talking Therapies reliable recovery",
+      "domain": "effectiveness",
+      "applies_to": "ICBs and Trusts",
+      "metric_ids": [],
+      "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; NHS Talking Therapies data are not in the current local snapshot and the NOF ICB/trust allocation is not held."
+    },
+    {
+      "key": "hear_and_treat",
+      "id": "nof.hear_and_treat",
+      "label": "Incidents managed via hear and treat or see and treat",
+      "domain": "effectiveness",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0015"
+      ],
+      "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September hear-and-treat / see-and-treat definition was evidenced."
+    },
+    {
+      "key": "emergency_admissions_eol",
+      "id": "nof.emergency_admissions_eol",
+      "label": "People with 3 or more emergency admissions in the last 90 days of life",
+      "domain": "effectiveness",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "discharge_followup_72h",
+      "id": "nof.discharge_followup_72h",
+      "label": "Adult discharges followed up within 72 hours",
+      "domain": "effectiveness",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0113"
+      ],
+      "reason": "MHSDS 72-hour follow-up cohort data are not held in the current local snapshot and the NOF definition is not exposed in the pipeline tables."
+    },
+    {
+      "key": "older_bed_days_100k",
+      "id": "nof.older_bed_days_100k",
+      "label": "Over-65 bed days per 100,000 people",
+      "domain": "effectiveness",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "readmission_30_days",
+      "id": "nof.readmission_30_days",
+      "label": "30-day readmission rate band",
+      "domain": "effectiveness",
+      "applies_to": "Trusts",
+      "metric_ids": [],
+      "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; the input dataset/definition is not held by the pipeline."
+    },
+    {
+      "key": "mh_readmission_14_days",
+      "id": "nof.mh_readmission_14_days",
+      "label": "Mental health 14-day readmission rate",
+      "domain": "effectiveness",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0043"
+      ],
+      "reason": "MHSDS 14-day readmission cohort data are not held in the current local snapshot and the exact NOF readmission cohort is not exposed in the pipeline tables."
+    },
+    {
+      "key": "diabetes_8_processes",
+      "id": "nof.diabetes_8_processes",
+      "label": "Patients receiving all 8 diabetes care processes",
+      "domain": "effectiveness",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "cvd_cholesterol",
+      "id": "nof.cvd_cholesterol",
+      "label": "Cardiovascular disease patients with cholesterol managed",
+      "domain": "effectiveness",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "hypertension_bp",
+      "id": "nof.hypertension_bp",
+      "label": "Hypertension patients with blood pressure managed",
+      "domain": "effectiveness",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "smi_physical_check",
+      "id": "nof.smi_physical_check",
+      "label": "Severe mental illness patients with a full physical health check",
+      "domain": "effectiveness",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "ld_health_check",
+      "id": "nof.ld_health_check",
+      "label": "Learning disability patients with a full health check and action plan",
+      "domain": "effectiveness",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "clinical_audit_outliers",
+      "id": "nof.clinical_audit_outliers",
+      "label": "Breadth and depth of clinical audit outliers",
+      "domain": "safety",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF2097"
+      ],
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    },
+    {
+      "key": "urgent_crisis_24h",
+      "id": "nof.urgent_crisis_24h",
+      "label": "Urgent crisis response within 24 hours",
+      "domain": "safety",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0016"
+      ],
+      "reason": "Urgent crisis response within 24 hours is not held in the current snapshot (mental health community teams activity is historical); only 2 trusts publish this NOF metric. Required input is missing."
+    },
+    {
+      "key": "child_antibiotics",
+      "id": "nof.child_antibiotics",
+      "label": "Children aged 9 and under prescribed antibiotics",
+      "domain": "safety",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "restrictive_interventions",
+      "id": "nof.restrictive_interventions",
+      "label": "Restrictive interventions per 100,000 bed days",
+      "domain": "safety",
+      "applies_to": "Trusts",
+      "metric_ids": [],
+      "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; the input dataset/definition is not held by the pipeline."
+    },
+    {
+      "key": "ecoli",
+      "id": "nof.ecoli",
+      "label": "Rate of E. coli",
+      "domain": "safety",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0048"
+      ],
+      "reason": "Published for earlier quarters (e.g. Jul 24-Jun 25), but the current UKHSA HCAI monthly tables cover Oct 2025-Oct 2026 and the Q2 2026/27 raw trust CSV does not include OF0048. No same-period input window."
+    },
+    {
+      "key": "cdiff",
+      "id": "nof.cdiff",
+      "label": "Rate of C. difficile",
+      "domain": "safety",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0088"
+      ],
+      "reason": "Published for earlier quarters (e.g. Jul 24-Jun 25), but the current UKHSA HCAI monthly tables cover Oct 2025-Oct 2026 and the Q2 2026/27 raw trust CSV does not include OF0088. No same-period input window."
+    },
+    {
+      "key": "neonatal_deaths",
+      "id": "nof.neonatal_deaths",
+      "label": "Neonatal deaths and stillbirths per 1,000 births",
+      "domain": "safety",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "inpatient_falls",
+      "id": "nof.inpatient_falls",
+      "label": "Inpatient falls that cause harm",
+      "domain": "safety",
+      "applies_to": "Trusts",
+      "metric_ids": [],
+      "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; the input dataset/definition is not held by the pipeline."
+    },
+    {
+      "key": "pressure_ulcers",
+      "id": "nof.pressure_ulcers",
+      "label": "Patients with a new grade 3 or 4 pressure ulcer",
+      "domain": "safety",
+      "applies_to": "Trusts",
+      "metric_ids": [],
+      "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; the input dataset/definition is not held by the pipeline."
+    },
+    {
+      "key": "incidents_harm",
+      "id": "nof.incidents_harm",
+      "label": "Safety incidents resulting in harm",
+      "domain": "safety",
+      "applies_to": "All trusts",
+      "metric_ids": [],
+      "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; patient-safety incident data are local context and not the NOF definition."
+    },
+    {
+      "key": "staff_raise_concerns",
+      "id": "nof.staff_raise_concerns",
+      "label": "NHS staff survey raising concerns sub-score",
+      "domain": "safety",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF0061"
+      ],
+      "reason": "NHS Staff Survey data are not collected by the pipeline."
+    },
+    {
+      "key": "planned_surplus_deficit",
+      "id": "nof.planned_surplus_deficit",
+      "label": "Planned surplus or deficit",
+      "domain": "finance",
+      "applies_to": "All organisations",
+      "metric_ids": [
+        "OF0079"
+      ],
+      "reason": "Finance plan/surplus data are not collected by the pipeline."
+    },
+    {
+      "key": "variance_to_plan",
+      "id": "nof.variance_to_plan",
+      "label": "Variance to plan year-to-date",
+      "domain": "finance",
+      "applies_to": "All organisations",
+      "metric_ids": [
+        "OF0081"
+      ],
+      "reason": "Finance plan variance data are not collected by the pipeline."
+    },
+    {
+      "key": "relative_cost",
+      "id": "nof.relative_cost",
+      "label": "Relative cost difference (National Cost Collection Index)",
+      "domain": "finance",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF0086"
+      ],
+      "reason": "National Cost Collection / relative cost data are not collected by the pipeline."
+    },
+    {
+      "key": "productivity_growth",
+      "id": "nof.productivity_growth",
+      "label": "Implied productivity growth",
+      "domain": "finance",
+      "applies_to": "All organisations",
+      "metric_ids": [
+        "OF0085"
+      ],
+      "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
+    },
+    {
+      "key": "clinical_trials_90d",
+      "id": "nof.clinical_trials_90d",
+      "label": "Clinical trials set up within 90 days",
+      "domain": "finance",
+      "applies_to": "All organisations",
+      "metric_ids": [
+        "OF0094"
+      ],
+      "reason": "Clinical trials setup data are not collected by the pipeline."
+    },
+    {
+      "key": "dqmi",
+      "id": "nof.dqmi",
+      "label": "Data Quality Maturity Index",
+      "domain": "finance",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF0096"
+      ],
+      "reason": "Data Quality Maturity Index data are not collected by the pipeline."
+    },
+    {
+      "key": "sickness_absence",
+      "id": "nof.sickness_absence",
+      "label": "Sickness absence rate",
+      "domain": "people",
+      "applies_to": "All organisations",
+      "metric_ids": [
+        "OF0082"
+      ],
+      "reason": "The NHS staff sickness absence publication is not collected; the NHS Workforce Statistics snapshot (September 2026) contains no sickness absence measures."
+    },
+    {
+      "key": "staff_engagement",
+      "id": "nof.staff_engagement",
+      "label": "NHS staff survey engagement theme score",
+      "domain": "people",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF0084"
+      ],
+      "reason": "NHS Staff Survey data are not collected by the pipeline."
+    },
+    {
+      "key": "nets",
+      "id": "nof.nets",
+      "label": "National education and training survey satisfaction rate",
+      "domain": "people",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF0102"
+      ],
+      "reason": "National Education and Training Survey data are not collected by the pipeline."
+    },
+    {
+      "key": "staff_standards",
+      "id": "nof.staff_standards",
+      "label": "NHS staff standards score",
+      "domain": "people",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF0120"
+      ],
+      "reason": "NHS Staff Survey data are not collected by the pipeline."
+    },
+    {
+      "key": "flu_vaccination",
+      "id": "nof.flu_vaccination",
+      "label": "Healthcare worker flu vaccination rate",
+      "domain": "people",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF0101"
+      ],
+      "reason": "Input exists in nhs-england/flu-vaccinations, but it is the 10 December 2026 cumulative snapshot while NOF reports 'To 08/11/26'; values differ (e.g. R0A local 46.88 vs published 39.3). Period mismatch."
+    },
+    {
+      "key": "gp_headcount",
+      "id": "nof.gp_headcount",
+      "label": "GP headcount per capita",
+      "domain": "people",
+      "applies_to": "ICB",
+      "metric_ids": [],
+      "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
+    },
+    {
+      "key": "temp_staffing_cost",
+      "id": "nof.temp_staffing_cost",
+      "label": "Temporary staffing cost relative band",
+      "domain": "people",
+      "applies_to": "All trusts",
+      "metric_ids": [
+        "OF2108"
+      ],
+      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+    }
+  ]
+}

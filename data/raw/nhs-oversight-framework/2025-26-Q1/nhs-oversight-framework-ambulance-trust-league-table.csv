@@ -1,0 +1,11 @@
+﻿Region,Trust_type,Trust_subtype,Trust_code,Trust_name,Reporting_date,Average_score,Likely_range_of_average_score,Segment,Trust_in_financial_deficit,Rank,Likely_range_of_rank
+North West,Ambulance trust,Ambulance,RX7,North West Ambulance Service NHS Trust,Q1 2025/26,1.82,1.23 to 2.55,1.0,No,1.0,1 to 7
+Midlands,Ambulance trust,Ambulance,RX9,East Midlands Ambulance Service NHS Trust,Q1 2025/26,1.84,1.31 to 2.53,1.0,No,2.0,1 to 7
+North East,Ambulance trust,Ambulance,RX8,Yorkshire Ambulance Service NHS Trust,Q1 2025/26,1.86,1.17 to 2.66,1.0,No,3.0,1 to 8
+South East,Ambulance trust,Ambulance,RYD,South East Coast Ambulance Service NHS Foundation Trust,Q1 2025/26,2.28,1.63 to 2.95,2.0,No,4.0,1 to 9
+North East,Ambulance trust,Ambulance,RX6,North East Ambulance Service NHS Foundation Trust,Q1 2025/26,2.32,1.58 to 3.07,2.0,No,5.0,1 to 9
+Midlands,Ambulance trust,Ambulance,RYA,West Midlands Ambulance Service NHS Foundation Trust,Q1 2025/26,2.15,1.7 to 2.6,3.0,Yes,6.0,3 to 8
+London,Ambulance trust,Ambulance,RRU,London Ambulance Service NHS Trust,Q1 2025/26,2.47,1.91 to 3.07,3.0,No,7.0,2 to 10
+South East,Ambulance trust,Ambulance,RYE,South Central Ambulance Service NHS Foundation Trust,Q1 2025/26,2.75,2.05 to 3.44,4.0,Yes,8.0,5 to 10
+South West,Ambulance trust,Ambulance,RYF,South Western Ambulance Service NHS Foundation Trust,Q1 2025/26,2.91,2.04 to 3.67,4.0,No,9.0,3 to 10
+East,Ambulance trust,Ambulance,RYC,East of England Ambulance Service NHS Trust,Q1 2025/26,3.02,2.28 to 3.64,4.0,No,10.0,5 to 10

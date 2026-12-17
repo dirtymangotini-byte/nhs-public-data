@@ -1,0 +1,13 @@
+{
+  "source": "nhs-oversight-framework",
+  "area": "",
+  "period": "",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2026/10/nhs-oversight-framework-acute-trust-data-q1-2026-27-v3.csv",
+  "fetched_at": "2026-12-17T23:06:09Z",
+  "sha256": "4ff87a5c0a423b89d944e486bf605c48fa108a0bbddc473230d3e41c27e105b0",
+  "bytes": 2199764,
+  "published_sha256": "746343cf2fbc620b7cda5ecac58731aa362a6ddd4bbf4f5d40aa8087734c5b6c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2199764 bytes and stays in the run cache"
+}
