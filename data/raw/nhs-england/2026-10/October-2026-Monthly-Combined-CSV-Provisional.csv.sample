@@ -1,0 +1,214 @@
+Basis,Org_Code,Parent_Org,Org_Name,Standard_or_Item,Cancer_Type,Referral_Route_or_Stage,Treatment_Modality,Total,Within,After,Performance,Within_14_days,In_15_to_28_days,In_29_to_42_days,In_43_to_62_days,After_62_days,Within_31_days,In_32_to_38_days,In_39_to_48_days,In_49_to_62_days,In_63_to_76_days,In_77_to_90_days,In_91_to_104_days,After_104_days,In_15_to_16_days,In_17_to_21_days,In_22_to_28_days,After_28_days
+Provider,Total,England,Total,FDS,ALL CANCERS,ALL ROUTES,,296250,231650,64600,0.78194,132253,99397,33163,18781,12656,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected head & neck cancer,ALL ROUTES,,27319,21640,5679,0.792122,15181,6459,2658,1733,1288,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected skin cancer,ALL ROUTES,,71844,59386,12458,0.826596,34343,25043,6473,3327,2658,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected upper gastrointestinal cancer,ALL ROUTES,,20689,16239,4450,0.784909,9874,6365,2216,1359,875,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected other cancer,ALL ROUTES,,331,249,82,0.752265,143,106,44,23,15,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected lung cancer,ALL ROUTES,,5894,4786,1108,0.812012,3115,1671,513,336,259,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected sarcoma,ALL ROUTES,,1606,1168,438,0.727272,674,494,196,137,105,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected cancer - non-specific symptoms,ALL ROUTES,,5085,3686,1399,0.724877,1232,2454,796,401,202,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected lower gastrointestinal cancer,ALL ROUTES,,48103,32523,15580,0.676111,13902,18621,7841,4567,3172,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected urological malignancies (excluding testicular),ALL ROUTES,,21362,14602,6760,0.68355,8122,6480,2907,2259,1594,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected breast cancer,ALL ROUTES,,52508,46145,6363,0.878818,27825,18320,4335,1418,610,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Missing or Invalid,ALL ROUTES,,110,82,28,0.745454,38,44,7,13,8,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected gynaecological cancer,ALL ROUTES,,28240,19883,8357,0.704072,10534,9349,4109,2674,1574,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected testicular cancer,ALL ROUTES,,845,743,102,0.879289,529,214,56,30,16,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected brain/central nervous system tumours,ALL ROUTES,,964,822,142,0.852697,465,357,90,35,17,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Exhibited (non-cancer) breast symptoms - cancer not initially suspected,ALL ROUTES,,8470,7599,871,0.897166,4988,2611,577,209,85,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected children's cancer,ALL ROUTES,,1020,888,132,0.870588,612,276,75,31,26,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected haematological malignancies (excluding acute leukaemia),ALL ROUTES,,1821,1185,636,0.650741,658,527,265,221,150,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected acute leukaemia,ALL ROUTES,,39,24,15,0.615384,18,6,5,8,2,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Exhibited (non-cancer) breast symptoms - cancer not initially suspected,"BREAST SYMPTOMATIC, CANCER NOT SUSPECTED",,8470,7599,871,0.897166,4988,2611,577,209,85,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected breast cancer,NATIONAL SCREENING PROGRAMME,,5413,4488,925,0.829115,2286,2202,589,205,131,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Missing or Invalid,NATIONAL SCREENING PROGRAMME,,110,82,28,0.745454,38,44,7,13,8,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected lung cancer,NATIONAL SCREENING PROGRAMME,,1248,813,435,0.651442,487,326,172,134,129,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected gynaecological cancer,NATIONAL SCREENING PROGRAMME,,1118,872,246,0.779964,562,310,122,71,53,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected lower gastrointestinal cancer,NATIONAL SCREENING PROGRAMME,,6017,4066,1951,0.675752,1107,2959,1155,522,274,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected acute leukaemia,URGENT SUSPECTED CANCER,,39,24,15,0.615384,18,6,5,8,2,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected other cancer,URGENT SUSPECTED CANCER,,331,249,82,0.752265,143,106,44,23,15,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected haematological malignancies (excluding acute leukaemia),URGENT SUSPECTED CANCER,,1821,1185,636,0.650741,658,527,265,221,150,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected lower gastrointestinal cancer,URGENT SUSPECTED CANCER,,42086,28457,13629,0.676163,12795,15662,6686,4045,2898,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected lung cancer,URGENT SUSPECTED CANCER,,4646,3973,673,0.855144,2628,1345,341,202,130,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected breast cancer,URGENT SUSPECTED CANCER,,47095,41657,5438,0.884531,25539,16118,3746,1213,479,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected children's cancer,URGENT SUSPECTED CANCER,,1020,888,132,0.870588,612,276,75,31,26,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected skin cancer,URGENT SUSPECTED CANCER,,71844,59386,12458,0.826596,34343,25043,6473,3327,2658,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected sarcoma,URGENT SUSPECTED CANCER,,1606,1168,438,0.727272,674,494,196,137,105,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected brain/central nervous system tumours,URGENT SUSPECTED CANCER,,964,822,142,0.852697,465,357,90,35,17,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected cancer - non-specific symptoms,URGENT SUSPECTED CANCER,,5085,3686,1399,0.724877,1232,2454,796,401,202,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected head & neck cancer,URGENT SUSPECTED CANCER,,27319,21640,5679,0.792122,15181,6459,2658,1733,1288,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected testicular cancer,URGENT SUSPECTED CANCER,,845,743,102,0.879289,529,214,56,30,16,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected upper gastrointestinal cancer,URGENT SUSPECTED CANCER,,20689,16239,4450,0.784909,9874,6365,2216,1359,875,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected gynaecological cancer,URGENT SUSPECTED CANCER,,27122,19011,8111,0.700943,9972,9039,3987,2603,1521,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,FDS,Suspected urological malignancies (excluding testicular),URGENT SUSPECTED CANCER,,21362,14602,6760,0.68355,8122,6480,2907,2259,1594,0,0,0,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,ALL STAGES,ALL MODALITIES,60590,56122,4468,0.926258,0,0,0,0,788,56122,1718,1217,745,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,ALL STAGES,Surgery,23058,20201,2857,0.876095,0,0,0,0,417,20201,1101,838,501,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,ALL STAGES,Radiotherapy,12020,10739,1281,0.893427,0,0,0,0,328,10739,477,289,187,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,ALL STAGES,Other,7131,7019,112,0.984293,0,0,0,0,28,7019,35,26,23,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,ALL STAGES,Anti-cancer drug regimen,18381,18163,218,0.988139,0,0,0,0,15,18163,105,64,34,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,Subsequent,Anti-cancer drug regimen,11435,11268,167,0.985395,0,0,0,0,13,11268,83,48,23,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,Subsequent,ALL MODALITIES,28120,25979,2141,0.923862,0,0,0,0,519,25979,741,520,361,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,Subsequent,Surgery,5976,5134,842,0.859103,0,0,0,0,195,5134,275,216,156,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,First Treatment,Anti-cancer drug regimen,6946,6895,51,0.992657,0,0,0,0,2,6895,22,16,11,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,Subsequent,Other,695,628,67,0.903597,0,0,0,0,19,628,19,13,16,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,First Treatment,Other,6436,6391,45,0.993008,0,0,0,0,9,6391,16,13,7,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,Subsequent,Radiotherapy,10014,8949,1065,0.893648,0,0,0,0,292,8949,364,243,166,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,First Treatment,ALL MODALITIES,32470,30143,2327,0.928333,0,0,0,0,269,30143,977,697,384,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,First Treatment,Radiotherapy,2006,1790,216,0.892323,0,0,0,0,36,1790,113,46,21,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,ALL CANCERS,First Treatment,Surgery,17082,15067,2015,0.882039,0,0,0,0,222,15067,826,622,345,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Lung,ALL STAGES,ALL MODALITIES,5203,4922,281,0.945992,0,0,0,0,42,4922,136,67,36,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Haematological - Lymphoma,ALL STAGES,ALL MODALITIES,1979,1950,29,0.985346,0,0,0,0,4,1950,13,9,3,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Urological - Other (a),ALL STAGES,ALL MODALITIES,3180,2835,345,0.891509,0,0,0,0,68,2835,123,93,61,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Skin,ALL STAGES,ALL MODALITIES,8942,7751,1191,0.866808,0,0,0,0,168,7751,433,368,222,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Urological - Prostate,ALL STAGES,ALL MODALITIES,8833,8196,637,0.927884,0,0,0,0,263,8196,153,107,114,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Gynaecological,ALL STAGES,ALL MODALITIES,2907,2695,212,0.927072,0,0,0,0,22,2695,93,74,23,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Upper Gastrointestinal - Hepatobiliary,ALL STAGES,ALL MODALITIES,2125,2021,104,0.951058,0,0,0,0,15,2021,34,28,27,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Upper Gastrointestinal - Oesophagus & Stomach,ALL STAGES,ALL MODALITIES,1725,1672,53,0.969275,0,0,0,0,4,1672,27,13,9,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Lower Gastrointestinal,ALL STAGES,ALL MODALITIES,5717,5333,384,0.932831,0,0,0,0,42,5333,169,107,66,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Head & Neck,ALL STAGES,ALL MODALITIES,2329,2136,193,0.917131,0,0,0,0,29,2136,72,65,27,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Haematological - Other (a),ALL STAGES,ALL MODALITIES,2073,2060,13,0.993728,0,0,0,0,0,2060,9,2,2,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Breast,ALL STAGES,ALL MODALITIES,13321,12382,939,0.929509,0,0,0,0,120,12382,427,257,135,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Other (a),ALL STAGES,ALL MODALITIES,2256,2169,87,0.961436,0,0,0,0,11,2169,29,27,20,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Head & Neck,Subsequent,ALL MODALITIES,1111,1020,91,0.918091,0,0,0,0,16,1020,31,33,11,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Haematological - Lymphoma,Subsequent,ALL MODALITIES,896,875,21,0.976562,0,0,0,0,4,875,7,8,2,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Haematological - Other (a),First Treatment,ALL MODALITIES,1094,1092,2,0.998171,0,0,0,0,0,1092,1,0,1,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Haematological - Other (a),Subsequent,ALL MODALITIES,979,968,11,0.988764,0,0,0,0,0,968,8,2,1,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Gynaecological,First Treatment,ALL MODALITIES,1381,1278,103,0.925416,0,0,0,0,5,1278,50,42,6,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Breast,First Treatment,ALL MODALITIES,4815,4464,351,0.927102,0,0,0,0,11,4464,202,99,39,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Skin,First Treatment,ALL MODALITIES,6453,5649,804,0.875406,0,0,0,0,89,5649,305,264,146,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Gynaecological,Subsequent,ALL MODALITIES,1526,1417,109,0.928571,0,0,0,0,17,1417,43,32,17,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Upper Gastrointestinal - Hepatobiliary,First Treatment,ALL MODALITIES,1406,1360,46,0.967283,0,0,0,0,6,1360,14,16,10,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Upper Gastrointestinal - Oesophagus & Stomach,Subsequent,ALL MODALITIES,709,688,21,0.97038,0,0,0,0,0,688,12,6,3,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Lung,Subsequent,ALL MODALITIES,1753,1701,52,0.970336,0,0,0,0,5,1701,25,16,6,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Lower Gastrointestinal,Subsequent,ALL MODALITIES,2595,2441,154,0.940655,0,0,0,0,20,2441,75,34,25,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Skin,Subsequent,ALL MODALITIES,2489,2102,387,0.844515,0,0,0,0,79,2102,128,104,76,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Urological - Prostate,First Treatment,ALL MODALITIES,4410,4291,119,0.973015,0,0,0,0,29,4291,29,30,31,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Other (a),First Treatment,ALL MODALITIES,1096,1053,43,0.960766,0,0,0,0,4,1053,17,11,11,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Urological - Other (a),Subsequent,ALL MODALITIES,1254,1167,87,0.930622,0,0,0,0,19,1167,31,22,15,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Urological - Other (a),First Treatment,ALL MODALITIES,1926,1668,258,0.866043,0,0,0,0,49,1668,92,71,46,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Haematological - Lymphoma,First Treatment,ALL MODALITIES,1083,1075,8,0.992613,0,0,0,0,0,1075,6,1,1,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Other (a),Subsequent,ALL MODALITIES,1160,1116,44,0.962068,0,0,0,0,7,1116,12,16,9,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Upper Gastrointestinal - Oesophagus & Stomach,First Treatment,ALL MODALITIES,1016,984,32,0.968503,0,0,0,0,4,984,15,7,6,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Urological - Prostate,Subsequent,ALL MODALITIES,4423,3905,518,0.882884,0,0,0,0,234,3905,124,77,83,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Lung,First Treatment,ALL MODALITIES,3450,3221,229,0.933623,0,0,0,0,37,3221,111,51,30,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Breast,Subsequent,ALL MODALITIES,8506,7918,588,0.930872,0,0,0,0,109,7918,225,158,96,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Upper Gastrointestinal - Hepatobiliary,Subsequent,ALL MODALITIES,719,661,58,0.919332,0,0,0,0,9,661,20,12,17,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Head & Neck,First Treatment,ALL MODALITIES,1218,1116,102,0.916256,0,0,0,0,13,1116,41,32,16,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,31D,Lower Gastrointestinal,First Treatment,ALL MODALITIES,3122,2892,230,0.926329,0,0,0,0,22,2892,94,73,41,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,ALL ROUTES,ALL MODALITIES,30209,21379,8830,0.707703,0,0,0,0,8830,8743,2538,3814,6284,2795,2229,1478,2328,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,ALL ROUTES,Surgery,15608,11090,4518,0.710533,0,0,0,0,4518,3926,1400,2211,3553,1449,1129,773,1167,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,ALL ROUTES,Other,6161,5075,1086,0.823729,0,0,0,0,1086,2860,540,712,963,377,230,157,322,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,ALL ROUTES,Radiotherapy,1847,759,1088,0.410936,0,0,0,0,1088,199,73,142,345,216,281,188,403,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,ALL ROUTES,Anti-cancer drug regimen,6593,4455,2138,0.675716,0,0,0,0,2138,1758,525,749,1423,753,589,360,436,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Urgent Suspected Cancer,Anti-cancer drug regimen,3869,2302,1567,0.594985,0,0,0,0,1567,686,290,443,883,555,435,270,307,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Urgent Suspected Cancer,Surgery,9239,6295,2944,0.68135,0,0,0,0,2944,1773,920,1398,2204,941,739,520,744,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Urgent Suspected Cancer,Radiotherapy,801,207,594,0.258426,0,0,0,0,594,24,13,45,125,115,160,100,219,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Urgent Suspected Cancer,ALL MODALITIES,16757,10911,5846,0.65113,0,0,0,0,5846,3149,1544,2351,3867,1890,1500,990,1466,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Urgent Suspected Cancer,Other,2848,2107,741,0.739817,0,0,0,0,741,666,321,465,655,279,166,100,196,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Breast Symptomatic,ALL MODALITIES,121,78,43,0.644628,0,0,0,0,43,14,11,15,38,24,7,6,6,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Breast Symptomatic,Anti-cancer drug regimen,40,31,9,0.775,0,0,0,0,9,11,5,2,13,7,1,0,1,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Breast Symptomatic,Surgery,78,44,34,0.564102,0,0,0,0,34,2,6,12,24,17,6,6,5,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Breast Symptomatic,Other,3,3,0,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Screening,Anti-cancer drug regimen,280,168,112,0.6,0,0,0,0,112,26,18,33,91,41,33,23,15,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Screening,Surgery,1919,1274,645,0.663887,0,0,0,0,645,141,143,328,662,237,178,106,124,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Screening,Other,66,36,30,0.545454,0,0,0,0,30,13,7,9,7,8,9,2,11,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Screening,ALL MODALITIES,2385,1524,861,0.638993,0,0,0,0,861,181,174,380,789,307,232,140,182,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Screening,Radiotherapy,120,46,74,0.383333,0,0,0,0,74,1,6,10,29,21,12,9,32,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Consultant Upgrade,Other,3244,2929,315,0.902897,0,0,0,0,315,2180,212,237,300,90,55,55,115,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Consultant Upgrade,Radiotherapy,926,506,420,0.546436,0,0,0,0,420,174,54,87,191,80,109,79,152,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Consultant Upgrade,Anti-cancer drug regimen,2404,1954,450,0.812811,0,0,0,0,450,1035,212,271,436,150,120,67,113,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Consultant Upgrade,ALL MODALITIES,10946,8866,2080,0.809976,0,0,0,0,2080,5399,809,1068,1590,574,490,342,674,0,0,0,0
+Provider,Total,England,Total,62D,ALL CANCERS,Consultant Upgrade,Surgery,4372,3477,895,0.795288,0,0,0,0,895,2010,331,473,663,254,206,141,294,0,0,0,0
+Provider,Total,England,Total,62D,Lower Gastrointestinal,ALL ROUTES,ALL MODALITIES,2907,1785,1122,0.614035,0,0,0,0,1122,642,138,313,692,329,308,178,307,0,0,0,0
+Provider,Total,England,Total,62D,Urological - Prostate,ALL ROUTES,ALL MODALITIES,4232,3007,1225,0.710538,0,0,0,0,1225,1236,383,553,835,403,290,204,328,0,0,0,0
+Provider,Total,England,Total,62D,Upper Gastrointestinal - Hepatobiliary,ALL ROUTES,ALL MODALITIES,1347,1062,285,0.788418,0,0,0,0,285,698,92,109,163,70,63,50,102,0,0,0,0
+Provider,Total,England,Total,62D,Head & Neck,ALL ROUTES,ALL MODALITIES,1138,677,461,0.594903,0,0,0,0,461,186,85,147,259,169,113,69,110,0,0,0,0
+Provider,Total,England,Total,62D,Urological - Other (a),ALL ROUTES,ALL MODALITIES,1790,1111,679,0.62067,0,0,0,0,679,504,146,183,278,140,137,110,292,0,0,0,0
+Provider,Total,England,Total,62D,Gynaecological,ALL ROUTES,ALL MODALITIES,1303,779,524,0.597851,0,0,0,0,524,192,92,153,342,162,157,98,107,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Other (a),ALL ROUTES,ALL MODALITIES,959,866,93,0.903023,0,0,0,0,93,588,70,88,120,44,20,9,20,0,0,0,0
+Provider,Total,England,Total,62D,Upper Gastrointestinal - Oesophagus & Stomach,ALL ROUTES,ALL MODALITIES,981,627,354,0.639143,0,0,0,0,354,244,67,103,213,109,94,64,87,0,0,0,0
+Provider,Total,England,Total,62D,Lung,ALL ROUTES,ALL MODALITIES,3286,2038,1248,0.620206,0,0,0,0,1248,932,188,331,587,310,297,208,433,0,0,0,0
+Provider,Total,England,Total,62D,Skin,ALL ROUTES,ALL MODALITIES,5628,4771,857,0.847725,0,0,0,0,857,2175,738,894,964,329,223,145,160,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Lymphoma,ALL ROUTES,ALL MODALITIES,1022,702,320,0.686888,0,0,0,0,320,321,84,116,181,89,78,49,104,0,0,0,0
+Provider,Total,England,Total,62D,Breast,ALL ROUTES,ALL MODALITIES,4682,3219,1463,0.687526,0,0,0,0,1463,551,391,740,1537,587,398,253,225,0,0,0,0
+Provider,Total,England,Total,62D,Other (a),ALL ROUTES,ALL MODALITIES,934,735,199,0.786937,0,0,0,0,199,474,64,84,113,54,51,41,53,0,0,0,0
+Provider,Total,England,Total,62D,Lung,Urgent Suspected Cancer,ALL MODALITIES,765,405,360,0.529411,0,0,0,0,360,131,44,91,139,92,92,53,123,0,0,0,0
+Provider,Total,England,Total,62D,Upper Gastrointestinal - Hepatobiliary,Urgent Suspected Cancer,ALL MODALITIES,356,239,117,0.671348,0,0,0,0,117,118,30,39,52,28,29,14,46,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Other (a),Urgent Suspected Cancer,ALL MODALITIES,323,260,63,0.804953,0,0,0,0,63,106,36,50,68,32,12,5,14,0,0,0,0
+Provider,Total,England,Total,62D,Breast,Urgent Suspected Cancer,ALL MODALITIES,2483,1569,914,0.631896,0,0,0,0,914,222,176,347,824,355,247,174,138,0,0,0,0
+Provider,Total,England,Total,62D,Skin,Urgent Suspected Cancer,ALL MODALITIES,4292,3571,721,0.832013,0,0,0,0,721,1321,632,793,825,285,184,118,134,0,0,0,0
+Provider,Total,England,Total,62D,Gynaecological,Urgent Suspected Cancer,ALL MODALITIES,809,393,416,0.485784,0,0,0,0,416,50,34,85,224,122,133,79,82,0,0,0,0
+Provider,Total,England,Total,62D,Urological - Other (a),Urgent Suspected Cancer,ALL MODALITIES,905,517,388,0.57127,0,0,0,0,388,209,71,92,145,86,75,73,154,0,0,0,0
+Provider,Total,England,Total,62D,Urological - Prostate,Urgent Suspected Cancer,ALL MODALITIES,3246,2137,1109,0.658348,0,0,0,0,1109,638,328,461,710,369,260,190,290,0,0,0,0
+Provider,Total,England,Total,62D,Other (a),Urgent Suspected Cancer,ALL MODALITIES,254,129,125,0.507874,0,0,0,0,125,37,18,22,52,31,32,25,37,0,0,0,0
+Provider,Total,England,Total,62D,Lower Gastrointestinal,Urgent Suspected Cancer,ALL MODALITIES,1587,799,788,0.503465,0,0,0,0,788,141,57,172,429,212,221,122,233,0,0,0,0
+Provider,Total,England,Total,62D,Upper Gastrointestinal - Oesophagus & Stomach,Urgent Suspected Cancer,ALL MODALITIES,530,298,232,0.562264,0,0,0,0,232,74,40,64,120,76,65,42,49,0,0,0,0
+Provider,Total,England,Total,62D,Head & Neck,Urgent Suspected Cancer,ALL MODALITIES,745,366,379,0.491275,0,0,0,0,379,59,44,89,174,138,96,58,87,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Lymphoma,Urgent Suspected Cancer,ALL MODALITIES,462,228,234,0.493506,0,0,0,0,234,43,34,46,105,64,54,37,79,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Other (a),Breast Symptomatic,ALL MODALITIES,1,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Provider,Total,England,Total,62D,Skin,Breast Symptomatic,ALL MODALITIES,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+Provider,Total,England,Total,62D,Breast,Breast Symptomatic,ALL MODALITIES,119,77,42,0.647058,0,0,0,0,42,14,11,14,38,24,7,6,5,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Other (a),Screening,ALL MODALITIES,2,1,1,0.5,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0
+Provider,Total,England,Total,62D,Breast,Screening,ALL MODALITIES,1545,1127,418,0.729449,0,0,0,0,418,131,138,297,561,173,121,58,66,0,0,0,0
+Provider,Total,England,Total,62D,Upper Gastrointestinal - Oesophagus & Stomach,Screening,ALL MODALITIES,7,2,5,0.285714,0,0,0,0,5,0,0,0,2,2,2,1,0,0,0,0,0
+Provider,Total,England,Total,62D,Other (a),Screening,ALL MODALITIES,2,0,2,0,0,0,0,0,2,0,0,0,0,0,1,1,0,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Lymphoma,Screening,ALL MODALITIES,13,4,9,0.307692,0,0,0,0,9,0,0,3,1,1,2,3,3,0,0,0,0
+Provider,Total,England,Total,62D,Urological - Other (a),Screening,ALL MODALITIES,13,6,7,0.461538,0,0,0,0,7,0,2,2,2,0,2,3,2,0,0,0,0
+Provider,Total,England,Total,62D,Lung,Screening,ALL MODALITIES,421,187,234,0.44418,0,0,0,0,234,14,17,48,108,63,57,44,70,0,0,0,0
+Provider,Total,England,Total,62D,Gynaecological,Screening,ALL MODALITIES,22,19,3,0.863636,0,0,0,0,3,8,0,4,7,2,0,0,1,0,0,0,0
+Provider,Total,England,Total,62D,Upper Gastrointestinal - Hepatobiliary,Screening,ALL MODALITIES,6,2,4,0.333333,0,0,0,0,4,0,0,0,2,1,1,0,2,0,0,0,0
+Provider,Total,England,Total,62D,Head & Neck,Screening,ALL MODALITIES,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+Provider,Total,England,Total,62D,Lower Gastrointestinal,Screening,ALL MODALITIES,353,176,177,0.498583,0,0,0,0,177,28,16,26,106,65,45,30,37,0,0,0,0
+Provider,Total,England,Total,62D,Head & Neck,Consultant Upgrade,ALL MODALITIES,392,311,81,0.793367,0,0,0,0,81,127,41,58,85,31,17,11,22,0,0,0,0
+Provider,Total,England,Total,62D,Skin,Consultant Upgrade,ALL MODALITIES,1335,1200,135,0.898876,0,0,0,0,135,854,106,101,139,44,39,27,25,0,0,0,0
+Provider,Total,England,Total,62D,Urological - Prostate,Consultant Upgrade,ALL MODALITIES,986,870,116,0.882352,0,0,0,0,116,598,55,92,125,34,30,14,38,0,0,0,0
+Provider,Total,England,Total,62D,Urological - Other (a),Consultant Upgrade,ALL MODALITIES,872,588,284,0.674311,0,0,0,0,284,295,73,89,131,54,60,34,136,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Lymphoma,Consultant Upgrade,ALL MODALITIES,547,470,77,0.859232,0,0,0,0,77,278,50,67,75,24,22,9,22,0,0,0,0
+Provider,Total,England,Total,62D,Breast,Consultant Upgrade,ALL MODALITIES,535,446,89,0.833644,0,0,0,0,89,184,66,82,114,35,23,15,16,0,0,0,0
+Provider,Total,England,Total,62D,Upper Gastrointestinal - Oesophagus & Stomach,Consultant Upgrade,ALL MODALITIES,444,327,117,0.736486,0,0,0,0,117,170,27,39,91,31,27,21,38,0,0,0,0
+Provider,Total,England,Total,62D,Haematological - Other (a),Consultant Upgrade,ALL MODALITIES,633,604,29,0.954186,0,0,0,0,29,482,33,37,52,12,7,4,6,0,0,0,0
+Provider,Total,England,Total,62D,Lung,Consultant Upgrade,ALL MODALITIES,2100,1446,654,0.688571,0,0,0,0,654,787,127,192,340,155,148,111,240,0,0,0,0
+Provider,Total,England,Total,62D,Upper Gastrointestinal - Hepatobiliary,Consultant Upgrade,ALL MODALITIES,985,821,164,0.833502,0,0,0,0,164,580,62,70,109,41,33,36,54,0,0,0,0
+Provider,Total,England,Total,62D,Lower Gastrointestinal,Consultant Upgrade,ALL MODALITIES,967,810,157,0.837642,0,0,0,0,157,473,65,115,157,52,42,26,37,0,0,0,0
+Provider,Total,England,Total,62D,Other (a),Consultant Upgrade,ALL MODALITIES,678,606,72,0.893805,0,0,0,0,72,437,46,62,61,23,18,15,16,0,0,0,0
+Provider,Total,England,Total,62D,Gynaecological,Consultant Upgrade,ALL MODALITIES,472,367,105,0.777542,0,0,0,0,105,134,58,64,111,38,24,19,24,0,0,0,0
+Provider,Total,England,Total,Urgent Suspected Cancer referral,ALL CANCERS,,,291730,0,0,0,220229,0,0,0,0,0,0,0,0,0,0,0,0,15864,25490,17964,12183
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected sarcoma,,,1789,0,0,0,1499,0,0,0,0,0,0,0,0,0,0,0,0,56,108,68,58
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected children's cancer,,,1037,0,0,0,752,0,0,0,0,0,0,0,0,0,0,0,0,50,97,76,62
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected urological malignancies (excluding testicular),,,23640,0,0,0,21240,0,0,0,0,0,0,0,0,0,0,0,0,687,913,493,307
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected skin cancer,,,78777,0,0,0,50671,0,0,0,0,0,0,0,0,0,0,0,0,4955,9301,7959,5891
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected upper gastrointestinal cancer,,,21988,0,0,0,18536,0,0,0,0,0,0,0,0,0,0,0,0,920,1208,710,614
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected lower gastrointestinal cancer,,,45146,0,0,0,37814,0,0,0,0,0,0,0,0,0,0,0,0,1889,3013,1522,908
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected haematological malignancies (excluding acute leukaemia),,,1996,0,0,0,1682,0,0,0,0,0,0,0,0,0,0,0,0,84,126,70,34
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected other cancer,,,319,0,0,0,259,0,0,0,0,0,0,0,0,0,0,0,0,15,22,14,9
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected cancer - non-specific symptoms,,,5152,0,0,0,4159,0,0,0,0,0,0,0,0,0,0,0,0,245,346,251,151
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected head & neck cancer,,,29370,0,0,0,23695,0,0,0,0,0,0,0,0,0,0,0,0,1489,2256,1147,783
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected testicular cancer,,,873,0,0,0,801,0,0,0,0,0,0,0,0,0,0,0,0,15,29,17,11
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected acute leukaemia,,,29,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,1
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected lung cancer,,,4977,0,0,0,4574,0,0,0,0,0,0,0,0,0,0,0,0,142,154,63,44
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected gynaecological cancer,,,27966,0,0,0,23106,0,0,0,0,0,0,0,0,0,0,0,0,1322,1897,991,650
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected brain/central nervous system tumours,,,987,0,0,0,734,0,0,0,0,0,0,0,0,0,0,0,0,38,82,92,41
+Provider,Total,England,Total,Urgent Suspected Cancer referral,Suspected breast cancer,,,47684,0,0,0,30683,0,0,0,0,0,0,0,0,0,0,0,0,3956,5935,4491,2619
+Provider,Total,England,Total,Urgent Breast Symptomatic referral,Exhibited (non-cancer) breast symptoms - cancer not initially suspected,Exhibited (non-cancer) breast symptoms - cancer not initially suspected,,8609,0,0,0,5801,0,0,0,0,0,0,0,0,0,0,0,0,660,961,693,494
+Commissioner,UNKNOWN,England,UNKNOWN,FDS,ALL CANCERS,ALL ROUTES,,1632,1294,338,0.792892,694,600,173,110,55,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,S1Y5D,East Of England,NHS CENTRAL EAST INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,13994,10843,3151,0.774832,6258,4585,1356,1037,758,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QK1,Midlands,"NHS LEICESTER, LEICESTERSHIRE AND RUTLAND INTEGRATED CARE BOARD",FDS,ALL CANCERS,ALL ROUTES,,5196,4170,1026,0.80254,2591,1579,550,313,163,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QKK,London,NHS SOUTH EAST LONDON INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,10133,8147,1986,0.804006,4759,3388,1025,584,377,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QJM,Midlands,NHS LINCOLNSHIRE INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,4233,3071,1162,0.72549,1709,1362,544,351,267,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QWU,Midlands,NHS COVENTRY AND WARWICKSHIRE INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,4967,4097,870,0.824843,2488,1609,465,249,156,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,T6Y0W,East Of England,NHS NORFOLK AND SUFFOLK INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,10745,7905,2840,0.735691,3538,4367,1469,740,631,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,14T,England,SOUTH WEST - H&J COMMISSIONING HUB,FDS,ALL CANCERS,ALL ROUTES,,17,12,5,0.705882,3,9,1,3,1,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QGH,Midlands,NHS HEREFORDSHIRE AND WORCESTERSHIRE INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,3567,2887,680,0.809363,1680,1207,263,191,226,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QJK,South West,NHS DEVON INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,8462,6329,2133,0.747931,3728,2601,1283,520,330,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,32T,England,NORTH WEST - H&J COMMISSIONING HUB,FDS,ALL CANCERS,ALL ROUTES,,33,19,14,0.575757,9,10,6,5,3,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,S0E4D,South East,NHS THAMES VALLEY INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,10767,8882,1885,0.824928,5459,3423,931,550,404,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QT1,Midlands,NHS NOTTINGHAM AND NOTTINGHAMSHIRE INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,4683,3860,823,0.824257,2436,1424,485,213,125,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QYG,North West,NHS CHESHIRE AND MERSEYSIDE INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,15561,12131,3430,0.779577,6658,5473,1772,1015,643,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,S9B9J,South East,NHS SURREY AND SUSSEX INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,18648,14573,4075,0.781477,8829,5744,2067,1251,757,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QOQ,North East And Yorkshire,NHS HUMBER AND NORTH YORKSHIRE INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,8205,6357,1848,0.774771,2992,3365,1021,481,346,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QOX,South West,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",FDS,ALL CANCERS,ALL ROUTES,,4984,3782,1202,0.758828,1987,1795,544,377,281,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QF7,North East And Yorkshire,NHS SOUTH YORKSHIRE INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,5823,4500,1323,0.772797,2774,1726,753,340,230,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,Z9B2Z,London,NHS WEST AND NORTH LONDON INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,18730,15236,3494,0.813454,7959,7277,1886,1041,567,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,97T,England,SOUTH EAST - H&J COMMISSIONING HUB,FDS,ALL CANCERS,ALL ROUTES,,44,27,17,0.613636,10,17,6,3,8,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,76A,England,NORTH EAST AND YORKSHIRE - H&J COMMISSIONING HUB,FDS,ALL CANCERS,ALL ROUTES,,40,27,13,0.675,11,16,8,2,3,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,D7T5G,East Of England,NHS ESSEX INTEGRATED CARE BOARD,FDS,ALL CANCERS,ALL ROUTES,,10359,6391,3968,0.616951,3166,3225,2005,1113,850,0,0,0,0,0,0,0,0,0,0,0,0
+Commissioner,QWO,North East And Yorkshire,NHS WEST YORKSHIRE INTEGRATED CARE BOARD,FDS,A

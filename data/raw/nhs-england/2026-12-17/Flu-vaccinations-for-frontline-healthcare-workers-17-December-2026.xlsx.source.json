@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "flu-vaccinations",
+  "period": "2026-12-17",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-for-frontline-healthcare-workers-17-December-2026.xlsx",
+  "fetched_at": "2026-12-17T13:52:45Z",
+  "sha256": "21419e8ecc634a3fa3aeb9fb0a730aad38f1ef9eaf92268c56363dc2cfbd4cdf",
+  "bytes": 99377,
+  "published_sha256": "21419e8ecc634a3fa3aeb9fb0a730aad38f1ef9eaf92268c56363dc2cfbd4cdf",
+  "published_bytes": 99377,
+  "kind": "original",
+  "note": "full original file"
+}
