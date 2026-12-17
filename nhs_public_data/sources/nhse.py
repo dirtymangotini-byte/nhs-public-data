@@ -135,6 +135,7 @@ class Override:
     reason: str = ""
     file_pattern: str | None = None
     dataset: str | None = None
+    keep_periods: list[str] | None = None
 
 
 @dataclass
@@ -242,6 +243,7 @@ def load_overrides(path: Path | None = None) -> dict[str, Override]:
             reason=value.get("reason") or "",
             file_pattern=value.get("file_pattern"),
             dataset=value.get("dataset"),
+            keep_periods=[str(item) for item in (value.get("keep_periods") or [])] or None,
         )
     return overrides
 
@@ -413,6 +415,28 @@ def select_latest(
         if candidates:
             notes.append("No published period is stated on these files or their pages; they are skipped, not given a date.")
         return None, [], notes, skipped
+    if override and override.keep_periods:
+        wanted = set(override.keep_periods)
+        kept = [item for item in dated if item.period is not None and item.period.label in wanted]
+        if kept:
+            latest = latest_period([item.period for item in kept])
+            chosen = kept
+            older = [item for item in candidates if item not in chosen]
+            if older:
+                notes.append(
+                    f"kept {len(chosen)} file(s) for selected period(s) "
+                    f"{', '.join(sorted({item.period.label for item in kept if item.period}))}; "
+                    f"{len(older)} other file(s) were skipped."
+                )
+                skipped.extend(older)
+            undated = [item for item in candidates if item.period is None]
+            if undated:
+                notes.append(
+                    f"{len(undated)} file(s) have no stated or page period and were skipped: "
+                    + ", ".join(Path(urlparse(item.url).path).name for item in undated[:4])
+                )
+                skipped.extend(undated)
+            return latest, chosen, notes, skipped
     latest = latest_period([item.period for item in dated])
     if latest is None:
         return None, [], notes, skipped
@@ -448,9 +472,10 @@ def _stem_key(url: str) -> str:
 def prefer_csv(files: list[FileLink]) -> tuple[list[FileLink], list[dict[str, str]]]:
     """Prefer CSV (or a ZIP of CSV) over XLSX/ODS when files cover the same table."""
     priority = {".csv": 0, ".zip": 1, ".ods": 2, ".xlsx": 3, ".xls": 4}
-    groups: dict[str, list[FileLink]] = {}
+    groups: dict[tuple[str, str], list[FileLink]] = {}
     for item in files:
-        groups.setdefault(_stem_key(item.url), []).append(item)
+        period_key = item.period.label if item.period else ""
+        groups.setdefault((period_key, _stem_key(item.url)), []).append(item)
     kept: list[FileLink] = []
     skipped: list[dict[str, str]] = []
     for key in sorted(groups):

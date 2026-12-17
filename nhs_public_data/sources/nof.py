@@ -205,16 +205,30 @@ def discover_pages(fetcher) -> tuple[list[dict[str, object]], list[dict[str, obj
     seen_csv: set[str] = set()
     for slug in sorted(slugs):
         url = f"{WP_BASE}/long-read"
+        payload: object = []
+        page_error: str | None = None
         try:
             payload = fetcher.get_json(url, params={"slug": slug})
         except (FetchError, OSError, ValueError) as error:
-            failures.append({"stage": "page", "slug": slug, "url": url, "error": str(error)})
-            continue
+            page_error = str(error)
         if not isinstance(payload, list) or not payload:
-            failures.append(
-                {"stage": "page", "slug": slug, "url": url, "error": "no long-read page returned"}
-            )
-            continue
+            # Some NOF metadata pages are ordinary WordPress pages, not
+            # long-read posts. Try the pages endpoint before reporting a miss.
+            pages_url = f"{WP_BASE}/pages"
+            try:
+                payload = fetcher.get_json(pages_url, params={"slug": slug})
+            except (FetchError, OSError, ValueError) as error:
+                page_error = page_error or str(error)
+            if not isinstance(payload, list) or not payload:
+                failures.append(
+                    {
+                        "stage": "page",
+                        "slug": slug,
+                        "url": url,
+                        "error": page_error or "no long-read or page returned",
+                    }
+                )
+                continue
         item = payload[0]
         title = html.unescape(
             str((item.get("title") or {}).get("rendered") or "")

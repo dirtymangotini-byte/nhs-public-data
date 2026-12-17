@@ -1,0 +1,90 @@
+"""Curated public inputs for NOF measures that were missing from the pipeline.
+
+Each entry points at the original public publisher, not a vendor copy.  The
+source is deliberately small and explicit: it adds the high-priority NOF gap
+inputs without pretending to cover every table in the Facts and Dimensions
+catalogue.
+"""
+
+from __future__ import annotations
+
+from ..core import Collector
+from ..periods import parse_period
+
+SOURCE = "nof-inputs"
+AREA = "nof-inputs"
+
+CURATED_FILES: tuple[dict[str, str], ...] = (
+    {
+        "dataset": "nhs-staff-survey-benchmark-2021-2025",
+        "title": "NHS Staff Survey benchmark report Excel data 2021-2025",
+        "url": "https://nhsstaffsurveys.com/static/be505cf2e70c080aa35d34279f68e3f2/NSS-Benchmark-report-excel-data-for-2021-2025-v2.xlsx",
+        "period": "2025",
+        "nof_metrics": "OF0047, OF0061, OF0084, OF0120",
+    },
+    {
+        "dataset": "nhs-sickness-absence-rates-july-2026",
+        "title": "NHS Sickness Absence Rates, July 2026",
+        "url": "https://files.digital.nhs.uk/E1/B48B72/NHS%20Sickness%20Absence%20rates%20CSV%2C%20July%202026.csv",
+        "period": "2026-07",
+        "nof_metrics": "OF0082",
+    },
+    {
+        "dataset": "nhs-sickness-absence-by-reason-staff-group-organisation-july-2026",
+        "title": "NHS Sickness Absence by reason, staff group and organisation, July 2026",
+        "url": "https://files.digital.nhs.uk/30/8BBE44/NHS%20Sickness%20Absence%20by%20reason%2C%20staff%20group%20and%20organisation%20CSV%2C%20July%202026.csv",
+        "period": "2026-07",
+        "nof_metrics": "OF0082",
+    },
+    {
+        "dataset": "national-cost-collection-national-schedule-2025-26",
+        "title": "2025/26 National Cost Collection National Schedule of NHS Costs",
+        "url": "https://england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_National_Schedule.zip",
+        "period": "2025-26",
+        "nof_metrics": "OF0086",
+    },
+)
+
+
+def collect(collector: Collector) -> dict[str, object]:
+    report: dict[str, object] = {
+        "source": SOURCE,
+        "status": "ok",
+        "url": "https://www.england.nhs.uk/costing-in-the-nhs/national-cost-collection/",
+        "method": "curated direct public downloads",
+        "update_rhythm": "mixed (annual, monthly)",
+        "license": "Open Government Licence v3.0 (OGL)",
+        "rows": 0,
+        "files": [],
+        "notes": [
+            "Curated high-priority NOF gap inputs from original public publishers. "
+            "This is not a full collection of the Facts and Dimensions catalogue."
+        ],
+        "error": None,
+    }
+    rows = 0
+    failed = 0
+    for item in CURATED_FILES:
+        period = parse_period(item["period"])
+        file_entry = collector.process_download(
+            source=SOURCE,
+            area=AREA,
+            dataset=item["dataset"],
+            period_label=item["period"],
+            url=item["url"],
+            period=period,
+            area_url=report["url"],
+        )
+        file_entry["title"] = item["title"]
+        file_entry["nof_metrics"] = item["nof_metrics"]
+        report["files"].append(file_entry)  # type: ignore[union-attr]
+        rows += int(file_entry.get("rows") or 0)
+        if file_entry.get("status") == "failed":
+            failed += 1
+    report["rows"] = rows
+    if failed and not rows:
+        report["status"] = "failed"
+    elif failed:
+        report["status"] = "ok"
+        report["notes"].append(f"{failed} curated file(s) failed; see files for details.")  # type: ignore[union-attr]
+    return report

@@ -226,6 +226,40 @@ DERIVED_DEFINITIONS = {
             "community waiting-list workbook September 2026"
         ),
     },
+    "OF0003": {
+        "formula": (
+            "sum of incomplete RTT pathways waiting over 52 weeks / total "
+            "incomplete RTT pathways * 100"
+        ),
+        "numerator": "Incomplete pathways in weekly bands starting at 52 weeks or more",
+        "denominator": "Total All incomplete pathways for the trust",
+        "unit": "percent",
+        "source_dataset": "nhs-england/rtt-waiting-times",
+        "source_dataset_name": "Referral to treatment waiting times",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
+        "period_mapping": (
+            "NOF Q1 2026/27 reporting date Jun-26 -> RTT June 2026; "
+            "NOF Q2 2026/27 reporting date Sep-26 -> RTT September 2026"
+        ),
+    },
+    "OF0023": {
+        "formula": (
+            "sum of incomplete RTT pathways waiting 18 weeks or less / total "
+            "incomplete RTT pathways * 100"
+        ),
+        "numerator": "Incomplete pathways in weekly bands below 18 weeks",
+        "denominator": "Total All incomplete pathways for the trust",
+        "unit": "percent",
+        "source_dataset": "nhs-england/rtt-waiting-times",
+        "source_dataset_name": "Referral to treatment waiting times",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
+        "period_mapping": (
+            "NOF Q1 2026/27 reporting date Jun-26 -> RTT June 2026; "
+            "NOF Q2 2026/27 reporting date Sep-26 -> RTT September 2026"
+        ),
+    },
     "OF0020": {
         "formula": (
             "sum over 12 months of UKHSA MRSA bacteraemia counts with healthcare "
@@ -801,6 +835,199 @@ def _derive_community(
     return derived_rows, comparisons, metric_periods, gaps
 
 
+def _derive_rtt(
+    out_dir: Path,
+    tidy_dir: Path,
+    definitions: dict[str, dict[str, object]],
+    published_rows: list[dict[str, object]],
+) -> tuple[list[dict[str, object]], list[dict[str, object]], dict[str, dict[str, object]], list[dict[str, object]]]:
+    """Derive OF0003 and OF0023 from the RTT full CSV tidy rows."""
+    import pyarrow.parquet as pq
+
+    derived_rows: list[dict[str, object]] = []
+    comparisons: list[dict[str, object]] = []
+    metric_periods: dict[str, dict[str, object]] = {}
+    gaps: list[dict[str, object]] = []
+    files = _tidy_files(tidy_dir, "nhs-england", "rtt-waiting-times")
+    if not files:
+        gaps.append(
+            {
+                "metric_ids": ["OF0003", "OF0023"],
+                "reason": "nhs-england/rtt-waiting-times is not present in this snapshot",
+            }
+        )
+        return derived_rows, comparisons, metric_periods, gaps
+
+    # Only the reporting months used by the published NOF rows are needed.
+    wanted_months = {
+        month
+        for row in published_rows
+        if str(row.get("metric") or "") in {"OF0003", "OF0023"}
+        for month in [_reporting_month(str((row.get("dims") or {}).get("Reporting_date") or ""))]
+        if month
+    }
+    by_month: dict[str, dict[str, dict[str, float]]] = defaultdict(
+        lambda: defaultdict(lambda: defaultdict(float))
+    )
+    org_names: dict[str, str] = {}
+    month_meta: dict[str, dict[str, object]] = {}
+    band_re = re.compile(r"^Gt (\d+) .*Weeks SUM 1$")
+    for path in files:
+        table = pq.read_table(
+            path,
+            columns=[
+                "period", "org_code", "org_name", "metric", "dimensions", "value",
+                "source_url", "source_file_sha256", "fetched_at",
+            ],
+        )
+        for row in table.to_pylist():
+            month = str(row.get("period") or "")
+            if month not in wanted_months:
+                continue
+            code = str(row.get("org_code") or "")
+            value = row.get("value")
+            if not code or value is None:
+                continue
+            metric = str(row.get("metric") or "")
+            if metric != "Total All" and not band_re.match(metric):
+                continue
+            try:
+                dims = json.loads(row.get("dimensions") or "{}")
+            except (TypeError, ValueError):
+                dims = {}
+            if str(dims.get("RTT Part Description") or "") != "Incomplete Pathways":
+                continue
+            if str(dims.get("Treatment Function Name") or "") != "Total":
+                continue
+            bucket = by_month[month][code]
+            if metric == "Total All":
+                bucket["total"] += float(value)
+            else:
+                match = band_re.match(metric)
+                if match:
+                    start = int(match.group(1))
+                    if start >= 52:
+                        bucket["over52"] += float(value)
+                    if start < 18:
+                        bucket["under18"] += float(value)
+            if code not in org_names and row.get("org_name"):
+                org_names[code] = str(row["org_name"])
+            meta = month_meta.setdefault(
+                month,
+                {"dataset_names": set(), "source_urls": set(), "sha256s": set(), "fetched_at": ""},
+            )
+            if row.get("source_url"):
+                meta["source_urls"].add(str(row["source_url"]))  # type: ignore[union-attr]
+            if row.get("source_file_sha256"):
+                meta["sha256s"].add(str(row["source_file_sha256"]))  # type: ignore[union-attr]
+            if row.get("fetched_at") and not meta["fetched_at"]:
+                meta["fetched_at"] = str(row["fetched_at"])
+
+    groups: dict[tuple[str, str, str], list[dict[str, object]]] = defaultdict(list)
+    for row in published_rows:
+        mid = str(row.get("metric") or "")
+        if mid not in {"OF0003", "OF0023"}:
+            continue
+        dims = row.get("dims") or {}
+        reporting_date = str(dims.get("Reporting_date") or "")
+        groups[(mid, str(row.get("period") or ""), reporting_date)].append(row)
+
+    for (mid, quarter_label, reporting_date), pub_group in sorted(groups.items()):
+        definition = DERIVED_DEFINITIONS[mid]
+        description = str(
+            definitions.get(mid, {}).get("Description")
+            or (pub_group[0].get("dims") or {}).get("Metric_description")
+            or ""
+        )
+        month = _reporting_month(reporting_date)
+        stats = {
+            "quarter": quarter_label,
+            "reporting_date": reporting_date,
+            "input_month": month,
+            "published_rows": len(pub_group),
+            "derived_rows": 0,
+            "compared": 0,
+            "matched": 0,
+            "match_rate": None,
+            "max_abs_diff": None,
+            "tolerance": definition["tolerance"],
+        }
+        if month is None or month not in by_month:
+            stats["gap"] = f"no RTT full CSV rows for reporting month {reporting_date} in the snapshot"
+            gaps.append({"metric_id": mid, **stats})
+            metric_periods.setdefault(mid, {})[quarter_label] = stats
+            continue
+        computed: dict[str, float] = {}
+        for code, bucket in by_month[month].items():
+            total = bucket.get("total", 0.0)
+            if total <= 0:
+                continue
+            numerator = bucket.get("over52", 0.0) if mid == "OF0003" else bucket.get("under18", 0.0)
+            computed[code] = numerator / total * 100.0
+        meta = month_meta.get(month, {})
+        source_urls = sorted(meta.get("source_urls") or [])
+        shas = sorted(meta.get("sha256s") or [])
+        source_url = source_urls[0] if source_urls else ""
+        sha = shas[0] if shas else ""
+        fetched_at = str(meta.get("fetched_at") or "")
+        diffs: list[float] = []
+        missing = 0
+        for pub in pub_group:
+            code = str(pub.get("org_code") or "")
+            pub_value = pub.get("value")
+            if code not in computed or pub_value is None:
+                missing += 1
+                continue
+            derived = computed[code]
+            org_name = str(pub.get("org_name") or org_names.get(code) or "")
+            dims = {
+                "input_month": month,
+                "nof_reporting_date": reporting_date,
+                "source_urls": source_urls,
+                "source_file_sha256s": shas,
+            }
+            derived_rows.append(
+                _nof_derived_row(
+                    metric_id=mid,
+                    definition={**definition, "Description": description},
+                    quarter={"period": quarter_label, "reporting_date": reporting_date},
+                    org_code=code,
+                    org_name=org_name,
+                    value=derived,
+                    dimensions=dims,
+                    source_url=source_url,
+                    sha256=sha,
+                    fetched_at=fetched_at,
+                )
+            )
+            comparison = _comparison_row(
+                metric_id=mid,
+                description=description,
+                quarter_label=quarter_label,
+                reporting_date=reporting_date,
+                org_code=code,
+                org_name=org_name,
+                published_value=float(pub_value),  # type: ignore[arg-type]
+                derived_value=derived,
+                tolerance=float(definition["tolerance"]),
+                source_dataset=str(definition["source_dataset"]),
+            )
+            comparisons.append(comparison)
+            diffs.append(float(comparison["abs_diff"]))
+            stats["derived_rows"] += 1
+            stats["compared"] += 1
+            if comparison["matched"]:
+                stats["matched"] += 1
+        if stats["compared"]:
+            stats["match_rate"] = stats["matched"] / stats["compared"]
+        if diffs:
+            stats["max_abs_diff"] = max(diffs)
+        if missing:
+            stats["missing_input_trusts"] = missing
+        metric_periods.setdefault(mid, {})[quarter_label] = stats
+    return derived_rows, comparisons, metric_periods, gaps
+
+
 def _resolve_raw_path(out_dir: Path, raw_path: str, filename: str) -> Path | None:
     candidates = [
         Path(raw_path),
@@ -1162,6 +1389,7 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
     derivation_gaps: list[dict[str, object]] = []
     for fn, ids in (
         (lambda: _derive_community(out_dir, tidy_dir, definitions, published_rows), ["OF0001", "OF0005"]),
+        (lambda: _derive_rtt(out_dir, tidy_dir, definitions, published_rows), ["OF0003", "OF0023"]),
         (lambda: _derive_mrsa(out_dir, definitions, published_rows, cache_dir), ["OF0020"]),
     ):
         rows, comps, periods, gaps = fn()
