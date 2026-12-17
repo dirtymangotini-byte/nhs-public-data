@@ -729,7 +729,7 @@ def test_nhs_digital_records_blocked_and_oversize_files(tmp_path):
     assert "403" in blocked_file["error"]
 
 
-def test_nhs_digital_per_file_row_cap_keeps_all_files(tmp_path):
+def test_nhs_digital_parses_all_rows_without_row_cap(tmp_path):
     from nhs_public_data.core import Collector, Options
 
     series_slug = "test-series"
@@ -756,7 +756,6 @@ def test_nhs_digital_per_file_row_cap_keeps_all_files(tmp_path):
         cache_dir=tmp_path / "cache",
         sources=("nhs-digital",),
         delay=0,
-        nhs_digital_file_row_cap=2,
     )
     writer = DatasetWriter(tmp_path)
     collector = Collector(options, writer=writer, log=lambda message: None)
@@ -774,19 +773,19 @@ def test_nhs_digital_per_file_row_cap_keeps_all_files(tmp_path):
     )
     writer.close()
     by_url = {item["url"]: item for item in report["files"]}
-    assert by_url[big_url]["status"] == "capped"
-    assert by_url[big_url]["rows"] == 2
-    assert "per-file row limit of 2" in by_url[big_url]["note"]
+    assert by_url[big_url]["status"] == "ok"
+    assert by_url[big_url]["rows"] == 6
+    assert "capped" not in by_url[big_url]
     assert by_url[small_url]["status"] == "ok"
     assert by_url[small_url]["rows"] == 1
     assert by_url[metadata_url]["status"] == "empty"
     assert "metadata or reference file" in by_url[metadata_url]["note"]
-    assert report["rows"] == 3
-    assert report["files_capped"] == 1
-    assert report["file_row_cap"] == 2
+    assert report["rows"] == 7
+    assert "file_row_cap" not in report
+    assert "files_capped" not in report
     assert "nhs-digital" not in collector.source_caps
     assert collector.capped_rows["nhs-digital"] == 0
-    assert any("Per-file tidy row cap" in note for note in report["notes"])
+    assert any("no per-file row cap" in note.lower() for note in report["notes"])
 
 
 def test_nhs_digital_http_fallback_after_browser_block(tmp_path):
