@@ -10,7 +10,7 @@ on:
       max_file_mb:
         description: "Skip files larger than this size (MB); 0 = no guard"
         required: false
-        default: "50"
+        default: "100"
       sources:
         description: "Optional comma-separated subset for a test run (not committed)"
         required: false
@@ -67,7 +67,7 @@ jobs:
 
       - name: Run collection
         env:
-          MAX_FILE_MB: ${{ inputs.max_file_mb || '50' }}
+          MAX_FILE_MB: ${{ inputs.max_file_mb || '100' }}
           SOURCES: ${{ inputs.sources || '' }}
           DRY_RUN: ${{ inputs.dry_run || false }}
         run: |
