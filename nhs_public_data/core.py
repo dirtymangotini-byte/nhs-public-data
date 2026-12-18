@@ -23,7 +23,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 # capped at a level that keeps the snapshot useful and the run bounded.
 # NHS Digital has no row cap.
 DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
-    "nhs-england": 20_000_000,
+    "nhs-england": 60_000_000,
     "cqc": 1_000_000,
     "nhsbsa": 10_000_000,
     "ons": 1_000_000,
@@ -36,7 +36,7 @@ DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
 class Options:
     out_dir: Path = PROJECT_ROOT / "data"
     cache_dir: Path = PROJECT_ROOT / ".cache" / "downloads"
-    max_file_mb: float = 50.0
+    max_file_mb: float = 100.0
     refresh: bool = False
     revalidate: bool = True
     delay: float = 0.5
