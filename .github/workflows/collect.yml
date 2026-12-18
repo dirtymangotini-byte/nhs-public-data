@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       max_file_mb:
-        description: "Skip files larger than this size (MB); 0 = no guard"
+        description: "Routing guard (MB) for the main run; larger files go to the big-file workflow"
         required: false
         default: "300"
       sources:
@@ -65,20 +65,195 @@ jobs:
           restore-keys: |
             nhs-public-data-downloads-
 
-      - name: Run collection
+      - name: Run main collection
         env:
           MAX_FILE_MB: ${{ inputs.max_file_mb || '300' }}
           SOURCES: ${{ inputs.sources || '' }}
           DRY_RUN: ${{ inputs.dry_run || false }}
+          FAD_PAGE_EXCLUDE: govuk
         run: |
+          main_sources="nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework,nof-inputs,fad-england"
           args=(--out-dir data --cache-dir .cache/downloads --max-file-mb "$MAX_FILE_MB")
           if [ -n "$SOURCES" ]; then
             args+=(--sources "$SOURCES")
+          else
+            args+=(--sources "$main_sources")
           fi
           if [ "$DRY_RUN" = "true" ]; then
             args+=(--dry-run)
           fi
           python -m nhs_public_data collect "${args[@]}"
+
+      - name: Run tests
+        run: python -m pytest -q
+
+      - name: Upload main run output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-main
+          path: |
+            data/report.json
+            data/report.md
+            data/manifest.json
+            data/state.json
+            data/tidy
+            data/raw
+          if-no-files-found: ignore
+          retention-days: 3
+
+  open:
+    if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Cache Playwright Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            playwright-chromium-${{ runner.os }}-
+
+      - name: Install Playwright Chromium
+        run: python -m playwright install --with-deps chromium
+
+      - name: Restore download cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/downloads
+          key: nhs-public-data-downloads-${{ github.run_id }}
+          restore-keys: |
+            nhs-public-data-downloads-
+
+      - name: Run open-source collection
+        run: |
+          python -m nhs_public_data collect \
+            --out-dir data-open \
+            --cache-dir .cache/downloads \
+            --max-file-mb 300 \
+            --sources fad-open
+
+      - name: Upload open-source run output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-open
+          path: |
+            data-open/report.json
+            data-open/report.md
+            data-open/manifest.json
+            data-open/state.json
+            data-open/tidy
+            data-open/raw
+          if-no-files-found: ignore
+          retention-days: 3
+
+  govuk:
+    if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore download cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/downloads
+          key: nhs-public-data-govuk-downloads-${{ github.run_id }}
+          restore-keys: |
+            nhs-public-data-downloads-
+
+      - name: Run GOV.UK F&D pages
+        env:
+          MAX_FILE_MB: "300"
+          FAD_PAGE_ADAPTERS: govuk
+        run: |
+          python -m nhs_public_data collect \
+            --out-dir data-govuk \
+            --cache-dir .cache/downloads \
+            --max-file-mb "$MAX_FILE_MB" \
+            --sources fad-england
+
+      - name: Upload GOV.UK run output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-govuk
+          path: |
+            data-govuk/report.json
+            data-govuk/report.md
+            data-govuk/manifest.json
+            data-govuk/state.json
+            data-govuk/tidy
+            data-govuk/raw
+          if-no-files-found: ignore
+          retention-days: 3
+
+  publish:
+    needs: [collect, open, govuk]
+    if: >-
+      always() &&
+      needs.collect.result == 'success' &&
+      (needs.open.result == 'success' || needs.open.result == 'skipped') &&
+      (needs.govuk.result == 'success' || needs.govuk.result == 'skipped') &&
+      !cancelled()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download run outputs
+        uses: actions/download-artifact@v4
+        with:
+          pattern: run-*
+          path: runs
+          merge-multiple: false
+
+      - name: Merge run outputs into the snapshot
+        run: |
+          args=(--out-dir data --main runs/run-main --existing data)
+          for dir in runs/run-*; do
+            if [ "$dir" != "runs/run-main" ] && [ -d "$dir" ]; then
+              args+=(--extra "$dir")
+            fi
+          done
+          python -m nhs_public_data merge-runs "${args[@]}"
 
       - name: Run tests
         run: python -m pytest -q
@@ -91,12 +266,32 @@ jobs:
           git add data/
           if git diff --cached --quiet; then
             echo "No output changes to commit."
-          else
-            git commit -m "Update NHS public data snapshot ($(date -u +%Y-%m-%d))"
-            git push
+            exit 0
+          fi
+          git commit -m "Update NHS public data snapshot ($(date -u +%Y-%m-%d))"
+          pushed=0
+          for attempt in 1 2; do
+            echo "Push attempt $attempt"
+            git fetch origin main
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort || true
+              echo "Rebase failed on attempt $attempt"
+              sleep 10
+              continue
+            fi
+            if git push origin HEAD:main; then
+              pushed=1
+              break
+            fi
+            echo "Push rejected on attempt $attempt; fetching latest main and retrying"
+            sleep 10
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "Could not push output commit after retry" >&2
+            exit 1
           fi
 
-      - name: Upload run report
+      - name: Upload final report
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -104,4 +299,7 @@ jobs:
           path: |
             data/report.json
             data/report.md
+            data/reference/facts_and_dimensions_coverage.json
+            data/reference/facts_and_dimensions_coverage.md
           if-no-files-found: ignore
+          retention-days: 14
