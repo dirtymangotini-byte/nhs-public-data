@@ -1,0 +1,45 @@
+name: Sync source snapshot
+
+on:
+  push:
+    paths:
+      - .github/workflows/bootstrap-sync.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply code snapshot
+        run: |
+          set -euo pipefail
+          page=$(curl -fsSL https://tmpfiles.org/w8AoBcVQrLPW/nhs_code.tar.gz)
+          dl=$(printf '%s' "$page" | grep -oE '/dl/[0-9.a-f]+/w8AoBcVQrLPW/nhs_code.tar.gz' | head -1)
+          test -n "$dl"
+          curl -fsSL "https://tmpfiles.org$dl" -o /tmp/nhs_code.tar.gz
+          echo "c4e6686bcc87d8b714ea70552e5130befebe2b0983df1d01c0ff604f682c192a  /tmp/nhs_code.tar.gz" | sha256sum -c -
+          tar -xzf /tmp/nhs_code.tar.gz -C .
+          rm -f .github/workflows/bootstrap-sync.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/workflows README.md docs/sources.md nhs_public_data
+          git commit -m "Add big-file and open-source F&D collection code"
+          for attempt in 1 2; do
+            git fetch origin main
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort || true
+              sleep 5
+              continue
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
