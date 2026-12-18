@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import time
@@ -18,19 +19,10 @@ from .normalize import SCHEMA_COLUMNS, FileResult, RowContext, process_file
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
-# A cap per source keeps one very large source from crowding out the rest of
-# the run. The existing sources sit below their caps; the new API sources are
-# capped at a level that keeps the snapshot useful and the run bounded.
-# NHS Digital has no row cap.
-DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
-    "nhs-england": 60_000_000,
-    "cqc": 1_000_000,
-    "nhsbsa": 15_000_000,
-    "ons": 1_000_000,
-    "ukhsa": 1_500_000,
-    "ohid-fingertips": 5_000_000,
-    "fad-england": 30_000_000,
-}
+# Row caps are off by default: all rows are kept. A caller can still pass an
+# explicit per-source cap with --source-row-cap for a diagnostic run, but no
+# scheduled collection drops rows.
+DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {}
 
 
 @dataclass
@@ -511,12 +503,16 @@ class Collector:
         period,
         area_url: str = "",
         column_aliases: dict[str, str] | None = None,
+        download_url: str | None = None,
+        file_name: str | None = None,
+        format_hint: str | None = None,
     ) -> dict[str, object]:
         """Download (or reuse) and parse one file. Returns a file report dict."""
+        reported_name = file_name or url_filename(url)
         entry: dict[str, object] = {
             "url": url,
-            "file_name": url_filename(url),
-            "format": Path(url_filename(url)).suffix.lower().lstrip("."),
+            "file_name": reported_name,
+            "format": (format_hint or Path(reported_name).suffix.lower().lstrip(".")),
             "status": "ok",
             "sha256": "",
             "bytes": 0,
@@ -533,7 +529,29 @@ class Collector:
             return entry
 
         try:
-            cached = self.download(source, url)
+            fetch_url = download_url or url
+            limit_mb = self.options.max_file_mb
+            max_bytes = int(limit_mb * 1024 * 1024) if limit_mb > 0 else None
+            cached = self.cache.fetch(
+                self.fetcher,
+                source=source,
+                url=fetch_url,
+                refresh=self.options.refresh,
+                max_bytes=max_bytes,
+            )
+            if cached.from_cache:
+                self.files_cached += 1
+            else:
+                self.files_downloaded += 1
+            self._register_raw(
+                source=source,
+                url=url,
+                path=cached.path,
+                sha256=cached.sha256,
+                bytes=cached.bytes,
+                fetched_at=cached.fetched_at,
+                filename=reported_name or url_filename(url),
+            )
         except FileTooLarge as error:
             entry["status"] = "skipped_oversize"
             entry["error"] = str(error)
@@ -582,7 +600,26 @@ class Collector:
             fetched_at=cached.fetched_at,
             column_aliases=column_aliases or {},
         )
-        result = process_file(cached.path, context, self.emit)
+        parse_path = cached.path
+        cleanup_path: Path | None = None
+        parse_suffix = (format_hint or Path(reported_name).suffix.lstrip(".")).lower()
+        if parse_suffix and parse_path.suffix.lower() != "." + parse_suffix.lstrip("."):
+            cleanup_path = parse_path.with_name(parse_path.name + "." + parse_suffix.lstrip("."))
+            try:
+                if cleanup_path.exists():
+                    cleanup_path.unlink()
+                try:
+                    os.link(parse_path, cleanup_path)
+                except OSError:
+                    shutil.copyfile(parse_path, cleanup_path)
+                parse_path = cleanup_path
+            except OSError:
+                cleanup_path = None
+        try:
+            result = process_file(parse_path, context, self.emit)
+        finally:
+            if cleanup_path is not None:
+                cleanup_path.unlink(missing_ok=True)
         entry.update(
             {
                 "status": "ok" if not result.error else ("partial" if result.rows_out else "failed"),
