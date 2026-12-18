@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-national-tariff-payment-system-2014-to-2015",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/5a7cf6f440f0b60aaa2935f1/Annex_6B_Specialised_services_and_eligible_providers_list.xlsx",
+  "fetched_at": "2026-12-18T05:24:04Z",
+  "sha256": "dd1319ce64a380bd1b4fc3c4fbff9e87f988e8d7bc1b0428b5b4dd67e85cc7ba",
+  "bytes": 392159,
+  "published_sha256": "21e5a2c3686f2ed3e0986eda76f0facf516002fb6a3e0fbe20c0164e997ac8ee",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 392159 bytes and stays in the run cache"
+}

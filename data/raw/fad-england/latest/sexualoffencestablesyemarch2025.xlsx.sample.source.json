@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-crimeandjustice-datasets-sexualoffencesprevalenceandvictimcharacteristicsenglandandwales",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/sexualoffencesprevalenceandvictimcharacteristicsenglandandwales/yearendingmarch2025/sexualoffencestablesyemarch2025.xlsx",
+  "fetched_at": "2026-12-18T05:06:25Z",
+  "sha256": "334f1416a5ca325a924265c3d447fc3c052463f9772b6d8f3bce8f3c871d0913",
+  "bytes": 417884,
+  "published_sha256": "840f5fff79306a5cc0c3ae343c6115db1d5f2154d5e258b94d1be55d26203d7b",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 417884 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "ons",
+  "area": "ons",
+  "period": "2023",
+  "url": "https://download.ons.gov.uk/downloads/datasets/suicides-in-the-uk/editions/2023/versions/1.csv",
+  "fetched_at": "2026-12-15T22:49:18Z",
+  "sha256": "21cf9e034e78a5bebbe70a78bde7064ebe7f0b711715d5b3b420aa9e7d0f6023",
+  "bytes": 296639,
+  "published_sha256": "310cddb871ffad9631dd4e0b6ca91cccb8600bf99cb4f5b389e47d21bf33f3a5",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 296639 bytes and stays in the run cache"
+}

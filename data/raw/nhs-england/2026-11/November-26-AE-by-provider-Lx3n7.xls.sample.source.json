@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "ae-waiting-times-and-activity",
+  "period": "2026-11",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/November-26-AE-by-provider-Lx3n7.xls",
+  "fetched_at": "2026-12-15T22:35:54Z",
+  "sha256": "911725cc106a97c13e700a1f69eaef8fbdcb93915afce0d427a91265e010ed44",
+  "bytes": 431104,
+  "published_sha256": "da8a31d80eea2d4b5527b74ad288d7e7c2f0364551544d5da5f356c6bf4742ea",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 431104 bytes and stays in the run cache"
+}

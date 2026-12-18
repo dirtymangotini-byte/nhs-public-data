@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "dataset-63c3f3ad-466f-4838-b517-58628c46b70f-birmingham-solihull-icb-25k-expenditure-report",
+  "period": "2024-09",
+  "url": "https://www.birminghamsolihull.icb.nhs.uk/application/files/4217/2838/2345/Birmingham__Solihull_Over_25k_Expenditure_Report_September_2024.xlsx",
+  "fetched_at": "2026-12-18T05:23:01Z",
+  "sha256": "d601d3c27868fe62b8177974a7abf715e88453d33a0838fa0fa08c20c9bf5c50",
+  "bytes": 343539,
+  "published_sha256": "5f34cb8b80d1d489aee77a8d9b090698fa176c095866a7e5c83d607765376d7e",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 343539 bytes and stays in the run cache"
+}

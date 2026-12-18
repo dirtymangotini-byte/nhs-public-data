@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "economy-grossdomesticproductgdp-datasets-bluebook",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/bluebook/current/bb.xlsx",
+  "fetched_at": "2026-12-18T05:19:44Z",
+  "sha256": "af4ba659329ce851eef6f7cbf54677cbb80eab6f19136143e6e89abf041e9e07",
+  "bytes": 1955225,
+  "published_sha256": "23bf7f97a9ee94d0502aba619e19d278de72cec18f3428bf8eeaf57d7481c7c3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1955225 bytes and stays in the run cache"
+}

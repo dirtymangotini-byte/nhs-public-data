@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-crimeandjustice-datasets-domesticabuseinenglandandwalesdatatool",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2024/datatool2024.xlsx",
+  "fetched_at": "2026-12-18T05:25:17Z",
+  "sha256": "24b3b7be4b5d8af97f27b20a47d974d822ad8db000c0f761dd9fa278431048e9",
+  "bytes": 998299,
+  "published_sha256": "7e559ef816c094dd2f45d1616b66d52e9fb0cb03cbdf3dafc155f6a6c12c9f1d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 998299 bytes and stays in the run cache"
+}

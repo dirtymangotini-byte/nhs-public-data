@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-general-pharmaceutical-services-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/gphs/gps_2526_summary_tables_v001.xlsx",
+  "fetched_at": "2026-12-18T05:06:08Z",
+  "sha256": "aa0c9b45ce418fa1e1d3d77ade8b531963643b7cb0bf99d7410fa0bba2ea0c12",
+  "bytes": 118090,
+  "published_sha256": "aa0c9b45ce418fa1e1d3d77ade8b531963643b7cb0bf99d7410fa0bba2ea0c12",
+  "published_bytes": 118090,
+  "kind": "original",
+  "note": "full original file"
+}

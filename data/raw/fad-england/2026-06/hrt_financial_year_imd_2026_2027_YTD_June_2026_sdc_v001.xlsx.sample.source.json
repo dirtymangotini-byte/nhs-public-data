@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-hormone-replacement-therapy-england",
+  "period": "2026-06",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/hrt/hrt_financial_year_imd_2026_2027_YTD_June_2026_sdc_v001.xlsx",
+  "fetched_at": "2026-12-18T05:06:21Z",
+  "sha256": "305d0b2e6fda8395f703400845f724ef75b92e5b5827edcb2630bf206b8a14c0",
+  "bytes": 238349,
+  "published_sha256": "9193decd0263856a1675af88f98f1ca3a1f2717bafb5d8d02fa381d105c2a577",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 238349 bytes and stays in the run cache"
+}

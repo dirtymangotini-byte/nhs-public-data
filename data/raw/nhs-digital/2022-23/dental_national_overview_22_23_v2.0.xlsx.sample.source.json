@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "nhs-dental-statistics",
+  "period": "2022-23",
+  "url": "https://files.digital.nhs.uk/C3/2740AF/dental_national_overview_22_23_v2.0.xlsx",
+  "fetched_at": "2026-12-16T02:38:56Z",
+  "sha256": "3b8cbb32e36d77377404cec852c7119ca353eb410462bf8c5ad6a1ad7fc80abf",
+  "bytes": 285131,
+  "published_sha256": "7c33d0ba84d7b45f7c0213fe408d78901960db142d6a163d1e56a676c744beec",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 285131 bytes and stays in the run cache"
+}

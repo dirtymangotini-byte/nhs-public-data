@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-livebirths-datasets-birthsinenglandandwaleslinkedbirths",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwaleslinkedbirths/2025/2025birthslinked.xlsx",
+  "fetched_at": "2026-12-18T05:09:56Z",
+  "sha256": "9970b17b773eb14ec13e056a4ccfb5b61ddb2935ff8fdb195cfd229025fd11aa",
+  "bytes": 245107,
+  "published_sha256": "8ff3d32e8f4913465a8bacde05603f7e5d5d95d77061437115650de0081ecb8c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 245107 bytes and stays in the run cache"
+}

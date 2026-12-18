@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-mental-health-support-teams-coverage-and-school-and-college-experience",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/6a1af3fa65bc5f798327f55e/Mental_Health_Support_Teams_data_tables.xlsx",
+  "fetched_at": "2026-12-18T05:09:55Z",
+  "sha256": "0c4c50b80b290d06d86662342b4e2f9ba7d2eb1d83f68a7e848b4dd032f0dd84",
+  "bytes": 467900,
+  "published_sha256": "e8daff3d5048a02ae6808cd8e5af8524bb2189f33b85a5455aa9723a85ab1148",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 467900 bytes and stays in the run cache"
+}

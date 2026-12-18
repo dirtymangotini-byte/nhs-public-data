@@ -1,12 +1,12 @@
 # NHS public data run report
 
-- Run started: 2026-12-18T00:53:06Z
-- Run finished: 2026-12-18T03:02:16Z
-- Duration: 7750.7 seconds
+- Run started: 2026-12-18T03:51:52Z
+- Run finished: 2026-12-18T05:30:48Z
+- Duration: 5936.0 seconds
 - Mode: collection
-- Rows in tidy dataset: 229,071,445
-- Raw files recorded: 469 (213 full, 256 samples, 0 metadata only)
-- Raw committed bytes: 33,433,310
+- Rows in tidy dataset: 247,672,525
+- Raw files recorded: 784 (287 full, 384 samples, 113 metadata only)
+- Raw committed bytes: 37,604,003
 
 ## Sources
 
@@ -14,13 +14,14 @@
 | --- | --- | ---: | ---: | ---: | --- |
 | nhs-england | ok | 143 | 0 | 51,464,616 | cap 60,000,000; capped rows 0.  |
 | cqc | ok | 2 | 0 | 396,190 | cap 1,000,000; capped rows 0.  |
-| nhsbsa | ok | 60 | 0 | 8,527,761 | cap 10,000,000; capped rows 0.  |
+| nhsbsa | ok | 63 | 0 | 15,000,000 | cap 15,000,000; capped rows 667,049.  |
 | ons | ok | 17 | 0 | 767,448 | cap 1,000,000; capped rows 0.  |
 | ukhsa | ok | 10 | 23 | 260,000 | cap 1,500,000; capped rows 0.  |
-| ohid-fingertips | ok | 108 | 0 | 86,815 | cap 1,500,000; capped rows 0.  |
+| ohid-fingertips | ok | 376 | 0 | 215,656 | cap 5,000,000; capped rows 0.  |
 | nhs-digital | ok | 137 | 0 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
 | nof-inputs | ok | 4 | 0 | 339,043 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue. |
+| fad-england | ok | 249 | 0 | 12,000,000 | cap 12,000,000; capped rows 189,537.  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
@@ -145,38 +146,39 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 6
-- Failed files: 0
+- Empty or skipped datasets: 168
+- Failed files: 7
 - Blocked files: 0
-- Files with no numeric values: 4
-- Files over the size guard: 82
+- Files with no numeric values: 7
+- Files over the size guard: 40
 - Files without a published period: 277
-- Reported gaps (cells left out, not zero): 34,312,362
+- Reported gaps (cells left out, not zero): 39,554,901
 
 | Gap reason | Count |
 | --- | ---: |
-| blank cell | 23,094,906 |
-| marker '*' in the source | 5,859,946 |
-| not a number | 3,505,078 |
+| blank cell | 23,188,712 |
+| marker '*' in the source | 7,259,744 |
+| not a number | 3,793,094 |
+| no period for row | 2,350,764 |
+| row cap reached | 856,586 |
 | marker 'NONE' in the source | 755,585 |
-| marker '[c]' in the source | 692,077 |
+| marker '[c]' in the source | 692,081 |
+| marker 'N/A' in the source | 113,519 |
+| marker '.' in the source | 106,947 |
 | marker '-' in the source | 96,829 |
-| marker '[x]' in the source | 68,855 |
+| marker '[x]' in the source | 94,032 |
 | Median_value blank or placeholder | 44,980 |
 | Lower_quartile blank or placeholder | 44,980 |
 | Upper_quartile blank or placeholder | 44,980 |
 | marker 'c' in the source | 28,884 |
-| marker 'NA' in the source | 23,208 |
-| Rank blank or placeholder | 19,191 |
-| marker 'X' in the source | 14,456 |
-| marker ':' in the source | 5,614 |
 
 ### Area, package and dataset notes
 
 - `nhs-england/iucadc-new-from-april-2021` file IUC-ADC-Glossary-v4.xlsx: ok IUC ADC Glossary: no numeric metric columns
-- `nhsbsa/dispensing-practices-dispensing-data`: empty 115 more unselected resources not listed; No CSV resource fits the file guard for this package.
-- `nhsbsa/prescription-cost-analysis-pca-annual-statistics`: empty No CSV resource fits the file guard for this package.
-- `nhsbsa/prescription-cost-analysis-pca-monthly-data`: empty 45 more unselected resources not listed; No CSV resource fits the file guard for this package.
+- `nhsbsa/prescription-cost-analysis-pca-monthly-data`: empty 
+- `ohid-fingertips` file all_indicators_in_profile_group_for_child_areas: empty latest data point per indicator and area
+- `ohid-fingertips` file all_indicators_in_profile_group_for_child_areas: empty latest data point per indicator and area
+- `ohid-fingertips` file all_indicators_in_profile_group_for_child_areas: empty latest data point per indicator and area
 - `nhs-digital` file AE_2526_Metadata.xlsx: empty Front Sheet: no header row found; Version History: no numeric metric columns; Table Descriptions: no numeric metric columns; Technical Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns; Measure Descriptions-PLA: no numeric metric columns; CQI Descriptions: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
 - `nhs-digital` file MHSDS_DQ_prov_comms_Oct26.csv: empty csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
 - `nhs-digital` file T201912CHEM%20SUBS.csv: empty csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
@@ -184,9 +186,9 @@
 
 ## Changes since the previous run
 
-- New datasets: 49
-- Datasets that disappeared: 2
-- Superseded datasets (same source and area, same or later period): 1
+- New datasets: 520
+- Datasets that disappeared: 0
+- Superseded datasets (same source and area, same or later period): 0
 - Files with a new checksum: 0
 - Datasets with a row-count change: 0
 - Regressions: 0
@@ -212,20 +214,55 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 229,071,445
+- Tidy rows: 247,672,525
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
-- Covered active tables: 1,108
-- Active tables not yet covered: 2,135
-- Cannot collect: 3,232
+- England health-related active entries: 3,359
+- Covered England health entries: 2,664
+  - Collected now: 1,573
+  - Already held: 1,091
+- Still open: 452
+- No data found: 0
+- Too big: 0
+- Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
-- NHS Data Dictionary entry (definition, not data): 2,363
-- active England/UK public table not yet collected: 2,135
+- NHS Data Dictionary entry (definition, not data): 2,909
+- NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
+- active England/UK public table not yet collected: 452
+- definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
-- no source URL in catalogue: 409
-- non-England geography: 460
+- legacy HSCIC URL (now NHS Digital); no live source page: 5
+- no source URL: ODS schema internal lookup, not a published statistical table: 1
+- no source URL: sheet 3 of the PbR tariff workbook, not a standalone published dataset: 1
+- no source URL: sheet 4 of the PbR tariff workbook, not a standalone published dataset: 1
+- no source URL: vendor-derived join of NHS Digital ODS SCD tables, no standalone public table: 2
+- no source URL: vendor-generated GP practice map built from UKHF and Ordnance Survey tables: 1
+- non-England geography: 207
+
+Oversized files listed as gaps: 40
+- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6dbf06c4-95ee-4bdb-8c06-8b8be6eb568b/download/sdc_geo_dental_imd_patients_seen_patient_location_201920_202627.csv` (size 438009921 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6ee29a99-14a2-435b-aef4-a31dd173dece/download/geo_patient_location_dental_clinical_treatment_ward_201920_202526.csv` (size 7489032449 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/c7600e52-7bf5-4aa6-aec1-9fe24ddc6b5e/download/geo_patient_location_dental_clinical_201920_202526.csv` (size 511349430 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/85e6339e-0a83-47b1-8f60-7c64a74b014e/download/geo_contract_location_dental_clinical_201920_202526.csv` (size 502665580 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/10acba59-17ae-4d52-95f4-7b69909356b5/download/sdc_dental_patients_seen_individual_contracts_201920_202627.csv` (size 1030814431 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/626c970d-5016-437f-b02b-311645eca03a/download/sdc_geo_dental_patients_seen_patient_location_201920_202627.csv` (size 844611860 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/c0861d07-b0c7-440b-9657-e25b2a9fb769/download/pca_stp_snomed_2021_2022.csv` (size 319563875 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ea753e03-3631-4ab0-99c7-10aad13e4f74/download/pca_stp_snomed_2020_2021.csv` (size 322955758 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/23e8a5b3-da96-47bb-9153-354cf09b2f58/download/pca_stp_snomed_2020.csv` (size 321274015 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/859b5124-7166-4197-9a08-d706e93905c8/download/pca_stp_snomed_2019_2020.csv` (size 337289879 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/5dcd7321-8258-4668-82de-23ced7f6bbbc/download/pca_stp_snomed_2019.csv` (size 335610272 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/30a0d47d-17c9-421c-adbf-7917ca1b911c/download/pca_stp_snomed_2018_2019.csv` (size 358649590 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/b61375e5-ff50-4619-9d3f-b0daf9e2ce3d/download/pca_stp_snomed_2018.csv` (size 355398192 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/772eb4fd-fdfb-42fd-84b8-da18bc762412/download/pca_stp_snomed_2017_2018.csv` (size 357836621 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ed3df1d5-3225-48d1-a030-3b8402da84de/download/pca_stp_snomed_2017.csv` (size 355860020 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/82e7bc60-8a4a-434b-9720-a46135ca34a8/download/pca_stp_snomed_2016_2017.csv` (size 363699474 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/83b95097-3845-46d8-b58d-f53b45cb9b85/download/pca_stp_snomed_2016.csv` (size 359371775 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/2473fd72-465b-411f-817b-dcf766421c83/download/pca_stp_snomed_2015_2016.csv` (size 357195185 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/e1345538-d934-4448-a3cf-e1832daaf14b/download/pca_stp_snomed_2015.csv` (size 350373382 bytes is over the file guard)
+- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/38bd586a-da64-44cf-b218-e22307c79827/download/pca_stp_snomed_2014_2015.csv` (size 345696556 bytes is over the file guard)
+- ... and 20 more in the JSON report
