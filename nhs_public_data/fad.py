@@ -188,11 +188,65 @@ def collected_index(
     urls: set[str] = set()
     names: set[str] = set()
     details: dict[str, dict[str, object]] = {}
-    _walk_report(report.get("sources") or [], urls, names, details)
-    _walk_report(report.get("files") or [], urls, names, details)
-    for source in report.get("sources") or []:
+    sources = report.get("sources") or []
+    generic_sources = [
+        source for source in sources
+        if not (isinstance(source, dict) and source.get("source") == "fad-england")
+    ]
+    _walk_report(generic_sources, urls, names, details)
+    ok_files = [
+        item for item in (report.get("files") or [])
+        if isinstance(item, dict) and item.get("status") in {"ok", "partial"}
+    ]
+    _walk_report(ok_files, urls, names, details)
+    for source in sources:
         if not isinstance(source, dict):
             continue
+        if source.get("source") == "fad-england":
+            for page in source.get("pages") or []:
+                if not isinstance(page, dict):
+                    continue
+                if page.get("status") != "ok" or int(page.get("rows") or 0) <= 0:
+                    continue
+                page_url = str(page.get("url") or "")
+                if not page_url:
+                    continue
+                norm_page = _norm_url(page_url)
+                urls.add(norm_page)
+                page_datasets = [
+                    str(item) for item in (page.get("datasets") or []) if item
+                ]
+                for dataset in page_datasets:
+                    names.add(_norm_name(dataset))
+                current = details.setdefault(
+                    norm_page,
+                    {"datasets": [], "rows": 0, "datasets_added": [], "rows_added": 0},
+                )
+                for dataset in page_datasets:
+                    if dataset not in current["datasets"]:  # type: ignore[union-attr]
+                        current["datasets"].append(dataset)  # type: ignore[union-attr]
+                current["rows"] = max(int(current.get("rows") or 0), int(page.get("rows") or 0))
+                for file in page.get("files") or []:
+                    if not isinstance(file, dict):
+                        continue
+                    if file.get("status") not in {"ok", "partial"} or int(file.get("rows") or 0) <= 0:
+                        continue
+                    file_url = str(file.get("url") or "")
+                    if file_url:
+                        norm_file = _norm_url(file_url)
+                        urls.add(norm_file)
+                        file_dataset = str(file.get("dataset") or file.get("file_name") or "")
+                        if file_dataset:
+                            names.add(_norm_name(file_dataset))
+                        file_detail = details.setdefault(
+                            norm_file,
+                            {"datasets": [], "rows": 0, "datasets_added": [], "rows_added": 0},
+                        )
+                        if file_dataset and file_dataset not in file_detail["datasets"]:  # type: ignore[union-attr]
+                            file_detail["datasets"].append(file_dataset)  # type: ignore[union-attr]
+                        file_detail["rows"] = max(
+                            int(file_detail.get("rows") or 0), int(file.get("rows") or 0)
+                        )
         if source.get("source") == "ohid-fingertips":
             for profile in source.get("profiles") or []:
                 key = str(profile.get("profile") or "")
@@ -478,7 +532,13 @@ def build_coverage(
             Counter(item["matched_by"] for item in entries if item["matched_by"])
         ),
         "gap_files": gap_files,
-        "rows_added_new_datasets": sum(int(item["rows_added"]) for item in entries),
+        "rows_added_new_datasets": sum(
+            {
+                _norm_url(str(item.get("source_url") or "")): int(item.get("rows_added") or 0)
+                for item in entries
+                if item.get("status") == "collected_now" and int(item.get("rows_added") or 0) > 0
+            }.values()
+        ),
     }
     return {"summary": summary, "entries": entries}
 

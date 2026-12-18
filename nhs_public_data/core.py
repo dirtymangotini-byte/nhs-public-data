@@ -29,7 +29,7 @@ DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
     "ons": 1_000_000,
     "ukhsa": 1_500_000,
     "ohid-fingertips": 5_000_000,
-    "fad-england": 12_000_000,
+    "fad-england": 15_000_000,
 }
 
 
