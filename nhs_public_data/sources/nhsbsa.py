@@ -123,9 +123,11 @@ def collect(collector: Collector, *, api_base: str = API_BASE) -> dict[str, obje
         "status": "failed",
         "packages": [],
         "rows": 0,
+        "queued_bigfiles": [],
         "notes": [],
         "error": None,
     }
+    queued_all: list[dict[str, object]] = report["queued_bigfiles"]  # type: ignore[assignment]
     max_bytes = int(collector.options.max_file_mb * 1024 * 1024) if collector.options.max_file_mb > 0 else None
     rows_total = 0
     ok_packages = 0
@@ -167,19 +169,43 @@ def collect(collector: Collector, *, api_base: str = API_BASE) -> dict[str, obje
         entry["title"] = title
         resources = result.get("resources") or []
         selected, skipped = select_resources(resources, max_bytes)
+        queued_resources = [item for item in skipped if "over the file guard" in str(item.get("_reason") or "")]
+        other_skipped = [item for item in skipped if item not in queued_resources]
+        entry["queued_bigfiles"] = []
+        for item in queued_resources:
+            name = str(item.get("name") or "")
+            size_text = re.search(r"size (\d+) bytes", str(item.get("_reason") or ""))
+            period = _resource_period(item)
+            queued_entry = {
+                "origin": "nhsbsa",
+                "url": str(item.get("url") or ""),
+                "file_name": str(Path(urlparse(str(item.get("url") or "")).path).name) or name,
+                "size": int(size_text.group(1)) if size_text else int(item.get("size") or 0),
+                "area": package_id,
+                "dataset": name,
+                "period_label": period.label if period else "",
+                "format_hint": "csv",
+                "area_url": str(entry["url"]),
+                "page_url": str(entry["url"]),
+            }
+            entry["queued_bigfiles"].append(queued_entry)  # type: ignore[union-attr]
+            queued_all.append(queued_entry)
         entry["skipped_resources"] = [
             {
                 "name": str(item.get("name") or ""),
                 "url": str(item.get("url") or ""),
                 "reason": item.get("_reason") or "not selected",
             }
-            for item in skipped[:25]
+            for item in other_skipped[:25]
         ]
-        if len(skipped) > 25:
-            entry["notes"].append(f"{len(skipped) - 25} more unselected resources not listed")  # type: ignore[union-attr]
+        if len(other_skipped) > 25:
+            entry["notes"].append(f"{len(other_skipped) - 25} more unselected resources not listed")  # type: ignore[union-attr]
         if not selected:
             entry["status"] = "empty"
-            entry["notes"].append("No CSV resource fits the file guard for this package.")  # type: ignore[union-attr]
+            if entry.get("queued_bigfiles"):
+                entry["notes"].append("All CSV resources are queued for the big-file workflow.")  # type: ignore[union-attr]
+            else:
+                entry["notes"].append("No CSV resource found for this package.")  # type: ignore[union-attr]
             collector.log(f"nhsbsa {package_id}: empty (no eligible CSV resource)")
             report["packages"].append(entry)  # type: ignore[union-attr]
             continue
@@ -199,6 +225,25 @@ def collect(collector: Collector, *, api_base: str = API_BASE) -> dict[str, obje
                 period=period,
                 area_url=str(entry["url"]),
             )
+            file_entry["dataset"] = resource_name
+            if file_entry.get("status") == "skipped_oversize":
+                queued_entry = {
+                    "origin": "nhsbsa",
+                    "url": url,
+                    "file_name": str(Path(urlparse(url).path).name) or resource_name,
+                    "size": int(file_entry.get("bytes") or resource.get("size") or 0),
+                    "area": package_id,
+                    "dataset": resource_name,
+                    "period_label": period_label,
+                    "format_hint": "csv",
+                    "area_url": str(entry["url"]),
+                    "page_url": str(entry["url"]),
+                }
+                entry["queued_bigfiles"].append(queued_entry)  # type: ignore[union-attr]
+                queued_all.append(queued_entry)
+                file_entry["status"] = "queued_bigfiles"
+                file_entry["error"] = f"over the main-run routing guard ({file_entry.get('error')})"
+                file_entry["note"] = "queued for the scheduled big-file workflow, not dropped"
             entry["files"].append(file_entry)  # type: ignore[union-attr]
             package_rows += int(file_entry.get("rows") or 0)
             if file_entry.get("status") in ("ok", "partial") and int(file_entry.get("rows") or 0) > 0:

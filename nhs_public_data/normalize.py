@@ -15,7 +15,9 @@ import io
 import json
 import math
 import re
+import shutil
 import sys
+import tempfile
 import zipfile
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -845,22 +847,32 @@ def iter_zip_tables(path: Path):
                     )
                     yield Path(name).name, iter_csv_rows(stream), False
             elif lower.endswith(".xlsx"):
-                data = archive.read(info)
-                workbook = _load_workbook(data)
+                # Stream large workbook members to a temp file instead of
+                # loading the whole expanded member into memory.
+                temp_path: Path | None = None
                 try:
-                    sheets = list(workbook.worksheets)
-                    include_sheet = len(sheets) > 1
-                    for sheet in sheets:
-                        if hasattr(sheet, "reset_dimensions"):
-                            sheet.reset_dimensions()
+                    with tempfile.NamedTemporaryFile(delete=False, suffix=".xlsx") as handle:
+                        temp_path = Path(handle.name)
+                    with archive.open(info) as raw, temp_path.open("wb") as target:
+                        shutil.copyfileobj(raw, target, 1 << 20)
+                    workbook = _load_workbook(temp_path)
+                    try:
+                        sheets = list(workbook.worksheets)
+                        include_sheet = len(sheets) > 1
+                        for sheet in sheets:
+                            if hasattr(sheet, "reset_dimensions"):
+                                sheet.reset_dimensions()
 
-                        def rows(sheet=sheet):
-                            for row in sheet.iter_rows(values_only=True):
-                                yield list(row)
+                            def rows(sheet=sheet):
+                                for row in sheet.iter_rows(values_only=True):
+                                    yield list(row)
 
-                        yield f"{Path(name).name}: {sheet.title}", rows(), include_sheet
+                            yield f"{Path(name).name}: {sheet.title}", rows(), include_sheet
+                    finally:
+                        workbook.close()
                 finally:
-                    workbook.close()
+                    if temp_path is not None:
+                        temp_path.unlink(missing_ok=True)
 
 
 def process_file(
@@ -937,32 +949,24 @@ def process_file(
                 )
                 result.merge(table)
         elif suffix == ".xls":
-            try:
-                import xlrd
-            except ImportError:
-                result.notes.append("legacy .xls needs xlrd; listed as a gap")
-            else:
-                workbook = xlrd.open_workbook(filename=str(path), on_demand=True)
+            with path.open("rb") as probe:
+                is_zip_xlsx = probe.read(4) == b"PK\x03\x04"
+            if is_zip_xlsx:
+                # Some publishers serve an XLSX workbook with a .xls name.
+                workbook = _load_workbook(path)
                 try:
-                    sheets = workbook.sheets()
+                    sheets = list(workbook.worksheets)
                     include_sheet = len(sheets) > 1
                     for sheet in sheets:
+                        if hasattr(sheet, "reset_dimensions"):
+                            sheet.reset_dimensions()
+
                         def rows(sheet=sheet):
-                            for row_index in range(sheet.nrows):
-                                values: list[object] = []
-                                for column_index in range(sheet.ncols):
-                                    cell = sheet.cell(row_index, column_index)
-                                    value = cell.value
-                                    if cell.ctype == xlrd.XL_CELL_DATE:
-                                        try:
-                                            value = xlrd.xldate_as_datetime(value, workbook.datemode).isoformat()
-                                        except (ValueError, OverflowError):
-                                            pass
-                                    values.append(value)
-                                yield values
+                            for row in sheet.iter_rows(values_only=True):
+                                yield list(row)
 
                         table = process_table(
-                            sheet.name,
+                            sheet.title,
                             rows(),
                             context,
                             emit,
@@ -970,7 +974,42 @@ def process_file(
                         )
                         result.merge(table)
                 finally:
-                    workbook.release_resources()
+                    workbook.close()
+            else:
+                try:
+                    import xlrd
+                except ImportError:
+                    result.notes.append("legacy .xls needs xlrd; listed as a gap")
+                else:
+                    workbook = xlrd.open_workbook(filename=str(path), on_demand=True)
+                    try:
+                        sheets = workbook.sheets()
+                        include_sheet = len(sheets) > 1
+                        for sheet in sheets:
+                            def rows(sheet=sheet):
+                                for row_index in range(sheet.nrows):
+                                    values: list[object] = []
+                                    for column_index in range(sheet.ncols):
+                                        cell = sheet.cell(row_index, column_index)
+                                        value = cell.value
+                                        if cell.ctype == xlrd.XL_CELL_DATE:
+                                            try:
+                                                value = xlrd.xldate_as_datetime(value, workbook.datemode).isoformat()
+                                            except (ValueError, OverflowError):
+                                                pass
+                                        values.append(value)
+                                    yield values
+
+                            table = process_table(
+                                sheet.name,
+                                rows(),
+                                context,
+                                emit,
+                                include_sheet=include_sheet,
+                            )
+                            result.merge(table)
+                    finally:
+                        workbook.release_resources()
         else:
             result.notes.append(f"unsupported file format: {suffix or 'none'}")
     except Exception as error:  # noqa: BLE001 - report per-file parse errors

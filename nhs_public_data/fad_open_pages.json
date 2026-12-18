@@ -1,0 +1,966 @@
+{
+ "version": 1,
+ "note": "Open F&D source pages and retry pages collected by the fad-open source.",
+ "pages": [
+  {
+   "url": "https://digital.nhs.uk/services/e-referral-service/reports-and-statistics/appointment-slot-issue-reports",
+   "adapter": "nhs_digital",
+   "entries": 3
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/query/select/getdatasetbypopular.asp",
+   "adapter": "nomis",
+   "entries": 2
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/query/construct/summary.asp?mode=construct&version=0&dataset=218",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/query/construct/summary.asp?mode=construct&version=0&dataset=17",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://applications.nhsbsa.nhs.uk/infosystems/welcome",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://opendata.nhsbsa.net/dataset/bnf-snomed-mapping",
+   "adapter": "nhsbsa_opendata",
+   "entries": 1
+  },
+  {
+   "url": "https://commonslibrary.parliament.uk/constituency-data-broadband-coverage-and-speeds/",
+   "adapter": "html",
+   "entries": 3
+  },
+  {
+   "url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
+   "adapter": "html",
+   "entries": 2
+  },
+  {
+   "url": "https://nhsd-ndrs.shinyapps.io/staging_dashboard/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://fingertips.phe.org.uk/profile-group/cardiovascular-disease-diabetes-kidney-disease/profile/cardiovascular",
+   "adapter": "fingertips",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=clinical%20commissioning%20group%20to%20stps%20to%20cancer%20alliances&sort=Date%20Updated%7Cmodified%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/sources/census_2021_bulk",
+   "adapter": "nomis",
+   "entries": 10
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/datasets/c2021ts037",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/datasets/c2021rm057",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/datasets/c2021ts011",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/datasets/c2021rm113",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/datasets/c2021ts054",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://www.cas.mhra.gov.uk/Help/AlertComplianceData.aspx",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/?s=%27Commissioner+Assignment+Method%27",
+   "adapter": "england",
+   "entries": 4
+  },
+  {
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://opendata.nhsbsa.net/dataset/consolidated-pharmaceutical-list",
+   "adapter": "nhsbsa_opendata",
+   "entries": 1
+  },
+  {
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10530/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/contract-monitoring/",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/community-services-data-set/tools-and-guidance",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/data-access-request-service-dars/data-uses-register",
+   "adapter": "nhs_digital",
+   "entries": 7
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/query/construct/summary.asp?mode=construct&version=0&dataset=2014",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/datasets/c2021rm069",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/prescription-data/dispensing-data/nhs-discharge-medicines-service",
+   "adapter": "nhsbsa_collection",
+   "entries": 1
+  },
+  {
+   "url": "https://safelives.org.uk/practice-support/resources-marac-meetings/latest-marac-data",
+   "adapter": "html",
+   "entries": 4
+  },
+  {
+   "url": "https://www.dsptoolkit.nhs.uk/OrganisationSearch",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/e-referral-service/reports-and-statistics/monthly-booking-reports",
+   "adapter": "nhs_digital",
+   "entries": 3
+  },
+  {
+   "url": "https://digital.nhs.uk/services/nhs-e-referral-service/reports-and-statistics/ebsx-reports#download-ebsx03-reports",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/e-referral-service/reports-and-statistics/ebsx-reports#download-ebsx04-reports",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/e-referral-service/reports-and-statistics/ebsx-reports#download-ebsx05-reports",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/emergency-care-data-set-ecds/ecds-guidance",
+   "adapter": "nhs_digital",
+   "entries": 4
+  },
+  {
+   "url": "https://obr.uk/data/",
+   "adapter": "obr",
+   "entries": 30
+  },
+  {
+   "url": "https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd-with-snomed-code",
+   "adapter": "nhsbsa_opendata",
+   "entries": 1
+  },
+  {
+   "url": "https://get-energy-performance-data.communities.gov.uk/",
+   "adapter": "html",
+   "entries": 3
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/epact2/dashboards-and-specifications/electronic-prescription-service-eps-and-electronic-repeat-dispensing-erd-utilisation-dashboard",
+   "adapter": "nhsbsa_collection",
+   "entries": 2
+  },
+  {
+   "url": "https://digital.nhs.uk/services/electronic-prescription-service/statistics",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://www.factsanddimensions.co.uk",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://ico.org.uk/about-the-ico/what-we-do/register-of-fee-payers/download-the-register/",
+   "adapter": "html",
+   "entries": 3
+  },
+  {
+   "url": "https://www.gamblingcommission.gov.uk/public-register/premises/full",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://gender-pay-gap.service.gov.uk/viewing/download",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://edt.gmc-uk.org/question/trainee-question-level",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://gp-registrations-data.nhs.uk/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/artificial-data",
+   "adapter": "nhs_digital",
+   "entries": 3
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/supplementary-information",
+   "adapter": "nhs_digital",
+   "entries": 4
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/query/construct/summary.asp?mode=construct&version=0&dataset=30",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/improving-access-to-psychological-therapies-data-set/improving-access-to-psychological-therapies-data-set-reports",
+   "adapter": "nhs_digital",
+   "entries": 2
+  },
+  {
+   "url": "https://digital.nhs.uk/services/organisation-data-service/export-data-files/csv-downloads/other-nhs-organisations",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://fingertips.phe.org.uk/profile/guidance/supporting-information/PH-methods",
+   "adapter": "fingertips",
+   "entries": 1
+  },
+  {
+   "url": "https://renpho.uk/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=LSOA%20to%20SICBL%20to%20ICB%20to%20LAD",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=Lower%20Layer%20Super%20Output%20Area%20to%20Clinical%20Commissioning%20Group%20to%20Local%20Authority%20District%20Lookup%20in%20England&sort=Date%20Updated%7Cmodified%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=LSOA%20to%20Locations%20to%20Integrated%20Care%20Boards%20Lookup&sort=Date%20Updated%7Cmodified%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/9dd1fe173d894b6a838b5ee016d3037e_0/about",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=LSOA%20(2011)%20to%20LSOA%20(2021)%20to%20Local%20Authority%20District%20(2022)%20Exact%20Fit%20Lookup%20for%20EW",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=lsoa%20to%20lsoa%20to%20lad%20best%20fit&sort=Date%20Updated%7Cmodified%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/ons::lsoa-2011-to-major-towns-and-cities-december-2015-best-fit-lookup-in-ew/explore?showTable=true",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=LUP_LSOA_WD&sort=Date%20Created%7Ccreated%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=Lower%20Tier%20Local%20Authority%20to%20Upper%20Tier%20Local%20Authority&sort=Date%20Updated%7Cmodified%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://timms.le.ac.uk/mbrrace-uk-perinatal-mortality/surveillance/supporting-materials.html#reference-tables",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://timms.le.ac.uk/mbrrace-uk-perinatal-mortality/data-viewer/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/mental-health-services-data-set/statistics-and-reports",
+   "adapter": "nhs_digital",
+   "entries": 16
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/mental-health-services-data-set/mental-health-services-data-set-mhsds-submission-update",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/mental-health-services-data-set/tools-and-guidance",
+   "adapter": "nhs_digital",
+   "entries": 4
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/publications/clinical-indicators/shmi",
+   "adapter": "nhs_digital",
+   "entries": 19
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/datasets/mortsa",
+   "adapter": "nomis",
+   "entries": 3
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/maternity-services-data-set/tools-and-guidance",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/maternity-services-data-set/",
+   "adapter": "nhs_digital",
+   "entries": 3
+  },
+  {
+   "url": "https://houseofcommonslibrary.github.io/msoanames/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nationalguardian.org.uk/learning-resources/speaking-up-data/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?collection=Dataset&sort=Date%20Created%7Ccreated%7Cdesc&tags=nsul",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gmc-uk.org/about/what-we-do-and-why/data-and-research/national-training-surveys-reports",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/organisation-data-service/data-search-and-export/csv-downloads/other-nhs-organisations",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://opendata.nhsbsa.net/dataset/english-contractor-monthly-orthodontic-activity",
+   "adapter": "nhsbsa_opendata",
+   "entries": 1
+  },
+  {
+   "url": "https://nhs-gp-catchment.scwcsu.nhs.uk/data-download-hub",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://bsw.icb.nhs.uk/documents-and-reports/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://blackcountry.icb.nhs.uk/documents-resources/key-documents/navigate/17156/749#ccm-block-document-library-17156",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://bnssghealthiertogether.org.uk/library/page/1/?keywords=spend%2C%20icb&cat=289&start_date&end_date&orderby&order=DESC",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.centraleast.icb.nhs.uk/about/spend/spend-over-25k/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.cheshireandmerseyside.nhs.uk/latest/publications/reports/spending-reports",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://cios.icb.nhs.uk/about/what-we-spend/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.happyhealthylives.uk/document-library/?keyword_search=Expenditure+over&category_id=all&sub_category_id=all&file_date_month=&file_date_year=&file_type=",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://joinedupcarederbyshire.co.uk/publications/monthly-spend-expenditure/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://devon.icb.nhs.uk/contracts-and-spending/spending-over-25000/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nhsdorset.nhs.uk/about/finance/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nhsglos.nhs.uk/about-us/how-we-meet-our-duties/our-payments/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://gmintegratedcare.org.uk/nhs-gm/nhs-greater-manchester-reports/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.hantsiow.icb.nhs.uk/icb/access-information/expenditure-over-lb25000",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://herefordshireandworcestershire.icb.nhs.uk/about-us/corporate/publication-scheme/expenditure-over-25000",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://humberandnorthyorkshire.icb.nhs.uk/governance/expenditure/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.kentandmedway.icb.nhs.uk/about-us/access-to-information/spending",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/how-we-work/how-we-spend-your-money",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://leicesterleicestershireandrutland.icb.nhs.uk/publications/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.norfolkandsuffolk.icb.nhs.uk/documents/?type=expenditure-over-25k-reports",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://northeastnorthcumbria.nhs.uk/about-us/corporate-information/what-we-spend/expenditure-over-25k/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://northeastlondon.icb.nhs.uk/about-us/about-nhs-north-east-london/how-we-spend-your-money/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.icnorthamptonshire.org.uk/documents?media_folder=2088&root_folder=Reports%20on%20Monthly%20Expenditure%20Over%20%C2%A325K%20-%20ICB",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.shropshiretelfordandwrekin.nhs.uk/about-us/how-we-are-run/publications-2/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nhssomerset.nhs.uk/about-us/finance/expenditure-over-25k-reports/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.selondonics.org/icb/about-us/governance/publications-scheme/what-we-spend-and-how-we-spend-it/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.southwestlondon.icb.nhs.uk/publications/expenditure-over-25000/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://southyorkshire.icb.nhs.uk/our-information/publications",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://staffsstoke.icb.nhs.uk/your-nhs-integrated-care-board/our-publications/expenditure-over-25k/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.westyorkshire.icb.nhs.uk/documents/publication-scheme/what-we-spend-and-how-we-spend-it",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ashfordstpeters.info/foi/expenditure-over-25000",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.bradfordhospitals.nhs.uk/our-trust/reports-and-accounts/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.chesterfieldroyal.nhs.uk/about-us/our-organisation/annual-reports",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.dbth.nhs.uk/about-us/our-publications/publication-scheme/what-we-spend-and-how-we-spend-it/supplies-and-purchasing/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ekhuft.nhs.uk/about-us/foi/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gloshospitals.nhs.uk/about-us/our-trust/freedom-information/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gosh.nhs.uk/about-us/who-we-are/our-corporate-information/how-we-spend/expenditure-over-25000/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.kch.nhs.uk/about/corporate-information/freedom-of-information/publication-scheme/publication-of-spend/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.mcht.nhs.uk/about-us/freedom-information/what-we-spend-and-how-we-spend-it/spend-over-25000",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.midyorks.nhs.uk/publication-scheme/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nnuh.nhs.uk/about-us/publication-scheme/expenditure/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.royalfree.nhs.uk/about-us/corporate-information#annual-reports",
+   "adapter": "html",
+   "entries": 2
+  },
+  {
+   "url": "https://www.nlg.nhs.uk/resources/spend-over-25k/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.uhd.nhs.uk/about-us/what-we-spend",
+   "adapter": "html",
+   "entries": 2
+  },
+  {
+   "url": "https://ckan.publishing.service.gov.uk/dataset/pht-expenditure",
+   "adapter": "ckan",
+   "entries": 1
+  },
+  {
+   "url": "https://www.qvh.nhs.uk/about-us/publications-policies/transparency-of-public-sector-payments/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.rnoh.nhs.uk/about-us/corporate-information",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.uhcw.nhs.uk/our-organisation/financial-transparency/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.worcsacute.nhs.uk/our-trust/corporate-information/disclosures/?limit=100",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.yorkhospitals.nhs.uk/about-us/reports-and-publications/non-pay-expenditure/non-pay-expenditure-over-25k/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://datahub.nhsbsa.nhs.uk/data-hub/data-products/public-data/prescription-dashboards-and-reports/3b9efb86-6f88-4e3c-b7e8-02f7184d64c7",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://datahub.nhsbsa.nhs.uk/data-hub/data-products/public-data/prescription-dashboards-and-reports/43d5ac67-eb78-4e71-a66b-ae37f7473784",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/areas-of-interest/workforce/national-workforce-reporting-service-nwrs/content#nwrs-dashboard",
+   "adapter": "nhs_digital",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=PRD_NHSPD",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/organisation-data-service/organisation-data-service-apis/technical-guidance-ord",
+   "adapter": "nhs_digital",
+   "entries": 73
+  },
+  {
+   "url": "https://digital.nhs.uk/services/organisation-data-service/guidance-for-developers/ods-ord-api-endpoints",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://www.odsdatasearchandexport.nhs.uk/",
+   "adapter": "html",
+   "entries": 3
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/25ebebcdbffb4af1b87600efe52f9cd8_0/explore",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?collection=Dataset&q=ONS%20Code%20History%20Database&sort=Date%20Updated%7Cmodified%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?collection=Dataset&q=register%20of%20geographic%20codes&sort=Date%20Updated%7Cmodified%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/ons::cancer-alliances-april-2020-boundaries-en-bue/about",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/ons::cancer-alliances-july-2023-boundaries-en-buc-2/about",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=BDY_ICB%20APR_2026&sort=Title%7Ctitle%7Casc",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/ons::lower-layer-super-output-areas-december-2011-ew-population-weighted-centroids-1/about",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/ons::lower-layer-super-output-areas-december-2021-ew-population-weighted-centroids-3/about",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/ons::middle-layer-super-output-areas-december-2011-ew-population-weighted-centroids/about",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/ons::middle-layer-super-output-areas-december-2021-ew-population-weighted-centroids-v2--1/about",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/189f78ab06fd4df4a35fe806d022c563_0/about",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://classbrowser.nhs.uk/#/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://openprescribing.net/tariff/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ordnancesurvey.co.uk/opendatadownload/products.html",
+   "adapter": "osdatahub",
+   "entries": 20
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?collection=Dataset&sort=name&tags=all(BDY_ICB",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?collection=Dataset&sort=name&tags=all(BDY_LAD",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "http://geoportal.statistics.gov.uk",
+   "adapter": "geoportal",
+   "entries": 4
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/lower-layer-super-output-areas-december-2011-population-weighted-centroids",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/lower-layer-super-output-areas-december-2001-population-weighted-centroids",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?categories=%252Fcategories%252Fboundaries%2520-%2520centroids%2C%252Fcategories%252Fboundaries%2520-%2520centroids%252Faddress%2520weighted%2520centroids%2C%252Fcategories%252Fboundaries%2520-%2520centroids%252Faddress%2520weighted%2520centroids%252F2001%2C%252Fcategories%252Fboundaries%2520-%2520centroids%252Fpopulation%2520weighted%2520centroids%2C%252Fcategories%252Fboundaries%2520-%2520centroids%252Fpopulation%2520weighted%2520centroids%252F2001%2C%252Fcategories%252Fboundaries%2520-%2520centroids%252Fpopulation%2520weighted%2520centroids%252F2011%2C%252Fcategories%252Fboundaries%2520-%2520centroids%252Fpopulation%2520weighted%2520centroids%252F2021%2C%252Fcategories%252Fboundaries%2520-%2520centroids%252Fpostcode%2520centroids&collection=Dataset&tags=all(BDY_LSOA%2CDEC_2021",
+   "adapter": "geoportal",
+   "entries": 3
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/middle-layer-super-output-areas-december-2011-population-weighted-centroids",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/middle-layer-super-output-areas-december-2001-population-weighted-centroids",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-boundaries-ew-bfe",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-population-weighted-centroids",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-boundaries-ew-bfe",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-population-weighted-centroids",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/datasets/workplace-zones-december-2011-population-weighted-centroids",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://osdatahub.os.uk/downloads/open/OpenNames",
+   "adapter": "osdatahub",
+   "entries": 1
+  },
+  {
+   "url": "http://opendata.arcgis.com/datasets?q=stp",
+   "adapter": "arcgis_hub",
+   "entries": 1
+  },
+  {
+   "url": "http://content.digital.nhs.uk/SHMI",
+   "adapter": "nhs_digital",
+   "entries": 2
+  },
+  {
+   "url": "https://opendata.camden.gov.uk/Maps/National-Statistics-Postcode-Lookup-UK/tr8t-gqz7",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/areas-of-interest/workforce/nhs-occupation-codes",
+   "adapter": "nhs_digital",
+   "entries": 4
+  },
+  {
+   "url": "http://content.digital.nhs.uk/article/2268/NHS-Occupation-Codes",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "http://statistics.data.gov.uk/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://hub.arcgis.com/search?q=%22Sustainability%20and%20Transformation%20Partnerships%22",
+   "adapter": "arcgis_hub",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/dental-data/nhs-payments-dentists",
+   "adapter": "nhsbsa_collection",
+   "entries": 2
+  },
+  {
+   "url": "https://improvement.nhs.uk/resources/national-tariff-1719/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/national-casemix-office/downloads-groupers-and-tools",
+   "adapter": "nhs_digital",
+   "entries": 19
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/prescription-data/dispensing-data/pd1-reports",
+   "adapter": "nhsbsa_collection",
+   "entries": 5
+  },
+  {
+   "url": "https://opendata.nhsbsa.net/dataset/pharmacy-openings-and-closures",
+   "adapter": "nhsbsa_opendata",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=Postcode%20to%20OA%20to%20LSOA%20to%20MSOA%20to%20LAD%20with%20Classifications&sort=Date%20Created%7Ccreated%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=%20Postcode%20to%20OA%20to%20LSOA%20to%20MSOA%20to%20LAD&sort=Date%20Created%7Ccreated%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/national-casemix-office/downloads-groupers-and-tools/prescribed-specialised-services-pss-tools",
+   "adapter": "nhs_digital",
+   "entries": 5
+  },
+  {
+   "url": "https://digital.nhs.uk/article/4214/Prescribing",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/medicines-dispensed-in-primary-care-nhsbsa-data",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/quality-and-outcomes-framework-qof/quality-and-outcome-framework-qof-business-rules/primary-care-domain-reference-set-portal",
+   "adapter": "nhs_digital",
+   "entries": 2
+  },
+  {
+   "url": "https://www.rcpch.ac.uk/resources/national-paediatric-diabetes-audit-data-submission#downloadBox",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?q=PRD_RUC_LSOA&sort=Date%20Created%7Ccreated%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 2
+  },
+  {
+   "url": "https://opendata.nhsbsa.net/dataset/secondary-care-medicines-data-indicative-price",
+   "adapter": "nhsbsa_opendata",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/secondary-uses-service-sus/secondary-uses-services-sus-guidance",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/services/nhsmail/the-secure-email-standard",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/publications/ci-hub/summary-hospital-level-mortality-indicator-shmi",
+   "adapter": "nhs_digital",
+   "entries": 6
+  },
+  {
+   "url": "https://digital.nhs.uk/services/secondary-uses-service-sus/secondary-uses-services-sus-operational-support",
+   "adapter": "nhs_digital",
+   "entries": 2
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/dcb0028-treatment-function-and-main-specialty-standard",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://www.nomisweb.co.uk/datasets/ucjsa",
+   "adapter": "nomis",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?collection=dataset&q=unitary%20authority%20to%20local%20health%20board&sort=Date%20Updated%7Cmodified%7Cdesc",
+   "adapter": "geoportal",
+   "entries": 1
+  },
+  {
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/community-services-data-set/community-services-data-set-supplementary-reports#2-hour-urgent-community-response-ucr-dashboard",
+   "adapter": "nhs_digital",
+   "entries": 1
+  },
+  {
+   "url": "https://geoportal.statistics.gov.uk/search?collection=Dataset&q=Ward%20to%20Registration%20District%20to%20LAD",
+   "adapter": "geoportal",
+   "entries": 1
+  }
+ ]
+}

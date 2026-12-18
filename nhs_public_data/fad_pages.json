@@ -54,7 +54,7 @@
   },
   {
    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/characteristics-of-children-in-need",
-   "adapter": "html",
+   "adapter": "ees",
    "entries": 26
   },
   {
@@ -194,7 +194,7 @@
   },
   {
    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england/releases",
-   "adapter": "html",
+   "adapter": "ees",
    "entries": 12
   },
   {
@@ -209,7 +209,7 @@
   },
   {
    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/special-educational-needs-in-england",
-   "adapter": "html",
+   "adapter": "ees",
    "entries": 11
   },
   {
@@ -234,7 +234,7 @@
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/rare-diseases-research-landscape-project/information/",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 10
   },
   {
@@ -254,7 +254,7 @@
   },
   {
    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/children-s-social-work-workforce",
-   "adapter": "html",
+   "adapter": "ees",
    "entries": 9
   },
   {
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://www.data.gov.uk/dataset/09aa8f38-547a-46b7-a117-2cb710ad939b/https-www-hee-nhs-uk-our-work-pharmacy-community-pharmacy-workforce-survey",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 9
   },
   {
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/palliative-and-end-of-life-care/information/",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 7
   },
   {
@@ -334,7 +334,7 @@
   },
   {
    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/children-looked-after-in-england-including-adoptions/",
-   "adapter": "html",
+   "adapter": "ees",
    "entries": 6
   },
   {
@@ -419,7 +419,7 @@
   },
   {
    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/early-years-foundation-stage-profile-results",
-   "adapter": "html",
+   "adapter": "ees",
    "entries": 4
   },
   {
@@ -514,12 +514,12 @@
   },
   {
    "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/children-looked-after-in-england-including-adoptions",
-   "adapter": "html",
+   "adapter": "ees",
    "entries": 2
   },
   {
    "url": "https://www.data.gov.uk/search?filters%5Bformat%5D=&filters%5Bpublisher%5D=&filters%5Btopic%5D=&q=NHFD&sort=recent",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 2
   },
   {
@@ -629,97 +629,97 @@
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/assistive_technology_2024-25/information/",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/award-holders-table/information/",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/coded-portfolio/information/",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/infonihr-award-hrcs-coding-and-apportionment/information",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/infonihr-award-hrcs-rac-coding-and-apportionment/information",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/infonihr-hrcs-taxonomies/information/?disjunctive.ukcrc_category",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/infonihr-open-dataset/information/",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/nihr-open-data-global-health-downstream-partner-data/information",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/nihr-summary-view/information",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/partnerships-data/information/",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://nihr.opendatasoft.com/explore/dataset/phof-datase/information/",
-   "adapter": "html",
+   "adapter": "opendatasoft",
    "entries": 1
   },
   {
    "url": "https://www.data.gov.uk/dataset/41c93a0f-738a-4bc3-8c5d-7df7907537a8/nhs-norfolk-waveney-icb-25k-expenditure-report",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 1
   },
   {
    "url": "https://www.data.gov.uk/dataset/63c3f3ad-466f-4838-b517-58628c46b70f/birmingham-solihull-icb-25k-expenditure-report",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 1
   },
   {
    "url": "https://www.data.gov.uk/dataset/78f2197f-41f5-4c51-8c22-7c4d29a07020/phnt-financial-transactions-over-25k",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 1
   },
   {
    "url": "https://www.data.gov.uk/dataset/91072f06-093a-41a2-b8b5-6f120ceafd62/financial-transactions-data-defra",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 1
   },
   {
    "url": "https://www.data.gov.uk/dataset/97d9ad6e-9711-418c-80f6-c760220e2d9c/financial-transactions-data-milton-keynes-hospital-nhs-foundation-trust",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 1
   },
   {
    "url": "https://www.data.gov.uk/dataset/b5a817c4-d0ba-4a42-8e5c-832280cea66f/nhs-nottingham-nottinghamshire-icb-spend-over-f25-000",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 1
   },
   {
    "url": "https://www.data.gov.uk/dataset/cc9933bc-9005-4ad6-a55b-acbfed69c025/nhs-lincolnshire-icb-transactions-over-f25-000",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 1
   },
   {
    "url": "https://www.data.gov.uk/search?query=oa+to+parliamentary+constituencies&publisher=Office+for+National+Statistics&topic=Mapping&format=&sort=recent",
-   "adapter": "html",
+   "adapter": "ckan",
    "entries": 1
   },
   {

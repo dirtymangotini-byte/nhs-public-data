@@ -15,11 +15,14 @@ from .http import sha256_bytes as sha256_file_bytes, utc_now
 from .normalize import SCHEMA_COLUMNS
 from .raw import publish_raw
 from .report import build_manifest, build_state, compare_state, markdown_report
-from .sources import cqc, fad_england, nhs_digital, nhsbsa, nhse, nof, nof_inputs, ohid, ons, ukhsa
+from .sources import bigfiles, cqc, fad_england, fad_open, nhs_digital, nhsbsa, nhse, nof, nof_inputs, ohid, ons, ukhsa
 from .nof_derivation import derive_nof
+from . import publish
 
-SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework", "nof-inputs", "fad-england")
+SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework", "nof-inputs", "fad-england", "fad-open")
 ALL_REPORT_SOURCES = SOURCE_ORDER
+BIGFILE_SOURCE = "fad-bigfiles"
+VALID_SOURCES = SOURCE_ORDER + (BIGFILE_SOURCE,)
 
 
 def _count_skipped_oversize(source_reports: list[dict[str, object]], files: list[dict[str, object]]) -> int:
@@ -66,6 +69,10 @@ def _run_source(collector: Collector, source: str) -> dict[str, object]:
         return nof_inputs.collect(collector)
     if source == "fad-england":
         return fad_england.collect(collector)
+    if source == "fad-open":
+        return fad_open.collect(collector)
+    if source == "fad-bigfiles":
+        return bigfiles.collect(collector)
     raise ValueError(f"unknown source {source}")
 
 
@@ -84,6 +91,21 @@ def run(options: Options) -> dict[str, object]:
             previous_state = json.loads(state_path.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, OSError):
             previous_state = {}
+    if options.sources:
+        # A split job only owns its selected sources; other sources live in
+        # sibling jobs and must not look like disappeared datasets here.
+        allowed = set(selected)
+        previous_state = dict(previous_state)
+        previous_state["datasets"] = {
+            key: value
+            for key, value in (previous_state.get("datasets") or {}).items()
+            if (str(value.get("source") or key.split("|", 1)[0]) in allowed)
+        }
+        previous_state["sources"] = {
+            key: value
+            for key, value in (previous_state.get("sources") or {}).items()
+            if key in allowed
+        }
 
     writer = None if options.dry_run else DatasetWriter(out_dir)
     collector = Collector(options, writer=writer, log=log)
@@ -179,18 +201,24 @@ def run(options: Options) -> dict[str, object]:
     files = []
     for report in source_reports:
         source = report.get("source")
+        entries: list[dict[str, object]] = []
         if source == "nhs-england":
             for area in report.get("areas") or []:
-                files.extend(area.get("files") or [])
-        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework", "nof-inputs", "fad-england"):
+                entries.extend(area.get("files") or [])
+        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework", "nof-inputs", "fad-england", "fad-open", "fad-bigfiles"):
             if source == "nhsbsa":
                 for package in report.get("packages") or []:
-                    files.extend(package.get("files") or [])
+                    entries.extend(package.get("files") or [])
             elif source == "ons":
                 for dataset in report.get("datasets") or []:
-                    files.extend(dataset.get("files") or [])
+                    entries.extend(dataset.get("files") or [])
             else:
-                files.extend(report.get("files") or [])
+                entries.extend(report.get("files") or [])
+        for item in entries:
+            entry = dict(item)
+            if not entry.get("source"):
+                entry["source"] = source
+            files.append(entry)
     file_statuses = Counter(str(item.get("status")) for item in files)
     files_failed = sum(1 for item in files if item.get("status") == "failed")
     files_skipped_oversize = _count_skipped_oversize(source_reports, files)
@@ -214,6 +242,7 @@ def run(options: Options) -> dict[str, object]:
         "files_blocked": sum(1 for item in files if item.get("blocked")),
         "files_empty": file_statuses.get("empty", 0),
         "files_skipped_oversize": files_skipped_oversize,
+        "files_queued_bigfiles": file_statuses.get("queued_bigfiles", 0),
         "files_skipped_no_period": skipped_no_period,
         "requests_made": collector.fetcher.requests_made,
         "gaps_total": sum(gaps.values()),
@@ -345,7 +374,7 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--delay", type=float, default=0.5, help="seconds between HTTP requests")
         sub.add_argument("--timeout", type=int, default=60, help="HTTP timeout in seconds")
         sub.add_argument("--attempts", type=int, default=4, help="HTTP attempts per request")
-        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework,nof-inputs")
+        sub.add_argument("--sources", default=None, help="comma-separated subset: nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework,nof-inputs,fad-england,fad-open,fad-bigfiles")
         sub.add_argument("--area-filter", default=None, help="only NHS England areas whose slug contains this text")
         sub.add_argument("--source-row-cap", action="append", default=None, metavar="SOURCE=ROWS", help="override a per-source row cap; repeat for more sources")
         sub.add_argument("--nhs-digital-max-file-mb", type=float, default=1024.0, help="file-size guard for NHS Digital downloads in MB (default 1024; 0 = no guard)")
@@ -355,6 +384,31 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--raw-sample-kb", type=int, default=32, help="prefix sample size for larger raw files")
         sub.add_argument("--raw-sample-total-mb", type=float, default=12.0, help="total budget for raw samples")
         sub.add_argument("--dry-run", action="store_true", help="discover only; do not write the dataset or state")
+
+    merge_runs = subparsers.add_parser("merge-runs", help="merge parallel job outputs into one snapshot")
+    merge_runs.add_argument("--out-dir", default=str(PROJECT_ROOT / "data"), help="output folder")
+    merge_runs.add_argument("--main", required=True, help="main job output folder")
+    merge_runs.add_argument("--extra", action="append", default=[], help="extra job output folder; repeat for more")
+    merge_runs.add_argument("--existing", default=None, help="existing snapshot folder holding big-file parts and bundle")
+
+    merge_big = subparsers.add_parser("merge-bigfiles", help="merge big-file chunk outputs into the snapshot")
+    merge_big.add_argument("--out-dir", default=str(PROJECT_ROOT / "data"), help="output folder")
+    merge_big.add_argument("--chunk", action="append", default=[], help="chunk output folder; repeat for each chunk")
+
+    rebuild = subparsers.add_parser("rebuild", help="rebuild combined outputs from base outputs and the big-file bundle")
+    rebuild.add_argument("--out-dir", default=str(PROJECT_ROOT / "data"), help="output folder")
+    rebuild.add_argument("--base-dir", default=None, help="base output folder (default: OUT_DIR/base)")
+
+    chunk_parser = subparsers.add_parser("bigfiles", help="run one chunk of the big-file queue")
+    chunk_parser.add_argument("--out-dir", default=str(PROJECT_ROOT / "data-big"), help="output folder for this chunk")
+    chunk_parser.add_argument("--cache-dir", default=str(PROJECT_ROOT / ".cache" / "downloads"), help="download cache folder")
+    chunk_parser.add_argument("--queue", default=None, help="queue JSON path (default: data/bigfiles_queue.json or static queue)")
+    chunk_parser.add_argument("--chunk-index", type=int, default=0, help="zero-based chunk index")
+    chunk_parser.add_argument("--chunk-total", type=int, default=1, help="number of chunks")
+    chunk_parser.add_argument("--max-file-mb", type=float, default=0.0, help="file guard in MB; 0 = no guard (default for big files)")
+    chunk_parser.add_argument("--delay", type=float, default=0.5, help="seconds between HTTP requests")
+    chunk_parser.add_argument("--timeout", type=int, default=120, help="HTTP timeout in seconds")
+    chunk_parser.add_argument("--attempts", type=int, default=4, help="HTTP attempts per request")
     return parser
 
 
@@ -364,10 +418,40 @@ def main(argv: list[str] | None = None) -> int:
         argv = ["collect", *argv]
     parser = build_parser()
     args = parser.parse_args(argv)
+    if args.command == "merge-runs":
+        publish.merge_runs(
+            Path(args.out_dir),
+            Path(args.main),
+            [Path(item) for item in args.extra],
+            Path(args.existing) if args.existing else None,
+        )
+        return 0
+    if args.command == "merge-bigfiles":
+        publish.merge_bigfiles_chunks(Path(args.out_dir), [Path(item) for item in args.chunk])
+        return 0
+    if args.command == "rebuild":
+        publish.rebuild_combined(Path(args.out_dir), Path(args.base_dir) if args.base_dir else None)
+        return 0
+    if args.command == "bigfiles":
+        options = Options(
+            out_dir=Path(args.out_dir),
+            cache_dir=Path(args.cache_dir),
+            max_file_mb=args.max_file_mb,
+            delay=args.delay,
+            timeout=args.timeout,
+            attempts=args.attempts,
+        )
+        publish.run_bigfile_chunk(
+            options,
+            queue_path=Path(args.queue) if args.queue else None,
+            chunk_index=args.chunk_index,
+            chunk_total=args.chunk_total,
+        )
+        return 0
     sources = None
     if args.sources:
         sources = tuple(item.strip() for item in args.sources.split(",") if item.strip())
-        unknown = [item for item in sources if item not in SOURCE_ORDER]
+        unknown = [item for item in sources if item not in VALID_SOURCES]
         if unknown:
             parser.error(f"unknown source(s): {', '.join(unknown)}")
     source_row_caps: dict[str, int] = {}

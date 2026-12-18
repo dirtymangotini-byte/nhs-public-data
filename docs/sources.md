@@ -205,22 +205,28 @@ every other source keeps plain HTTP.
   income, crime, environment, population, births/deaths, ethnicity, disability)
   or excluded as devolved/foreign, discontinued, data dictionary definitions or
   vendor-internal tables with no public data.
-- **What is collected:** source pages still not matched to held data are grouped
-  in `nhs_public_data/fad_pages.json` with one adapter per page. Adapters cover
-  ONS release pages, GOV.UK content API attachments, NHS England WordPress REST
-  page bodies, NHSBSA statistical collection pages (newest publication page and
-  a second page where linked), and generic HTML pages with data links. Up to six
-  files are parsed per page (up to 16 candidates considered; newest period first
-  and smaller GOV.UK attachments first within the same period). The global file
-  budget is 900 files per run. The `fad-england` source row cap is 30 million.
-- **Size guard:** the shared file guard is 300 MB (`--max-file-mb`), enough for
-  the ~230-255 MB monthly PCA and ~155 MB dispensing files on a hosted runner.
-  The F&D page crawler additionally refuses compressed workbooks (`.xlsx`,
-  `.xls`, `.ods`) and ZIP archives over 20 MB before downloading, because the
-  expanded content can take longer than the six-hour job limit; these are
-  recorded in `skipped_oversize` with URL, byte size and page URL, never
-  silently dropped. Files over 300 MB (including the 7.4 GB, 511 MB and 438 MB
-  NHSBSA dental files) are gaps with URL and size.
+- **What is collected:** source pages are grouped in
+  `nhs_public_data/fad_pages.json` (main job) and
+  `nhs_public_data/fad_open_pages.json` (`fad-open` job: the 452 open catalogue
+  pages plus retried no-data, failed and no-data-on-page entries). Adapters
+  cover GOV.UK content API attachments, Geoportal and ArcGIS Hub downloads,
+  OBR `/download/` redirects, Nomis API CSV, ONS, NHS England WordPress REST,
+  NHSBSA collections and CKAN portal, NIHR OpenDataSoft, EES all-files ZIPs,
+  OS Open Names, NHS Digital through the public mirror, Fingertips and generic
+  HTML pages. There is no row cap, no per-page file cap and no global file
+  budget. GOV.UK collections keep the newest published edition of each table
+  series; older editions remain on GOV.UK and are counted as superseded.
+- **Routing guard and big files:** the main jobs use 300 MB for single files
+  and 20 MB for compressed workbooks/ZIP archives only as a routing threshold.
+  Files above it (the 46 known files: 29 NHSBSA resources up to about 7.5 GB
+  and 17 F&D compressed workbooks/ZIPs over 20 MB, about 21.85 GB in total) are
+  written to `data/bigfiles_queue.json` (or listed in
+  `nhs_public_data/fad_bigfiles.json`) with URL, byte size and page metadata.
+  `.github/workflows/collect-big.yml` runs eight parallel chunks with
+  `--max-file-mb 0`, streaming download and row-by-row parse, then merges them
+  into `data/tidy/source=fad-bigfiles` and `data/bigfiles_bundle.json` and
+  rebuilds the combined outputs, coverage and raw index. Any file that still
+  fails stays queued and in `gap_files` with its exact URL and size.
 - **No-URL entries:** entries with no source URL are matched by embedded URL or
   known official page where possible, and the rest are recorded as
   `no_data_found`/`cannot_collect` with the reason (data dictionary definition,

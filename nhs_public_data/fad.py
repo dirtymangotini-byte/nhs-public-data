@@ -191,7 +191,7 @@ def collected_index(
     sources = report.get("sources") or []
     generic_sources = [
         source for source in sources
-        if not (isinstance(source, dict) and source.get("source") == "fad-england")
+        if not (isinstance(source, dict) and source.get("source") in ("fad-england", "fad-open", "fad-bigfiles"))
     ]
     _walk_report(generic_sources, urls, names, details)
     ok_files = [
@@ -202,7 +202,7 @@ def collected_index(
     for source in sources:
         if not isinstance(source, dict):
             continue
-        if source.get("source") == "fad-england":
+        if source.get("source") in ("fad-england", "fad-open"):
             for page in source.get("pages") or []:
                 if not isinstance(page, dict):
                     continue
@@ -391,7 +391,7 @@ def build_coverage(
     for source in report.get("sources") or []:
         if not isinstance(source, dict):
             continue
-        if source.get("source") == "fad-england":
+        if source.get("source") in ("fad-england", "fad-open"):
             for page in source.get("pages") or []:
                 if isinstance(page, dict) and page.get("url"):
                     page_status[_norm_url(str(page["url"]))] = page
@@ -403,7 +403,7 @@ def build_coverage(
                             "file_name": str(item.get("file_name") or ""),
                             "size": item.get("error") or item.get("note") or "",
                             "reason": "over the file guard",
-                            "source": "fad-england",
+                            "source": str(source.get("source") or "fad-england"),
                         }
                     )
                     oversize_urls.add(_norm_url(str(item.get("url") or "")))
@@ -428,6 +428,32 @@ def build_coverage(
                             "source": "nhsbsa",
                         }
                     )
+        if source.get("source") in ("fad-england", "fad-open", "nhsbsa", "fad-bigfiles"):
+            queued = list(source.get("queued_bigfiles") or [])
+            for package in source.get("packages") or []:
+                queued.extend(package.get("queued_bigfiles") or [])
+            for page in source.get("pages") or []:
+                if isinstance(page, dict):
+                    for item in page.get("files") or []:
+                        if isinstance(item, dict) and item.get("status") == "queued_bigfiles":
+                            queued.append(item)
+            for item in queued:
+                if not isinstance(item, dict):
+                    continue
+                url = str(item.get("url") or "")
+                if not url or _norm_url(url) in collected_urls:
+                    continue
+                if any(gap.get("url") == url for gap in gap_files):
+                    continue
+                gap_files.append(
+                    {
+                        "url": url,
+                        "file_name": str(item.get("file_name") or item.get("name") or ""),
+                        "size": str(item.get("size") or item.get("error") or ""),
+                        "reason": "queued for the scheduled big-file workflow",
+                        "source": str(item.get("origin") or source.get("source") or ""),
+                    }
+                )
     counts: Counter[str] = Counter()
     reasons: Counter[str] = Counter()
     entries: list[dict[str, object]] = []
@@ -448,9 +474,18 @@ def build_coverage(
                 status = "already_held" if was_covered else "collected_now"
             elif page:
                 page_state = str(page.get("status") or "")
-                if page_state == "ok":
-                    matched_by = "page"
-                    status = "collected_now"
+                queued_urls = [
+                    _norm_url(str(item.get("url") or ""))
+                    for item in (page.get("files") or [])
+                    if isinstance(item, dict) and item.get("status") == "queued_bigfiles"
+                ]
+                queued_collected = any(url and url in collected_urls for url in queued_urls)
+                if page_state == "ok" or (page_state == "queued" and queued_collected):
+                    matched_by = "bigfile" if page_state == "queued" else "page"
+                    status = "collected_now" if not was_covered else "already_held"
+                elif page_state == "queued":
+                    status = "too_big"
+                    reason = "data files queued for the scheduled big-file workflow; see gap_files"
                 elif page_state == "too_big" or (
                     page_state in {"no_data", "empty"} and int(page.get("_oversize") or 0) > 0
                 ):
