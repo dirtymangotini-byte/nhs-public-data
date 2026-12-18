@@ -15,7 +15,7 @@ jobs:
           fetch-depth: 0
       - name: Download and apply change bundle
         run: |
-          curl -fsSL -o /tmp/fad_change.tar.gz "https://tmpfiles.org/dl/wEAfGjhMU1St/fad_change.tar.gz"
+          curl -fsSL -o /tmp/fad_change.tar.gz "https://tmpfiles.org/dl/1797566088.9dd7c7a914999905/wEAfGjhMU1St/fad_change.tar.gz"
           tar -xzf /tmp/fad_change.tar.gz -C .
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
