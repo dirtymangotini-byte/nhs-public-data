@@ -82,7 +82,15 @@ jobs:
           if [ "$DRY_RUN" = "true" ]; then
             args+=(--dry-run)
           fi
+          set +e
           python -m nhs_public_data collect "${args[@]}"
+          code=$?
+          set -e
+          if [ "$code" -eq 2 ]; then
+            echo "::warning::Collection reported dataset regressions (exit 2); outputs are still published."
+            exit 0
+          fi
+          exit "$code"
 
       - name: Run tests
         run: python -m pytest -q
