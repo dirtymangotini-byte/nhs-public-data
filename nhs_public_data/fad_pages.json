@@ -1,0 +1,1001 @@
+{
+ "version": 1,
+ "note": "Uncovered F&D source pages collected by the fad-england source. Adapter id selects the page/file discovery method.",
+ "pages": [
+  {
+   "url": "https://www.nhsbsa.nhs.uk/statistical-collections/medicines-used-mental-health-england",
+   "adapter": "nhsbsa_collection",
+   "entries": 112
+  },
+  {
+   "url": "https://www.england.nhs.uk/pay-syst/nhs-payment-scheme/",
+   "adapter": "england",
+   "entries": 62
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
+   "adapter": "nhsbsa_collection",
+   "entries": 58
+  },
+  {
+   "url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
+   "adapter": "govuk",
+   "entries": 52
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/energy-consumption-in-the-uk",
+   "adapter": "govuk",
+   "entries": 40
+  },
+  {
+   "url": "https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables",
+   "adapter": "govuk",
+   "entries": 39
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/the-employment-of-disabled-people",
+   "adapter": "govuk",
+   "entries": 33
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales",
+   "adapter": "ons",
+   "entries": 32
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/offender-management-statistics-quarterly",
+   "adapter": "govuk",
+   "entries": 31
+  },
+  {
+   "url": "https://www.nhsstaffsurveys.com/results/interactive-results/",
+   "adapter": "html",
+   "entries": 31
+  },
+  {
+   "url": "https://explore-education-statistics.service.gov.uk/find-statistics/characteristics-of-children-in-need",
+   "adapter": "html",
+   "entries": 26
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/hiv-annual-data-tables",
+   "adapter": "govuk",
+   "entries": 26
+  },
+  {
+   "url": "https://www.england.nhs.uk/fft/friends-and-family-test-data/",
+   "adapter": "england",
+   "entries": 25
+  },
+  {
+   "url": "https://www.cqc.org.uk/publications/surveys/surveys",
+   "adapter": "html",
+   "entries": 24
+  },
+  {
+   "url": "https://www.england.nhs.uk/national-cost-collection",
+   "adapter": "england",
+   "entries": 24
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/infantmortalitybirthcohorttablesinenglandandwales",
+   "adapter": "ons",
+   "entries": 24
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/statistical-collections/general-pharmaceutical-services-england",
+   "adapter": "nhsbsa_collection",
+   "entries": 21
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/statistical-collections/hormone-replacement-therapy-england",
+   "adapter": "nhsbsa_collection",
+   "entries": 21
+  },
+  {
+   "url": "https://www.england.nhs.uk/pay-syst/national-tariff/national-tariff-payment-system/",
+   "adapter": "england",
+   "entries": 20
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/family-court-statistics-quarterly",
+   "adapter": "govuk",
+   "entries": 20
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/sexualoffencesprevalenceandvictimcharacteristicsenglandandwales",
+   "adapter": "ons",
+   "entries": 20
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland",
+   "adapter": "ons",
+   "entries": 20
+  },
+  {
+   "url": "http://www.cqc.org.uk/content/how-get-and-re-use-cqc-information-and-data#api",
+   "adapter": "html",
+   "entries": 18
+  },
+  {
+   "url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
+   "adapter": "html",
+   "entries": 18
+  },
+  {
+   "url": "https://www.ncpes.co.uk/current-results",
+   "adapter": "html",
+   "entries": 18
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/people-who-inject-drugs-hiv-and-viral-hepatitis-monitoring",
+   "adapter": "govuk",
+   "entries": 17
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/statistical-collections/dependency-forming-medicines-england",
+   "adapter": "nhsbsa_collection",
+   "entries": 17
+  },
+  {
+   "url": "https://new.strokeaudit.org/information/nationalresults",
+   "adapter": "html",
+   "entries": 16
+  },
+  {
+   "url": "https://www.england.nhs.uk/allocations/",
+   "adapter": "england",
+   "entries": 16
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/criminal-court-statistics",
+   "adapter": "govuk",
+   "entries": 15
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/oral-health",
+   "adapter": "govuk",
+   "entries": 15
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/suicidesintheunitedkingdomreferencetables",
+   "adapter": "ons",
+   "entries": 15
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/policeforceareadatatables",
+   "adapter": "ons",
+   "entries": 15
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/vaccine-uptake",
+   "adapter": "govuk",
+   "entries": 14
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/neet-and-participation-local-authority-figures",
+   "adapter": "govuk",
+   "entries": 14
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/statistical-collections/prescribing-diabetes-england",
+   "adapter": "nhsbsa_collection",
+   "entries": 14
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/energy-and-emissions-projections-2021-to-2040",
+   "adapter": "govuk",
+   "entries": 13
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/childmortalitystatisticschildhoodinfantandperinatalchildhoodinfantandperinatalmortalityinenglandandwales",
+   "adapter": "ons",
+   "entries": 13
+  },
+  {
+   "url": "https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england/releases",
+   "adapter": "html",
+   "entries": 12
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/excesswintermortalityinenglandandwalesreferencetables",
+   "adapter": "ons",
+   "entries": 12
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations",
+   "adapter": "ons",
+   "entries": 12
+  },
+  {
+   "url": "https://explore-education-statistics.service.gov.uk/find-statistics/special-educational-needs-in-england",
+   "adapter": "html",
+   "entries": 11
+  },
+  {
+   "url": "https://www.cqc.org.uk/publications/surveys",
+   "adapter": "html",
+   "entries": 11
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/valuation-of-energy-use-and-greenhouse-gas-emissions-for-appraisal",
+   "adapter": "govuk",
+   "entries": 11
+  },
+  {
+   "url": "https://www.ons.gov.uk/economy/environmentalaccounts",
+   "adapter": "ons",
+   "entries": 11
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/suicideinenglandandwales",
+   "adapter": "ons",
+   "entries": 11
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/rare-diseases-research-landscape-project/information/",
+   "adapter": "html",
+   "entries": 10
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/statistical-collections/nice-technology-appraisals",
+   "adapter": "nhsbsa_collection",
+   "entries": 10
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityintheuk",
+   "adapter": "ons",
+   "entries": 10
+  },
+  {
+   "url": "https://www.under16cancerexperiencesurvey.co.uk/",
+   "adapter": "html",
+   "entries": 10
+  },
+  {
+   "url": "https://explore-education-statistics.service.gov.uk/find-statistics/children-s-social-work-workforce",
+   "adapter": "html",
+   "entries": 9
+  },
+  {
+   "url": "https://gp-patient.co.uk/surveysandreports",
+   "adapter": "html",
+   "entries": 9
+  },
+  {
+   "url": "https://www.data.gov.uk/dataset/09aa8f38-547a-46b7-a117-2cb710ad939b/https-www-hee-nhs-uk-our-work-pharmacy-community-pharmacy-workforce-survey",
+   "adapter": "html",
+   "entries": 9
+  },
+  {
+   "url": "https://www.england.nhs.uk/about/equality/equality-hub/workforce-equality-data-standards/wdes/",
+   "adapter": "england",
+   "entries": 9
+  },
+  {
+   "url": "https://www.nhsstaffsurveys.com/results/local-results/",
+   "adapter": "html",
+   "entries": 9
+  },
+  {
+   "url": "https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/internationalmigrationvariablescensus2021/countryofbirth/classifications",
+   "adapter": "ons",
+   "entries": 9
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/conceptionstatisticsenglandandwalesreferencetables",
+   "adapter": "ons",
+   "entries": 9
+  },
+  {
+   "url": "https://www.nhsbsa.nhs.uk/statistical-collections/prescribing-costs-hospitals-and-community-england",
+   "adapter": "nhsbsa_collection",
+   "entries": 8
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathscausedbysuicidebyquarterinengland",
+   "adapter": "ons",
+   "entries": 8
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/palliative-and-end-of-life-care/information/",
+   "adapter": "html",
+   "entries": 7
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/vaccine-uptake#seasonal-flu-vaccine-uptake:-figures",
+   "adapter": "govuk",
+   "entries": 7
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/mental-health-support-teams-coverage-and-school-and-college-experience",
+   "adapter": "govuk",
+   "entries": 7
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwaleslinkedbirths",
+   "adapter": "ons",
+   "entries": 7
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/internalmigrationinenglandandwales",
+   "adapter": "ons",
+   "entries": 7
+  },
+  {
+   "url": "https://activelives.sportengland.org/Home/ActivityData",
+   "adapter": "html",
+   "entries": 6
+  },
+  {
+   "url": "https://data.cvdprevent.nhs.uk/data-extract",
+   "adapter": "html",
+   "entries": 6
+  },
+  {
+   "url": "https://explore-education-statistics.service.gov.uk/find-statistics/children-looked-after-in-england-including-adoptions/",
+   "adapter": "html",
+   "entries": 6
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/cancer-survival-for-england",
+   "adapter": "govuk",
+   "entries": 6
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/nhs-population-screening-programmes-kpi-reports",
+   "adapter": "govuk",
+   "entries": 6
+  },
+  {
+   "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables",
+   "adapter": "ons",
+   "entries": 6
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/weeklyprovisionalfiguresondeathsregisteredinenglandandwales",
+   "adapter": "ons",
+   "entries": 6
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/violenceagainstwomenandgirlsdatalandscape",
+   "adapter": "ons",
+   "entries": 6
+  },
+  {
+   "url": "https://www.england.nhs.uk/about/equality/equality-hub/workforce-equality-data-standards/equality-standard/",
+   "adapter": "england",
+   "entries": 5
+  },
+  {
+   "url": "https://www.england.nhs.uk/publication/nhs-provider-directory-and-registers-of-licensed-healthcare-providers",
+   "adapter": "england",
+   "entries": 5
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/civil-justice-statistics-quarterly",
+   "adapter": "govuk",
+   "entries": 5
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/homelessness-statistics",
+   "adapter": "govuk",
+   "entries": 5
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/youth-justice-statistics",
+   "adapter": "govuk",
+   "entries": 5
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/school-leaver-booster-tdipv-vaccine-coverage-estimates",
+   "adapter": "govuk",
+   "entries": 5
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025",
+   "adapter": "govuk",
+   "entries": 5
+  },
+  {
+   "url": "https://www.gov.uk/health-and-social-care/health-protection-services-health-surveillance-and-reporting-programmes#research_and_statistics",
+   "adapter": "govuk",
+   "entries": 5
+  },
+  {
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/workplacepensions/datasets/annualsurveyofhoursandearningspensiontablesemployercontributionbandsbyindustryandbypensiontypep10",
+   "adapter": "ons",
+   "entries": 5
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/healthstatelifeexpectancyallagesuk",
+   "adapter": "ons",
+   "entries": 5
+  },
+  {
+   "url": "http://www.england.nhs.uk/resources/pay-syst/tariff-guide/",
+   "adapter": "england",
+   "entries": 4
+  },
+  {
+   "url": "https://explore-education-statistics.service.gov.uk/find-statistics/early-years-foundation-stage-profile-results",
+   "adapter": "html",
+   "entries": 4
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/english-indices-of-deprivation",
+   "adapter": "govuk",
+   "entries": 4
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/public-expenditure-statistical-analyses-pesa",
+   "adapter": "govuk",
+   "entries": 4
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/tribunals-statistics",
+   "adapter": "govuk",
+   "entries": 4
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/meningococcal-acwy-immunisation-programme-vaccine-coverage-estimates",
+   "adapter": "govuk",
+   "entries": 4
+  },
+  {
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/smallareaincomeestimatesformiddlelayersuperoutputareasenglandandwales",
+   "adapter": "ons",
+   "entries": 4
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsummarytables",
+   "adapter": "ons",
+   "entries": 4
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/lifeexpectancyleandhealthylifeexpectancyhleatbirthbysexformiddlelayersuperoutputareasmsoasinengland",
+   "adapter": "ons",
+   "entries": 4
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/estimatesofthepopulationforenglandandwales",
+   "adapter": "ons",
+   "entries": 4
+  },
+  {
+   "url": "https://www.ons.gov.uk/releases/initialfindingsfromthe2021censusinenglandandwales",
+   "adapter": "ons",
+   "entries": 4
+  },
+  {
+   "url": "https://data.police.uk/data/archive/latest.zip",
+   "adapter": "html",
+   "entries": 3
+  },
+  {
+   "url": "https://new.strokeaudit.org/information/annualresults",
+   "adapter": "html",
+   "entries": 3
+  },
+  {
+   "url": "https://www.england.nhs.uk/patient-safety/never-events-data/",
+   "adapter": "england",
+   "entries": 3
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/fuel-poverty-statistics",
+   "adapter": "govuk",
+   "entries": 3
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/vaccine-uptake#HPV-vaccine-uptake",
+   "adapter": "govuk",
+   "entries": 3
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk",
+   "adapter": "govuk",
+   "entries": 3
+  },
+  {
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current",
+   "adapter": "ons",
+   "entries": 3
+  },
+  {
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonseasonallyadjustedinac01sa",
+   "adapter": "ons",
+   "entries": 3
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/mappingdetailedsnomedethnicitycodestoharmonisedcensus2021ethniccategoriesengland",
+   "adapter": "ons",
+   "entries": 3
+  },
+  {
+   "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/children-looked-after-in-england-including-adoptions",
+   "adapter": "html",
+   "entries": 2
+  },
+  {
+   "url": "https://www.data.gov.uk/search?filters%5Bformat%5D=&filters%5Bpublisher%5D=&filters%5Btopic%5D=&q=NHFD&sort=recent",
+   "adapter": "html",
+   "entries": 2
+  },
+  {
+   "url": "https://www.england.nhs.uk/financial-accounting-and-reporting/nhs-providers-tac-data-publications/",
+   "adapter": "england",
+   "entries": 2
+  },
+  {
+   "url": "https://www.england.nhs.uk/long-read/cam-flow-chart-2025-26-accompanying-guidance/#appendix-h-pseudo-postcodes-for-eu-member-states-and-other-states-with-similar-arrangements-starred",
+   "adapter": "england",
+   "entries": 2
+  },
+  {
+   "url": "https://www.england.nhs.uk/publication/nhs-england-service-codes/",
+   "adapter": "england",
+   "entries": 2
+  },
+  {
+   "url": "https://www.england.nhs.uk/publication/rate-of-delays-to-induction-of-labour/",
+   "adapter": "england",
+   "entries": 2
+  },
+  {
+   "url": "https://www.england.nhs.uk/publication/uec-analytics-model-minimum-data-requirements/",
+   "adapter": "england",
+   "entries": 2
+  },
+  {
+   "url": "https://www.england.nhs.uk/statistics/collections-timetable/",
+   "adapter": "england",
+   "entries": 2
+  },
+  {
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/nhs-111-minimum-data-set/",
+   "adapter": "england",
+   "entries": 2
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/breastfeeding-statistics",
+   "adapter": "govuk",
+   "entries": 2
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics#child-development-outcomes-at-2-to-2-and-a-half-years",
+   "adapter": "govuk",
+   "entries": 2
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics#health-visitor-service-delivery",
+   "adapter": "govuk",
+   "entries": 2
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/households-below-average-income-hbai--2",
+   "adapter": "govuk",
+   "entries": 2
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/local-authority-revenue-expenditure-and-financing",
+   "adapter": "govuk",
+   "entries": 2
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/foreign-embassies-in-the-uk",
+   "adapter": "govuk",
+   "entries": 2
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/pertussis-immunisation-in-pregnancy-vaccine-coverage-estimates-in-england-october-2013-to-march-2014",
+   "adapter": "govuk",
+   "entries": 2
+  },
+  {
+   "url": "https://www.gov.uk/search/all?keywords=%22DHSC+annual+report+and+accounts%22&order=relevance",
+   "adapter": "govuk",
+   "entries": 2
+  },
+  {
+   "url": "https://www.ons.gov.uk/economy/environmentalaccounts/datasets/ukenvironmentalaccountstotalenergyconsumptionbyindustry/current",
+   "adapter": "ons",
+   "entries": 2
+  },
+  {
+   "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/bluebook",
+   "adapter": "ons",
+   "entries": 2
+  },
+  {
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceindices",
+   "adapter": "ons",
+   "entries": 2
+  },
+  {
+   "url": "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/About-our-data/Data-downloads.aspx",
+   "adapter": "html",
+   "entries": 2
+  },
+  {
+   "url": "http://www.ons.gov.uk/ons/rel/ness/local-enterprise-partnership-profiles/index.html",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://gp-patient.co.uk/surveys-and-reports",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/assistive_technology_2024-25/information/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/award-holders-table/information/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/coded-portfolio/information/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/infonihr-award-hrcs-coding-and-apportionment/information",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/infonihr-award-hrcs-rac-coding-and-apportionment/information",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/infonihr-hrcs-taxonomies/information/?disjunctive.ukcrc_category",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/infonihr-open-dataset/information/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/nihr-open-data-global-health-downstream-partner-data/information",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/nihr-summary-view/information",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/partnerships-data/information/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://nihr.opendatasoft.com/explore/dataset/phof-datase/information/",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.data.gov.uk/dataset/41c93a0f-738a-4bc3-8c5d-7df7907537a8/nhs-norfolk-waveney-icb-25k-expenditure-report",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.data.gov.uk/dataset/63c3f3ad-466f-4838-b517-58628c46b70f/birmingham-solihull-icb-25k-expenditure-report",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.data.gov.uk/dataset/78f2197f-41f5-4c51-8c22-7c4d29a07020/phnt-financial-transactions-over-25k",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.data.gov.uk/dataset/91072f06-093a-41a2-b8b5-6f120ceafd62/financial-transactions-data-defra",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.data.gov.uk/dataset/97d9ad6e-9711-418c-80f6-c760220e2d9c/financial-transactions-data-milton-keynes-hospital-nhs-foundation-trust",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.data.gov.uk/dataset/b5a817c4-d0ba-4a42-8e5c-832280cea66f/nhs-nottingham-nottinghamshire-icb-spend-over-f25-000",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.data.gov.uk/dataset/cc9933bc-9005-4ad6-a55b-acbfed69c025/nhs-lincolnshire-icb-transactions-over-f25-000",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.data.gov.uk/search?query=oa+to+parliamentary+constituencies&publisher=Office+for+National+Statistics&topic=Mapping&format=&sort=recent",
+   "adapter": "html",
+   "entries": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/contact-us/pub-scheme/spend/#payments",
+   "adapter": "england",
+   "entries": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/publication/care-hours-per-patient-day-chppd-data/",
+   "adapter": "england",
+   "entries": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/publication/nhs-england-drugs-list/",
+   "adapter": "england",
+   "entries": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/publication/nhs-england-integrated-care-board-delegation-status-of-specialised-services/",
+   "adapter": "england",
+   "entries": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/statistics/12-months-statistics-calendar/",
+   "adapter": "england",
+   "entries": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/patient-safety-data/#patient-safety-event-data",
+   "adapter": "england",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/adult-social-care-finance-statistics-england",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/cma-spend-over-25000",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/country-and-regional-analysis",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/dbt-departmental-spending-over-25000",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/dfe-department-and-executive-agency-spend-over-25-000",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/dft-departmental-spending-over-25000",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/dwp-payments-over-25-000",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/hmrc-spending-over-25000",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/prison-population-statistics",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/spending-over-25-000--2",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/collections/vaccine-uptake#shingles-vaccine-uptake",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/cabinet-office-spend-data",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/national-tariff-payment-system-2014-to-2015",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/nhs-national-tariff-payment-system-201617",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/notifiable-diseases-last-52-weeks",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/pneumococcal-polysaccharide-vaccine-ppv-vaccine-coverage-estimates",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/transforming-children-and-young-peoples-mental-health-provision",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/tuberculosis-tb-by-country-rates-per-100000-people",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/disaggregation-of-hmrc-tax-receipts",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-revenue-outturn-multi-year-data-set",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/mrsa-mssa-gram-negative-bacteraemia-and-cdi-independent-sector-annual",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/numbers-of-taxpayers-and-registered-traders",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/search/all?keywords=Cervical+screening%3A+quarterly+coverage+data+reports",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.gov.uk/search/all?keywords=safeguarding+adults&content_purpose_supergroup%5B%5D=research_and_statistics",
+   "adapter": "govuk",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/datasets/RM011/editions/2021/versions/1/filter-outputs/b3ddc14f-2e31-40d8-a8ce-66f8555077b4#get-data",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/datasets/TS022/editions/2021/versions/2",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/datasets/TS037/editions/2021/versions/3/filter-outputs/dba91192-5700-468d-a7f3-79f4fd6a5279#get-data",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/datasets/TS061/editions/2021/versions/6",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/datasets/TS066/editions/2021/versions/6",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/datasets/TS071/editions/2021/versions/5/filter-outputs/dd1f97c2-5237-49cb-8c03-27d142485c5a#get-data",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/economy/environmentalaccounts/datasets/lowcarbonandrenewableenergyeconomyindirectestimatesdataset",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/economy/environmentalaccounts/datasets/ukenvironmentalgoodsandservicessectoregssestimates",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/employmentmultipliersandeffectsintheuk2020",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/lifeexpectancyforlocalareasinenglandnorthernirelandandwalesbetween2001to2003and2020to2022",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/adhocs/13773populationsbyindexofmultipledeprivationimddecileenglandandwales2020",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/clinicalcommissioninggroupsinenglandz2",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandtable2",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandz1",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1",
+   "adapter": "ons",
+   "entries": 1
+  },
+  {
+   "url": "https://www.ons.gov.uk/search?q=census+by+population",
+   "adapter": "ons",
+   "entries": 1
+  }
+ ]
+}

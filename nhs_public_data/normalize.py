@@ -469,7 +469,7 @@ def process_table(
         key = compact(label)
         if not key:
             continue
-        if "period" not in roles and key in PERIOD_HEADERS:
+        if "period" not in roles and (key in PERIOD_HEADERS or key.startswith("year") or key.endswith("year")):
             # Only call it a period column when the values look like periods/dates.
             sample = [clean(_cell(row, index)) for row in data_buffer[:20] if clean(_cell(row, index))]
             if sample and sum(1 for value in sample if parse_period(value) is not None) >= max(1, len(sample) // 2):

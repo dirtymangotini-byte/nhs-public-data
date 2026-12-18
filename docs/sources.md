@@ -37,7 +37,7 @@ every other source keeps plain HTTP.
   streamed into tidy long rows (one row per published week band) and split into
   Parquet parts, so it does not sit in memory.
 - **Update rhythm:** most areas publish monthly, some weekly or daily.
-- **Gaps:** files above the file-size guard (50 MB by default) are skipped and
+- **Gaps:** files above the file-size guard (300 MB by default) are skipped and
   listed. Area pages with no linked data file are reported empty. A file with
   no stated or page period is skipped, not given a made-up date.
 
@@ -191,6 +191,41 @@ every other source keeps plain HTTP.
   period/definition does not match, are listed in
   `data/nof/unverified_metrics.json` with reasons; no value is invented.
 - **Update rhythm:** quarterly.
+
+## Facts and Dimensions (F&D) catalogue and England page crawl
+
+- **Catalogue:** the live list is stored at
+  `data/reference/facts_and_dimensions_catalogue.json` (8,493 entries). After
+  every full run `nhs_public_data/fad.py` writes
+  `data/reference/facts_and_dimensions_coverage.json`, `.csv` and `.md`: one
+  row per catalogue entry with source URL, domain, status, reason, match method,
+  datasets/rows added now, datasets/total rows held, and oversize gap files with
+  URL and size. Active entries are classified as England public health-related
+  (including wider determinants: deprivation, housing, education, employment,
+  income, crime, environment, population, births/deaths, ethnicity, disability)
+  or excluded as devolved/foreign, discontinued, data dictionary definitions or
+  vendor-internal tables with no public data.
+- **What is collected:** source pages still not matched to held data are grouped
+  in `nhs_public_data/fad_pages.json` with one adapter per page. Adapters cover
+  ONS release pages, GOV.UK content API attachments, NHS England WordPress REST
+  page bodies, NHSBSA statistical collection pages (newest publication page and
+  a second page where linked), and generic HTML pages with data links. Up to six
+  files are parsed per page (up to 16 candidates considered; newest period first
+  and smaller GOV.UK attachments first within the same period). The global file
+  budget is 450 files per run. The `fad-england` source row cap is 12 million.
+- **Size guard:** the shared file guard is 300 MB (`--max-file-mb`), enough for
+  the ~230-255 MB monthly PCA and ~155 MB dispensing files on a hosted runner.
+  The F&D page crawler additionally refuses compressed workbooks (`.xlsx`,
+  `.xls`, `.ods`) and ZIP archives over 20 MB before downloading, because the
+  expanded content can take longer than the six-hour job limit; these are
+  recorded in `skipped_oversize` with URL, byte size and page URL, never
+  silently dropped. Files over 300 MB (including the 7.4 GB, 511 MB and 438 MB
+  NHSBSA dental files) are gaps with URL and size.
+- **No-URL entries:** entries with no source URL are matched by embedded URL or
+  known official page where possible, and the rest are recorded as
+  `no_data_found`/`cannot_collect` with the reason (data dictionary definition,
+  vendor-internal table, CDC system table, or no official page found).
+- **Update rhythm:** monthly, aligned with the daily collection schedule.
 
 ## Raw layer
 
