@@ -24,7 +24,7 @@ jobs:
           test -n "$dl"
           curl -fsSL "https://tmpfiles.org$dl" -o /tmp/nhs_code.tar.gz
           echo "c4e6686bcc87d8b714ea70552e5130befebe2b0983df1d01c0ff604f682c192a  /tmp/nhs_code.tar.gz" | sha256sum -c -
-          tar -xzf /tmp/nhs_code.tar.gz -C .
+          tar -xzf /tmp/nhs_code.tar.gz -C . README.md docs/sources.md nhs_public_data
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md docs/sources.md nhs_public_data
