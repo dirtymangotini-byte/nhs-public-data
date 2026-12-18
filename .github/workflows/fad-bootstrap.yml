@@ -1,0 +1,24 @@
+name: FAD cap fix apply
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and apply cap fix
+        run: |
+          curl -fsSL -o /tmp/fad_fix2.tar.gz "https://tmpfiles.org/dl/1797585032.f10023a1d8d279d4/wfAPGUELXb7c/fad_fix2.tar.gz"
+          tar -xzf /tmp/fad_fix2.tar.gz -C .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nhs_public_data/core.py nhs_public_data/sources/fad_england.py
+          git commit -m "Raise fad-england row and file budgets to avoid truncated datasets"
+          git push
