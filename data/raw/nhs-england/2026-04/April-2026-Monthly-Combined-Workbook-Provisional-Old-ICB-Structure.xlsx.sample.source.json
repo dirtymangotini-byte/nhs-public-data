@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "cancer-waiting-times",
+  "period": "2026-04",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/April-2026-Monthly-Combined-Workbook-Provisional-Old-ICB-Structure.xlsx",
+  "fetched_at": "2026-12-18T00:54:23Z",
+  "sha256": "5ac33000e8a9f01b3c03e965cd005a34cba1b11812bdf8afcee9bfeb84dd79b8",
+  "bytes": 3839042,
+  "published_sha256": "7ed6862a219c0a655315e9ba131a3f3dfcd8a9fce397170bd5b08bd5094aeeec",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 3839042 bytes and stays in the run cache"
+}

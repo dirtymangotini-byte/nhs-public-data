@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:06:38Z",
+  "generated_at": "2026-12-18T03:02:16Z",
   "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
   "published_metric_ids": [
     {
@@ -8,7 +8,7 @@
       "domain": "Access to services",
       "sub_domain": "Elective care",
       "units": "%",
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "metric_id": "OF0004",
@@ -88,7 +88,7 @@
       "domain": "Access to services",
       "sub_domain": "Elective care",
       "units": "%",
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "metric_id": "OF0025",
@@ -1412,7 +1412,7 @@
       "metric_ids": [
         "OF0023"
       ],
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "key": "rtt_18_target",
@@ -1423,7 +1423,7 @@
       "metric_ids": [
         "OF0023"
       ],
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "key": "rtt_52_weeks",
@@ -1434,7 +1434,7 @@
       "metric_ids": [
         "OF0003"
       ],
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "key": "diagnostics_6_weeks",

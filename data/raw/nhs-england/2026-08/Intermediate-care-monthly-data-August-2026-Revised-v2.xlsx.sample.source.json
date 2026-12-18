@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "intermediate-care",
+  "period": "2026-08",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Intermediate-care-monthly-data-August-2026-Revised-v2.xlsx",
+  "fetched_at": "2026-12-18T00:58:31Z",
+  "sha256": "92c5bdef2044ad7809f80f0cb992beba8964f2ffcbf938b23236173e5cb9ca31",
+  "bytes": 597745,
+  "published_sha256": "6ee94e4f018c7d349ae98cee962d6ce393d38240a6954d4a5a623ea7861af5e7",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 597745 bytes and stays in the run cache"
+}

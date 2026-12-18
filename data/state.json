@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T23:06:38Z",
+  "updated_at": "2026-12-18T03:02:16Z",
   "sources": {
     "nhs-england": {
       "status": "ok",
-      "rows": 17367370,
-      "datasets": 100
+      "rows": 51464616,
+      "datasets": 143
     },
     "cqc": {
       "status": "ok",
@@ -14,12 +14,12 @@
     },
     "nhsbsa": {
       "status": "ok",
-      "rows": 7264986,
+      "rows": 8527761,
       "datasets": 60
     },
     "ons": {
       "status": "ok",
-      "rows": 476136,
+      "rows": 767448,
       "datasets": 17
     },
     "ukhsa": {
@@ -41,6 +41,11 @@
       "status": "ok",
       "rows": 178804,
       "datasets": 34
+    },
+    "nof-inputs": {
+      "status": "ok",
+      "rows": 339043,
+      "datasets": 4
     }
   },
   "datasets": {
@@ -2723,6 +2728,82 @@
       ],
       "note": ""
     },
+    "nhs-england|ae-waiting-times-and-activity|August 2026 12.11.26 Pq49Sq|2026-08": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "August 2026 12.11.26 Pq49Sq",
+      "period": "2026-08",
+      "status": "ok",
+      "rows": 3456,
+      "rows_in": 192,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/August-2026-Revised-12.11.26-CSV-28KB-Pq49Sq.csv": "a5cb4b7647abc945e8b55cf49ce7a23551efe01969eb6cab71b56271fe86e412"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/August-2026-Revised-12.11.26-CSV-28KB-Pq49Sq.csv"
+      ],
+      "file_sha256": [
+        "a5cb4b7647abc945e8b55cf49ce7a23551efe01969eb6cab71b56271fe86e412"
+      ],
+      "note": ""
+    },
+    "nhs-england|ae-waiting-times-and-activity|August 26 AE 12.11.26 by provider AA43hu|2026-08": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "August 26 AE 12.11.26 by provider AA43hu",
+      "period": "2026-08",
+      "status": "ok",
+      "rows": 17551,
+      "rows_in": 996,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/August-26-AE-Revised-12.11.26-XLS-423KB-by-provider-AA43hu.xls": "84828d3fed1d9e76cc56d54f12ec9507bf5c44d96fa9d761a216588deedd9300"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/August-26-AE-Revised-12.11.26-XLS-423KB-by-provider-AA43hu.xls"
+      ],
+      "file_sha256": [
+        "84828d3fed1d9e76cc56d54f12ec9507bf5c44d96fa9d761a216588deedd9300"
+      ],
+      "note": "System Mapping: no numeric metric columns"
+    },
+    "nhs-england|ae-waiting-times-and-activity|ECDS Activity Aug 2026 10 05 122204 PABGVW|2026-08": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "ECDS Activity Aug 2026 10 05 122204 PABGVW",
+      "period": "2026-08",
+      "status": "ok",
+      "rows": 64653,
+      "rows_in": 5556,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/ECDS_Activity_Finalised_Aug_2026-10-05_122204_PABGVW.xlsx": "66035c5f070614ec933f9cd8fee4a64b826d6b8a9de79eef072baff963b99784"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/ECDS_Activity_Finalised_Aug_2026-10-05_122204_PABGVW.xlsx"
+      ],
+      "file_sha256": [
+        "66035c5f070614ec933f9cd8fee4a64b826d6b8a9de79eef072baff963b99784"
+      ],
+      "note": "Overview: no header row found"
+    },
+    "nhs-england|ae-waiting-times-and-activity|ECDS Activity Jul 2026 09 04 092210 P5T6MU|2026-07": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "ECDS Activity Jul 2026 09 04 092210 P5T6MU",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 64161,
+      "rows_in": 5512,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/ECDS_Activity_Finalised_Jul_2026-09-04_092210_P5T6MU.xlsx": "9f2c6a3a617e2c6ffc2cb7c1bc6f3df45ca4cf23cfc4c527bbae2c07db60ba35"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/ECDS_Activity_Finalised_Jul_2026-09-04_092210_P5T6MU.xlsx"
+      ],
+      "file_sha256": [
+        "9f2c6a3a617e2c6ffc2cb7c1bc6f3df45ca4cf23cfc4c527bbae2c07db60ba35"
+      ],
+      "note": "Overview: no header row found"
+    },
     "nhs-england|ae-waiting-times-and-activity|ECDS Activity Nov 2026 133329 BOTJJI|2026-11": {
       "source": "nhs-england",
       "area": "ae-waiting-times-and-activity",
@@ -2739,6 +2820,63 @@
       ],
       "file_sha256": [
         "3cf9f1e6889942d7cec697aa653c3396bc602ce8412ecf55c6ce52590cc2210c"
+      ],
+      "note": "Overview: no header row found"
+    },
+    "nhs-england|ae-waiting-times-and-activity|ECDS Activity Sept 2026 11 05 055805 P1VQ2B|2026-09": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "ECDS Activity Sept 2026 11 05 055805 P1VQ2B",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 63063,
+      "rows_in": 5552,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/ECDS_Activity_Finalised_Sept_2026-11-05_055805_P1VQ2B.xlsx": "acd7ed965d34284e83da74cee2b998dc6b9c661a31ea2f304e4bdb453e4aa312"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/ECDS_Activity_Finalised_Sept_2026-11-05_055805_P1VQ2B.xlsx"
+      ],
+      "file_sha256": [
+        "acd7ed965d34284e83da74cee2b998dc6b9c661a31ea2f304e4bdb453e4aa312"
+      ],
+      "note": "Overview: no header row found"
+    },
+    "nhs-england|ae-waiting-times-and-activity|ECDS Performance Aug 2026 155924 AG0HBV|2026-08": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "ECDS Performance Aug 2026 155924 AG0HBV",
+      "period": "2026-08",
+      "status": "ok",
+      "rows": 12757,
+      "rows_in": 1940,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/ECDS_Performance_Finalised_Aug_2026_Revised_155924_AG0HBV.xlsx": "5957252b0c63ec1b02133135d0a1ea42b4667711d2e496632e97d4405c51d60f"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/ECDS_Performance_Finalised_Aug_2026_Revised_155924_AG0HBV.xlsx"
+      ],
+      "file_sha256": [
+        "5957252b0c63ec1b02133135d0a1ea42b4667711d2e496632e97d4405c51d60f"
+      ],
+      "note": "Overview: no header row found"
+    },
+    "nhs-england|ae-waiting-times-and-activity|ECDS Performance Jul 2026 09 04 090948 YYZFTH|2026-07": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "ECDS Performance Jul 2026 09 04 090948 YYZFTH",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 12841,
+      "rows_in": 1935,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/ECDS_Performance_Finalised_Jul_2026-09-04_090948_YYZFTH.xlsx": "fa3b5250b0f28cfa2b63def22a7067cb8f69d0779da3d69403e5e5b654cfd116"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/ECDS_Performance_Finalised_Jul_2026-09-04_090948_YYZFTH.xlsx"
+      ],
+      "file_sha256": [
+        "fa3b5250b0f28cfa2b63def22a7067cb8f69d0779da3d69403e5e5b654cfd116"
       ],
       "note": "Overview: no header row found"
     },
@@ -2760,6 +2898,63 @@
         "58e278cbf4257305fc2f92c395d7c1c4fb3f5b760978f5f07080bbbfbd0e2176"
       ],
       "note": "Overview: no header row found"
+    },
+    "nhs-england|ae-waiting-times-and-activity|ECDS Performance Sept 2026 11 05 053925 GZE0Q8|2026-09": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "ECDS Performance Sept 2026 11 05 053925 GZE0Q8",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 12916,
+      "rows_in": 1942,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/ECDS_Performance_Finalised_Sept_2026-11-05_053925_GZE0Q8.xlsx": "1bf36ca25c10d7c5aee3746862d79a7c06306e56fd435db08d39baffe1c37c35"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/ECDS_Performance_Finalised_Sept_2026-11-05_053925_GZE0Q8.xlsx"
+      ],
+      "file_sha256": [
+        "1bf36ca25c10d7c5aee3746862d79a7c06306e56fd435db08d39baffe1c37c35"
+      ],
+      "note": "Overview: no header row found"
+    },
+    "nhs-england|ae-waiting-times-and-activity|July 2026 12.11.26 ws81YT|2026-07": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "July 2026 12.11.26 ws81YT",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 3456,
+      "rows_in": 192,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/July-2026-Revised-12.11.26-CSV-28KB-ws81YT.csv": "677584055ecf1dde271e19fe8160b3d43c4b0cd19296e1c308139114831a5bf9"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/July-2026-Revised-12.11.26-CSV-28KB-ws81YT.csv"
+      ],
+      "file_sha256": [
+        "677584055ecf1dde271e19fe8160b3d43c4b0cd19296e1c308139114831a5bf9"
+      ],
+      "note": ""
+    },
+    "nhs-england|ae-waiting-times-and-activity|July 26 AE 12.11.26 by provider ytS5f|2026-07": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "July 26 AE 12.11.26 by provider ytS5f",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 17554,
+      "rows_in": 996,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/July-26-AE-Revised-12.11.26-XLS-423KB-by-provider-ytS5f.xls": "eb8c892f1a040d583cd9cc68e41f4c36432b0414c04e66ca762b4a922fc6c4a8"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/July-26-AE-Revised-12.11.26-XLS-423KB-by-provider-ytS5f.xls"
+      ],
+      "file_sha256": [
+        "eb8c892f1a040d583cd9cc68e41f4c36432b0414c04e66ca762b4a922fc6c4a8"
+      ],
+      "note": "System Mapping: no numeric metric columns"
     },
     "nhs-england|ae-waiting-times-and-activity|Monthly AE Time Series November 2026 GR37dc|2026-11": {
       "source": "nhs-england",
@@ -2818,6 +3013,139 @@
       ],
       "note": "System Mapping: no numeric metric columns"
     },
+    "nhs-england|ae-waiting-times-and-activity|September 2026 Re72Eh|2026-09": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "September 2026 Re72Eh",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 3456,
+      "rows_in": 192,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/September-2026-CSV-Re72Eh.csv": "05c1863cba4249e38a8a0e0cb265ccbd8a3174b91c1d201a5788cde61b7d614c"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/September-2026-CSV-Re72Eh.csv"
+      ],
+      "file_sha256": [
+        "05c1863cba4249e38a8a0e0cb265ccbd8a3174b91c1d201a5788cde61b7d614c"
+      ],
+      "note": ""
+    },
+    "nhs-england|ae-waiting-times-and-activity|September 26 AE by provider B5lUR|2026-09": {
+      "source": "nhs-england",
+      "area": "ae-waiting-times-and-activity",
+      "dataset": "September 26 AE by provider B5lUR",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 17555,
+      "rows_in": 996,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/September-26-AE-by-provider-B5lUR.xls": "280ba6a5cf9dd93e9c0eeb70854e69a9a16c98e0e5132f6f613101d33195f048"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/September-26-AE-by-provider-B5lUR.xls"
+      ],
+      "file_sha256": [
+        "280ba6a5cf9dd93e9c0eeb70854e69a9a16c98e0e5132f6f613101d33195f048"
+      ],
+      "note": "System Mapping: no numeric metric columns"
+    },
+    "nhs-england|ambulance-quality-indicators|AmbCO Apr 2026 nd72l|2026-04": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "AmbCO Apr 2026 nd72l",
+      "period": "2026-04",
+      "status": "ok",
+      "rows": 651,
+      "rows_in": 199,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/AmbCO-Apr-2026-nd72l.xlsx": "9f73de02eadd7a76b6613f2a9d5d229e9eb75c4f27cc221667ac7f6448504619"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/AmbCO-Apr-2026-nd72l.xlsx"
+      ],
+      "file_sha256": [
+        "9f73de02eadd7a76b6613f2a9d5d229e9eb75c4f27cc221667ac7f6448504619"
+      ],
+      "note": ""
+    },
+    "nhs-england|ambulance-quality-indicators|AmbCO July 2026 324jk|2026-07": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "AmbCO July 2026 324jk",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 650,
+      "rows_in": 199,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/AmbCO-July-2026-324jk.xlsx": "d4f4bd8152259dee16f34976a3caf6613029e87fbf28809fbfe6cb74dd9fa178"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/AmbCO-July-2026-324jk.xlsx"
+      ],
+      "file_sha256": [
+        "d4f4bd8152259dee16f34976a3caf6613029e87fbf28809fbfe6cb74dd9fa178"
+      ],
+      "note": ""
+    },
+    "nhs-england|ambulance-quality-indicators|AmbCO June 2026 87Ez8|2026-06": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "AmbCO June 2026 87Ez8",
+      "period": "2026-06",
+      "status": "ok",
+      "rows": 650,
+      "rows_in": 199,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/AmbCO-June-2026-87Ez8.xlsx": "97087f8847752089746d0850a7ac76c99b10717c3e770a926d47c76984e28359"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/AmbCO-June-2026-87Ez8.xlsx"
+      ],
+      "file_sha256": [
+        "97087f8847752089746d0850a7ac76c99b10717c3e770a926d47c76984e28359"
+      ],
+      "note": ""
+    },
+    "nhs-england|ambulance-quality-indicators|AmbCO May 2026 jbd57|2026-05": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "AmbCO May 2026 jbd57",
+      "period": "2026-05",
+      "status": "ok",
+      "rows": 650,
+      "rows_in": 200,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/AmbCO-May-2026-jbd57.xlsx": "c75cdbd22f1116f108e0f3d5f4ecf0c4d7b52e2c508e7e4ab0c62f0cc84599ac"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/AmbCO-May-2026-jbd57.xlsx"
+      ],
+      "file_sha256": [
+        "c75cdbd22f1116f108e0f3d5f4ecf0c4d7b52e2c508e7e4ab0c62f0cc84599ac"
+      ],
+      "note": ""
+    },
+    "nhs-england|ambulance-quality-indicators|AmbCO timeseries to 20260731 324jk|2026-07": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "AmbCO timeseries to 20260731 324jk",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 98008,
+      "rows_in": 4233,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/AmbCO-timeseries-to-20260731-324jk.xlsx": "2433cb7c0c40333e239e598f4f0e2493efdd094425c5949e72ce1555b09c3f84"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/AmbCO-timeseries-to-20260731-324jk.xlsx"
+      ],
+      "file_sha256": [
+        "2433cb7c0c40333e239e598f4f0e2493efdd094425c5949e72ce1555b09c3f84"
+      ],
+      "note": "Introduction: no header row found; Selection Sheet: no numeric metric columns"
+    },
     "nhs-england|ambulance-quality-indicators|AmbSYS 2026 Nov sre04|2026-11": {
       "source": "nhs-england",
       "area": "ambulance-quality-indicators",
@@ -2856,6 +3184,101 @@
       ],
       "note": "CCG lookup: no numeric metric columns"
     },
+    "nhs-england|ambulance-quality-indicators|DAC Handovers Apr 2026 QWZX3|2026-04": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "DAC Handovers Apr 2026 QWZX3",
+      "period": "2026-04",
+      "status": "ok",
+      "rows": 6106,
+      "rows_in": 480,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/DAC-Handovers-Apr-2026-QWZX3.xlsx": "4f0deefb17f833c2d4ab028a5b8ebde6cd7c70c8abe36971f040f313d25c9f37"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/DAC-Handovers-Apr-2026-QWZX3.xlsx"
+      ],
+      "file_sha256": [
+        "4f0deefb17f833c2d4ab028a5b8ebde6cd7c70c8abe36971f040f313d25c9f37"
+      ],
+      "note": "ICB Short names: no numeric metric columns"
+    },
+    "nhs-england|ambulance-quality-indicators|DAC Handovers Aug 2026 fgd67|2026-08": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "DAC Handovers Aug 2026 fgd67",
+      "period": "2026-08",
+      "status": "ok",
+      "rows": 6068,
+      "rows_in": 477,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/DAC-Handovers-Aug-2026-fgd67.xlsx": "c5cf3660b29524053b0bee44cf382c234534302ffa3ba8d487889c0647597cb8"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/DAC-Handovers-Aug-2026-fgd67.xlsx"
+      ],
+      "file_sha256": [
+        "c5cf3660b29524053b0bee44cf382c234534302ffa3ba8d487889c0647597cb8"
+      ],
+      "note": "ICB Short names: no numeric metric columns"
+    },
+    "nhs-england|ambulance-quality-indicators|DAC Handovers July 2026 sdf64|2026-07": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "DAC Handovers July 2026 sdf64",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 6150,
+      "rows_in": 483,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/DAC-Handovers-July-2026-sdf64.xlsx": "ca2003ef6209202625dfe9a0cbea5bb12e5521464835ae319dea8dc0deb516bb"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/DAC-Handovers-July-2026-sdf64.xlsx"
+      ],
+      "file_sha256": [
+        "ca2003ef6209202625dfe9a0cbea5bb12e5521464835ae319dea8dc0deb516bb"
+      ],
+      "note": "ICB Short names: no numeric metric columns"
+    },
+    "nhs-england|ambulance-quality-indicators|DAC Handovers June 2026 1nw41|2026-06": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "DAC Handovers June 2026 1nw41",
+      "period": "2026-06",
+      "status": "ok",
+      "rows": 6138,
+      "rows_in": 483,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/DAC-Handovers-June-2026-1nw41.xlsx": "ae2cea8f63bfacb261f99f107cee45907ded197bf23e09017642455eb73b6dd7"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/DAC-Handovers-June-2026-1nw41.xlsx"
+      ],
+      "file_sha256": [
+        "ae2cea8f63bfacb261f99f107cee45907ded197bf23e09017642455eb73b6dd7"
+      ],
+      "note": "ICB Short names: no numeric metric columns"
+    },
+    "nhs-england|ambulance-quality-indicators|DAC Handovers May 2026 k58VJ 1|2026-05": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "DAC Handovers May 2026 k58VJ 1",
+      "period": "2026-05",
+      "status": "ok",
+      "rows": 6140,
+      "rows_in": 483,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/DAC-Handovers-May-2026-k58VJ-1.xlsx": "353a287a797465845753b53ef28985a0db76dc865791aa5d9c85cdbdc8e20ce4"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/DAC-Handovers-May-2026-k58VJ-1.xlsx"
+      ],
+      "file_sha256": [
+        "353a287a797465845753b53ef28985a0db76dc865791aa5d9c85cdbdc8e20ce4"
+      ],
+      "note": "ICB Short names: no numeric metric columns"
+    },
     "nhs-england|ambulance-quality-indicators|DAC Handovers Nov 2026 kq0j4|2026-11": {
       "source": "nhs-england",
       "area": "ambulance-quality-indicators",
@@ -2874,6 +3297,25 @@
         "822bde93351dd4e9d46d46e4cc21708126474d65822ebc60422fbb871dd153dc"
       ],
       "note": ""
+    },
+    "nhs-england|ambulance-quality-indicators|DAC Handovers Sep 2026 346wg|2026-09": {
+      "source": "nhs-england",
+      "area": "ambulance-quality-indicators",
+      "dataset": "DAC Handovers Sep 2026 346wg",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 6056,
+      "rows_in": 477,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/DAC-Handovers-Sep-2026-346wg.xlsx": "8f7a51889965447e1f06f23e6406b63e02210ca7bb3e991408a473b773d95738"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/DAC-Handovers-Sep-2026-346wg.xlsx"
+      ],
+      "file_sha256": [
+        "8f7a51889965447e1f06f23e6406b63e02210ca7bb3e991408a473b773d95738"
+      ],
+      "note": "ICB Short names: no numeric metric columns"
     },
     "nhs-england|bed-availability-and-occupancy|Beds Timeseries 2010 11 onwards Q2 2026 27|2026-27 Q2": {
       "source": "nhs-england",
@@ -2910,6 +3352,253 @@
       ],
       "file_sha256": [
         "5a37bca9789370dae110f3ca6415d0d4a89231a95c6dae44e0ae74e0584e11d9"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|April 2026 Monthly Combined New ICB Structure|2026-04": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "April 2026 Monthly Combined New ICB Structure",
+      "period": "2026-04",
+      "status": "ok",
+      "rows": 545265,
+      "rows_in": 25965,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/April-2026-Monthly-Combined-CSV-Provisional-New-ICB-Structure.csv": "914a45bd3e819ae9bad98ab7dd1ba078b593abf7108d48e05cb77846c64bcfcf"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/April-2026-Monthly-Combined-CSV-Provisional-New-ICB-Structure.csv"
+      ],
+      "file_sha256": [
+        "914a45bd3e819ae9bad98ab7dd1ba078b593abf7108d48e05cb77846c64bcfcf"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|April 2026 Monthly Combined Old ICB Structure|2026-04": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "April 2026 Monthly Combined Old ICB Structure",
+      "period": "2026-04",
+      "status": "ok",
+      "rows": 275517,
+      "rows_in": 26826,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/April-2026-Monthly-Combined-CSV-Provisional-Old-ICB-Structure.csv": "44c85591237935aa8c79bcbdf72a83780d6834177894a4c19a90b366bb0d4f10"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/April-2026-Monthly-Combined-CSV-Provisional-Old-ICB-Structure.csv"
+      ],
+      "file_sha256": [
+        "44c85591237935aa8c79bcbdf72a83780d6834177894a4c19a90b366bb0d4f10"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|April 2026 Monthly Combined Workbook New ICB Structure|2026-04": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "April 2026 Monthly Combined Workbook New ICB Structure",
+      "period": "2026-04",
+      "status": "ok",
+      "rows": 417296,
+      "rows_in": 26136,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/April-2026-Monthly-Combined-Workbook-Provisional-New-ICB-Structure.xlsx": "99cfe6cd5a3b83f6c63607f0dc70f8b53d580ac7eecd54e3f68cb35e373902e2"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/April-2026-Monthly-Combined-Workbook-Provisional-New-ICB-Structure.xlsx"
+      ],
+      "file_sha256": [
+        "99cfe6cd5a3b83f6c63607f0dc70f8b53d580ac7eecd54e3f68cb35e373902e2"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|April 2026 Monthly Combined Workbook Old ICB Structure|2026-04": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "April 2026 Monthly Combined Workbook Old ICB Structure",
+      "period": "2026-04",
+      "status": "ok",
+      "rows": 277360,
+      "rows_in": 26997,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/April-2026-Monthly-Combined-Workbook-Provisional-Old-ICB-Structure.xlsx": "5ac33000e8a9f01b3c03e965cd005a34cba1b11812bdf8afcee9bfeb84dd79b8"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/April-2026-Monthly-Combined-Workbook-Provisional-Old-ICB-Structure.xlsx"
+      ],
+      "file_sha256": [
+        "5ac33000e8a9f01b3c03e965cd005a34cba1b11812bdf8afcee9bfeb84dd79b8"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|August 2026 Monthly Combined Workbook|2026-08": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "August 2026 Monthly Combined Workbook",
+      "period": "2026-08",
+      "status": "ok",
+      "rows": 413980,
+      "rows_in": 25939,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/August-2026-Monthly-Combined-Workbook-Provisional.xlsx": "f778bdf5a139e45acfcb3475f94c57906eb422c360500c35f3b33f5be11a0ff4"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/August-2026-Monthly-Combined-Workbook-Provisional.xlsx"
+      ],
+      "file_sha256": [
+        "f778bdf5a139e45acfcb3475f94c57906eb422c360500c35f3b33f5be11a0ff4"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|August 2026 Monthly Combined|2026-08": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "August 2026 Monthly Combined",
+      "period": "2026-08",
+      "status": "ok",
+      "rows": 541107,
+      "rows_in": 25767,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/August-2026-Monthly-Combined-CSV-Provisional.csv": "7d16a96b2e8ccb98d1eb7d3a8f27a32ab6e248e88220aa22e32d20d034e41a07"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/August-2026-Monthly-Combined-CSV-Provisional.csv"
+      ],
+      "file_sha256": [
+        "7d16a96b2e8ccb98d1eb7d3a8f27a32ab6e248e88220aa22e32d20d034e41a07"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|CWT CRS Apr 26 to Oct 26 Extract ICB Sub Location|2026-04": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "CWT CRS Apr 26 to Oct 26 Extract ICB Sub Location",
+      "period": "2026-04",
+      "status": "ok",
+      "rows": 21663,
+      "rows_in": 7221,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/CWT-CRS-Apr-26-to-Oct-26-Data-Extract-ICB-Sub-Location.xlsx": "4ab0fb0ea78b8a005e5c91dc356bc89608ebddfed6a44e6a472d54d3d38fefc2"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/CWT-CRS-Apr-26-to-Oct-26-Data-Extract-ICB-Sub-Location.xlsx"
+      ],
+      "file_sha256": [
+        "4ab0fb0ea78b8a005e5c91dc356bc89608ebddfed6a44e6a472d54d3d38fefc2"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|July 2026 Monthly Combined Workbook|2026-07": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "July 2026 Monthly Combined Workbook",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 419035,
+      "rows_in": 26248,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/July-2026-Monthly-Combined-Workbook-Provisional.xlsx": "1f0945d96e0778ec6a2cf9841b8fc6d120e3d05b6226ee17d845506b01377327"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/July-2026-Monthly-Combined-Workbook-Provisional.xlsx"
+      ],
+      "file_sha256": [
+        "1f0945d96e0778ec6a2cf9841b8fc6d120e3d05b6226ee17d845506b01377327"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|July 2026 Monthly Combined|2026-07": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "July 2026 Monthly Combined",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 547638,
+      "rows_in": 26078,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/July-2026-Monthly-Combined-CSV-Provisional.csv": "600f90488899d3130c57d8b1acb6a954d7ce796f21caf887d29141453b5e21d4"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/July-2026-Monthly-Combined-CSV-Provisional.csv"
+      ],
+      "file_sha256": [
+        "600f90488899d3130c57d8b1acb6a954d7ce796f21caf887d29141453b5e21d4"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|June 2026 Monthly Combined Workbook|2026-06": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "June 2026 Monthly Combined Workbook",
+      "period": "2026-06",
+      "status": "ok",
+      "rows": 417062,
+      "rows_in": 26119,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/June-2026-Monthly-Combined-Workbook-Provisional.xlsx": "238f789c96728276612247aa91dc0cc665c1d706c36ee87b6a1307346d11dac3"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/June-2026-Monthly-Combined-Workbook-Provisional.xlsx"
+      ],
+      "file_sha256": [
+        "238f789c96728276612247aa91dc0cc665c1d706c36ee87b6a1307346d11dac3"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|June 2026 Monthly Combined|2026-06": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "June 2026 Monthly Combined",
+      "period": "2026-06",
+      "status": "ok",
+      "rows": 544866,
+      "rows_in": 25946,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/June-2026-Monthly-Combined-CSV-Provisional.csv": "5bd38ea0821a536b3c86c6c4e1f91e170fd78d304b87516902cd45b0ebe2752d"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/June-2026-Monthly-Combined-CSV-Provisional.csv"
+      ],
+      "file_sha256": [
+        "5bd38ea0821a536b3c86c6c4e1f91e170fd78d304b87516902cd45b0ebe2752d"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|May 2026 Monthly Combined Workbook|2026-05": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "May 2026 Monthly Combined Workbook",
+      "period": "2026-05",
+      "status": "ok",
+      "rows": 416518,
+      "rows_in": 26098,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/May-2026-Monthly-Combined-Workbook.xlsx": "c5b5cb882ffa494fd027f959711effd0bc94e567b545eabcdccb0bc2f95b9ca5"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/May-2026-Monthly-Combined-Workbook.xlsx"
+      ],
+      "file_sha256": [
+        "c5b5cb882ffa494fd027f959711effd0bc94e567b545eabcdccb0bc2f95b9ca5"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|May 2026 Monthly Combined|2026-05": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "May 2026 Monthly Combined",
+      "period": "2026-05",
+      "status": "ok",
+      "rows": 544425,
+      "rows_in": 25925,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/May-2026-Monthly-Combined-CSV-Provisional.csv": "5ff47f7837bd4d058f91b2db8aeec0b7d67e34ccbc93e608fbf0cd36516d3140"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/May-2026-Monthly-Combined-CSV-Provisional.csv"
+      ],
+      "file_sha256": [
+        "5ff47f7837bd4d058f91b2db8aeec0b7d67e34ccbc93e608fbf0cd36516d3140"
       ],
       "note": ""
     },
@@ -2986,6 +3675,44 @@
       ],
       "file_sha256": [
         "c222be49da615650b01b17bcab3265b7cc962256aa0a757f11f84a0166c033e6"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|September 2026 Monthly Combined Workbook|2026-09": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "September 2026 Monthly Combined Workbook",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 417838,
+      "rows_in": 26164,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-Workbook-Provisional.xlsx": "4fc13aaa7b480fdd384cd40d70923d9e30c469daa5e59b24617d45af2de80c6d"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-Workbook-Provisional.xlsx"
+      ],
+      "file_sha256": [
+        "4fc13aaa7b480fdd384cd40d70923d9e30c469daa5e59b24617d45af2de80c6d"
+      ],
+      "note": ""
+    },
+    "nhs-england|cancer-waiting-times|September 2026 Monthly Combined|2026-09": {
+      "source": "nhs-england",
+      "area": "cancer-waiting-times",
+      "dataset": "September 2026 Monthly Combined",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 545748,
+      "rows_in": 25988,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-CSV-Provisional.csv": "1c36158986dfcac999d836c86ce9ba933ca9ea410a9eba813c4952a4c88163a8"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-CSV-Provisional.csv"
+      ],
+      "file_sha256": [
+        "1c36158986dfcac999d836c86ce9ba933ca9ea410a9eba813c4952a4c88163a8"
       ],
       "note": ""
     },
@@ -3977,6 +4704,44 @@
       ],
       "note": ""
     },
+    "nhs-england|intermediate-care|Intermediate care monthly August 2026 v2|2026-08": {
+      "source": "nhs-england",
+      "area": "intermediate-care",
+      "dataset": "Intermediate care monthly August 2026 v2",
+      "period": "2026-08",
+      "status": "ok",
+      "rows": 86895,
+      "rows_in": 1588,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Intermediate-care-monthly-data-August-2026-Revised-v2.xlsx": "92c5bdef2044ad7809f80f0cb992beba8964f2ffcbf938b23236173e5cb9ca31"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Intermediate-care-monthly-data-August-2026-Revised-v2.xlsx"
+      ],
+      "file_sha256": [
+        "92c5bdef2044ad7809f80f0cb992beba8964f2ffcbf938b23236173e5cb9ca31"
+      ],
+      "note": "Cover Sheet: no numeric metric columns; Contents: no numeric metric columns"
+    },
+    "nhs-england|intermediate-care|Intermediate care monthly July 2026|2026-07": {
+      "source": "nhs-england",
+      "area": "intermediate-care",
+      "dataset": "Intermediate care monthly July 2026",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 88816,
+      "rows_in": 1597,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Intermediate-care-monthly-data-July-2026-Revised.xlsx": "6c68bbae96754ad2af3482e3bba46d73ee6a3de4e629834bbe5b800b860a02c6"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Intermediate-care-monthly-data-July-2026-Revised.xlsx"
+      ],
+      "file_sha256": [
+        "6c68bbae96754ad2af3482e3bba46d73ee6a3de4e629834bbe5b800b860a02c6"
+      ],
+      "note": "Cover Sheet: no numeric metric columns; Contents: no numeric metric columns"
+    },
     "nhs-england|intermediate-care|Intermediate care monthly November 2026|2026-11": {
       "source": "nhs-england",
       "area": "intermediate-care",
@@ -3993,6 +4758,25 @@
       ],
       "file_sha256": [
         "272829d037e9c376c38c91a8929e23d6a160d7bfb92ed927cb2535b7461e9156"
+      ],
+      "note": "Cover Sheet: no numeric metric columns; Contents: no numeric metric columns"
+    },
+    "nhs-england|intermediate-care|Intermediate care monthly September 2026|2026-09": {
+      "source": "nhs-england",
+      "area": "intermediate-care",
+      "dataset": "Intermediate care monthly September 2026",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 85173,
+      "rows_in": 1596,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Intermediate-care-monthly-data-September-2026-Revised.xlsx": "540571d6f5e57fbdce1bc482070956c294f196a78ece1688000feb1268bb287c"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Intermediate-care-monthly-data-September-2026-Revised.xlsx"
+      ],
+      "file_sha256": [
+        "540571d6f5e57fbdce1bc482070956c294f196a78ece1688000feb1268bb287c"
       ],
       "note": "Cover Sheet: no numeric metric columns; Contents: no numeric metric columns"
     },
@@ -4338,6 +5122,25 @@
       ],
       "note": ""
     },
+    "nhs-england|rtt-waiting-times|Full file Jun26 3M 6jPlxd|2026-06": {
+      "source": "nhs-england",
+      "area": "rtt-waiting-times",
+      "dataset": "Full file Jun26 3M 6jPlxd",
+      "period": "2026-06",
+      "status": "ok",
+      "rows": 13470792,
+      "rows_in": 182411,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip": "9ef9e86266655224f390e2e052de0f6a81da3e133f11c040a99f331339fe14e7"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+      ],
+      "file_sha256": [
+        "9ef9e86266655224f390e2e052de0f6a81da3e133f11c040a99f331339fe14e7"
+      ],
+      "note": ""
+    },
     "nhs-england|rtt-waiting-times|Full file Oct26 4M OxlPCI|2026-10": {
       "source": "nhs-england",
       "area": "rtt-waiting-times",
@@ -4354,6 +5157,25 @@
       ],
       "file_sha256": [
         "c68be28685fe9546813b61724a587063eb9da1ba2ffc60bd3b18b33327019860"
+      ],
+      "note": ""
+    },
+    "nhs-england|rtt-waiting-times|Full file Sep26 3M ojyW5x|2026-09": {
+      "source": "nhs-england",
+      "area": "rtt-waiting-times",
+      "dataset": "Full file Sep26 3M ojyW5x",
+      "period": "2026-09",
+      "status": "ok",
+      "rows": 13589566,
+      "rows_in": 183346,
+      "files": {
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip": "17f4acc729bdc2141f6f6ef3b75eace7e8d77161e1106712105b145104e834f7"
+      },
+      "source_urls": [
+        "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip"
+      ],
+      "file_sha256": [
+        "17f4acc729bdc2141f6f6ef3b75eace7e8d77161e1106712105b145104e834f7"
       ],
       "note": ""
     },
@@ -5744,6 +6566,25 @@
       ],
       "note": ""
     },
+    "nhsbsa|dental-official-statistics|DENTAL_ACTIVITY_PATIENT_LOCATION_IMD_201920_202526|2019-20 to 2025-26": {
+      "source": "nhsbsa",
+      "area": "dental-official-statistics",
+      "dataset": "DENTAL_ACTIVITY_PATIENT_LOCATION_IMD_201920_202526",
+      "period": "2019-20 to 2025-26",
+      "status": "ok",
+      "rows": 3117135,
+      "rows_in": 1039797,
+      "files": {
+        "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/aca55dbd-1b41-4b79-8215-0900cd2510b0/download/dental_activity_patient_location_imd_201920_202526.csv": "0dfbc093df6ef79ca701bf7ec7b984bdabac36b1b27ed936ff357719efa05abc"
+      },
+      "source_urls": [
+        "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/aca55dbd-1b41-4b79-8215-0900cd2510b0/download/dental_activity_patient_location_imd_201920_202526.csv"
+      ],
+      "file_sha256": [
+        "0dfbc093df6ef79ca701bf7ec7b984bdabac36b1b27ed936ff357719efa05abc"
+      ],
+      "note": ""
+    },
     "nhsbsa|dental-official-statistics|DENTAL_JOINERS_LEAVERS_202021_202526|2020-21 to 2025-26": {
       "source": "nhsbsa",
       "area": "dental-official-statistics",
@@ -5855,25 +6696,6 @@
       ],
       "file_sha256": [
         "cb330d57eeff659fbd97ee47a81ab1fcf7c21ef3b39a71582afff062c28ef067"
-      ],
-      "note": ""
-    },
-    "nhsbsa|dental-official-statistics|SDC_GEO_DENTAL_PATIENTS_SEEN_CONTRACT_LOCATION_201920_202627_SDC|2019-20 to 2026-27": {
-      "source": "nhsbsa",
-      "area": "dental-official-statistics",
-      "dataset": "SDC_GEO_DENTAL_PATIENTS_SEEN_CONTRACT_LOCATION_201920_202627_SDC",
-      "period": "2019-20 to 2026-27",
-      "status": "ok",
-      "rows": 1854360,
-      "rows_in": 660683,
-      "files": {
-        "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/cc135196-8300-43a2-98ee-0e1795532c96/download/sdc_geo_dental_patients_seen_contract_location_201920_202627_sdc.csv": "752f09573d29d513b90512523d67077871bf4c8c48c82e3e772c6037e0b0c62a"
-      },
-      "source_urls": [
-        "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/cc135196-8300-43a2-98ee-0e1795532c96/download/sdc_geo_dental_patients_seen_contract_location_201920_202627_sdc.csv"
-      ],
-      "file_sha256": [
-        "752f09573d29d513b90512523d67077871bf4c8c48c82e3e772c6037e0b0c62a"
       ],
       "note": ""
     },
@@ -6370,6 +7192,82 @@
         "ae6c937519872f349531c74927645281c07761b62d861ba6e60561a21da309d7"
       ],
       "note": ""
+    },
+    "nof-inputs|nof-inputs|national-cost-collection-national-schedule-2025-26|2025-26": {
+      "source": "nof-inputs",
+      "area": "nof-inputs",
+      "dataset": "national-cost-collection-national-schedule-2025-26",
+      "period": "2025-26",
+      "status": "ok",
+      "rows": 120975,
+      "rows_in": 23201,
+      "files": {
+        "https://england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_National_Schedule.zip": "6121acc7d505720fe548c1441d7b747a7c375ff48d22ae6229cbbe018e4a38b6"
+      },
+      "source_urls": [
+        "https://england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_National_Schedule.zip"
+      ],
+      "file_sha256": [
+        "6121acc7d505720fe548c1441d7b747a7c375ff48d22ae6229cbbe018e4a38b6"
+      ],
+      "note": ""
+    },
+    "nof-inputs|nof-inputs|nhs-sickness-absence-by-reason-staff-group-organisation-july-2026|2026-07": {
+      "source": "nof-inputs",
+      "area": "nof-inputs",
+      "dataset": "nhs-sickness-absence-by-reason-staff-group-organisation-july-2026",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 170631,
+      "rows_in": 57323,
+      "files": {
+        "https://files.digital.nhs.uk/30/8BBE44/NHS%20Sickness%20Absence%20by%20reason%2C%20staff%20group%20and%20organisation%20CSV%2C%20July%202026.csv": "a31f875e9fdfb741f2ca31997f372b65d0ed256ca121233c85a48efa414ce908"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/30/8BBE44/NHS%20Sickness%20Absence%20by%20reason%2C%20staff%20group%20and%20organisation%20CSV%2C%20July%202026.csv"
+      ],
+      "file_sha256": [
+        "a31f875e9fdfb741f2ca31997f372b65d0ed256ca121233c85a48efa414ce908"
+      ],
+      "note": ""
+    },
+    "nof-inputs|nof-inputs|nhs-sickness-absence-rates-july-2026|2026-07": {
+      "source": "nof-inputs",
+      "area": "nof-inputs",
+      "dataset": "nhs-sickness-absence-rates-july-2026",
+      "period": "2026-07",
+      "status": "ok",
+      "rows": 810,
+      "rows_in": 270,
+      "files": {
+        "https://files.digital.nhs.uk/E1/B48B72/NHS%20Sickness%20Absence%20rates%20CSV%2C%20July%202026.csv": "72f3f26565b622e5c34c6e8a2135777c22daa8af2749dff633ac38907de2af57"
+      },
+      "source_urls": [
+        "https://files.digital.nhs.uk/E1/B48B72/NHS%20Sickness%20Absence%20rates%20CSV%2C%20July%202026.csv"
+      ],
+      "file_sha256": [
+        "72f3f26565b622e5c34c6e8a2135777c22daa8af2749dff633ac38907de2af57"
+      ],
+      "note": ""
+    },
+    "nof-inputs|nof-inputs|nhs-staff-survey-benchmark-2021-2025|2025": {
+      "source": "nof-inputs",
+      "area": "nof-inputs",
+      "dataset": "nhs-staff-survey-benchmark-2021-2025",
+      "period": "2025",
+      "status": "ok",
+      "rows": 46627,
+      "rows_in": 238,
+      "files": {
+        "https://nhsstaffsurveys.com/static/be505cf2e70c080aa35d34279f68e3f2/NSS-Benchmark-report-excel-data-for-2021-2025-v2.xlsx": "ea21b97040a95cb3790534e7bccb447c5dcb874edf6621d4fbf790759112e1b1"
+      },
+      "source_urls": [
+        "https://nhsstaffsurveys.com/static/be505cf2e70c080aa35d34279f68e3f2/NSS-Benchmark-report-excel-data-for-2021-2025-v2.xlsx"
+      ],
+      "file_sha256": [
+        "ea21b97040a95cb3790534e7bccb447c5dcb874edf6621d4fbf790759112e1b1"
+      ],
+      "note": "Notes: no numeric metric columns; Organisation Benchmark groups: no numeric metric columns"
     },
     "ohid-fingertips|general-practice|amr-local-indicators|2026 Q2": {
       "source": "ohid-fingertips",
@@ -8575,20 +9473,24 @@
       ],
       "note": "kept newest published period only (2017-2019)"
     },
-    "ons|ons|mid-year-pop-est|": {
+    "ons|ons|mid-year-pop-est|2023": {
       "source": "ons",
       "area": "ons",
       "dataset": "mid-year-pop-est",
-      "period": "",
-      "status": "skipped_oversize",
-      "rows": 0,
-      "rows_in": 0,
-      "files": {},
+      "period": "2023",
+      "status": "ok",
+      "rows": 291312,
+      "rows_in": 98532,
+      "files": {
+        "https://download.ons.gov.uk/downloads/datasets/mid-year-pop-est/editions/mid-2022-england-wales/versions/3.csv": "e2158678dc2f93fbff5a036a012529784b134ece10229bf4b00ec4cf31a0d9f1"
+      },
       "source_urls": [
         "https://download.ons.gov.uk/downloads/datasets/mid-year-pop-est/editions/mid-2022-england-wales/versions/3.csv"
       ],
-      "file_sha256": [],
-      "note": "CSV is 68413226 bytes, over the file guard"
+      "file_sha256": [
+        "e2158678dc2f93fbff5a036a012529784b134ece10229bf4b00ec4cf31a0d9f1"
+      ],
+      "note": "kept newest published period only (2023)"
     },
     "ons|ons|population-estimates-timeseries|2026": {
       "source": "ons",
