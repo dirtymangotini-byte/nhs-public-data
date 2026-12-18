@@ -15,10 +15,10 @@ from .http import sha256_bytes as sha256_file_bytes, utc_now
 from .normalize import SCHEMA_COLUMNS
 from .raw import publish_raw
 from .report import build_manifest, build_state, compare_state, markdown_report
-from .sources import cqc, nhs_digital, nhsbsa, nhse, nof, nof_inputs, ohid, ons, ukhsa
+from .sources import cqc, fad_england, nhs_digital, nhsbsa, nhse, nof, nof_inputs, ohid, ons, ukhsa
 from .nof_derivation import derive_nof
 
-SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework", "nof-inputs")
+SOURCE_ORDER = ("nhs-england", "cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework", "nof-inputs", "fad-england")
 ALL_REPORT_SOURCES = SOURCE_ORDER
 
 
@@ -64,6 +64,8 @@ def _run_source(collector: Collector, source: str) -> dict[str, object]:
         return nof.collect(collector)
     if source == "nof-inputs":
         return nof_inputs.collect(collector)
+    if source == "fad-england":
+        return fad_england.collect(collector)
     raise ValueError(f"unknown source {source}")
 
 
@@ -180,7 +182,7 @@ def run(options: Options) -> dict[str, object]:
         if source == "nhs-england":
             for area in report.get("areas") or []:
                 files.extend(area.get("files") or [])
-        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework"):
+        elif source in ("cqc", "nhsbsa", "ons", "ukhsa", "ohid-fingertips", "nhs-digital", "nhs-oversight-framework", "nof-inputs", "fad-england"):
             if source == "nhsbsa":
                 for package in report.get("packages") or []:
                     files.extend(package.get("files") or [])
@@ -337,7 +339,7 @@ def build_parser() -> argparse.ArgumentParser:
         sub = subparsers.add_parser(name, help="run the collection (default)")
         sub.add_argument("--out-dir", default=str(PROJECT_ROOT / "data"), help="output folder")
         sub.add_argument("--cache-dir", default=str(PROJECT_ROOT / ".cache" / "downloads"), help="download cache folder")
-        sub.add_argument("--max-file-mb", type=float, default=100.0, help="skip files above this size and report them (0 = no guard)")
+        sub.add_argument("--max-file-mb", type=float, default=300.0, help="skip files above this size and report them (0 = no guard)")
         sub.add_argument("--refresh", action="store_true", help="ignore the cache and fetch every file again")
         sub.add_argument("--no-revalidate", action="store_true", help="trust cached URLs without a conditional GET")
         sub.add_argument("--delay", type=float, default=0.5, help="seconds between HTTP requests")

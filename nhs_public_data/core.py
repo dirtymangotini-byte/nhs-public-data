@@ -25,10 +25,11 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
     "nhs-england": 60_000_000,
     "cqc": 1_000_000,
-    "nhsbsa": 10_000_000,
+    "nhsbsa": 15_000_000,
     "ons": 1_000_000,
     "ukhsa": 1_500_000,
-    "ohid-fingertips": 1_500_000,
+    "ohid-fingertips": 5_000_000,
+    "fad-england": 12_000_000,
 }
 
 
@@ -36,7 +37,7 @@ DEFAULT_SOURCE_ROW_CAPS: dict[str, int] = {
 class Options:
     out_dir: Path = PROJECT_ROOT / "data"
     cache_dir: Path = PROJECT_ROOT / ".cache" / "downloads"
-    max_file_mb: float = 100.0
+    max_file_mb: float = 300.0
     refresh: bool = False
     revalidate: bool = True
     delay: float = 0.5
