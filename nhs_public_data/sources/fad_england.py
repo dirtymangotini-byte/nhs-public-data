@@ -59,12 +59,18 @@ def _is_data_url(url: str) -> bool:
     return any(uri.endswith(ext) for ext in DATA_EXTENSIONS)
 
 
-def _period_key(url: str) -> tuple:
+def _period_sort(url: str) -> tuple[int, int, int]:
     name = url_filename(url)
     period = parse_period(name)
     if period is not None:
-        return (period.sort_key(), name.lower())
-    return ((0, 0, 0), name.lower())
+        end, start, weight = period.sort_key()
+        return (end.toordinal(), start.toordinal(), weight)
+    return (0, 0, 0)
+
+
+def _period_key(url: str) -> tuple[int, int, int, str]:
+    name = url_filename(url)
+    return (*_period_sort(url), name.lower())
 
 
 def _select_files(urls: list[str], limit: int = MAX_CANDIDATES_PER_PAGE) -> list[str]:
@@ -162,7 +168,7 @@ def _discover_govuk(collector: Collector, url: str) -> tuple[list[str], list[str
         seen[str(item["url"])] = item
 
     def govuk_key(item: dict[str, object]) -> tuple:
-        period_key = _period_key(str(item["url"]))[0]
+        period_key = _period_sort(str(item["url"]))
         size = item.get("size")
         try:
             size_value = int(size) if size is not None else 0
