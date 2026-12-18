@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-english-indices-of-deprivation",
+  "period": "2015",
+  "url": "https://assets.publishing.service.gov.uk/media/5a80c56840f0b62302695691/File_11_ID_2015_Upper-tier_Local_Authority_Summaries.xlsx",
+  "fetched_at": "2026-12-18T17:26:49Z",
+  "sha256": "efba40a1b6541797e11a44cd8e07af221740b215dcd3605eb0009333b5f8a2aa",
+  "bytes": 162815,
+  "published_sha256": "36d550d535262e8cf16bfb1cf43e55281e53988cda08479909330a95fc98b1e9",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 162815 bytes and stays in the run cache"
+}

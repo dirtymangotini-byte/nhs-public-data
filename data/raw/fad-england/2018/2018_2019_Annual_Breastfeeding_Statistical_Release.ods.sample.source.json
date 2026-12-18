@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-breastfeeding-statistics",
+  "period": "2018",
+  "url": "https://assets.publishing.service.gov.uk/media/5dc92d01ed915d3955db789b/2018_2019_Annual_Breastfeeding_Statistical_Release.ods",
+  "fetched_at": "2026-12-18T17:38:47Z",
+  "sha256": "93c10314776c87d65396bfbba67d70acf48cdc7e689a2248072691649fcc253e",
+  "bytes": 340059,
+  "published_sha256": "e8e4e05078a02cd3cc38d16a80dbce5b9901dd0cfe5de66fd7252e4397b8236b",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 340059 bytes and stays in the run cache"
+}

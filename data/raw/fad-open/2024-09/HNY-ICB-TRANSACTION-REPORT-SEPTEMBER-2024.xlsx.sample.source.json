@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "governance-expenditure",
+  "period": "2024-09",
+  "url": "https://humberandnorthyorkshire.icb.nhs.uk/wp-content/uploads/2024/11/HNY-ICB-TRANSACTION-REPORT-SEPTEMBER-2024.xlsx",
+  "fetched_at": "2026-12-18T17:14:14Z",
+  "sha256": "269bc296b0a5f30ae6da1368acb0c08afb972abdd5a6377fefcc7e83e16a664e",
+  "bytes": 59737,
+  "published_sha256": "14b904100cf090ce8371db34707be160520e39f940fa551c548e66c967b41afe",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 59737 bytes and stays in the run cache"
+}

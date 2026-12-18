@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-deaths-datasets-infantmortalitybirthcohorttablesinenglandandwales",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/infantmortalitybirthcohorttablesinenglandandwales/2022/cim2022birthcohort.xlsx",
+  "fetched_at": "2026-12-18T17:46:38Z",
+  "sha256": "60ea6a1f110f8c2d5dac76bf67628537cc6d6e6e88f830ca7d5fafb3a956a209",
+  "bytes": 311636,
+  "published_sha256": "1c4d264438a2de3be132b1947d64498aa3063f4c721e5cd10da21029eee75bb1",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 311636 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "nhs-dental-statistics",
+  "period": "2022-23",
+  "url": "https://files.digital.nhs.uk/DB/B6907D/geo_dental_population_2019_2020.zip",
+  "fetched_at": "2026-12-16T02:38:29Z",
+  "sha256": "be8dc22c7ba79ace7fcc9e342a7bdd859a54c58ced364c4055442c45605c37f9",
+  "bytes": 160138,
+  "published_sha256": "490fb14c23d2fd8ffaf43bf1d22903e133c5998259651cbfeaaa752e45a3e789",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 160138 bytes and stays in the run cache"
+}

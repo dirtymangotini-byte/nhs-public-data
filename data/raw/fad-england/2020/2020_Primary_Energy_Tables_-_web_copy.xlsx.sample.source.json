@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-energy-consumption-in-the-uk",
+  "period": "2020",
+  "url": "https://assets.publishing.service.gov.uk/media/614c7c75e90e077a2ba1f35c/2020_Primary_Energy_Tables_-_web_copy.xlsx",
+  "fetched_at": "2026-12-18T16:32:03Z",
+  "sha256": "e1036b1cfc43ff596c9b647dcc5468b543f641827a9332adcbd7472edcb5dc91",
+  "bytes": 214043,
+  "published_sha256": "885aa60f6ec3481c0e6e0246149b86d260246956e20ef83038a7344853338712",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 214043 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "economy-environmentalaccounts-datasets-ukenvironmentalaccountstotalenergyconsumptionbyindustry-current",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/economy/environmentalaccounts/datasets/ukenvironmentalaccountstotalenergyconsumptionbyindustry/current/previous/v7/energyconsumptionbyindustry.xls",
+  "fetched_at": "2026-12-18T05:19:43Z",
+  "sha256": "52073e82c96d2b2b76a66e4a5a3c5a088f0e5574804dcdf68a992aa7dbe4db18",
+  "bytes": 145408,
+  "published_sha256": "1677e05324a24e1375ced8066d987db2d4d569aa872f4232821b343c068d3444",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 145408 bytes and stays in the run cache"
+}

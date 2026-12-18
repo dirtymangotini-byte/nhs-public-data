@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-homelessness-statistics",
+  "period": "2021-03-31",
+  "url": "https://assets.publishing.service.gov.uk/media/69dd0b2407ec95cc3e9894d7/Number_of_households_in_out_of_area_temporary_accommodation_31st_Mar_2021-2024.ods",
+  "fetched_at": "2026-12-18T17:18:25Z",
+  "sha256": "6acbf4fef286c33b07a1321849b137c34c25ae5270b057b48e649432b789e270",
+  "bytes": 114241,
+  "published_sha256": "3a769082901c333e91ef7034270f857999b4e79cb55695bc371f9012362f0c56",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 114241 bytes and stays in the run cache"
+}

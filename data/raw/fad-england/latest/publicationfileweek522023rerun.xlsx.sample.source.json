@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-deaths-datasets-weeklyprovisionalfiguresondeathsregisteredinenglandandwales",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/weeklyprovisionalfiguresondeathsregisteredinenglandandwales/2023/publicationfileweek522023rerun.xlsx",
+  "fetched_at": "2026-12-18T19:44:17Z",
+  "sha256": "090e0aca20d57943dc604297e60d1c6eef965eb5b9f5ef68f5124cad2f068c4d",
+  "bytes": 302503,
+  "published_sha256": "5e189633818686e8cf1323fc18eb6741231e62d1e168ad3f7f5c96d484e9ff3d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 302503 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "data-and-information-data-collections-and-data-sets-data-sets-community-services-data-set-community-services-data-set-supplementary-reports",
+  "period": "latest",
+  "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/datasets/community-services/ucr_metadata_final_v2.16.xlsx",
+  "fetched_at": "2026-12-18T17:56:41Z",
+  "sha256": "71c1dd0367d1eb4cb0f2fd5cb51c2f9b73dcec0a1bceddabc95baf3dd0f516f0",
+  "bytes": 70061,
+  "published_sha256": "f84b076d387a643bd8b4efac8da0bca522422e020c9891297fe1ca1789412180",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 70061 bytes and stays in the run cache"
+}

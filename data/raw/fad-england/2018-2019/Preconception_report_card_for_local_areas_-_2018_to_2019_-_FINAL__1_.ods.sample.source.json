@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-child-and-maternal-health-statistics",
+  "period": "2018-2019",
+  "url": "https://assets.publishing.service.gov.uk/media/67d1a1dba005e6f9841a1d8e/Preconception_report_card_for_local_areas_-_2018_to_2019_-_FINAL__1_.ods",
+  "fetched_at": "2026-12-18T17:39:38Z",
+  "sha256": "5468ac60f7f99a2e0746518d77619fade0b89481ad875fb0d0ce5c342058bb1c",
+  "bytes": 460350,
+  "published_sha256": "44b5359aa1f389ad56decb3063b99161bfb6d01175cd509ea34044dd4571b814",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 460350 bytes and stays in the run cache"
+}

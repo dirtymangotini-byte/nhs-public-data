@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "appointments-in-general-practice",
+  "period": "2026-10",
+  "url": "https://files.digital.nhs.uk/D3/BC6710/NIMS%20Covid%20Vaccine%20counts_Oct_26.csv",
+  "fetched_at": "2026-12-16T02:38:33Z",
+  "sha256": "0f01bc1537c03d24c9cc9aa993ff079bbb0075ca2d4c874f06b196dd0f893571",
+  "bytes": 169596,
+  "published_sha256": "7e89291bfd6bbbcf439e7923288f9f2c388e7256b75406d67ff931693a33cca2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 169596 bytes and stays in the run cache"
+}

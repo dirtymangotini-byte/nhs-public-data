@@ -1,0 +1,13 @@
+{
+  "source": "ukhsa",
+  "area": "nhs-population-screening-kpis",
+  "period": "2026-27 Q1",
+  "url": "https://assets.publishing.service.gov.uk/media/6b0558705d1e916c09145975/2026-27_Q1_Publication_ANNB_KPI_Data_V1_2.ods",
+  "fetched_at": "2026-12-16T00:50:05Z",
+  "sha256": "18e137aec8af8d67803d8856bf454fc010b099da1a6af1bbc349a98b5dd3e823",
+  "bytes": 164045,
+  "published_sha256": "6c3f9e005b9fc46952c42fb3001a39b58b2f0e5c83036cb63adb4ad6937ca189",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 164045 bytes and stays in the run cache"
+}

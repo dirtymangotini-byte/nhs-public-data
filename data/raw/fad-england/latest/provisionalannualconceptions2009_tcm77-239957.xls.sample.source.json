@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-conceptionandfertilityrates-datasets-conceptionstatisticsenglandandwalesreferencetables",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/conceptionstatisticsenglandandwalesreferencetables/2009/provisionalannualconceptions2009_tcm77-239957.xls",
+  "fetched_at": "2026-12-18T18:14:17Z",
+  "sha256": "c0e9e3c677b3ee8eb5967fd001f448d38277ee6c900abf42a7a69f942690318a",
+  "bytes": 321024,
+  "published_sha256": "ad20b514caf4fa5e40c44595d291cb322a0c9121175a27dd0fd9c14e6afa3e49",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 321024 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-country-and-regional-analysis",
+  "period": "2017",
+  "url": "https://assets.publishing.service.gov.uk/media/5a81e60de5274a2e8ab566ca/CRA_2017_Chapter_B_tables_rounded_values.xlsx",
+  "fetched_at": "2026-12-18T17:49:05Z",
+  "sha256": "e49c304247604e11df7ba99f841fa6ed2f4daf44e0abee4f24f70e99334cfa7a",
+  "bytes": 122378,
+  "published_sha256": "0cef2aa4a2c3f980a72f6588aad1054749b0c78d4f15587354f3bea8fed269f4",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 122378 bytes and stays in the run cache"
+}

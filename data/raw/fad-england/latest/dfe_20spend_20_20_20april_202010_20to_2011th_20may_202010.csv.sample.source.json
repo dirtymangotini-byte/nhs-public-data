@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-dfe-department-and-executive-agency-spend-over-25-000",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/5a7acf8740f0b66a2fc02f67/dfe_20spend_20_20_20april_202010_20to_2011th_20may_202010.csv",
+  "fetched_at": "2026-12-18T17:51:41Z",
+  "sha256": "3ef2bcd2a9f6e27ee81fc2900beca26f9ab0aa9624d6aebc10dd378153487da0",
+  "bytes": 631402,
+  "published_sha256": "761e8e10128555e36ade89fea02dde4e8f8f46f31f58d99ad85eadfe40097298",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 631402 bytes and stays in the run cache"
+}

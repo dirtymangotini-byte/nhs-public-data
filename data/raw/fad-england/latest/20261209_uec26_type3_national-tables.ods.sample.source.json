@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "publications-surveys-surveys",
+  "period": "latest",
+  "url": "https://www.cqc.org.uk/system/files/2026-12/20261209_uec26_type3_national-tables.ods",
+  "fetched_at": "2026-12-18T17:45:18Z",
+  "sha256": "d5b61abd9d887a6aca80252103826a3dc27555ec951f417144a619f3dd09bfc3",
+  "bytes": 341344,
+  "published_sha256": "4f0d1b8f93015d0531c2be25079c573070963decd5362966a3c3e091eec42800",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 341344 bytes and stays in the run cache"
+}

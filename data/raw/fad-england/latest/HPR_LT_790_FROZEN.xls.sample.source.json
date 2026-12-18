@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-homelessness-statistics",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/5a757b86e5274a1622e2223f/HPR_LT_790_FROZEN.xls",
+  "fetched_at": "2026-12-18T17:21:12Z",
+  "sha256": "b4cdb916a3199b06541c7d72826c5e2114461fd84f202e76174b81849a4871a0",
+  "bytes": 507904,
+  "published_sha256": "b261196c035d837131108076ed59390853f6c09455b2c16ccad9476e4a81eeef",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 507904 bytes and stays in the run cache"
+}

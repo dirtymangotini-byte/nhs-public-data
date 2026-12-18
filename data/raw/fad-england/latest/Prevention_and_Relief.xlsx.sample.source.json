@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-homelessness-statistics",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/5c1128f4e5274a0ad4ea6624/Prevention_and_Relief.xlsx",
+  "fetched_at": "2026-12-18T17:21:06Z",
+  "sha256": "f004f92277827bff3e6fb89ce29e17460795acdafef09152964d9533c666e4be",
+  "bytes": 340722,
+  "published_sha256": "bf033b43beb2c71d6ca4351e6830efa5df697008392c93999a91c64d3325064c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 340722 bytes and stays in the run cache"
+}

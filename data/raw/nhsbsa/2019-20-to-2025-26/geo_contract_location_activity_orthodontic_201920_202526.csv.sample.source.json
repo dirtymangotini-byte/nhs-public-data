@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "dental-official-statistics",
+  "period": "2019-20 to 2025-26",
+  "url": "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/e302542c-aa79-43fb-8997-ee6fb29419c2/download/geo_contract_location_activity_orthodontic_201920_202526.csv",
+  "fetched_at": "2026-12-15T22:44:47Z",
+  "sha256": "72aaf418a55ad405295e2c3649a23a6a09ac93691fd8ac67fac4ef30b09e216f",
+  "bytes": 150865,
+  "published_sha256": "dde4601d8501da1939484143b81f853e17a6f7890a46b6abe99abaef05f5e25c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 150865 bytes and stays in the run cache"
+}

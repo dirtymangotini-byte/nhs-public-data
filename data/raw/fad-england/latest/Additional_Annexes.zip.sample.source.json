@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-youth-justice-statistics",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/65b393060c75e30012d800fe/Additional_Annexes.zip",
+  "fetched_at": "2026-12-18T17:22:38Z",
+  "sha256": "8cfb6e238b1d72a22ba633ef53b2010118657a126da53bbfa66b6cc91608ada9",
+  "bytes": 237297,
+  "published_sha256": "aecc76d1441b7f346a872948fd361f5607d297e0279adc51d48f2ef8b10190a9",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 237297 bytes and stays in the run cache"
+}

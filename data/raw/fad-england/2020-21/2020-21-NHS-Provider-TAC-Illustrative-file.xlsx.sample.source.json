@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+  "period": "2020-21",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2022/07/2020-21-NHS-Provider-TAC-Illustrative-file.xlsx",
+  "fetched_at": "2026-12-18T20:06:17Z",
+  "sha256": "93c9ed594b7ef4c66af7e794d92dd97aed526fc4192a7a7adb5f11a8f93ff4c0",
+  "bytes": 281158,
+  "published_sha256": "a2f21d91580a5116fe6d0cb1a591eafffe995fca522e089b6a615a3d9a8236b0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 281158 bytes and stays in the run cache"
+}

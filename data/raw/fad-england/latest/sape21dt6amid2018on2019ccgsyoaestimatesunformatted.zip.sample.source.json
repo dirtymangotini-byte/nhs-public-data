@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-clinicalcommissioninggroupmidyearpopulationestimates",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates/mid2018sape21dt5/sape21dt6amid2018on2019ccgsyoaestimatesunformatted.zip",
+  "fetched_at": "2026-12-18T20:23:55Z",
+  "sha256": "300245435902516613ee5073a3e57582af7269ce346b5b3ddafca670549da468",
+  "bytes": 406191,
+  "published_sha256": "f0cdb7b24de65573a5d8b049b5e57b0294735bc473db488d67480c46ce1dee5f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 406191 bytes and stays in the run cache"
+}

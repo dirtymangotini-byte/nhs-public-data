@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-government-conversion-factors-for-company-reporting",
+  "period": "2023",
+  "url": "https://assets.publishing.service.gov.uk/media/649c536906179b00113f74a9/ghg-conversion-factors-2023-flat-file-update.xlsx",
+  "fetched_at": "2026-12-18T17:52:30Z",
+  "sha256": "804885cb9d8f02bbb97dcd92b79ca294080ba892ba67e3c95fcfbae52af359a6",
+  "bytes": 512052,
+  "published_sha256": "9230b172dab7a7a9d0ec401347f21dd9e72e90d8b7d6e67516fd2de4e9bd0534",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 512052 bytes and stays in the run cache"
+}

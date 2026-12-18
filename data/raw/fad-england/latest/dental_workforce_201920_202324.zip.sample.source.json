@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_workforce_201920_202324.zip",
+  "fetched_at": "2026-12-18T17:36:18Z",
+  "sha256": "ea62041fde0076a6ca6dfa0c4bf1fd6179a492b7850b426e2c770c5528dd0010",
+  "bytes": 212030,
+  "published_sha256": "7dcecc07a83b4767ed5114fc2f2411d2786c58dc4eaf84e98eee6424299485aa",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 212030 bytes and stays in the run cache"
+}

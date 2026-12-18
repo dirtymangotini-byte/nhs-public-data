@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-tribunals-statistics",
+  "period": "2022-12",
+  "url": "https://assets.publishing.service.gov.uk/media/6408a311d3bf7f25f9ac91f8/Tribunal_Statistics_CSV_files__October_to_December_2022_.zip",
+  "fetched_at": "2026-12-18T17:33:43Z",
+  "sha256": "3295cd735f0e9a1d903a487cea0e7f75d48c14565f5d53938003a379a9893fbb",
+  "bytes": 349705,
+  "published_sha256": "8b1c7c2e47d62464e89c85e474f4bad825397ce27e2d19f0697d39b86575a559",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 349705 bytes and stays in the run cache"
+}

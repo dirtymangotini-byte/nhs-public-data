@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "dataset-97d9ad6e-9711-418c-80f6-c760220e2d9c-financial-transactions-data-milton-keynes-hospital-nhs-foundation-trust",
+  "period": "2017-03",
+  "url": "https://www.mkuh.nhs.uk/images/transparencyspend/MKH_Spend_01-mar-2017_to_31-mar-2017.csv",
+  "fetched_at": "2026-12-18T20:15:43Z",
+  "sha256": "8e421da63538d5edec4c940e4536d0b1390ec6997771e5da2a684e8b40cea2ec",
+  "bytes": 6795,
+  "published_sha256": "8e421da63538d5edec4c940e4536d0b1390ec6997771e5da2a684e8b40cea2ec",
+  "published_bytes": 6795,
+  "kind": "original",
+  "note": "full original file"
+}

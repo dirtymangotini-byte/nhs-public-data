@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-public-expenditure-statistical-analyses-pesa",
+  "period": "2026",
+  "url": "https://assets.publishing.service.gov.uk/media/6a57728b822fbe6b8245c9a1/PESA_2026_CP_Chapter_1_tables.xlsx",
+  "fetched_at": "2026-12-18T17:30:24Z",
+  "sha256": "0e88d4904e747460fbf254c358b0922f74898b8dd3d4364e0ca1ebe35e12e454",
+  "bytes": 119498,
+  "published_sha256": "059fc5332e64a619b97f25dbc323ce658d4e8e0ff76b94fb98a144b396e85bb8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 119498 bytes and stays in the run cache"
+}

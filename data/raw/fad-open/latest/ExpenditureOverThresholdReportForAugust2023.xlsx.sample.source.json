@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-what-we-spend",
+  "period": "latest",
+  "url": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForAugust2023.xlsx",
+  "fetched_at": "2026-12-18T17:10:38Z",
+  "sha256": "b095c4edd47f1a588b1d7ac39ee45009b06e7aee4711699823d4ba47a761a57e",
+  "bytes": 63253,
+  "published_sha256": "36004390183c1d8478e16ea71b7406430cc635f957965b8ab7538f04975e5e1d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 63253 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-crimeandjustice-datasets-policeforceareadatatables",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/policeforceareadatatables/yearendingseptember2019/policeforceareatablesyearendingseptember2019.xlsx",
+  "fetched_at": "2026-12-18T18:01:54Z",
+  "sha256": "fdc2691e093f434985e70d5a00b9d89d6ce6dec54b5ff3c56bd2538db7a9f085",
+  "bytes": 207840,
+  "published_sha256": "9824a386326f6fadd239beb81df993d3f46625db0633384b53d36c68ba88228a",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 207840 bytes and stays in the run cache"
+}

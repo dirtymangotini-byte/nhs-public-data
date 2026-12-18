@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-statistical-data-sets-immigration-system-statistics-data-tables",
+  "period": "2024-12",
+  "url": "https://assets.publishing.service.gov.uk/media/67bc864aba253db298782ce6/passengers-refused-entry-border-datasets-dec-2024.xlsx",
+  "fetched_at": "2026-12-18T16:37:02Z",
+  "sha256": "0b718d188c3549d44e036518e7570e5044e19c97d6cbe7073b7a379bc1af3bd1",
+  "bytes": 654798,
+  "published_sha256": "7233e0d0121b60866076f582bfeb1282614a2132364df80522c9194d066d2b8b",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 654798 bytes and stays in the run cache"
+}

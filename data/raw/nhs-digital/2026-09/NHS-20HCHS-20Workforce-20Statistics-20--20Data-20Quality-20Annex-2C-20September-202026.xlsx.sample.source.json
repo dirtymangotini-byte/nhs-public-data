@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "nhs-workforce-statistics",
+  "period": "2026-09",
+  "url": "https://files.digital.nhs.uk/79/8C71F1/NHS%20HCHS%20Workforce%20Statistics%20-%20Data%20Quality%20Annex%2C%20September%202026.xlsx",
+  "fetched_at": "2026-12-16T02:38:34Z",
+  "sha256": "1f787f9e7f41cf154683023558f7891eebd985048d24b7b86571a763b8f6ae14",
+  "bytes": 174003,
+  "published_sha256": "18dc9b0ffe84628d3adc399e7cb49a9a22d88a9ecbc54954b59669303f214126",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 174003 bytes and stays in the run cache"
+}

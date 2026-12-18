@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-energy-and-emissions-projections-2021-to-2040",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/640af1e7d3bf7f02f8f960e8/Web_figure_2_2_Mar2023revision.ods",
+  "fetched_at": "2026-12-18T16:48:19Z",
+  "sha256": "92d4e97aa6d5ef0e467ac66e10e28ec07fee5b759e39f71cf8ec53477dbca9da",
+  "bytes": 109057,
+  "published_sha256": "a5a7f15a9ca8e86171c986a84fefa2684758e25d8bb5511dc67f2df426135006",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 109057 bytes and stays in the run cache"
+}

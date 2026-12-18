@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "publications-expenditure-over-25000",
+  "period": "2026-03",
+  "url": "https://www.southwestlondon.icb.nhs.uk/wp-content/uploads/2026/04/M12-Mar-26-NHS-HMT-Expenditure-Over-Threshold.xlsx",
+  "fetched_at": "2026-12-18T17:18:33Z",
+  "sha256": "12506ec8998c051dc3c1c9b58d7a67daeb9abd0c1f18aff547298fb9d707a1ba",
+  "bytes": 63538,
+  "published_sha256": "0bd1c2e4eec2559c29e4278567ebb0f3b19482fffb7b1814c39c0b35b94e6b5f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 63538 bytes and stays in the run cache"
+}

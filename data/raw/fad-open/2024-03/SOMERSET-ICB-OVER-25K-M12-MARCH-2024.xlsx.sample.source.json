@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-us-finance-expenditure-over-25k-reports",
+  "period": "2024-03",
+  "url": "https://nhssomerset.nhs.uk/wp-content/uploads/sites/2/SOMERSET-ICB-OVER-25K-M12-MARCH-2024.xlsx",
+  "fetched_at": "2026-12-18T17:17:15Z",
+  "sha256": "40434d29f9d30261812b61427a5bb5b08acffeacfacb50e989cc1f61d65274b4",
+  "bytes": 66316,
+  "published_sha256": "ddb7b4740ce686e4fb2ba440a5a811debf12f1623ff365771a0fc800f4e55ee8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 66316 bytes and stays in the run cache"
+}

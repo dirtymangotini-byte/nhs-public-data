@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "eip-waiting-times",
+  "period": "2019-09",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2019/11/EIP-Publication-Sep19-XLS-.xls",
+  "fetched_at": "2026-12-15T22:38:04Z",
+  "sha256": "d65686f156e883be7b2f22f5fc6a35cabeadc25b316aae81eb817d0a49994890",
+  "bytes": 168960,
+  "published_sha256": "36d5e56bc72ba2e2c93c513e052f40ec6ce099685d42884d72a2034c1671333c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 168960 bytes and stays in the run cache"
+}

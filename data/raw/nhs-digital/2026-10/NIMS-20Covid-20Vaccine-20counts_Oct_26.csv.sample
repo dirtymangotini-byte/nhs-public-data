@@ -1,0 +1,458 @@
+Date,Type,NHS Area Code,ONS Code,Name,Total
+05-2024,National,ENG,ENG,England,285063
+05-2024,Region,Y56,E40000003,London,15755
+05-2024,Region,Y58,E40000006,South West,36527
+05-2024,Region,Y59,E40000005,South East,61327
+05-2024,Region,Y60,E40000011,Midlands,52010
+05-2024,Region,Y61,E40000013,East of England,33629
+05-2024,Region,Y62,E40000014,North West,34901
+05-2024,Region,Y63,E40000012,North East and Yorkshire,50914
+05-2024,SUB ICB,00L,E38000130,NHS North East and North Cumbria ICB - 00L,3215
+05-2024,SUB ICB,00N,E38000163,NHS North East and North Cumbria ICB - 00N,928
+05-2024,SUB ICB,00P,E38000176,NHS North East and North Cumbria ICB - 00P,3241
+05-2024,SUB ICB,00Q,E38000014,NHS Lancashire and South Cumbria ICB - 00Q,608
+05-2024,SUB ICB,00R,E38000015,NHS Lancashire and South Cumbria ICB - 00R,887
+05-2024,SUB ICB,00T,E38000016,NHS Greater Manchester ICB - 00T,2554
+05-2024,SUB ICB,00V,E38000024,NHS Greater Manchester ICB - 00V,1279
+05-2024,SUB ICB,00X,E38000034,NHS Lancashire and South Cumbria ICB - 00X,961
+05-2024,SUB ICB,00Y,E38000135,NHS Greater Manchester ICB - 00Y,301
+05-2024,SUB ICB,01A,E38000050,NHS Lancashire and South Cumbria ICB - 01A,1226
+05-2024,SUB ICB,01D,E38000080,NHS Greater Manchester ICB - 01D,1194
+05-2024,SUB ICB,01E,E38000227,NHS Lancashire and South Cumbria ICB - 01E,812
+05-2024,SUB ICB,01F,E38000068,NHS Cheshire and Merseyside ICB - 01F,808
+05-2024,SUB ICB,01G,E38000143,NHS Greater Manchester ICB - 01G,895
+05-2024,SUB ICB,01H,E38000215,NHS North East and North Cumbria ICB - 01H,1530
+05-2024,SUB ICB,01J,E38000091,NHS Cheshire and Merseyside ICB - 01J,783
+05-2024,SUB ICB,01K,E38000228,NHS Lancashire and South Cumbria ICB - 01K,3419
+05-2024,SUB ICB,01W,E38000174,NHS Greater Manchester ICB - 01W,2216
+05-2024,SUB ICB,01X,E38000172,NHS Cheshire and Merseyside ICB - 01X,892
+05-2024,SUB ICB,01Y,E38000263,NHS Greater Manchester ICB - 01Y,1336
+05-2024,SUB ICB,02A,E38000187,NHS Greater Manchester ICB - 02A,230
+05-2024,SUB ICB,02E,E38000194,NHS Cheshire and Merseyside ICB - 02E,1487
+05-2024,SUB ICB,02G,E38000200,NHS Lancashire and South Cumbria ICB - 02G,1189
+05-2024,SUB ICB,02M,E38000226,NHS Lancashire and South Cumbria ICB - 02M,1144
+05-2024,SUB ICB,02P,E38000006,NHS South Yorkshire ICB - 02P,1675
+05-2024,SUB ICB,02Q,E38000008,NHS Nottingham and Nottinghamshire ICB - 02Q,1159
+05-2024,SUB ICB,02T,E38000025,NHS West Yorkshire ICB - 02T,1598
+05-2024,SUB ICB,02X,E38000044,NHS South Yorkshire ICB - 02X,3783
+05-2024,SUB ICB,02Y,E38000052,NHS Humber and North Yorkshire ICB - 02Y,1432
+05-2024,SUB ICB,03F,E38000085,NHS Humber and North Yorkshire ICB - 03F,1049
+05-2024,SUB ICB,03H,E38000119,NHS Humber and North Yorkshire ICB - 03H,1336
+05-2024,SUB ICB,03K,E38000122,NHS Humber and North Yorkshire ICB - 03K,2259
+05-2024,SUB ICB,03L,E38000141,NHS South Yorkshire ICB - 03L,2230
+05-2024,SUB ICB,03N,E38000146,NHS South Yorkshire ICB - 03N,2334
+05-2024,SUB ICB,03Q,E38000188,NHS Humber and North Yorkshire ICB - 03Q,885
+05-2024,SUB ICB,03R,E38000190,NHS West Yorkshire ICB - 03R,2916
+05-2024,SUB ICB,03W,E38000051,"NHS Leicester, Leicestershire and Rutland ICB - 03W",1848
+05-2024,SUB ICB,04C,E38000097,"NHS Leicester, Leicestershire and Rutland ICB - 04C",368
+05-2024,SUB ICB,04V,E38000201,"NHS Leicester, Leicestershire and Rutland ICB - 04V",1870
+05-2024,SUB ICB,04Y,E38000028,NHS Staffordshire and Stoke-on-Trent ICB - 04Y,2254
+05-2024,SUB ICB,05D,E38000053,NHS Staffordshire and Stoke-on-Trent ICB - 05D,932
+05-2024,SUB ICB,05G,E38000126,NHS Staffordshire and Stoke-on-Trent ICB - 05G,2227
+05-2024,SUB ICB,05Q,E38000153,NHS Staffordshire and Stoke-on-Trent ICB - 05Q,1041
+05-2024,SUB ICB,05V,E38000173,NHS Staffordshire and Stoke-on-Trent ICB - 05V,690
+05-2024,SUB ICB,05W,E38000175,NHS Staffordshire and Stoke-on-Trent ICB - 05W,1210
+05-2024,SUB ICB,06H,E38000260,NHS Central East ICB - 06H,3429
+05-2024,SUB ICB,06K,E38000049,NHS Central East ICB - 06K,1401
+05-2024,SUB ICB,06L,E38000086,NHS Norfolk and Suffolk ICB - 06L,3462
+05-2024,SUB ICB,06N,E38000079,NHS Central East ICB - 06N,2604
+05-2024,SUB ICB,06Q,E38000106,NHS Essex ICB - 06Q,1025
+05-2024,SUB ICB,06T,E38000117,NHS Essex ICB - 06T,822
+05-2024,SUB ICB,07G,E38000185,NHS Essex ICB - 07G,1075
+05-2024,SUB ICB,07H,E38000197,NHS Essex ICB - 07H,1886
+05-2024,SUB ICB,07K,E38000204,NHS Norfolk and Suffolk ICB - 07K,1055
+05-2024,SUB ICB,10Q,E38000136,NHS Thames Valley ICB - 10Q,5613
+05-2024,SUB ICB,10R,E38000137,NHS Hampshire and Isle of Wight ICB - 10R,1284
+05-2024,SUB ICB,11J,E38000045,NHS Dorset ICB - 11J,3467
+05-2024,SUB ICB,11M,E38000062,NHS Gloucestershire ICB - 11M,4986
+05-2024,SUB ICB,11N,E38000089,NHS Cornwall and the Isles of Scilly ICB - 11N,2788
+05-2024,SUB ICB,11X,E38000150,NHS Somerset ICB - 11X,2818
+05-2024,SUB ICB,12F,E38000208,NHS Cheshire and Merseyside ICB - 12F,3936
+05-2024,SUB ICB,13T,E38000212,NHS North East and North Cumbria ICB - 13T,1550
+05-2024,SUB ICB,14L,E38000217,NHS Greater Manchester ICB - 14L,698
+05-2024,SUB ICB,14Y,E38000223,NHS Thames Valley ICB - 14Y,1869
+05-2024,SUB ICB,15A,E38000221,NHS Thames Valley ICB - 15A,2419
+05-2024,SUB ICB,15C,E38000222,"NHS Bristol, North Somerset and South Gloucestershire ICB - 15C",8871
+05-2024,SUB ICB,15E,E38000258,NHS Birmingham and Solihull ICB - 15E,4135
+05-2024,SUB ICB,15F,E38000225,NHS West Yorkshire ICB - 15F,1032
+05-2024,SUB ICB,15M,E38000261,NHS Derby and Derbyshire ICB - 15M,3385
+05-2024,SUB ICB,15N,E38000230,NHS Devon ICB - 15N,11055
+05-2024,SUB ICB,16C,E38000247,NHS North East and North Cumbria ICB - 16C,3534
+05-2024,SUB ICB,18C,E38000236,NHS Herefordshire and Worcestershire ICB - 18C,9577
+05-2024,SUB ICB,26A,E38000239,NHS Norfolk and Suffolk ICB - 26A,11249
+05-2024,SUB ICB,27D,E38000233,NHS Cheshire and Merseyside ICB - 27D,4823
+05-2024,SUB ICB,36J,E38000232,NHS West Yorkshire ICB - 36J,2197
+05-2024,SUB ICB,36L,E38000245,NHS South West London ICB - 36L,3832
+05-2024,SUB ICB,42D,E38000241,NHS Humber and North Yorkshire ICB - 42D,3413
+05-2024,SUB ICB,52R,E38000243,NHS Nottingham and Nottinghamshire ICB - 52R,2203
+05-2024,SUB ICB,70F,E38000265,NHS Surrey and Sussex ICB - 70F,7789
+05-2024,SUB ICB,71E,E38000238,NHS Lincolnshire ICB - 71E,3305
+05-2024,SUB ICB,72Q,E38000244,NHS South East London ICB - 72Q,3828
+05-2024,SUB ICB,78H,E38000262,NHS Northamptonshire ICB - 78H,3825
+05-2024,SUB ICB,84H,E38000234,NHS North East and North Cumbria ICB - 84H,6822
+05-2024,SUB ICB,91Q,E38000237,NHS Kent and Medway ICB - 91Q,13184
+05-2024,SUB ICB,92A,E38000264,NHS Surrey and Sussex ICB - 92A,5601
+05-2024,SUB ICB,92G,E38000231,"NHS Bath and North East Somerset, Swindon and Wiltshire ICB - 92G",2542
+05-2024,SUB ICB,93C,E38000240,NHS West and North London ICB - 93C,3379
+05-2024,SUB ICB,97R,E38000235,NHS Surrey and Sussex ICB - 97R,5162
+05-2024,SUB ICB,99A,E38000101,NHS Cheshire and Merseyside ICB - 99A,1223
+05-2024,SUB ICB,99C,E38000127,NHS North East and North Cumbria ICB - 99C,858
+05-2024,SUB ICB,99E,E38000007,NHS Essex ICB - 99E,1195
+05-2024,SUB ICB,99F,E38000030,NHS Essex ICB - 99F,1541
+05-2024,SUB ICB,99G,E38000168,NHS Essex ICB - 99G,500
+05-2024,SUB ICB,A3A8R,E38000255,NHS North East London ICB - A3A8R,3235
+05-2024,SUB ICB,B2M3M,E38000251,NHS Coventry and Warwickshire ICB - B2M3M,5520
+05-2024,SUB ICB,D2P2L,E38000259,NHS Black Country ICB - D2P2L,4080
+05-2024,ICB,D7T5G,E54000066,NHS Essex Integrated Care Board,8044
+05-2024,SUB ICB,D9Y0V,E38000253,NHS Hampshire and Isle of Wight ICB - D9Y0V,15691
+05-2024,SUB ICB,M1J4Y,E38000249,NHS Central East ICB - M1J4Y,2385
+05-2024,SUB ICB,M2L0M,E38000257,"NHS Shropshire, Telford and Wrekin ICB - M2L0M",2381
+05-2024,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,10246
+05-2024,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,10022
+05-2024,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,9577
+05-2024,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,4135
+05-2024,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,21678
+05-2024,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,3385
+05-2024,ICB,QJK,E54000037,NHS Devon Integrated Care Board,11055
+05-2024,ICB,QJM,E54000013,NHS Lincolnshire Integrated Care Board,3305
+05-2024,ICB,QK1,E54000015,"NHS Leicester, Leicestershire and Rutland Integrated Care Board",4086
+05-2024,ICB,QKK,E54000030,NHS South East London Integrated Care Board,3828
+05-2024,ICB,QKS,E54000032,NHS Kent and Medway Integrated Care Board,13184
+05-2024,ICB,QMF,E54000029,NHS North East London Integrated Care Board,3235
+05-2024,ICB,QNC,E54000010,NHS Staffordshire and Stoke-on-Trent Integrated Care Board,8354
+05-2024,ICB,QOC,E54000011,"NHS Shropshire, Telford and Wrekin Integrated Care Board",2381
+05-2024,ICB,QOP,E54000057,NHS Greater Manchester Integrated Care Board,10703
+05-2024,ICB,QOQ,E54000051,NHS Humber and North Yorkshire Integrated Care Board,10374
+05-2024,ICB,QOX,E54000040,"NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",2542
+05-2024,ICB,QPM,E54000059,NHS Northamptonshire Integrated Care Board,3825
+05-2024,ICB,QR1,E54000043,NHS Gloucestershire Integrated Care Board,4986
+05-2024,ICB,QRL,E54000067,NHS Hampshire and Isle of Wight Integrated Care Board,16975
+05-2024,ICB,QSL,E54000038,NHS Somerset Integrated Care Board,2818
+05-2024,ICB,QT1,E54000060,NHS Nottingham and Nottinghamshire Integrated Care Board,3362
+05-2024,ICB,QT6,E54000036,NHS Cornwall and the Isles of Scilly Integrated Care Board,2788
+05-2024,ICB,QUA,E54000062,NHS Black Country Integrated Care Board,4080
+05-2024,ICB,QUY,E54000039,"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",8871
+05-2024,ICB,QVV,E54000041,NHS Dorset Integrated Care Board,3467
+05-2024,ICB,QWE,E54000031,NHS South West London Integrated Care Board,3832
+05-2024,ICB,QWO,E54000054,NHS West Yorkshire Integrated Care Board,8840
+05-2024,ICB,QWU,E54000018,NHS Coventry and Warwickshire Integrated Care Board,5520
+05-2024,ICB,QYG,E54000008,NHS Cheshire and Merseyside Integrated Care Board,13952
+05-2024,ICB,S0E4D,E54000070,NHS Thames Valley Integrated Care Board,12616
+05-2024,ICB,S1Y5D,E54000065,NHS Central East Integrated Care Board,9819
+05-2024,ICB,S9B9J,E54000069,NHS Surrey and Sussex Integrated Care Board,18552
+05-2024,ICB,T6Y0W,E54000068,NHS Norfolk and Suffolk Integrated Care Board,15766
+05-2024,SUB ICB,U2G6B,E38000268,NHS Thames Valley ICB - U2G6B,2715
+05-2024,SUB ICB,W2U3Z,E38000256,NHS West and North London ICB - W2U3Z,1481
+05-2024,SUB ICB,X2C4Y,E38000254,NHS West Yorkshire ICB - X2C4Y,1097
+05-2024,ICB,Z9B2Z,E54000071,NHS West and North London Integrated Care Board,4860
+06-2024,National,ENG,ENG,England,51324
+06-2024,Region,Y56,E40000003,London,4965
+06-2024,Region,Y58,E40000006,South West,4707
+06-2024,Region,Y59,E40000005,South East,13173
+06-2024,Region,Y60,E40000011,Midlands,8413
+06-2024,Region,Y61,E40000013,East of England,6103
+06-2024,Region,Y62,E40000014,North West,6950
+06-2024,Region,Y63,E40000012,North East and Yorkshire,7013
+06-2024,SUB ICB,00L,E38000130,NHS North East and North Cumbria ICB - 00L,309
+06-2024,SUB ICB,00N,E38000163,NHS North East and North Cumbria ICB - 00N,208
+06-2024,SUB ICB,00P,E38000176,NHS North East and North Cumbria ICB - 00P,208
+06-2024,SUB ICB,00Q,E38000014,NHS Lancashire and South Cumbria ICB - 00Q,202
+06-2024,SUB ICB,00R,E38000015,NHS Lancashire and South Cumbria ICB - 00R,75
+06-2024,SUB ICB,00T,E38000016,NHS Greater Manchester ICB - 00T,808
+06-2024,SUB ICB,00V,E38000024,NHS Greater Manchester ICB - 00V,196
+06-2024,SUB ICB,00X,E38000034,NHS Lancashire and South Cumbria ICB - 00X,65
+06-2024,SUB ICB,00Y,E38000135,NHS Greater Manchester ICB - 00Y,123
+06-2024,SUB ICB,01A,E38000050,NHS Lancashire and South Cumbria ICB - 01A,155
+06-2024,SUB ICB,01D,E38000080,NHS Greater Manchester ICB - 01D,574
+06-2024,SUB ICB,01E,E38000227,NHS Lancashire and South Cumbria ICB - 01E,56
+06-2024,SUB ICB,01F,E38000068,NHS Cheshire and Merseyside ICB - 01F,128
+06-2024,SUB ICB,01G,E38000143,NHS Greater Manchester ICB - 01G,390
+06-2024,SUB ICB,01H,E38000215,NHS North East and North Cumbria ICB - 01H,202
+06-2024,SUB ICB,01J,E38000091,NHS Cheshire and Merseyside ICB - 01J,85
+06-2024,SUB ICB,01K,E38000228,NHS Lancashire and South Cumbria ICB - 01K,621
+06-2024,SUB ICB,01W,E38000174,NHS Greater Manchester ICB - 01W,366
+06-2024,SUB ICB,01X,E38000172,NHS Cheshire and Merseyside ICB - 01X,143
+06-2024,SUB ICB,01Y,E38000263,NHS Greater Manchester ICB - 01Y,79
+06-2024,SUB ICB,02A,E38000187,NHS Greater Manchester ICB - 02A,27
+06-2024,SUB ICB,02E,E38000194,NHS Cheshire and Merseyside ICB - 02E,178
+06-2024,SUB ICB,02G,E38000200,NHS Lancashire and South Cumbria ICB - 02G,179
+06-2024,SUB ICB,02M,E38000226,NHS Lancashire and South Cumbria ICB - 02M,155
+06-2024,SUB ICB,02P,E38000006,NHS South Yorkshire ICB - 02P,44
+06-2024,SUB ICB,02Q,E38000008,NHS Nottingham and Nottinghamshire ICB - 02Q,240
+06-2024,SUB ICB,02T,E38000025,NHS West Yorkshire ICB - 02T,266
+06-2024,SUB ICB,02X,E38000044,NHS South Yorkshire ICB - 02X,523
+06-2024,SUB ICB,02Y,E38000052,NHS Humber and North Yorkshire ICB - 02Y,244
+06-2024,SUB ICB,03F,E38000085,NHS Humber and North Yorkshire ICB - 03F,168
+06-2024,SUB ICB,03H,E38000119,NHS Humber and North Yorkshire ICB - 03H,82
+06-2024,SUB ICB,03K,E38000122,NHS Humber and North Yorkshire ICB - 03K,125
+06-2024,SUB ICB,03L,E38000141,NHS South Yorkshire ICB - 03L,322
+06-2024,SUB ICB,03N,E38000146,NHS South Yorkshire ICB - 03N,598
+06-2024,SUB ICB,03Q,E38000188,NHS Humber and North Yorkshire ICB - 03Q,180
+06-2024,SUB ICB,03R,E38000190,NHS West Yorkshire ICB - 03R,459
+06-2024,SUB ICB,03W,E38000051,"NHS Leicester, Leicestershire and Rutland ICB - 03W",358
+06-2024,SUB ICB,04C,E38000097,"NHS Leicester, Leicestershire and Rutland ICB - 04C",111
+06-2024,SUB ICB,04V,E38000201,"NHS Leicester, Leicestershire and Rutland ICB - 04V",695
+06-2024,SUB ICB,04Y,E38000028,NHS Staffordshire and Stoke-on-Trent ICB - 04Y,350
+06-2024,SUB ICB,05D,E38000053,NHS Staffordshire and Stoke-on-Trent ICB - 05D,2
+06-2024,SUB ICB,05G,E38000126,NHS Staffordshire and Stoke-on-Trent ICB - 05G,214
+06-2024,SUB ICB,05Q,E38000153,NHS Staffordshire and Stoke-on-Trent ICB - 05Q,251
+06-2024,SUB ICB,05V,E38000173,NHS Staffordshire and Stoke-on-Trent ICB - 05V,117
+06-2024,SUB ICB,05W,E38000175,NHS Staffordshire and Stoke-on-Trent ICB - 05W,85
+06-2024,SUB ICB,06H,E38000260,NHS Central East ICB - 06H,137
+06-2024,SUB ICB,06K,E38000049,NHS Central East ICB - 06K,136
+06-2024,SUB ICB,06L,E38000086,NHS Norfolk and Suffolk ICB - 06L,703
+06-2024,SUB ICB,06N,E38000079,NHS Central East ICB - 06N,357
+06-2024,SUB ICB,06Q,E38000106,NHS Essex ICB - 06Q,247
+06-2024,SUB ICB,06T,E38000117,NHS Essex ICB - 06T,146
+06-2024,SUB ICB,07G,E38000185,NHS Essex ICB - 07G,196
+06-2024,SUB ICB,07H,E38000197,NHS Essex ICB - 07H,479
+06-2024,SUB ICB,07K,E38000204,NHS Norfolk and Suffolk ICB - 07K,429
+06-2024,SUB ICB,10Q,E38000136,NHS Thames Valley ICB - 10Q,686
+06-2024,SUB ICB,10R,E38000137,NHS Hampshire and Isle of Wight ICB - 10R,309
+06-2024,SUB ICB,11J,E38000045,NHS Dorset ICB - 11J,285
+06-2024,SUB ICB,11M,E38000062,NHS Gloucestershire ICB - 11M,515
+06-2024,SUB ICB,11N,E38000089,NHS Cornwall and the Isles of Scilly ICB - 11N,146
+06-2024,SUB ICB,11X,E38000150,NHS Somerset ICB - 11X,393
+06-2024,SUB ICB,12F,E38000208,NHS Cheshire and Merseyside ICB - 12F,1162
+06-2024,SUB ICB,13T,E38000212,NHS North East and North Cumbria ICB - 13T,600
+06-2024,SUB ICB,14L,E38000217,NHS Greater Manchester ICB - 14L,69
+06-2024,SUB ICB,14Y,E38000223,NHS Thames Valley ICB - 14Y,49
+06-2024,SUB ICB,15A,E38000221,NHS Thames Valley ICB - 15A,422
+06-2024,SUB ICB,15C,E38000222,"NHS Bristol, North Somerset and South Gloucestershire ICB - 15C",1189
+06-2024,SUB ICB,15E,E38000258,NHS Birmingham and Solihull ICB - 15E,631
+06-2024,SUB ICB,15F,E38000225,NHS West Yorkshire ICB - 15F,109
+06-2024,SUB ICB,15M,E38000261,NHS Derby and Derbyshire ICB - 15M,503
+06-2024,SUB ICB,15N,E38000230,NHS Devon ICB - 15N,1890
+06-2024,SUB ICB,16C,E38000247,NHS North East and North Cumbria ICB - 16C,540
+06-2024,SUB ICB,18C,E38000236,NHS Herefordshire and Worcestershire ICB - 18C,1312
+06-2024,SUB ICB,26A,E38000239,NHS Norfolk and Suffolk ICB - 26A,2137
+06-2024,SUB ICB,27D,E38000233,NHS Cheshire and Merseyside ICB - 27D,666
+06-2024,SUB ICB,36J,E38000232,NHS West Yorkshire ICB - 36J,267
+06-2024,SUB ICB,36L,E38000245,NHS South West London ICB - 36L,934
+06-2024,SUB ICB,42D,E38000241,NHS Humber and North Yorkshire ICB - 42D,471
+06-2024,SUB ICB,52R,E38000243,NHS Nottingham and Nottinghamshire ICB - 52R,373
+06-2024,SUB ICB,70F,E38000265,NHS Surrey and Sussex ICB - 70F,2542
+06-2024,SUB ICB,71E,E38000238,NHS Lincolnshire ICB - 71E,406
+06-2024,SUB ICB,72Q,E38000244,NHS South East London ICB - 72Q,1104
+06-2024,SUB ICB,78H,E38000262,NHS Northamptonshire ICB - 78H,634
+06-2024,SUB ICB,84H,E38000234,NHS North East and North Cumbria ICB - 84H,599
+06-2024,SUB ICB,91Q,E38000237,NHS Kent and Medway ICB - 91Q,3195
+06-2024,SUB ICB,92A,E38000264,NHS Surrey and Sussex ICB - 92A,1040
+06-2024,SUB ICB,92G,E38000231,"NHS Bath and North East Somerset, Swindon and Wiltshire ICB - 92G",289
+06-2024,SUB ICB,93C,E38000240,NHS West and North London ICB - 93C,746
+06-2024,SUB ICB,97R,E38000235,NHS Surrey and Sussex ICB - 97R,1676
+06-2024,SUB ICB,99A,E38000101,NHS Cheshire and Merseyside ICB - 99A,448
+06-2024,SUB ICB,99C,E38000127,NHS North East and North Cumbria ICB - 99C,249
+06-2024,SUB ICB,99E,E38000007,NHS Essex ICB - 99E,262
+06-2024,SUB ICB,99F,E38000030,NHS Essex ICB - 99F,529
+06-2024,SUB ICB,99G,E38000168,NHS Essex ICB - 99G,88
+06-2024,SUB ICB,A3A8R,E38000255,NHS North East London ICB - A3A8R,1609
+06-2024,SUB ICB,B2M3M,E38000251,NHS Coventry and Warwickshire ICB - B2M3M,1368
+06-2024,SUB ICB,D2P2L,E38000259,NHS Black Country ICB - D2P2L,371
+06-2024,ICB,D7T5G,E54000066,NHS Essex Integrated Care Board,1947
+06-2024,SUB ICB,D9Y0V,E38000253,NHS Hampshire and Isle of Wight ICB - D9Y0V,2622
+06-2024,SUB ICB,M1J4Y,E38000249,NHS Central East ICB - M1J4Y,257
+06-2024,SUB ICB,M2L0M,E38000257,"NHS Shropshire, Telford and Wrekin ICB - M2L0M",392
+06-2024,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,1508
+06-2024,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,1487
+06-2024,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,1312
+06-2024,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,631
+06-2024,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,2915
+06-2024,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,503
+06-2024,ICB,QJK,E54000037,NHS Devon Integrated Care Board,1890
+06-2024,ICB,QJM,E54000013,NHS Lincolnshire Integrated Care Board,406
+06-2024,ICB,QK1,E54000015,"NHS Leicester, Leicestershire and Rutland Integrated Care Board",1164
+06-2024,ICB,QKK,E54000030,NHS South East London Integrated Care Board,1104
+06-2024,ICB,QKS,E54000032,NHS Kent and Medway Integrated Care Board,3195
+06-2024,ICB,QMF,E54000029,NHS North East London Integrated Care Board,1609
+06-2024,ICB,QNC,E54000010,NHS Staffordshire and Stoke-on-Trent Integrated Care Board,1019
+06-2024,ICB,QOC,E54000011,"NHS Shropshire, Telford and Wrekin Integrated Care Board",392
+06-2024,ICB,QOP,E54000057,NHS Greater Manchester Integrated Care Board,2632
+06-2024,ICB,QOQ,E54000051,NHS Humber and North Yorkshire Integrated Care Board,1270
+06-2024,ICB,QOX,E54000040,"NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",289
+06-2024,ICB,QPM,E54000059,NHS Northamptonshire Integrated Care Board,634
+06-2024,ICB,QR1,E54000043,NHS Gloucestershire Integrated Care Board,515
+06-2024,ICB,QRL,E54000067,NHS Hampshire and Isle of Wight Integrated Care Board,2931
+06-2024,ICB,QSL,E54000038,NHS Somerset Integrated Care Board,393
+06-2024,ICB,QT1,E54000060,NHS Nottingham and Nottinghamshire Integrated Care Board,613
+06-2024,ICB,QT6,E54000036,NHS Cornwall and the Isles of Scilly Integrated Care Board,146
+06-2024,ICB,QUA,E54000062,NHS Black Country Integrated Care Board,371
+06-2024,ICB,QUY,E54000039,"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",1189
+06-2024,ICB,QVV,E54000041,NHS Dorset Integrated Care Board,285
+06-2024,ICB,QWE,E54000031,NHS South West London Integrated Care Board,934
+06-2024,ICB,QWO,E54000054,NHS West Yorkshire Integrated Care Board,1341
+06-2024,ICB,QWU,E54000018,NHS Coventry and Warwickshire Integrated Care Board,1368
+06-2024,ICB,QYG,E54000008,NHS Cheshire and Merseyside Integrated Care Board,2810
+06-2024,ICB,S0E4D,E54000070,NHS Thames Valley Integrated Care Board,1789
+06-2024,ICB,S1Y5D,E54000065,NHS Central East Integrated Care Board,887
+06-2024,ICB,S9B9J,E54000069,NHS Surrey and Sussex Integrated Care Board,5258
+06-2024,ICB,T6Y0W,E54000068,NHS Norfolk and Suffolk Integrated Care Board,3269
+06-2024,SUB ICB,U2G6B,E38000268,NHS Thames Valley ICB - U2G6B,632
+06-2024,SUB ICB,W2U3Z,E38000256,NHS West and North London ICB - W2U3Z,572
+06-2024,SUB ICB,X2C4Y,E38000254,NHS West Yorkshire ICB - X2C4Y,240
+06-2024,ICB,Z9B2Z,E54000071,NHS West and North London Integrated Care Board,1318
+07-2024,National,ENG,ENG,England,326
+07-2024,Region,Y56,E40000003,London,13
+07-2024,Region,Y58,E40000006,South West,7
+07-2024,Region,Y59,E40000005,South East,57
+07-2024,Region,Y60,E40000011,Midlands,69
+07-2024,Region,Y61,E40000013,East of England,67
+07-2024,Region,Y62,E40000014,North West,58
+07-2024,Region,Y63,E40000012,North East and Yorkshire,55
+07-2024,SUB ICB,00L,E38000130,NHS North East and North Cumbria ICB - 00L,18
+07-2024,SUB ICB,00P,E38000176,NHS North East and North Cumbria ICB - 00P,1
+07-2024,SUB ICB,00T,E38000016,NHS Greater Manchester ICB - 00T,1
+07-2024,SUB ICB,00X,E38000034,NHS Lancashire and South Cumbria ICB - 00X,12
+07-2024,SUB ICB,00Y,E38000135,NHS Greater Manchester ICB - 00Y,10
+07-2024,SUB ICB,01A,E38000050,NHS Lancashire and South Cumbria ICB - 01A,1
+07-2024,SUB ICB,01D,E38000080,NHS Greater Manchester ICB - 01D,1
+07-2024,SUB ICB,01E,E38000227,NHS Lancashire and South Cumbria ICB - 01E,3
+07-2024,SUB ICB,01G,E38000143,NHS Greater Manchester ICB - 01G,2
+07-2024,SUB ICB,01H,E38000215,NHS North East and North Cumbria ICB - 01H,3
+07-2024,SUB ICB,01J,E38000091,NHS Cheshire and Merseyside ICB - 01J,5
+07-2024,SUB ICB,01K,E38000228,NHS Lancashire and South Cumbria ICB - 01K,2
+07-2024,SUB ICB,01W,E38000174,NHS Greater Manchester ICB - 01W,2
+07-2024,SUB ICB,01Y,E38000263,NHS Greater Manchester ICB - 01Y,1
+07-2024,SUB ICB,02E,E38000194,NHS Cheshire and Merseyside ICB - 02E,3
+07-2024,SUB ICB,02M,E38000226,NHS Lancashire and South Cumbria ICB - 02M,4
+07-2024,SUB ICB,02P,E38000006,NHS South Yorkshire ICB - 02P,2
+07-2024,SUB ICB,02Y,E38000052,NHS Humber and North Yorkshire ICB - 02Y,5
+07-2024,SUB ICB,03H,E38000119,NHS Humber and North Yorkshire ICB - 03H,1
+07-2024,SUB ICB,03K,E38000122,NHS Humber and North Yorkshire ICB - 03K,3
+07-2024,SUB ICB,03L,E38000141,NHS South Yorkshire ICB - 03L,5
+07-2024,SUB ICB,03N,E38000146,NHS South Yorkshire ICB - 03N,7
+07-2024,SUB ICB,03R,E38000190,NHS West Yorkshire ICB - 03R,5
+07-2024,SUB ICB,04V,E38000201,"NHS Leicester, Leicestershire and Rutland ICB - 04V",2
+07-2024,SUB ICB,05G,E38000126,NHS Staffordshire and Stoke-on-Trent ICB - 05G,16
+07-2024,SUB ICB,05W,E38000175,NHS Staffordshire and Stoke-on-Trent ICB - 05W,1
+07-2024,SUB ICB,06K,E38000049,NHS Central East ICB - 06K,1
+07-2024,SUB ICB,06T,E38000117,NHS Essex ICB - 06T,8
+07-2024,SUB ICB,07H,E38000197,NHS Essex ICB - 07H,1
+07-2024,SUB ICB,10Q,E38000136,NHS Thames Valley ICB - 10Q,1
+07-2024,SUB ICB,10R,E38000137,NHS Hampshire and Isle of Wight ICB - 10R,15
+07-2024,SUB ICB,11M,E38000062,NHS Gloucestershire ICB - 11M,5
+07-2024,SUB ICB,11X,E38000150,NHS Somerset ICB - 11X,1
+07-2024,SUB ICB,14L,E38000217,NHS Greater Manchester ICB - 14L,3
+07-2024,SUB ICB,15C,E38000222,"NHS Bristol, North Somerset and South Gloucestershire ICB - 15C",1
+07-2024,SUB ICB,15M,E38000261,NHS Derby and Derbyshire ICB - 15M,1
+07-2024,SUB ICB,16C,E38000247,NHS North East and North Cumbria ICB - 16C,2
+07-2024,SUB ICB,18C,E38000236,NHS Herefordshire and Worcestershire ICB - 18C,2
+07-2024,SUB ICB,26A,E38000239,NHS Norfolk and Suffolk ICB - 26A,2
+07-2024,SUB ICB,42D,E38000241,NHS Humber and North Yorkshire ICB - 42D,2
+07-2024,SUB ICB,70F,E38000265,NHS Surrey and Sussex ICB - 70F,9
+07-2024,SUB ICB,72Q,E38000244,NHS South East London ICB - 72Q,3
+07-2024,SUB ICB,78H,E38000262,NHS Northamptonshire ICB - 78H,10
+07-2024,SUB ICB,91Q,E38000237,NHS Kent and Medway ICB - 91Q,5
+07-2024,SUB ICB,99A,E38000101,NHS Cheshire and Merseyside ICB - 99A,8
+07-2024,SUB ICB,99E,E38000007,NHS Essex ICB - 99E,42
+07-2024,SUB ICB,99F,E38000030,NHS Essex ICB - 99F,12
+07-2024,SUB ICB,A3A8R,E38000255,NHS North East London ICB - A3A8R,6
+07-2024,SUB ICB,B2M3M,E38000251,NHS Coventry and Warwickshire ICB - B2M3M,33
+07-2024,SUB ICB,D2P2L,E38000259,NHS Black Country ICB - D2P2L,4
+07-2024,ICB,D7T5G,E54000066,NHS Essex Integrated Care Board,63
+07-2024,SUB ICB,D9Y0V,E38000253,NHS Hampshire and Isle of Wight ICB - D9Y0V,21
+07-2024,SUB ICB,M1J4Y,E38000249,NHS Central East ICB - M1J4Y,1
+07-2024,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,22
+07-2024,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,14
+07-2024,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,2
+07-2024,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,24
+07-2024,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,1
+07-2024,ICB,QK1,E54000015,"NHS Leicester, Leicestershire and Rutland Integrated Care Board",2
+07-2024,ICB,QKK,E54000030,NHS South East London Integrated Care Board,3
+07-2024,ICB,QKS,E54000032,NHS Kent and Medway Integrated Care Board,5
+07-2024,ICB,QMF,E54000029,NHS North East London Integrated Care Board,6
+07-2024,ICB,QNC,E54000010,NHS Staffordshire and Stoke-on-Trent Integrated Care Board,17
+07-2024,ICB,QOP,E54000057,NHS Greater Manchester Integrated Care Board,20
+07-2024,ICB,QOQ,E54000051,NHS Humber and North Yorkshire Integrated Care Board,11
+07-2024,ICB,QPM,E54000059,NHS Northamptonshire Integrated Care Board,10
+07-2024,ICB,QR1,E54000043,NHS Gloucestershire Integrated Care Board,5
+07-2024,ICB,QRL,E54000067,NHS Hampshire and Isle of Wight Integrated Care Board,36
+07-2024,ICB,QSL,E54000038,NHS Somerset Integrated Care Board,1
+07-2024,ICB,QUA,E54000062,NHS Black Country Integrated Care Board,4
+07-2024,ICB,QUY,E54000039,"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",1
+07-2024,ICB,QWO,E54000054,NHS West Yorkshire Integrated Care Board,6
+07-2024,ICB,QWU,E54000018,NHS Coventry and Warwickshire Integrated Care Board,33
+07-2024,ICB,QYG,E54000008,NHS Cheshire and Merseyside Integrated Care Board,16
+07-2024,ICB,S0E4D,E54000070,NHS Thames Valley Integrated Care Board,7
+07-2024,ICB,S1Y5D,E54000065,NHS Central East Integrated Care Board,2
+07-2024,ICB,S9B9J,E54000069,NHS Surrey and Sussex Integrated Care Board,9
+07-2024,ICB,T6Y0W,E54000068,NHS Norfolk and Suffolk Integrated Care Board,2
+07-2024,SUB ICB,U2G6B,E38000268,NHS Thames Valley ICB - U2G6B,6
+07-2024,SUB ICB,W2U3Z,E38000256,NHS West and North London ICB - W2U3Z,4
+07-2024,SUB ICB,X2C4Y,E38000254,NHS West Yorkshire ICB - X2C4Y,1
+07-2024,ICB,Z9B2Z,E54000071,NHS West and North London Integrated Care Board,4
+08-2024,National,ENG,ENG,England,54
+08-2024,Region,Y56,E40000003,London,11
+08-2024,Region,Y58,E40000006,South West,2
+08-2024,Region,Y59,E40000005,South East,20
+08-2024,Region,Y60,E40000011,Midlands,2
+08-2024,Region,Y62,E40000014,North West,4
+08-2024,Region,Y63,E40000012,North East and Yorkshire,15
+08-2024,SUB ICB,00L,E38000130,NHS North East and North Cumbria ICB - 00L,1
+08-2024,SUB ICB,01E,E38000227,NHS Lancashire and South Cumbria ICB - 01E,1
+08-2024,SUB ICB,01G,E38000143,NHS Greater Manchester ICB - 01G,1
+08-2024,SUB ICB,01K,E38000228,NHS Lancashire and South Cumbria ICB - 01K,1
+08-2024,SUB ICB,01Y,E38000263,NHS Greater Manchester ICB - 01Y,1
+08-2024,SUB ICB,03N,E38000146,NHS South Yorkshire ICB - 03N,10
+08-2024,SUB ICB,10R,E38000137,NHS Hampshire and Isle of Wight ICB - 10R,1
+08-2024,SUB ICB,13T,E38000212,NHS North East and North Cumbria ICB - 13T,1
+08-2024,SUB ICB,15C,E38000222,"NHS Bristol, North Somerset and South Gloucestershire ICB - 15C",2
+08-2024,SUB ICB,16C,E38000247,NHS North East and North Cumbria ICB - 16C,2
+08-2024,SUB ICB,18C,E38000236,NHS Herefordshire and Worcestershire ICB - 18C,1
+08-2024,SUB ICB,70F,E38000265,NHS Surrey and Sussex ICB - 70F,2
+08-2024,SUB ICB,84H,E38000234,NHS North East and North Cumbria ICB - 84H,1
+08-2024,SUB ICB,91Q,E38000237,NHS Kent and Medway ICB - 91Q,10
+08-2024,SUB ICB,A3A8R,E38000255,NHS North East London ICB - A3A8R,5
+08-2024,SUB ICB,B2M3M,E38000251,NHS Coventry and Warwickshire ICB - B2M3M,1
+08-2024,SUB ICB,D9Y0V,E38000253,NHS Hampshire and Isle of Wight ICB - D9Y0V,7
+08-2024,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,2
+08-2024,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,10
+08-2024,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,1
+08-2024,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,5
+08-2024,ICB,QKS,E54000032,NHS Kent and Medway Integrated Care Board,10
+08-2024,ICB,QMF,E54000029,NHS North East London Integrated Care Board,5
+08-2024,ICB,QOP,E54000057,NHS Greater Manchester Integrated Care Board,2
+08-2024,ICB,QRL,E54000067,NHS Hampshire and Isle of Wight Integrated Care Board,8
+08-2024,ICB,QUY,E54000039,"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",2
+08-2024,ICB,QWU,E54000018,NHS Coventry and Warwickshire Integrated Care Board,1
+08-2024,ICB,S9B9J,E54000069,NHS Surrey and Sussex Integrated Care Board,2
+08-2024,SUB ICB,W2U3Z,E38000256,NHS West and North London ICB - W2U3Z,6
+08-2024,ICB,Z9B2Z,E54000071,NHS West and North London Integrated Care Board,6
+09-2024,National,ENG,ENG,England,69
+09-2024,Region,Y56,E40000003,London,6
+09-2024,Region,Y58,E40000006,South West,3
+09-2024,Region,Y59,E40000005,South East,14
+09-2024,Region,Y60,E40000011,Midlands,2
+09-2024,Region,Y61,E40000013,East of England,15
+09-2024,Region,Y62,E40000014,North West,23
+09-2024,Region,Y63,E40000012,North East and Yorkshire,6
+09-2024,SUB ICB,00L,E38000130,NHS North East and North Cumbria ICB - 00L,1
+09-2024,SUB ICB,01K,E38000228,NHS Lancashire and South Cumbria ICB - 01K,4
+09-2024,SUB ICB,02G,E38000200,NHS Lancashire and South Cumbria ICB - 02G,6
+09-2024,SUB ICB,03N,E38000146,NHS South Yorkshire ICB - 03N,3
+09-2024,SUB ICB,03R,E38000190,NHS West Yorkshire ICB - 03R,1
+09-2024,SUB ICB,06K,E38000049,NHS Central East ICB - 06K,14
+09-2024,SUB ICB,11X,E38000150,NHS Somerset ICB - 11X,2
+09-2024,SUB ICB,15C,E38000222,"NHS Bristol, North Somerset and South Gloucestershire ICB - 15C",1
+09-2024,SUB ICB,36L,E38000245,NHS South West London ICB - 36L,2
+09-2024,SUB ICB,42D,E38000241,NHS Humber and North Yorkshire ICB - 42D,1
+09-2024,SUB ICB,70F,E38000265,NHS Surrey and Sussex ICB - 70F,1
+09-2024,SUB ICB,72Q,E38000244,NHS South East London ICB - 72Q,1
+09-2024,SUB ICB,78H,E38000262,NHS Northamptonshire ICB - 78H,2
+09-2024,SUB ICB,91Q,E38000237,NHS Kent and Medway ICB - 91Q,2
+09-2024,SUB ICB,99A,E38000101,NHS Cheshire and Merseyside ICB - 99A,13
+09-2024,SUB ICB,D9Y0V,E38000253,NHS Hampshire and Isle of Wight ICB - D9Y0V,11
+09-2024,SUB ICB,M1J4Y,E38000249,NHS Central East ICB - M1J4Y,1
+09-2024,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,10
+09-2024,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,3
+09-2024,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,1
+09-2024,ICB,QKK,E54000030,NHS South East London Integrated Care Board,1
+09-2024,ICB,QKS,E54000032,NHS Kent and Medway Integrated Care Board,2
+09-2024,ICB,QOQ,E54000051,NHS Humber and North Yorkshire Integrated Care Board,1
+09-2024,ICB,QPM,E54000059,NHS Northamptonshire Integrated Care Board,2
+09-2024,ICB,QRL,E54000067,NHS Hampshire and Isle of Wight Integrated Care Board,11
+09-2024,ICB,QSL,E54000038,NHS Somerset Integrated Care Board,2
+09-2024,ICB,QUY,E54000039,"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",1
+09-2024,ICB,QWE,E54000031,NHS South West London Integrated Care Board,2
+09-2024,ICB,QWO,E54000054,NHS West Yorkshire Integrated Care Board,1
+09-2024,ICB,QYG,E54000008,NHS Cheshire and Merseyside Integrated Care Board,

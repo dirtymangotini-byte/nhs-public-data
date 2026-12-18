@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "explore-dataset-assistive-technology-2024-25-information",
+  "period": "2024-25",
+  "url": "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/assistive_technology_2024-25/exports/csv?delimiter=%2C",
+  "fetched_at": "2026-12-18T20:13:28Z",
+  "sha256": "5ac2e1cb3b9ddc1134dcf65733e5ded227b5abd9e7a54a2e1fe58386d1fc2ab5",
+  "bytes": 136743,
+  "published_sha256": "06be14cf3fb8a7180708d58dd06cdc36661260bcf5b5e7583da197594fa66fbb",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 136743 bytes and stays in the run cache"
+}

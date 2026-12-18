@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-dbt-departmental-spending-over-25000",
+  "period": "2024-11",
+  "url": "https://assets.publishing.service.gov.uk/media/67af6e8963d7f4cceef9e25d/November_2024_over_25k_transactions.csv",
+  "fetched_at": "2026-12-18T17:49:31Z",
+  "sha256": "ac36851ba4f567d26b82380a1ec261dc9e1e844e2d271817ac5b089ccae7de5a",
+  "bytes": 110319,
+  "published_sha256": "2445daadd06b2a0e08879f527cc10507939079822d374d4a6b2a46f4817ecec7",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 110319 bytes and stays in the run cache"
+}

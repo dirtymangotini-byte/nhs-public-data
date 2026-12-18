@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-households-below-average-income-hbai-2",
+  "period": "2023-2034",
+  "url": "https://assets.publishing.service.gov.uk/media/67e2b473dcd2d93561195b41/HBAI_Technical_report_data_tables_2023-34.ods",
+  "fetched_at": "2026-12-18T17:41:17Z",
+  "sha256": "6ab6541102012a10b7ef3cb5b99cffe7a0aa9930d206fcf60f09349a8a12993b",
+  "bytes": 280903,
+  "published_sha256": "e7db443086fad0eec835d9f72011312850da331d2a1aab35014601a813ea3250",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 280903 bytes and stays in the run cache"
+}

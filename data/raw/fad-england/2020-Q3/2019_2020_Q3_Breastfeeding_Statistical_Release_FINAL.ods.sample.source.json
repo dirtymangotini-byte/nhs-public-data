@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-breastfeeding-statistics",
+  "period": "2020 Q3",
+  "url": "https://assets.publishing.service.gov.uk/media/5e981a74d3bf7f412d7f7bc3/2019_2020_Q3_Breastfeeding_Statistical_Release_FINAL.ods",
+  "fetched_at": "2026-12-18T17:38:41Z",
+  "sha256": "6b32c2c135a2c7c4edf291b9d086d4babcb1c8b760920d56309b8380a5804562",
+  "bytes": 239033,
+  "published_sha256": "1488bb44f1073ef2b37093fb5099166b6f901da2f9bd91fee200926c6de5d2e2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 239033 bytes and stays in the run cache"
+}

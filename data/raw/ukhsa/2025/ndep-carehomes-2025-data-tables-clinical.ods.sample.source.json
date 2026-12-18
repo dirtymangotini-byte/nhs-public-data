@@ -1,0 +1,13 @@
+{
+  "source": "ukhsa",
+  "area": "oral-health-surveys",
+  "period": "2025",
+  "url": "https://assets.publishing.service.gov.uk/media/6b117f08ca4cdd1152c69744/ndep-carehomes-2025-data-tables-clinical.ods",
+  "fetched_at": "2026-12-16T00:50:15Z",
+  "sha256": "534b7ea5c54b0a93c01b4967ef6d30ad04d40967bdc937f952d9e63dcd20313b",
+  "bytes": 145186,
+  "published_sha256": "9b80f91c9756f0d35ceff95a6051b513bb3307654b12b63f79ea7de35d3a1f07",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 145186 bytes and stays in the run cache"
+}

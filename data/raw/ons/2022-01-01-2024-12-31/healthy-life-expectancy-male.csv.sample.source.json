@@ -1,0 +1,13 @@
+{
+  "source": "ons",
+  "area": "ons",
+  "period": "2022-01-01/2024-12-31",
+  "url": "https://ons.gov.uk/explore-local-statistics/api/v1/data/healthy-life-expectancy-male.csv?time=all",
+  "fetched_at": "2026-12-16T00:47:48Z",
+  "sha256": "ea59a8208dbed3db7b90d9fd64dc20e44f429455d915fce002fa01ba824878f7",
+  "bytes": 152920,
+  "published_sha256": "56a5b33d50bfffd23c7934e676b510c730f29fd31fc79be690c5fb0c636b3c40",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 152920 bytes and stays in the run cache"
+}

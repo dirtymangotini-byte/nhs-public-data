@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "hospital-admitted-patient-care-activity",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/76/9F1338/hosp-epis-stat-admi-acc-2025-26-tab.xlsx",
+  "fetched_at": "2026-12-16T02:38:24Z",
+  "sha256": "ca79df900efbe8ba37cb9fe1a3c5c7f2944b28a159ab54dab0e75fc1cc230ae8",
+  "bytes": 157056,
+  "published_sha256": "16fb5b0c05841410c4f29da46d8168dfc40362357010ed01e920669c9e04d6d4",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 157056 bytes and stays in the run cache"
+}

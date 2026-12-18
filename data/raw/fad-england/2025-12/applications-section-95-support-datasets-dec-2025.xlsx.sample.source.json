@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-statistical-data-sets-immigration-system-statistics-data-tables",
+  "period": "2025-12",
+  "url": "https://assets.publishing.service.gov.uk/media/6afd797360771543f4a44e55/applications-section-95-support-datasets-dec-2025.xlsx",
+  "fetched_at": "2026-12-18T16:36:58Z",
+  "sha256": "744965113314ab7afcd7209b311e1eb18e89ed8fe49d99d49206d85265bfdbcf",
+  "bytes": 317267,
+  "published_sha256": "d6c2223eb8e6fad86929c192029d982e33ea231f1894594f5416e6cd63b49227",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 317267 bytes and stays in the run cache"
+}

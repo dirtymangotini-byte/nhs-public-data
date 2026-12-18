@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "mental-health-community-teams-activity",
+  "period": "2019-20 Q3",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/02/MH-Community-Teams-Activity-2019-20-Q3-CSV-149KB.csv",
+  "fetched_at": "2026-12-17T21:55:43Z",
+  "sha256": "9b404eb97a578abf6282cbd0d2590ad4c930b3fe052301c9ad7be1e9b6e79228",
+  "bytes": 152373,
+  "published_sha256": "b052f2e932318028e4c7ca004d1d17912dffc8605fd577c7b8d53938317d1a06",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 152373 bytes and stays in the run cache"
+}

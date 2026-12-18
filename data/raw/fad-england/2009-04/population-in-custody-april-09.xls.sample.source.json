@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-prison-population-statistics",
+  "period": "2009-04",
+  "url": "https://assets.publishing.service.gov.uk/media/5a7cc9c1e5274a2c9a4841eb/population-in-custody-april-09.xls",
+  "fetched_at": "2026-12-18T17:53:45Z",
+  "sha256": "10c1fd9e2b1b19c2ed8a92e657b62568b9d42cd85f7bfa83ed73632b38d1da39",
+  "bytes": 162304,
+  "published_sha256": "ebe604b00d165a4a55c6fb47442057cefd90a0e3465cd4b20e67c44b2bc46ae8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 162304 bytes and stays in the run cache"
+}

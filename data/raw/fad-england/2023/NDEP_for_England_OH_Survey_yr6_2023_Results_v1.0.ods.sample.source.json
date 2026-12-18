@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-oral-health",
+  "period": "2023",
+  "url": "https://assets.publishing.service.gov.uk/media/65b8b12131079b0013b0667c/NDEP_for_England_OH_Survey_yr6_2023_Results_v1.0.ods",
+  "fetched_at": "2026-12-18T16:46:13Z",
+  "sha256": "185322078c21dfdf378789085950fe96840c7abb77d32619750ce57601df8277",
+  "bytes": 529635,
+  "published_sha256": "1f0351ecdaac09496d8c98bd93bacf89083e535b75c0bbc942d1ff75dfdbd71a",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 529635 bytes and stays in the run cache"
+}

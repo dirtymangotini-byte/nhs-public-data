@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "data-and-information-data-tools-and-services-data-services-medicines-dispensed-in-primary-care-nhsbsa-data",
+  "period": "2026-06",
+  "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/corporate-information/directions-and-data-provision-notices/data-provision-notices/nhsbsa-medicines-data-provision-notice/primcare_meds_tos_2026-june.xlsx",
+  "fetched_at": "2026-12-18T17:46:58Z",
+  "sha256": "2b9063563e18169e4a929aa1b6a0ac7e8279baac35fef92751a8f7d8b377cc8e",
+  "bytes": 78471,
+  "published_sha256": "1f9c3191c492fb48a1c06eb1eee4c200793324f0927cac1f9c970d23bc3065c0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 78471 bytes and stays in the run cache"
+}

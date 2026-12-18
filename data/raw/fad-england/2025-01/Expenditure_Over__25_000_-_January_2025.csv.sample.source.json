@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-cabinet-office-spend-data",
+  "period": "2025-01",
+  "url": "https://assets.publishing.service.gov.uk/media/67c04d5b68a61757838d2048/Expenditure_Over__25_000_-_January_2025.csv",
+  "fetched_at": "2026-12-18T17:56:08Z",
+  "sha256": "219b8122152eeaf4ddb70335125a9ee31b30873e627536217c5700df53f011b3",
+  "bytes": 113082,
+  "published_sha256": "1019400c81fd5101af701f3f75991c514834cfec9927b73976515d86c390ee0f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 113082 bytes and stays in the run cache"
+}
