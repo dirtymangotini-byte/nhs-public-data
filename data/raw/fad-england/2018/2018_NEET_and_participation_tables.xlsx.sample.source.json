@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-neet-and-participation-local-authority-figures",
+  "period": "2018",
+  "url": "https://assets.publishing.service.gov.uk/media/5f61eaea8fa8f510691005df/2018_NEET_and_participation_tables.xlsx",
+  "fetched_at": "2026-12-18T10:57:07Z",
+  "sha256": "fe3d0926db7a8fece6b23afeab769becbb168adef400e3380032065241f550a7",
+  "bytes": 531341,
+  "published_sha256": "8c33ca0f9d1c447a8dbba96befbb2873b12625f43cb8474eef75e12b98110b0f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 531341 bytes and stays in the run cache"
+}

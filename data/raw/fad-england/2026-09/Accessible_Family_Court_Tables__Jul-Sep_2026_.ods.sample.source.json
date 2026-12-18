@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-family-court-statistics-quarterly",
+  "period": "2026-09",
+  "url": "https://assets.publishing.service.gov.uk/media/6b214101963d6bb841d0c805/Accessible_Family_Court_Tables__Jul-Sep_2026_.ods",
+  "fetched_at": "2026-12-18T10:44:14Z",
+  "sha256": "273699bb7aefcac3882b9d3c6bb1bfd4d80272a354815225ae07e59f2b5f9767",
+  "bytes": 628949,
+  "published_sha256": "bc56af73dc9f393bdd3eb9061668b12490c74432b9f16c44fbc8a7b9ed55264f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 628949 bytes and stays in the run cache"
+}

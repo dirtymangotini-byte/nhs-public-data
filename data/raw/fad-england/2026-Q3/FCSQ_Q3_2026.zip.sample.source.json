@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-family-court-statistics-quarterly",
+  "period": "2026 Q3",
+  "url": "https://assets.publishing.service.gov.uk/media/6b2163f9963d6bb841d0c83a/FCSQ_Q3_2026.zip",
+  "fetched_at": "2026-12-18T10:44:28Z",
+  "sha256": "468999dc7d17719bc44d5dcceb6988c77337cbc4d19ef6baac18d57e77147481",
+  "bytes": 1200357,
+  "published_sha256": "61c17955ededb4c02435a19524280fff44e65b05663687d413d27b0ef4c129c0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1200357 bytes and stays in the run cache"
+}

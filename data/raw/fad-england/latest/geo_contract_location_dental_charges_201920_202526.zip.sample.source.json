@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_contract_location_dental_charges_201920_202526.zip",
+  "fetched_at": "2026-12-18T05:03:41Z",
+  "sha256": "8155cfc59fc51b838ef70be1638107ca4d33b48137593155cbd9e0d2f4cc010d",
+  "bytes": 182839,
+  "published_sha256": "b234614d62329368cc4baff920b39c43d95bdafde2a0873faf1a9bb845292ebc",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 182839 bytes and stays in the run cache"
+}

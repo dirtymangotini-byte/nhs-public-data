@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-fuel-poverty-statistics",
+  "period": "2020",
+  "url": "https://assets.publishing.service.gov.uk/media/6a745ceef23cedd3e1366206/2020_Detailed_Tables__2022_Fuel_Poverty_Statistics_Publication_.xlsx",
+  "fetched_at": "2026-12-18T11:11:32Z",
+  "sha256": "2e6292cd2809ed1dd4a08c93da5eeea470cf6f81417a151b4b83f5dfd22f4996",
+  "bytes": 182322,
+  "published_sha256": "fd6c2cdda7e2d2cb5cc56a349a5dcd65c7a0853b75cb0de5ade619d6a744f015",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 182322 bytes and stays in the run cache"
+}

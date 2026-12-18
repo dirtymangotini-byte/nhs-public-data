@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "nhs-chc-fnc",
+  "period": "2026-11-12",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/AACCDS-CHC-and-FNC-Quarterly-Data-Q1-2026-2027-REVISED-20261112-f38.xlsx",
+  "fetched_at": "2026-12-15T22:38:50Z",
+  "sha256": "b25ac8c9fe216fd4d54a6df84b1267e9e6df33ec197ac1b4453f722f872a9dae",
+  "bytes": 231379,
+  "published_sha256": "b47f1cb14376731c66b2b003b7cdff8ba38615f8f97d27bb5f3e5e3230cd2c28",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 231379 bytes and stays in the run cache"
+}

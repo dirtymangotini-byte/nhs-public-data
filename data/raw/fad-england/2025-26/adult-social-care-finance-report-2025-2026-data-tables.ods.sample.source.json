@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-adult-social-care-finance-statistics-england",
+  "period": "2025-26",
+  "url": "https://assets.publishing.service.gov.uk/media/6ad8b7afe19609e5aea10942/adult-social-care-finance-report-2025-2026-data-tables.ods",
+  "fetched_at": "2026-12-18T11:20:24Z",
+  "sha256": "7f9ee0c1034efe8e6e2d862ee4a22def30c94c2c038d726ee2350945b210e5f4",
+  "bytes": 727933,
+  "published_sha256": "d57e85bf4a1482659ab4821e487f68b34ae55df39045e1acbd7b09b9c74192f0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 727933 bytes and stays in the run cache"
+}

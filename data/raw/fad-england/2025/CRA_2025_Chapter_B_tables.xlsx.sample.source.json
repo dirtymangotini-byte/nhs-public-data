@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-country-and-regional-analysis",
+  "period": "2025",
+  "url": "https://assets.publishing.service.gov.uk/media/691b09b184a267da57d705d1/CRA_2025_Chapter_B_tables.xlsx",
+  "fetched_at": "2026-12-18T11:22:00Z",
+  "sha256": "8ab18b8b5a182e78abf0ecdc4c07a98a9bd3a006d5f983c3787e8e12a355c89c",
+  "bytes": 183760,
+  "published_sha256": "cc4a7204add01cef98259066e346e95848a689ebea809a3e024d049bbb7a0d95",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 183760 bytes and stays in the run cache"
+}

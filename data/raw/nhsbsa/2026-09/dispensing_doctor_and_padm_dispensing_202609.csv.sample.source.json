@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "dispensing-doctor-and-personally-administered-padm-dispensing-data",
+  "period": "2026-09",
+  "url": "https://opendata.nhsbsa.net/dataset/b9dce31a-07e4-41b2-b699-d302b94d8ffd/resource/7d685f6c-3353-45dd-be48-6953a838718e/download/dispensing_doctor_and_padm_dispensing_202609.csv",
+  "fetched_at": "2026-12-18T09:24:47Z",
+  "sha256": "c64c1bf220bd686b3d6e892c566d9d4703864406a1666b17db17927e472669f5",
+  "bytes": 765833,
+  "published_sha256": "005bc6e731c74f164d7270b1f28a9aefd3a76a79176fdd7a77efdc7bdfcdc7c2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 765833 bytes and stays in the run cache"
+}

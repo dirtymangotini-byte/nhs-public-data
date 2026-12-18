@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-meningococcal-acwy-immunisation-programme-vaccine-coverage-estimates",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/6256aa6ed3bf7f600aff0a2e/HPR0222-MenACWY-appendix.ods",
+  "fetched_at": "2026-12-18T11:06:08Z",
+  "sha256": "482c7b3051f8e0d76989d66cc4363c57da74ec34cd5dff6af2e391f453a8e31f",
+  "bytes": 507256,
+  "published_sha256": "351f3b58fc5ea4c8093ce30618d1b8d3148271eccfe3d5c696f1142b3bff2feb",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 507256 bytes and stays in the run cache"
+}

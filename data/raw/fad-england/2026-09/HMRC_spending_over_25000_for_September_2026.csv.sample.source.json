@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-hmrc-spending-over-25000",
+  "period": "2026-09",
+  "url": "https://assets.publishing.service.gov.uk/media/6ada15e1b62d80a107bc5bd9/HMRC_spending_over_25000_for_September_2026.csv",
+  "fetched_at": "2026-12-18T11:22:44Z",
+  "sha256": "1df243f403000d67ad8e6d7b8587871577e66e4a77d5be9ab2f9349705dca606",
+  "bytes": 198429,
+  "published_sha256": "e867737629b47d600d067805ec25f884db61ce9a5028c45e5b964556b01c6e92",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 198429 bytes and stays in the run cache"
+}

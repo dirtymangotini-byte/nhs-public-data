@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "direct-access-audiology",
+  "period": "2020-02",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/04/Incomplete-Pathways-Commissioner-Provider-View-Feb20-XLS-219K.xls",
+  "fetched_at": "2026-12-15T22:37:52Z",
+  "sha256": "107a17bc9ad426a4618960618a3984b07627a58c67c37e8fc08910656688d993",
+  "bytes": 224256,
+  "published_sha256": "7d84a25ee728fc76c9ee3d119cbc8c8c33eeee2a1cd9d5dd980e95f487d2f8af",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 224256 bytes and stays in the run cache"
+}

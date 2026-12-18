@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "nhs-talking-therapies-monthly-statistics-including-employment-advisors",
+  "period": "2026-10",
+  "url": "https://files.digital.nhs.uk/06/281354/nhstalkingtherapies_rolling_quarterly_aug_sep_oct_2026.csv",
+  "fetched_at": "2026-12-16T02:38:46Z",
+  "sha256": "e38097e6e0225558816ff091eba4e2d7f747239f9bde4f4e77e7b67ce793796a",
+  "bytes": 226247,
+  "published_sha256": "6ef73e3b803ced3533945203433dc07c482d3ea3377780ab57e3eb5259a52120",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 226247 bytes and stays in the run cache"
+}

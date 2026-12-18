@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-statistics-weekly-road-fuel-prices",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/6b20195fb13e8be19e32d1df/Weekly_Fuel_Prices_14-12-26.xlsx",
+  "fetched_at": "2026-12-18T11:23:52Z",
+  "sha256": "b36eb50c5fe7f0fc0b9fd90b1d511787249151f1a5ed032c55e42440d3f1211f",
+  "bytes": 303785,
+  "published_sha256": "b73dff09a9f03cf66ef63aa7e399dbae93fc25c4154aa06349b21201d78fd57e",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 303785 bytes and stays in the run cache"
+}
