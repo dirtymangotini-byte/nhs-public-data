@@ -212,7 +212,7 @@ every other source keeps plain HTTP.
   a second page where linked), and generic HTML pages with data links. Up to six
   files are parsed per page (up to 16 candidates considered; newest period first
   and smaller GOV.UK attachments first within the same period). The global file
-  budget is 450 files per run. The `fad-england` source row cap is 12 million.
+  budget is 900 files per run. The `fad-england` source row cap is 30 million.
 - **Size guard:** the shared file guard is 300 MB (`--max-file-mb`), enough for
   the ~230-255 MB monthly PCA and ~155 MB dispensing files on a hosted runner.
   The F&D page crawler additionally refuses compressed workbooks (`.xlsx`,

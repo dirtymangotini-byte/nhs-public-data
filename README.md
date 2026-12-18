@@ -146,23 +146,29 @@ Tests cover period parsing, value normalisation (zeros, null markers, numeric pa
 
 ## Current snapshot
 
-Snapshot from **17 December 2026** (full collection run finished `2026-12-17T15:11:43Z` in GitHub Actions):
+Snapshot from **18 December 2026** (full collection run finished `2026-12-18T11:48:52Z` in GitHub Actions, 9,603 seconds):
 
-- **193,034,280 rows** across **435 datasets** in **473 Parquet files** (566,654,830 bytes, about 540.4 MiB), with **0 regressions**.
-- **386 raw files** are published under `data/raw/`: **178 full originals** and **208 size-capped samples** (31,746,239 bytes, about 30.3 MiB). Every raw file is listed in `data/manifest.json` with its source URL, fetch date and SHA-256; the full original of every sample stays in the run cache.
+- **265,672,525 rows** across **1,036 datasets with rows** (1,269 tracked datasets, including 225 empty and 8 failed) in **689 Parquet files** (764,257,217 bytes, about 728.9 MiB), with **0 regressions**.
+- **1,010 raw files** are published under `data/raw/`: **351 full originals**, **384 size-capped samples** and **275 metadata-only entries** (37,697,576 bytes, about 36.0 MiB). Every raw file is listed in `data/manifest.json` with its source URL, fetch date and SHA-256; the full original of every sample stays in the run cache.
+- **10 of 10 sources finished ok.** Two sources reached their row caps: NHSBSA (669,861 rows over the cap) and `fad-england` (168,893 rows over the cap).
 - Every tidy row has its source URL, source file SHA-256 and fetch timestamp.
 
 | Source | Status | Rows | Datasets | Coverage |
 | --- | --- | ---: | ---: | --- |
-| NHS England | ok | 17,499,385 | 101 | 63 work areas: 52 with data, 11 empty |
+| NHS England | ok | 51,464,616 | 143 | 63 work areas: 52 with data, 11 empty |
 | CQC | ok | 396,190 | 2 | Locations directory and latest ratings |
-| NHSBSA | ok | 7,264,986 | 60 | 20 curated packages: 17 with data, 3 empty |
-| ONS | ok | 476,136 | 17 | 16 with data; mid-year population estimates CSV skipped by the 50 MB guard |
-| UKHSA | ok | 260,000 | 10 | HCAI monthly (6 organisms, October 2026), notifiable diseases, HPV, Td/IPV, MenACWY, screening KPIs, breastfeeding, child development, oral health, health visitors |
-| OHID Fingertips | ok | 86,815 | 108 | 5 profiles, 47 groups, latest data per indicator and area |
-| NHS England Digital / NHS Digital | ok | 167,050,768 | 137 | 20 series: 19 with rows, 1 empty; 137 data files logged: 133 ok, 4 metadata/reference files with no numeric values; no row cap; 0 blocked, 0 skipped for size; 0 downloads used the plain HTTP fallback; 42 discovery pages read through the OpenPrescribing mirror |
+| NHSBSA | ok | 15,000,000 | 63 | Row cap reached (669,861 rows over cap); 29 files over the 300 MB guard listed as gaps |
+| ONS | ok | 767,448 | 17 | Health-related ONS releases, including the suicide workbook with 136,861 rows |
+| UKHSA | ok | 260,000 | 10 | HCAI monthly (6 organisms, October 2026), notifiable diseases, vaccine coverage, screening KPIs, breastfeeding, child development, oral health, health visitors |
+| OHID Fingertips | ok | 215,656 | 376 | 18 profiles, latest data per indicator and area |
+| NHS England Digital / NHS Digital | ok | 167,050,768 | 137 | 20 series; 137 data files logged; no row cap; 0 blocked; 0 downloads used the plain HTTP fallback |
+| NHS Oversight Framework | ok | 178,804 | 34 | Six quarters (Q1 2025/26 to Q2 2026/27); 14 duplicate older files skipped from tidy |
+| NOF inputs (`nof-inputs`) | ok | 339,043 | 4 | Curated high-priority NOF gap inputs from original publishers |
+| Facts and Dimensions England pages (`fad-england`) | ok | 30,000,000 | 483 | 199 pages: 76 with data, 120 no data, 3 failed; 504 files ok, 17 oversize gaps, 8 failed; row cap reached (168,893 rows over cap); 512 files considered |
 
-Gap accounting for the same snapshot: **21,529,629 cells** were left out rather than invented. The largest reasons were blank cell (10,459,262), source marker `*` (5,828,600), not a number (3,595,717), source marker `NONE` (755,585), source marker `[c]` (692,077), source marker `[x]` (68,855), source marker `-` (44,576), source marker `c` (28,884), source marker `NA` (23,208), and source marker `X` (14,456). All 137 NHS Digital files were parsed without a per-file row cap. The 4 NHS Digital metadata/reference files with no numeric values, 273 files with no published period, three NHSBSA packages with no CSV under the 50 MB guard, and the ONS mid-year population estimates CSV over the 50 MB guard (68,413,226 bytes) are listed by exact URL or reason in `data/report.json` / `data/report.md`. No files or pages were blocked in this snapshot, and no NHS Digital file used the plain HTTP fallback. The previously invalid CYPED Q4 2022-23 Provider-SubICB workbook now parses (2,353 rows, 13 metrics). Changes since the previous run: 22 new datasets, 31 old-period datasets superseded by newer files in the same source and area, and **0 regressions**.
+**Facts and Dimensions coverage** (`data/reference/facts_and_dimensions_coverage.json` / `.csv` / `.md`): of **3,359 England health-related catalogue entries**, **1,940 are covered** (**849 collected now**, **1,091 already held**), **700 have no data found**, **24 are too big** (all reachable files over the parse guard), and **452 remain open**. The remaining 5,134 catalogue entries are out of scope or cannot be collected: 2,909 NHS Data Dictionary definitions, 2,018 discontinued tables, 191 terminology/TRUD releases, 207 non-England geographies, 41 vendor-internal definitions with no public data, 5 legacy HSCIC URLs, 3 page fetch failures and 3 no-URL internal sheets or lookups. Oversize gap files are listed with URL and size: 29 NHSBSA resources (including the 7.5 GB, 511 MB, 438 MB and 1.0 GB dental files) and 17 `fad-england` compressed workbooks or ZIP archives over the 20 MB parse guard (including NHS Staff Survey 86 MB / 72 MB / 51 MB ZIPs, NCC 32–33 MB ZIPs, three TAC workbooks 39–42 MB, London housing-led mortality/migration ZIPs up to 1.07 GB, and the 61 MB Skills for Care workbook).
+
+Gap accounting for the same snapshot: **42,202,240 cells** were left out rather than invented. The largest reasons were blank cell (24,825,343), source marker `*` (7,260,092), not a number (3,982,701), no period for row (3,105,057), row cap reached (838,754), source marker `NONE` (755,585), source marker `[c]` (701,692), source marker `[x]` (132,656), source marker `N/A` (113,913), source marker `-` (111,642) and marker `.` (107,209). No files or pages were blocked in this snapshot. Changes since the previous run: 237 new datasets and **0 regressions**.
 
 ## NHS Oversight Framework derivation
 
