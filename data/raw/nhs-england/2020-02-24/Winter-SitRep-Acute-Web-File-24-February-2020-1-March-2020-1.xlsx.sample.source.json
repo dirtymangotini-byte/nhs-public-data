@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "winter-daily-sitreps",
+  "period": "2020-02-24",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2020/03/Winter-SitRep-Acute-Web-File-24-February-2020-1-March-2020-1.xlsx",
+  "fetched_at": "2026-12-15T22:42:32Z",
+  "sha256": "884478165b59cd3907b7c18b8d5b858a6dd5dc86ff933aa4ec364770e721c84b",
+  "bytes": 192453,
+  "published_sha256": "dc6d4b263e2b5c74d105ccd8d7d4a5e0730763104f793bf45f358ee479f22a72",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 192453 bytes and stays in the run cache"
+}

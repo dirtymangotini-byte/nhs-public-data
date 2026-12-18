@@ -1,12 +1,12 @@
 # NHS public data run report
 
-- Run started: 2026-12-18T03:51:52Z
-- Run finished: 2026-12-18T05:30:48Z
-- Duration: 5936.0 seconds
+- Run started: 2026-12-18T09:08:49Z
+- Run finished: 2026-12-18T11:48:52Z
+- Duration: 9602.8 seconds
 - Mode: collection
-- Rows in tidy dataset: 247,672,525
-- Raw files recorded: 784 (287 full, 384 samples, 113 metadata only)
-- Raw committed bytes: 37,604,003
+- Rows in tidy dataset: 265,672,525
+- Raw files recorded: 1,010 (351 full, 384 samples, 275 metadata only)
+- Raw committed bytes: 37,697,576
 
 ## Sources
 
@@ -14,14 +14,14 @@
 | --- | --- | ---: | ---: | ---: | --- |
 | nhs-england | ok | 143 | 0 | 51,464,616 | cap 60,000,000; capped rows 0.  |
 | cqc | ok | 2 | 0 | 396,190 | cap 1,000,000; capped rows 0.  |
-| nhsbsa | ok | 63 | 0 | 15,000,000 | cap 15,000,000; capped rows 667,049.  |
+| nhsbsa | ok | 63 | 0 | 15,000,000 | cap 15,000,000; capped rows 669,861.  |
 | ons | ok | 17 | 0 | 767,448 | cap 1,000,000; capped rows 0.  |
 | ukhsa | ok | 10 | 23 | 260,000 | cap 1,500,000; capped rows 0.  |
 | ohid-fingertips | ok | 376 | 0 | 215,656 | cap 5,000,000; capped rows 0.  |
 | nhs-digital | ok | 137 | 0 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
 | nof-inputs | ok | 4 | 0 | 339,043 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue. |
-| fad-england | ok | 249 | 0 | 12,000,000 | cap 12,000,000; capped rows 189,537.  |
+| fad-england | ok | 483 | 0 | 30,000,000 | cap 30,000,000; capped rows 168,893.  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
@@ -107,7 +107,7 @@
 - Access method: playwright-chromium
 - Licence: Open Government Licence v3.0 (OGL)
 - Update rhythm: varies by series (monthly, quarterly and annual)
-- Browser requests: 180
+- Browser requests: 183
 - Series: 19 with rows, 1 empty, 0 failed; blocked files: 0
 - No row cap; file-size guard: 1024.0 MB
 
@@ -146,31 +146,31 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 168
-- Failed files: 7
+- Empty or skipped datasets: 233
+- Failed files: 8
 - Blocked files: 0
 - Files with no numeric values: 7
-- Files over the size guard: 40
+- Files over the size guard: 46
 - Files without a published period: 277
-- Reported gaps (cells left out, not zero): 39,554,901
+- Reported gaps (cells left out, not zero): 42,202,240
 
 | Gap reason | Count |
 | --- | ---: |
-| blank cell | 23,188,712 |
-| marker '*' in the source | 7,259,744 |
-| not a number | 3,793,094 |
-| no period for row | 2,350,764 |
-| row cap reached | 856,586 |
+| blank cell | 24,825,343 |
+| marker '*' in the source | 7,260,092 |
+| not a number | 3,982,701 |
+| no period for row | 3,105,057 |
+| row cap reached | 838,754 |
 | marker 'NONE' in the source | 755,585 |
-| marker '[c]' in the source | 692,081 |
-| marker 'N/A' in the source | 113,519 |
-| marker '.' in the source | 106,947 |
-| marker '-' in the source | 96,829 |
-| marker '[x]' in the source | 94,032 |
+| marker '[c]' in the source | 701,692 |
+| marker '[x]' in the source | 132,656 |
+| marker 'N/A' in the source | 113,913 |
+| marker '-' in the source | 111,642 |
+| marker '.' in the source | 107,209 |
 | Median_value blank or placeholder | 44,980 |
 | Lower_quartile blank or placeholder | 44,980 |
 | Upper_quartile blank or placeholder | 44,980 |
-| marker 'c' in the source | 28,884 |
+| marker 'c' in the source | 30,235 |
 
 ### Area, package and dataset notes
 
@@ -186,11 +186,11 @@
 
 ## Changes since the previous run
 
-- New datasets: 520
-- Datasets that disappeared: 0
-- Superseded datasets (same source and area, same or later period): 0
+- New datasets: 237
+- Datasets that disappeared: 3
+- Superseded datasets (same source and area, same or later period): 3
 - Files with a new checksum: 0
-- Datasets with a row-count change: 0
+- Datasets with a row-count change: 2
 - Regressions: 0
 
 ## NHS Oversight Framework derivation
@@ -214,19 +214,19 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 247,672,525
+- Tidy rows: 265,672,525
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,664
-  - Collected now: 1,573
-  - Already held: 1,091
+- Covered England health entries: 1,940
+  - Collected now: 2
+  - Already held: 1,938
 - Still open: 452
-- No data found: 0
-- Too big: 0
+- No data found: 700
+- Too big: 24
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
@@ -234,6 +234,7 @@ Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
 - active England/UK public table not yet collected: 452
+- all reachable data files on this page are over the file guard; see gap_files: 24
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -243,8 +244,11 @@ Out-of-scope reasons:
 - no source URL: vendor-derived join of NHS Digital ODS SCD tables, no standalone public table: 2
 - no source URL: vendor-generated GP practice map built from UKHF and Ordnance Survey tables: 1
 - non-England geography: 207
+- source page fetch failed: FetchError: HTTP 404 for http://www.ons.gov.uk/ons/rel/ness/local-enterprise-partnership-profiles/index.html: 1
+- source page fetch failed: unknown error: 2
+- source page visited; no downloadable data file or numeric table found: 697
 
-Oversized files listed as gaps: 40
+Oversized files listed as gaps: 46
 - `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6dbf06c4-95ee-4bdb-8c06-8b8be6eb568b/download/sdc_geo_dental_imd_patients_seen_patient_location_201920_202627.csv` (size 438009921 bytes is over the file guard)
 - `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6ee29a99-14a2-435b-aef4-a31dd173dece/download/geo_patient_location_dental_clinical_treatment_ward_201920_202526.csv` (size 7489032449 bytes is over the file guard)
 - `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/c7600e52-7bf5-4aa6-aec1-9fe24ddc6b5e/download/geo_patient_location_dental_clinical_201920_202526.csv` (size 511349430 bytes is over the file guard)
@@ -265,4 +269,4 @@ Oversized files listed as gaps: 40
 - `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/2473fd72-465b-411f-817b-dcf766421c83/download/pca_stp_snomed_2015_2016.csv` (size 357195185 bytes is over the file guard)
 - `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/e1345538-d934-4448-a3cf-e1832daaf14b/download/pca_stp_snomed_2015.csv` (size 350373382 bytes is over the file guard)
 - `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/38bd586a-da64-44cf-b218-e22307c79827/download/pca_stp_snomed_2014_2015.csv` (size 345696556 bytes is over the file guard)
-- ... and 20 more in the JSON report
+- ... and 26 more in the JSON report

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-clinicalcommissioninggroupmidyearpopulationestimates",
+  "period": "2011",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates/mid2011censusbased/rft---mid-2011-clinical-commissioning-group-population-estimates.zip",
+  "fetched_at": "2026-12-18T11:26:23Z",
+  "sha256": "c66b6a509c7f17c22aac33dcbded12a128cf1519a3122cc650bed3b594404f94",
+  "bytes": 444322,
+  "published_sha256": "fc1f8b1898718c48472423c944a73338783a9d01694a59badb2492d2dba47195",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 444322 bytes and stays in the run cache"
+}

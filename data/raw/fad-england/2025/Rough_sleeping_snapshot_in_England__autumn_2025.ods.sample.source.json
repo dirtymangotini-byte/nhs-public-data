@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-homelessness-statistics",
+  "period": "2025",
+  "url": "https://assets.publishing.service.gov.uk/media/699daac73e672177d0bc759b/Rough_sleeping_snapshot_in_England__autumn_2025.ods",
+  "fetched_at": "2026-12-18T11:04:28Z",
+  "sha256": "7b7ed536d0d51f837552be0207f76d0f62838ce4e72409370f6482543c710c89",
+  "bytes": 364483,
+  "published_sha256": "43402833fc447319d87f9d21827008c4865dd64b81e3e9762a928a495344750f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 364483 bytes and stays in the run cache"
+}

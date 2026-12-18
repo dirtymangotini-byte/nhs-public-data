@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-civil-justice-statistics-quarterly",
+  "period": "2026-09",
+  "url": "https://assets.publishing.service.gov.uk/media/6b1189ed808f6b90580446bc/accessible-civil-justice-stats-main-tables-Jul-Sep-2026.ods",
+  "fetched_at": "2026-12-18T11:04:04Z",
+  "sha256": "87d465e3a7447a27fecb7695dc19f419d748f9a453cc841cad599f9c00ca3e8f",
+  "bytes": 226439,
+  "published_sha256": "a7ceea96356b1c1395232e3a070d20893ed41ff66c61db91009469ca6c8b73b3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 226439 bytes and stays in the run cache"
+}

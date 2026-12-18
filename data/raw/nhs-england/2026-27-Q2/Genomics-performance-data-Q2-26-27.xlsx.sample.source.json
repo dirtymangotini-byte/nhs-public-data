@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "genomic-testing-activity",
+  "period": "2026-27 Q2",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Genomics-performance-data-Q2-26-27.xlsx",
+  "fetched_at": "2026-12-15T22:38:13Z",
+  "sha256": "714e73bcebf7cb6700ee9e4eb0936d5a721b725317e8518f27491704bedb8d6c",
+  "bytes": 204011,
+  "published_sha256": "326b5f699796107df5c5ff06a4308e8cae651790c6877bbc4e6dcdb6b163238d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 204011 bytes and stays in the run cache"
+}

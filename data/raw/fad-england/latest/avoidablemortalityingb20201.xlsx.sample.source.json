@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-healthandsocialcare-causesofdeath-datasets-avoidablemortalityintheuk",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityintheuk/2020/avoidablemortalityingb20201.xlsx",
+  "fetched_at": "2026-12-18T05:09:13Z",
+  "sha256": "726c90117916749970f4518c8148151659ed162a10f74800feeaf43e3387db53",
+  "bytes": 190968,
+  "published_sha256": "e2646286d891c5aee32ad4991aa2fd0d5f3b6930bd9d073c67cbab570cb84064",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 190968 bytes and stays in the run cache"
+}

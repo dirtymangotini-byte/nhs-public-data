@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-government-conversion-factors-for-company-reporting",
+  "period": "2025",
+  "url": "https://assets.publishing.service.gov.uk/media/6846a4f55e92539572806125/ghg-conversion-factors-2025-full-set.xlsx",
+  "fetched_at": "2026-12-18T11:22:37Z",
+  "sha256": "c08f24dac724a7598f54a7c7b28ad21fa88ca48d8ebd98cb9e172ffc184b5e5a",
+  "bytes": 1796009,
+  "published_sha256": "19a7339dfc46a4b448232855857375d8ab731748f4e2aa0777193cffdcefaa2d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1796009 bytes and stays in the run cache"
+}

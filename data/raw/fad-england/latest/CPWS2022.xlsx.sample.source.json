@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "dataset-09aa8f38-547a-46b7-a117-2cb710ad939b-https-www-hee-nhs-uk-our-work-pharmacy-community-pharmacy-workforce-survey",
+  "period": "latest",
+  "url": "https://files.digital.nhs.uk/assets/datagov/CPWS2022.xlsx",
+  "fetched_at": "2026-12-18T05:09:17Z",
+  "sha256": "0b9901547d41b95130c97881734090abeeb0cea354945cb7d25f36cce66d69e2",
+  "bytes": 220461,
+  "published_sha256": "a247855be8c11efcc63d661e63673d2e6b69b6e4de90cb09c64de36164c24215",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 220461 bytes and stays in the run cache"
+}

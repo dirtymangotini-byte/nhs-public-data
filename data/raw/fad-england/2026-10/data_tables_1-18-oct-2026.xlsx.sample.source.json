@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-valuation-of-energy-use-and-greenhouse-gas-emissions-for-appraisal",
+  "period": "2026-10",
+  "url": "https://assets.publishing.service.gov.uk/media/6ae35a4b83b993d8d93eb791/data_tables_1-18-oct-2026.xlsx",
+  "fetched_at": "2026-12-18T10:58:29Z",
+  "sha256": "36b2b158cee789b18be0d1e5bb487406a938bd8cebd76ee3b563957e8f402ac5",
+  "bytes": 677539,
+  "published_sha256": "7ed13dadc768efd2954161014f7c395607015b5c2ce3ae5ea5aeabb525f5a9b2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 677539 bytes and stays in the run cache"
+}

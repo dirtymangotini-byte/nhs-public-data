@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-nhs-national-tariff-payment-system-201617",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/5a805179e5274a2e87db9203/Annex_A_national_prices_and_national_tariff_workbook.xlsx",
+  "fetched_at": "2026-12-18T11:23:14Z",
+  "sha256": "a1657b70d844875ec3e323b79868903b790a260580dc2e89dd82bf0e9181eae1",
+  "bytes": 1073823,
+  "published_sha256": "e737a2745b24c9236b271beb380237d988e39ca5958b560d41268a22658c6d96",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1073823 bytes and stays in the run cache"
+}

@@ -3,12 +3,12 @@
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,664
-  - Collected now: 1,573
-  - Already held: 1,091
+- Covered England health entries: 1,940
+  - Collected now: 2
+  - Already held: 1,938
 - Still open: 452
-- No data found: 0
-- Too big: 0
+- No data found: 700
+- Too big: 24
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
@@ -16,6 +16,7 @@ Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
 - active England/UK public table not yet collected: 452
+- all reachable data files on this page are over the file guard; see gap_files: 24
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -25,8 +26,11 @@ Out-of-scope reasons:
 - no source URL: vendor-derived join of NHS Digital ODS SCD tables, no standalone public table: 2
 - no source URL: vendor-generated GP practice map built from UKHF and Ordnance Survey tables: 1
 - non-England geography: 207
+- source page fetch failed: FetchError: HTTP 404 for http://www.ons.gov.uk/ons/rel/ness/local-enterprise-partnership-profiles/index.html: 1
+- source page fetch failed: unknown error: 2
+- source page visited; no downloadable data file or numeric table found: 697
 
-Oversized files listed as gaps: 40
+Oversized files listed as gaps: 46
 - `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6dbf06c4-95ee-4bdb-8c06-8b8be6eb568b/download/sdc_geo_dental_imd_patients_seen_patient_location_201920_202627.csv` (size 438009921 bytes is over the file guard)
 - `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6ee29a99-14a2-435b-aef4-a31dd173dece/download/geo_patient_location_dental_clinical_treatment_ward_201920_202526.csv` (size 7489032449 bytes is over the file guard)
 - `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/c7600e52-7bf5-4aa6-aec1-9fe24ddc6b5e/download/geo_patient_location_dental_clinical_201920_202526.csv` (size 511349430 bytes is over the file guard)
@@ -47,4 +51,4 @@ Oversized files listed as gaps: 40
 - `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/2473fd72-465b-411f-817b-dcf766421c83/download/pca_stp_snomed_2015_2016.csv` (size 357195185 bytes is over the file guard)
 - `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/e1345538-d934-4448-a3cf-e1832daaf14b/download/pca_stp_snomed_2015.csv` (size 350373382 bytes is over the file guard)
 - `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/38bd586a-da64-44cf-b218-e22307c79827/download/pca_stp_snomed_2014_2015.csv` (size 345696556 bytes is over the file guard)
-- ... and 20 more in the JSON report
+- ... and 26 more in the JSON report

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-tribunals-statistics",
+  "period": "2026 Q2",
+  "url": "https://assets.publishing.service.gov.uk/media/6b18402b43c215b51f16681d/Tribunal_Statistics_Quarterly_Accessible_Main_Tables_Q2_2026_27.ods",
+  "fetched_at": "2026-12-18T11:05:57Z",
+  "sha256": "aed95038389bfdc2339c63f2055839cb8fc2067f6906fd7b7de066685a6c33a4",
+  "bytes": 835001,
+  "published_sha256": "4062577749b31ca1af00165bfa761789783193c0ab99223a434c03e76236875c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 835001 bytes and stays in the run cache"
+}
