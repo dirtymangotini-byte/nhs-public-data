@@ -1,0 +1,13 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "2025-26",
+  "url": "https://england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_National_Schedule.zip",
+  "fetched_at": "2026-12-18T02:58:54Z",
+  "sha256": "6121acc7d505720fe548c1441d7b747a7c375ff48d22ae6229cbbe018e4a38b6",
+  "bytes": 2792777,
+  "published_sha256": "eccc8fbd04a9ab5aa7c25b0a65704791ecf0c761a7b7a84647e4c5564f1d8067",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2792777 bytes and stays in the run cache"
+}

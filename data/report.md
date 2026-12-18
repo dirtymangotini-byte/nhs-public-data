@@ -1,31 +1,33 @@
 # NHS public data run report
 
-- Run started: 2026-12-17T21:52:58Z
-- Run finished: 2026-12-17T23:06:38Z
-- Duration: 4420.6 seconds
+- Run started: 2026-12-18T00:53:06Z
+- Run finished: 2026-12-18T03:02:16Z
+- Duration: 7750.7 seconds
 - Mode: collection
-- Rows in tidy dataset: 193,081,069
-- Raw files recorded: 421 (199 full, 222 samples, 0 metadata only)
-- Raw committed bytes: 32,061,462
+- Rows in tidy dataset: 229,071,445
+- Raw files recorded: 469 (213 full, 256 samples, 0 metadata only)
+- Raw committed bytes: 33,433,310
 
 ## Sources
 
 | Source | Status | Datasets | Files | Rows | Notes |
 | --- | --- | ---: | ---: | ---: | --- |
-| nhs-england | ok | 100 | 0 | 17,367,370 | cap 20,000,000; capped rows 0.  |
+| nhs-england | ok | 143 | 0 | 51,464,616 | cap 60,000,000; capped rows 0.  |
 | cqc | ok | 2 | 0 | 396,190 | cap 1,000,000; capped rows 0.  |
-| nhsbsa | ok | 60 | 0 | 7,264,986 | cap 10,000,000; capped rows 0.  |
-| ons | ok | 17 | 0 | 476,136 | cap 1,000,000; capped rows 0.  |
+| nhsbsa | ok | 60 | 0 | 8,527,761 | cap 10,000,000; capped rows 0.  |
+| ons | ok | 17 | 0 | 767,448 | cap 1,000,000; capped rows 0.  |
 | ukhsa | ok | 10 | 23 | 260,000 | cap 1,500,000; capped rows 0.  |
 | ohid-fingertips | ok | 108 | 0 | 86,815 | cap 1,500,000; capped rows 0.  |
 | nhs-digital | ok | 137 | 0 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
+| nof-inputs | ok | 4 | 0 | 339,043 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue. |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
 - `nhs-digital`: No source row cap and no per-file row cap.
 - `nhs-digital`: The direct Cloudflare challenge did not clear; discovery read 42 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs.
 - `nhs-oversight-framework`: 14 older file(s) repeated a quarter already covered by a newer CSV vintage
+- `nof-inputs`: Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.
 
 
 ## NHS England statistical work areas
@@ -37,11 +39,11 @@
 | --- | --- | --- | ---: | ---: | --- |
 | `2-hour-urgent-community-response` | ok | 2026-27 | 5,838 | 1 | 4 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `acute-provider-table` | ok | 2026-12 | 13,644 | 1 | 1 file(s) from an older period were skipped. |
-| `ae-waiting-times-and-activity` | ok | 2026-11 | 104,507 | 5 | 96 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: Quarterly-Annual-Time-Series-Sw39Tc-Revised-12.11.26-XLS-178KB-after.xls |
-| `ambulance-quality-indicators` | ok | 2026-11 | 260,386 | 3 | 51 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: 20260130-AmbSYS-AmbCO-indicator-list.xlsx, Handover-time-series-to-20261130-reh02.xlsx; XLSX-only area: 3 XLSX file(s), no CSV for this period. |
+| `ae-waiting-times-and-activity` | ok | 2026-11 | 397,926 | 17 | kept 17 file(s) for selected period(s) 2026-07, 2026-08, 2026-09, 2026-11; 85 other file(s) were skipped.; 1 file(s) have no stated or page period and were skipped: Quarterly-Annual-Time-Series-Sw39Tc-Revised-12.11.26-XLS-178KB-after.xls |
+| `ambulance-quality-indicators` | ok | 2026-11 | 397,653 | 14 | kept 14 file(s) for selected period(s) 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-11; 42 other file(s) were skipped.; 2 file(s) have no stated or page period and were skipped: 20260130-AmbSYS-AmbCO-indicator-list.xlsx, Handover-time-series-to-20261130-reh02.xlsx; XLSX-only area: 14 XLSX file(s), no CSV for this period. |
 | `bed-availability-and-occupancy` | ok | 2026-27 Q2 | 2,065 | 1 | 165 file(s) from an older period were skipped.; 6 file(s) have no stated or page period and were skipped: KH03-Occupied-by-Spec-Day-only.csv, KH03-Occupied-Day-only.csv, KH03-Available-Day-only.csv, KH03-Occupied-by-Spec-Overnight-only.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `cancelled-elective-operations` | ok | 2026 Q2 | 745 | 1 | 127 file(s) from an older period were skipped.; 42 file(s) have no stated or page period and were skipped: dh_134036.xls, dh_134035.xls, dh_134033.xls, dh_134030.xls; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
-| `cancer-waiting-times` | ok | 2026-10 | 1,865,849 | 4 | 1 guidance/technical-note file(s) skipped, not data tables: Technical-note-on-tumour-classifications-in-31-and-62-day-combined-standards-Nov26-update.xlsx; 91 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: Backlog-of-patients-waiting-longer-than-62-days-from-urgent-GP-referral-for-suspected-cancer-we-01112026.xlsx |
+| `cancer-waiting-times` | ok | 2026-10 | 8,211,167 | 19 | 1 guidance/technical-note file(s) skipped, not data tables: Technical-note-on-tumour-classifications-in-31-and-62-day-combined-standards-Nov26-update.xlsx; kept 19 file(s) for selected period(s) 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-10; 77 other file(s) were skipped.; 1 file(s) have no stated or page period and were skipped: Backlog-of-patients-waiting-longer-than-62-days-from-urgent-GP-referral-for-suspected-cancer-we-01112026.xlsx |
 | `child-immunisation` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `combined-performance-summary` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `community-bed-audit` | ok | 2026-03-04 | 1,396 | 1 | XLSX-only area: 1 XLSX file(s), no CSV for this period. |
@@ -72,7 +74,7 @@
 | `health-visitors` | ok | 2015-09 | 355 | 1 | 2 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: Total-established-workforce4.csv, Starters-and-leavers13.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `hospital-activity` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `integrated-performance-measures-monitoring` | ok | 2012-13 Q4 | 2,475 | 3 | 43 file(s) from an older period were skipped. |
-| `intermediate-care` | ok | 2026-11 | 86,011 | 1 | 28 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
+| `intermediate-care` | ok | 2026-11 | 346,895 | 4 | kept 4 file(s) for selected period(s) 2026-07, 2026-08, 2026-09, 2026-11; 25 other file(s) were skipped.; XLSX-only area: 4 XLSX file(s), no CSV for this period. |
 | `iucadc-new-from-april-2021` | empty | 2026-04-01/2027-03-31 | 0 | 1 | 38 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `marthas-rule` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `maternity-and-breastfeeding` | ok | 2016-17 Q4 | 40,982 | 2 | 9 file(s) from an older period were skipped.; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
@@ -87,7 +89,7 @@
 | `patient-surveys` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `polio-vaccinations-in-london-region` | ok | 2023-04-13 | 1 | 1 | 25 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `proms` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
-| `rtt-waiting-times` | ok | 2026-10 | 13,595,835 | 1 | 18 file(s) from an older period were skipped. |
+| `rtt-waiting-times` | ok | 2026-10 | 40,656,193 | 3 | kept 3 file(s) for selected period(s) 2026-06, 2026-09, 2026-10; 16 other file(s) were skipped. |
 | `screening` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `serious-mental-illness-smi` | ok | 2023-24 Q4 | 2,287 | 1 | 21 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: Physical-Health-Checks-SMI.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `supplementary-information` | ok | 2026-09 | 3,659 | 1 | 108 file(s) from an older period were skipped.; 60 file(s) have no stated or page period and were skipped: 20261016-Median-Waits-for-Breast-and-Surgery.xlsx, 20260512CommunityWaitingListMedianWaits.xlsx, T1-AE-Department-Published-revised-200426.xlsx, 20260410-Recent-change-in-RTT-performance-for-selected-providers.xlsx; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
@@ -143,26 +145,26 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 7
+- Empty or skipped datasets: 6
 - Failed files: 0
 - Blocked files: 0
 - Files with no numeric values: 4
-- Files over the size guard: 84
-- Files without a published period: 273
-- Reported gaps (cells left out, not zero): 21,674,302
+- Files over the size guard: 82
+- Files without a published period: 277
+- Reported gaps (cells left out, not zero): 34,312,362
 
 | Gap reason | Count |
 | --- | ---: |
-| blank cell | 10,454,997 |
-| marker '*' in the source | 5,823,409 |
-| not a number | 3,595,717 |
+| blank cell | 23,094,906 |
+| marker '*' in the source | 5,859,946 |
+| not a number | 3,505,078 |
 | marker 'NONE' in the source | 755,585 |
 | marker '[c]' in the source | 692,077 |
+| marker '-' in the source | 96,829 |
 | marker '[x]' in the source | 68,855 |
 | Median_value blank or placeholder | 44,980 |
 | Lower_quartile blank or placeholder | 44,980 |
 | Upper_quartile blank or placeholder | 44,980 |
-| marker '-' in the source | 44,576 |
 | marker 'c' in the source | 28,884 |
 | marker 'NA' in the source | 23,208 |
 | Rank blank or placeholder | 19,191 |
@@ -175,7 +177,6 @@
 - `nhsbsa/dispensing-practices-dispensing-data`: empty 115 more unselected resources not listed; No CSV resource fits the file guard for this package.
 - `nhsbsa/prescription-cost-analysis-pca-annual-statistics`: empty No CSV resource fits the file guard for this package.
 - `nhsbsa/prescription-cost-analysis-pca-monthly-data`: empty 45 more unselected resources not listed; No CSV resource fits the file guard for this package.
-- `ons/mid-year-pop-est`: skipped CSV is 68413226 bytes, over the file guard
 - `nhs-digital` file AE_2526_Metadata.xlsx: empty Front Sheet: no header row found; Version History: no numeric metric columns; Table Descriptions: no numeric metric columns; Technical Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns; Measure Descriptions-PLA: no numeric metric columns; CQI Descriptions: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
 - `nhs-digital` file MHSDS_DQ_prov_comms_Oct26.csv: empty csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
 - `nhs-digital` file T201912CHEM%20SUBS.csv: empty csv: no numeric metric columns; downloaded and parsed; no numeric metric columns (metadata or reference file, not a fetch failure)
@@ -183,9 +184,9 @@
 
 ## Changes since the previous run
 
-- New datasets: 39
-- Datasets that disappeared: 6
-- Superseded datasets (same source and area, same or later period): 6
+- New datasets: 49
+- Datasets that disappeared: 2
+- Superseded datasets (same source and area, same or later period): 1
 - Files with a new checksum: 0
 - Datasets with a row-count change: 0
 - Regressions: 0
@@ -211,4 +212,20 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 193,081,069
+- Tidy rows: 229,071,445
+
+## Facts and Dimensions coverage checklist
+
+- Catalogue entries: 8,493
+- Active entries: 6,475
+- Covered active tables: 1,108
+- Active tables not yet covered: 2,135
+- Cannot collect: 3,232
+- Discontinued entries: 2,018
+
+Out-of-scope reasons:
+- NHS Data Dictionary entry (definition, not data): 2,363
+- active England/UK public table not yet collected: 2,135
+- discontinued table: 2,018
+- no source URL in catalogue: 409
+- non-England geography: 460

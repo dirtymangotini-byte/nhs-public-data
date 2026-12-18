@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:06:38Z",
+  "generated_at": "2026-12-18T03:02:16Z",
   "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
   "published_source": "nhs-oversight-framework",
   "derived_source": "nhs-oversight-framework-derived",
@@ -15,6 +15,8 @@
     "derivation_attempted_metrics": [
       "OF0001",
       "OF0005",
+      "OF0003",
+      "OF0023",
       "OF0020"
     ],
     "comparison_rows": 621,
@@ -208,6 +210,236 @@
         "no community waiting-list workbook for reporting month Mar-26 in the snapshot"
       ]
     },
+    "OF0003": {
+      "metric_id": "OF0003",
+      "description": "Percentage of cases where a patient is waiting more than 52 weeks for elective treatment",
+      "status": "unverified_not_built",
+      "formula": "sum of incomplete RTT pathways waiting over 52 weeks / total incomplete RTT pathways * 100",
+      "numerator": "Incomplete pathways in weekly bands starting at 52 weeks or more",
+      "denominator": "Total All incomplete pathways for the trust",
+      "period_mapping": "NOF Q1 2026/27 reporting date Jun-26 -> RTT June 2026; NOF Q2 2026/27 reporting date Sep-26 -> RTT September 2026",
+      "units": "percent",
+      "source_dataset": "nhs-england/rtt-waiting-times",
+      "source_dataset_name": "Referral to treatment waiting times",
+      "tolerance": 0.01,
+      "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Jun-25",
+          "input_month": "2025-06",
+          "published_rows": 131,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Sep-25",
+          "input_month": "2025-09",
+          "published_rows": 131,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "no RTT full CSV rows for reporting month Sep-25 in the snapshot"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "Dec-25",
+          "input_month": "2025-12",
+          "published_rows": 131,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "no RTT full CSV rows for reporting month Dec-25 in the snapshot"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "Mar-26",
+          "input_month": "2026-03",
+          "published_rows": 130,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "no RTT full CSV rows for reporting month Mar-26 in the snapshot"
+        },
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "Jun-26",
+          "input_month": "2026-06",
+          "published_rows": 129,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "missing_input_trusts": 129
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "Sep-26",
+          "input_month": "2026-09",
+          "published_rows": 129,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "missing_input_trusts": 129
+        }
+      },
+      "published_quarters_available": [
+        "2025-26 Q1",
+        "2025-26 Q2",
+        "2025-26 Q3",
+        "2025-26 Q4",
+        "2026-27 Q1",
+        "2026-27 Q2"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 781,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "definitional_gaps": [
+        "no RTT full CSV rows for reporting month Jun-25 in the snapshot",
+        "no RTT full CSV rows for reporting month Sep-25 in the snapshot",
+        "no RTT full CSV rows for reporting month Dec-25 in the snapshot",
+        "no RTT full CSV rows for reporting month Mar-26 in the snapshot"
+      ]
+    },
+    "OF0023": {
+      "metric_id": "OF0023",
+      "description": "Percentage of cases where a patient is waiting 18 weeks or less for elective treatment",
+      "status": "unverified_not_built",
+      "formula": "sum of incomplete RTT pathways waiting 18 weeks or less / total incomplete RTT pathways * 100",
+      "numerator": "Incomplete pathways in weekly bands below 18 weeks",
+      "denominator": "Total All incomplete pathways for the trust",
+      "period_mapping": "NOF Q1 2026/27 reporting date Jun-26 -> RTT June 2026; NOF Q2 2026/27 reporting date Sep-26 -> RTT September 2026",
+      "units": "percent",
+      "source_dataset": "nhs-england/rtt-waiting-times",
+      "source_dataset_name": "Referral to treatment waiting times",
+      "tolerance": 0.01,
+      "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Jun-25",
+          "input_month": "2025-06",
+          "published_rows": 131,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Sep-25",
+          "input_month": "2025-09",
+          "published_rows": 131,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "no RTT full CSV rows for reporting month Sep-25 in the snapshot"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "Dec-25",
+          "input_month": "2025-12",
+          "published_rows": 131,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "no RTT full CSV rows for reporting month Dec-25 in the snapshot"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "Mar-26",
+          "input_month": "2026-03",
+          "published_rows": 130,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "no RTT full CSV rows for reporting month Mar-26 in the snapshot"
+        },
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "Jun-26",
+          "input_month": "2026-06",
+          "published_rows": 129,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "missing_input_trusts": 129
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "Sep-26",
+          "input_month": "2026-09",
+          "published_rows": 129,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "missing_input_trusts": 129
+        }
+      },
+      "published_quarters_available": [
+        "2025-26 Q1",
+        "2025-26 Q2",
+        "2025-26 Q3",
+        "2025-26 Q4",
+        "2026-27 Q1",
+        "2026-27 Q2"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 781,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "definitional_gaps": [
+        "no RTT full CSV rows for reporting month Jun-25 in the snapshot",
+        "no RTT full CSV rows for reporting month Sep-25 in the snapshot",
+        "no RTT full CSV rows for reporting month Dec-25 in the snapshot",
+        "no RTT full CSV rows for reporting month Mar-26 in the snapshot"
+      ]
+    },
     "OF0020": {
       "metric_id": "OF0020",
       "description": "Number of cases of MRSA in the last 12 months",
@@ -375,7 +607,7 @@
       "sub_domain": "Elective care",
       "units": "%",
       "status": "unverified_not_built",
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "metric_id": "OF0004",
@@ -667,7 +899,7 @@
       "sub_domain": "Elective care",
       "units": "%",
       "status": "unverified_not_built",
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "metric_id": "OF0025",
@@ -2175,7 +2407,7 @@
         "OF0023"
       ],
       "status": "unverified_not_built",
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "key": "rtt_18_target",
@@ -2188,7 +2420,7 @@
         "OF0023"
       ],
       "status": "unverified_not_built",
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "key": "rtt_52_weeks",
@@ -2201,7 +2433,7 @@
         "OF0003"
       ],
       "status": "unverified_not_built",
-      "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "key": "community_18_weeks",
@@ -2977,7 +3209,7 @@
         "domain": "Access to services",
         "sub_domain": "Elective care",
         "units": "%",
-        "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+        "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
       },
       {
         "metric_id": "OF0004",
@@ -3057,7 +3289,7 @@
         "domain": "Access to services",
         "sub_domain": "Elective care",
         "units": "%",
-        "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+        "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
       },
       {
         "metric_id": "OF0025",
@@ -4381,7 +4613,7 @@
         "metric_ids": [
           "OF0023"
         ],
-        "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+        "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
       },
       {
         "key": "rtt_18_target",
@@ -4392,7 +4624,7 @@
         "metric_ids": [
           "OF0023"
         ],
-        "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+        "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
       },
       {
         "key": "rtt_52_weeks",
@@ -4403,7 +4635,7 @@
         "metric_ids": [
           "OF0003"
         ],
-        "reason": "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports Jun-26), so no same-period comparison can be verified."
+        "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
       },
       {
         "key": "diagnostics_6_weeks",
@@ -5078,6 +5310,118 @@
       "max_abs_diff": null,
       "tolerance": 0.01,
       "gap": "no community waiting-list workbook for reporting month Mar-26 in the snapshot"
+    },
+    {
+      "metric_id": "OF0003",
+      "quarter": "2025-26 Q1",
+      "reporting_date": "Jun-25",
+      "input_month": "2025-06",
+      "published_rows": 131,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
+    },
+    {
+      "metric_id": "OF0003",
+      "quarter": "2025-26 Q2",
+      "reporting_date": "Sep-25",
+      "input_month": "2025-09",
+      "published_rows": 131,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "no RTT full CSV rows for reporting month Sep-25 in the snapshot"
+    },
+    {
+      "metric_id": "OF0003",
+      "quarter": "2025-26 Q3",
+      "reporting_date": "Dec-25",
+      "input_month": "2025-12",
+      "published_rows": 131,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "no RTT full CSV rows for reporting month Dec-25 in the snapshot"
+    },
+    {
+      "metric_id": "OF0003",
+      "quarter": "2025-26 Q4",
+      "reporting_date": "Mar-26",
+      "input_month": "2026-03",
+      "published_rows": 130,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "no RTT full CSV rows for reporting month Mar-26 in the snapshot"
+    },
+    {
+      "metric_id": "OF0023",
+      "quarter": "2025-26 Q1",
+      "reporting_date": "Jun-25",
+      "input_month": "2025-06",
+      "published_rows": 131,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
+    },
+    {
+      "metric_id": "OF0023",
+      "quarter": "2025-26 Q2",
+      "reporting_date": "Sep-25",
+      "input_month": "2025-09",
+      "published_rows": 131,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "no RTT full CSV rows for reporting month Sep-25 in the snapshot"
+    },
+    {
+      "metric_id": "OF0023",
+      "quarter": "2025-26 Q3",
+      "reporting_date": "Dec-25",
+      "input_month": "2025-12",
+      "published_rows": 131,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "no RTT full CSV rows for reporting month Dec-25 in the snapshot"
+    },
+    {
+      "metric_id": "OF0023",
+      "quarter": "2025-26 Q4",
+      "reporting_date": "Mar-26",
+      "input_month": "2026-03",
+      "published_rows": 130,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "no RTT full CSV rows for reporting month Mar-26 in the snapshot"
     },
     {
       "metric_id": "OF0020",
