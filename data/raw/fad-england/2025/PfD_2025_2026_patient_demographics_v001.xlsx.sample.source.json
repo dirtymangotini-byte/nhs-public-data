@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-prescribing-diabetes-england",
+  "period": "2025",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/pfd/PfD_2025_2026_patient_demographics_v001.xlsx",
+  "fetched_at": "2026-12-18T05:08:03Z",
+  "sha256": "4d240c1497fdf3e9478d5b4d68e5c380dd3f19332456cdcb0f68ca7c50ebf9d4",
+  "bytes": 274111,
+  "published_sha256": "40fc26b0e0c67ae750715d1abf7dcdeb0ff13611b1de74041f2252dafa47d8e3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 274111 bytes and stays in the run cache"
+}

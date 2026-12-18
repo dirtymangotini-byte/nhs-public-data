@@ -1,0 +1,13 @@
+{
+  "source": "ohid-fingertips",
+  "area": "amr-local-indicators",
+  "period": "2026-06",
+  "url": "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=101&group_id=1938133070&area_type_id=15&parent_area_code=E92000001",
+  "fetched_at": "2026-12-18T04:14:58Z",
+  "sha256": "59b980135ab5960b2561f2f450b69d7b5cd125121deb8785c2962e4b8e5e1e0d",
+  "bytes": 43227,
+  "published_sha256": "59b980135ab5960b2561f2f450b69d7b5cd125121deb8785c2962e4b8e5e1e0d",
+  "published_bytes": 43227,
+  "kind": "original",
+  "note": "full original file"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-deaths-datasets-suicidesintheunitedkingdomreferencetables",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/suicidesintheunitedkingdomreferencetables/current/suicide2025.xlsx",
+  "fetched_at": "2026-12-18T05:07:43Z",
+  "sha256": "527ee2a7871eeca9b725a05cb5c89020462a9944593597935f851e3ec42fa6f7",
+  "bytes": 2636061,
+  "published_sha256": "4ca6ecd54a11f5648daa47130038aedd122c033a17b32641ca57b7dcc7187a1a",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2636061 bytes and stays in the run cache"
+}

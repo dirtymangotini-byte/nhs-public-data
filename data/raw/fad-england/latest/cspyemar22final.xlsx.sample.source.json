@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-crimeandjustice-datasets-recordedcrimedatabycommunitysafetypartnershiparea",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingmarch2022/cspyemar22final.xlsx",
+  "fetched_at": "2026-12-18T05:25:30Z",
+  "sha256": "a04ab62d3104c940cd0c399a676f279f8f7f17d6c092e7d0f9410123756ea97f",
+  "bytes": 488954,
+  "published_sha256": "4694ffa8b4c1e00718df91b6d9ea36922da524ffe2222b619a815872af125210",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 488954 bytes and stays in the run cache"
+}

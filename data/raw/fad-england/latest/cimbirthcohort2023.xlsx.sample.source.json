@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-deaths-datasets-infantmortalitybirthcohorttablesinenglandandwales",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/infantmortalitybirthcohorttablesinenglandandwales/2023/cimbirthcohort2023.xlsx",
+  "fetched_at": "2026-12-18T05:06:05Z",
+  "sha256": "7533e89249dc405f5c17ebbdcfe266c7b148dbc06661c5a6f36b47adb7e2e744",
+  "bytes": 426799,
+  "published_sha256": "22c8a44512a368ede702fd521009b57b992f3fbf4ae0085cdf2dd923226701b1",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 426799 bytes and stays in the run cache"
+}

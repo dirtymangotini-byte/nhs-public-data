@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dependency-forming-medicines-england",
+  "period": "2026-09",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dfm/dfm_sept_2026_costs_and_items_v001.xlsx",
+  "fetched_at": "2026-12-18T05:07:05Z",
+  "sha256": "b15df8f0862a95d7bdec0c14ba80736b8d0e0a27948135d058dc84d12d9927fe",
+  "bytes": 1847202,
+  "published_sha256": "b8e1c428a97f3162d9f7416533affc7a641f6f262b3a2e2ad3c41d9d496b10b0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1847202 bytes and stays in the run cache"
+}
