@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-dft-departmental-spending-over-25000",
+  "period": "2025-07",
+  "url": "https://assets.publishing.service.gov.uk/media/68f9f98dc18f97edd2b636e4/dft-spending-25k-jul-25.csv",
+  "fetched_at": "2026-12-18T17:51:57Z",
+  "sha256": "8117ba991dcb203b69939e1319772bf0c237674b17d59d70decd3e3cebb0c7cb",
+  "bytes": 483505,
+  "published_sha256": "76722c72b194a144662db6f09e95318e7473c5f49a69a2ff77104f55b873e3cf",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 483505 bytes and stays in the run cache"
+}

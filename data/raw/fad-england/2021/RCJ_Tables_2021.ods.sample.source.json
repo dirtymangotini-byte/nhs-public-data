@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-civil-justice-statistics-quarterly",
+  "period": "2021",
+  "url": "https://assets.publishing.service.gov.uk/media/62d572368fa8f50bfe0edcf1/RCJ_Tables_2021.ods",
+  "fetched_at": "2026-12-18T16:56:36Z",
+  "sha256": "7a9257e6ec7aa74e5e8ca7652b1fae9625f675343ce8bf7f9cad8c8564629041",
+  "bytes": 249976,
+  "published_sha256": "4e3cb5ee9542ca612a67ef6d7540584ed488e30f14629719c860a394e2e547a4",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 249976 bytes and stays in the run cache"
+}

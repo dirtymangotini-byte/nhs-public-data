@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "dataset-91072f06-093a-41a2-b8b5-6f120ceafd62-financial-transactions-data-defra",
+  "period": "2019-05",
+  "url": "http://data.defra.gov.uk/ops/procurement/Defra_25k_May19_rev.csv",
+  "fetched_at": "2026-12-18T20:14:32Z",
+  "sha256": "5d157352b34ba8686d267a9632cd4caa44b75befa49a8e8d6eb432abe8d35738",
+  "bytes": 191578,
+  "published_sha256": "084d2def36ae6a988fcbecf3102478ee28ab920b115305d1e635d827ffe46515",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 191578 bytes and stays in the run cache"
+}

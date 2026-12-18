@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-local-authority-revenue-expenditure-and-financing",
+  "period": "2025-03",
+  "url": "https://assets.publishing.service.gov.uk/media/67dc26a2cb8c6838d74b4fd5/RO4_2020-21_data_by_LA_March_2025.ods",
+  "fetched_at": "2026-12-18T17:43:30Z",
+  "sha256": "88d806f2fa8e5dbcbb91cb99b0b30ff945a15b3e4c99d5037139403632ff377f",
+  "bytes": 410858,
+  "published_sha256": "dbd15772700a0297111230f3eaca1e3d4146e68a6146f4f34b2772b6fc489c2a",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 410858 bytes and stays in the run cache"
+}

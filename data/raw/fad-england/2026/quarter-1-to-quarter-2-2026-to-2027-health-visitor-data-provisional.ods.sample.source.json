@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-child-and-maternal-health-statistics",
+  "period": "2026",
+  "url": "https://assets.publishing.service.gov.uk/media/6b09780a44b16eb36a9dc098/quarter-1-to-quarter-2-2026-to-2027-health-visitor-data-provisional.ods",
+  "fetched_at": "2026-12-18T11:14:00Z",
+  "sha256": "6ca1e22b5245afcacaac514d52ef526c9745185724d1e8150d099de28ef2205d",
+  "bytes": 251776,
+  "published_sha256": "50d4beb0650efa6339f4ab80edee19757fe827f08edc3fecfdaf9d441e193244",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 251776 bytes and stays in the run cache"
+}

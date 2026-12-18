@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-homelessness-statistics",
+  "period": "2024-25",
+  "url": "https://assets.publishing.service.gov.uk/media/6942a033501cdd438f4cf4fe/Statutory_Homelessness-_Reason_for_homelessness_or_threat_of_homelessness_for_16-24_year_olds_by_sex-_Financial_year_2024-25.ods",
+  "fetched_at": "2026-12-18T17:14:13Z",
+  "sha256": "c10306bb0bf87cb4b20aee98ac57eb607a1e17e88f40769fa4d45c02eb8066e1",
+  "bytes": 351766,
+  "published_sha256": "bee73387a28f16a4ec31be99a1e0b77804e74e18af6e8879ecc8489221a95900",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 351766 bytes and stays in the run cache"
+}

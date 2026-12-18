@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-child-and-maternal-health-statistics",
+  "period": "2021",
+  "url": "https://assets.publishing.service.gov.uk/media/63ef9f678fa8f56132e6fa52/2021-to-2022-annual-health-visitor-data-version-4.ods",
+  "fetched_at": "2026-12-18T17:39:30Z",
+  "sha256": "0ed70d6f198ca657a6bdfb14187bfc7986bef5bdaf34623d7e91cb8e1bd0618d",
+  "bytes": 718096,
+  "published_sha256": "0957405b3db3f60bb1254c1c397f6c9e8b13f1760e76438e7daf25be398a3ee8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 718096 bytes and stays in the run cache"
+}

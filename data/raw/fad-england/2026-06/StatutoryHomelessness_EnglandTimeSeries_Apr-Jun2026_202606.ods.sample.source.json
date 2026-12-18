@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-homelessness-statistics",
+  "period": "2026-06",
+  "url": "https://assets.publishing.service.gov.uk/media/6b05a341f5eac00330c035de/StatutoryHomelessness_EnglandTimeSeries_Apr-Jun2026_202606.ods",
+  "fetched_at": "2026-12-18T17:09:56Z",
+  "sha256": "e7ffdaa81880d4c6e36513db647e7fa14900a6ad275b95b8773fd153de985744",
+  "bytes": 354936,
+  "published_sha256": "933c848e80b748681535c1401e4ef61d71e030d4ea4496cbca014f7a08349ede",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 354936 bytes and stays in the run cache"
+}

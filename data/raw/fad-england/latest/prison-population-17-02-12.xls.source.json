@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-prison-population-statistics",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/5a7c526540f0b6321db38681/prison-population-17-02-12.xls",
+  "fetched_at": "2026-12-18T17:54:30Z",
+  "sha256": "5badd6cdf4912a14bf12c1c16f21fb5882403c8a751093e9f3cc0e6d1a08ad8e",
+  "bytes": 28160,
+  "published_sha256": "5badd6cdf4912a14bf12c1c16f21fb5882403c8a751093e9f3cc0e6d1a08ad8e",
+  "published_bytes": 28160,
+  "kind": "original",
+  "note": "full original file"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-prison-population-statistics",
+  "period": "2010-06",
+  "url": "https://assets.publishing.service.gov.uk/media/5a7c41bae5274a1b0042289f/pop-custody-june10-tables.xls",
+  "fetched_at": "2026-12-18T17:53:42Z",
+  "sha256": "93ca85b7b42404d71d4491db3f64eda3f137cf832c0bdf375913a36a1a2979df",
+  "bytes": 183808,
+  "published_sha256": "1803bc7dda74102b4747409ba4764fa396ac63b81bc95595574b0226ca46e975",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 183808 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-statistical-data-sets-immigration-system-statistics-data-tables",
+  "period": "2026-09",
+  "url": "https://assets.publishing.service.gov.uk/media/6afd7e3160771543f4a44e5c/family-reunion-visa-grants-datasets-sep-2026.xlsx",
+  "fetched_at": "2026-12-18T16:34:33Z",
+  "sha256": "4ae5d56a625f980b5bbf87cbc76056b7683add41490a53926545857dc270fe4b",
+  "bytes": 510003,
+  "published_sha256": "8d60c07009d275285ca3edcdf77ac2e88f849a23311f60acd41d532df077800d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 510003 bytes and stays in the run cache"
+}

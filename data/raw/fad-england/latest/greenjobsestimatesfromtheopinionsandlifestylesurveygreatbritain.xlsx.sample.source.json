@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "economy-environmentalaccounts",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/economy/environmentalaccounts/datasets/greenjobsestimatesfromtheopinionsandlifestylesurveygreatbritain/2026/greenjobsestimatesfromtheopinionsandlifestylesurveygreatbritain.xlsx",
+  "fetched_at": "2026-12-18T18:10:18Z",
+  "sha256": "f88179d6316d4c482fd3297d5aae95dbfd639feafa0112945baa03d3fb9ed365",
+  "bytes": 207470,
+  "published_sha256": "68f5f0988c5d03557ffb41d54651063672ecc46a426d28b060e1e51be5f75c11",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 207470 bytes and stays in the run cache"
+}

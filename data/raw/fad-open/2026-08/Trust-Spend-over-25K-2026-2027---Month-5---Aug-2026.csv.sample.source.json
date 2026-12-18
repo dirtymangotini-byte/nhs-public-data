@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-corporate-information-freedom-of-information-publication-scheme-publication-of-spend",
+  "period": "2026-08",
+  "url": "https://www.kch.nhs.uk/wp-content/uploads/2026/10/Trust-Spend-over-25K-2026\u20132027-\u2013-Month-5-\u2013-Aug-2026.csv",
+  "fetched_at": "2026-12-18T17:26:34Z",
+  "sha256": "f1c3dec61e4d8b8db211f0c2c7de34eb830f3575623e3a3334a078035a647760",
+  "bytes": 69896,
+  "published_sha256": "cb57d715498ed8731f9e9eadf11740f38c13c13799cea37a0813ac03f23e64be",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 69896 bytes and stays in the run cache"
+}

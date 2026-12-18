@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-us-our-trust-freedom-information",
+  "period": "2026-03",
+  "url": "https://www.gloshospitals.nhs.uk/documents/26487/HM_Treasury_Report_Invoices_over_25k_-_March_2026.xls",
+  "fetched_at": "2026-12-18T17:23:15Z",
+  "sha256": "7581e125157339c35f55a5b5a48ee2dd7f342e23ae1da0c391c70c73cca970dd",
+  "bytes": 65536,
+  "published_sha256": "87c26789cb086b3a2cebe420c6ffc928290f0917b5d220e675304af7760fafb5",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 65536 bytes and stays in the run cache"
+}

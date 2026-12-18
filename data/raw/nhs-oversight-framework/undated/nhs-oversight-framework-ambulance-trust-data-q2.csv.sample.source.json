@@ -1,0 +1,13 @@
+{
+  "source": "nhs-oversight-framework",
+  "area": "",
+  "period": "",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2025/12/nhs-oversight-framework-ambulance-trust-data-q2.csv",
+  "fetched_at": "2026-12-17T23:06:21Z",
+  "sha256": "735c8ac73533ab9e3585b0f5a6cee8ce28d1160ba93354248dcf6643617e5701",
+  "bytes": 148589,
+  "published_sha256": "13a5904d4d234a266f1a83607ea466385acc52afba8b05b27383310d581515a0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 148589 bytes and stays in the run cache"
+}

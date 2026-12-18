@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-vaccine-uptake",
+  "period": "2023-24",
+  "url": "https://assets.publishing.service.gov.uk/media/66cf60b6704a0794913a8a28/hpr0724-shngls-Q1+2-2023-24-SHNGRX-data-file__1_.xlsx",
+  "fetched_at": "2026-12-18T16:47:33Z",
+  "sha256": "ac2dcf9ae098da6d3bf3174ae7c1ac94410223dfbcde6386843cdd6ccbdae6f6",
+  "bytes": 120466,
+  "published_sha256": "a56b8c21849fd72ce9a11a8f5f3a6fd4b735b0e09c9661d1f5c8679a3c9b7005",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 120466 bytes and stays in the run cache"
+}

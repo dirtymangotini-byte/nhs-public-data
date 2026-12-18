@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-transforming-children-and-young-peoples-mental-health-provision",
+  "period": "2022",
+  "url": "https://assets.publishing.service.gov.uk/media/646248faa09dfc06d73c174c/Transforming_CYPMH_2022_data_tables.xlsx",
+  "fetched_at": "2026-12-18T11:23:30Z",
+  "sha256": "6dd06bf9e4f79250254d1b3ad32308dedf445c91f5cc9c2369ac53c5acfa83af",
+  "bytes": 109218,
+  "published_sha256": "87ca6e0491bd03b9bb22fa53fd4d716bc25ffa6fb3866ab58ae0855a6c4b3ee0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 109218 bytes and stays in the run cache"
+}

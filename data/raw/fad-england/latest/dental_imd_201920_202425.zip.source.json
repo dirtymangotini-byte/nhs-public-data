@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_imd_201920_202425.zip",
+  "fetched_at": "2026-12-18T17:37:00Z",
+  "sha256": "98baca4bc143c086e106a1ee0ac87891ffab80aad719b7cea0a6824bb33a3cab",
+  "bytes": 14747,
+  "published_sha256": "98baca4bc143c086e106a1ee0ac87891ffab80aad719b7cea0a6824bb33a3cab",
+  "published_bytes": 14747,
+  "kind": "original",
+  "note": "full original file"
+}

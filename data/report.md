@@ -1,27 +1,28 @@
 # NHS public data run report
 
-- Run started: 2026-12-18T09:08:49Z
-- Run finished: 2026-12-18T11:48:52Z
-- Duration: 9602.8 seconds
+- Run started: 2026-12-18T16:22:44Z
+- Run finished: 2026-12-18T22:05:08Z
+- Duration: 20543.2 seconds
 - Mode: collection
-- Rows in tidy dataset: 265,672,525
-- Raw files recorded: 1,010 (351 full, 384 samples, 275 metadata only)
-- Raw committed bytes: 37,697,576
+- Rows in tidy dataset: 921,726,498
+- Raw files recorded: 5,447 (2,078 full, 1,152 samples, 2,217 metadata only)
+- Raw committed bytes: 113,134,806
 
 ## Sources
 
 | Source | Status | Datasets | Files | Rows | Notes |
 | --- | --- | ---: | ---: | ---: | --- |
-| nhs-england | ok | 143 | 0 | 51,464,616 | cap 60,000,000; capped rows 0.  |
-| cqc | ok | 2 | 0 | 396,190 | cap 1,000,000; capped rows 0.  |
-| nhsbsa | ok | 63 | 0 | 15,000,000 | cap 15,000,000; capped rows 669,861.  |
-| ons | ok | 17 | 0 | 767,448 | cap 1,000,000; capped rows 0.  |
-| ukhsa | ok | 10 | 23 | 260,000 | cap 1,500,000; capped rows 0.  |
-| ohid-fingertips | ok | 376 | 0 | 215,656 | cap 5,000,000; capped rows 0.  |
-| nhs-digital | ok | 137 | 0 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
+| nhs-england | ok | 143 | 143 | 51,464,613 |  |
+| cqc | ok | 2 | 2 | 396,190 |  |
+| nhsbsa | ok | 63 | 63 | 18,783,577 |  |
+| ons | ok | 17 | 17 | 767,448 |  |
+| ukhsa | ok | 10 | 23 | 260,000 |  |
+| ohid-fingertips | ok | 376 | 114 | 215,656 |  |
+| nhs-digital | ok | 137 | 137 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
-| nof-inputs | ok | 4 | 0 | 339,043 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue. |
-| fad-england | ok | 483 | 0 | 30,000,000 | cap 30,000,000; capped rows 168,893.  |
+| nof-inputs | ok | 4 | 4 | 339,043 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue. |
+| fad-england | ok | 1320 | 3,030 | 526,154,384 |  |
+| fad-open | ok | 2231 | 2,338 | 156,116,015 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
@@ -39,7 +40,7 @@
 | Area | Status | Period | Rows | Files | Notes |
 | --- | --- | --- | ---: | ---: | --- |
 | `2-hour-urgent-community-response` | ok | 2026-27 | 5,838 | 1 | 4 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
-| `acute-provider-table` | ok | 2026-12 | 13,644 | 1 | 1 file(s) from an older period were skipped. |
+| `acute-provider-table` | ok | 2026-12 | 13,641 | 1 | 1 file(s) from an older period were skipped. |
 | `ae-waiting-times-and-activity` | ok | 2026-11 | 397,926 | 17 | kept 17 file(s) for selected period(s) 2026-07, 2026-08, 2026-09, 2026-11; 85 other file(s) were skipped.; 1 file(s) have no stated or page period and were skipped: Quarterly-Annual-Time-Series-Sw39Tc-Revised-12.11.26-XLS-178KB-after.xls |
 | `ambulance-quality-indicators` | ok | 2026-11 | 397,653 | 14 | kept 14 file(s) for selected period(s) 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-11; 42 other file(s) were skipped.; 2 file(s) have no stated or page period and were skipped: 20260130-AmbSYS-AmbCO-indicator-list.xlsx, Handover-time-series-to-20261130-reh02.xlsx; XLSX-only area: 14 XLSX file(s), no CSV for this period. |
 | `bed-availability-and-occupancy` | ok | 2026-27 Q2 | 2,065 | 1 | 165 file(s) from an older period were skipped.; 6 file(s) have no stated or page period and were skipped: KH03-Occupied-by-Spec-Day-only.csv, KH03-Occupied-Day-only.csv, KH03-Available-Day-only.csv, KH03-Occupied-by-Spec-Overnight-only.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
@@ -107,7 +108,7 @@
 - Access method: playwright-chromium
 - Licence: Open Government Licence v3.0 (OGL)
 - Update rhythm: varies by series (monthly, quarterly and annual)
-- Browser requests: 183
+- Browser requests: 184
 - Series: 19 with rows, 1 empty, 0 failed; blocked files: 0
 - No row cap; file-size guard: 1024.0 MB
 
@@ -146,36 +147,35 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 233
-- Failed files: 8
+- Empty or skipped datasets: 1,634
+- Failed files: 81
 - Blocked files: 0
 - Files with no numeric values: 7
-- Files over the size guard: 46
+- Files over the size guard: 0
 - Files without a published period: 277
-- Reported gaps (cells left out, not zero): 42,202,240
+- Reported gaps (cells left out, not zero): 135,876,996
 
 | Gap reason | Count |
 | --- | ---: |
-| blank cell | 24,825,343 |
-| marker '*' in the source | 7,260,092 |
-| not a number | 3,982,701 |
-| no period for row | 3,105,057 |
-| row cap reached | 838,754 |
+| blank cell | 75,848,689 |
+| no period for row | 29,406,515 |
+| not a number | 8,160,204 |
+| marker '*' in the source | 7,681,828 |
+| marker 'NaN' in the source | 6,585,454 |
+| marker 'UNKNOWN' in the source | 4,071,042 |
+| marker '[c]' in the source | 829,779 |
+| marker 'NA' in the source | 810,184 |
 | marker 'NONE' in the source | 755,585 |
-| marker '[c]' in the source | 701,692 |
-| marker '[x]' in the source | 132,656 |
-| marker 'N/A' in the source | 113,913 |
-| marker '-' in the source | 111,642 |
-| marker '.' in the source | 107,209 |
-| Median_value blank or placeholder | 44,980 |
-| Lower_quartile blank or placeholder | 44,980 |
-| Upper_quartile blank or placeholder | 44,980 |
-| marker 'c' in the source | 30,235 |
+| marker '-' in the source | 473,888 |
+| marker '..' in the source | 298,637 |
+| marker '[x]' in the source | 295,242 |
+| marker '.' in the source | 135,823 |
+| marker 'N/A' in the source | 114,968 |
+| marker 'c' in the source | 71,843 |
 
 ### Area, package and dataset notes
 
 - `nhs-england/iucadc-new-from-april-2021` file IUC-ADC-Glossary-v4.xlsx: ok IUC ADC Glossary: no numeric metric columns
-- `nhsbsa/prescription-cost-analysis-pca-monthly-data`: empty 
 - `ohid-fingertips` file all_indicators_in_profile_group_for_child_areas: empty latest data point per indicator and area
 - `ohid-fingertips` file all_indicators_in_profile_group_for_child_areas: empty latest data point per indicator and area
 - `ohid-fingertips` file all_indicators_in_profile_group_for_child_areas: empty latest data point per indicator and area
@@ -186,22 +186,72 @@
 
 ## Changes since the previous run
 
-- New datasets: 237
-- Datasets that disappeared: 3
-- Superseded datasets (same source and area, same or later period): 3
-- Files with a new checksum: 0
-- Datasets with a row-count change: 2
-- Regressions: 0
+- New datasets: 4665
+- Datasets that disappeared: 216
+- Superseded datasets (same source and area, same or later period): 21
+- Files with a new checksum: 14
+- Datasets with a row-count change: 9
+- Regressions: 145
+  - `fad-england|government-collections-adult-social-care-finance-statistics-england|adult-social-care-finance-report-2024-to-2025-data-tables-13-nov|2024`: disappeared from the output (previously 41457 rows)
+  - `fad-england|government-collections-adult-social-care-finance-statistics-england|adult-social-care-finance-report-2025-2026-data-pack|2025-26`: disappeared from the output (previously 1790366 rows)
+  - `fad-england|government-collections-adult-social-care-finance-statistics-england|adult-social-care-finance-report-2025-2026-data-tables|2025-26`: disappeared from the output (previously 41685 rows)
+  - `fad-england|government-collections-adult-social-care-finance-statistics-england|adult-social-care-finance-report-2025-2026-nce-data-tables|2025-26`: disappeared from the output (previously 21915 rows)
+  - `fad-england|government-collections-adult-social-care-finance-statistics-england|adult-social-care-finance-report-nce-data-tables-2024-2025|2024-25`: disappeared from the output (previously 21906 rows)
+  - `fad-england|government-collections-adult-social-care-finance-statistics-england|adult-social-care-finance_report-2024-2025-data-pack-24-oct|2024-25`: disappeared from the output (previously 1790452 rows)
+  - `fad-england|government-collections-breastfeeding-statistics|data-tables-breastfeeding-at-6-to-8-weeks-2025-to-2026|2025`: disappeared from the output (previously 9306 rows)
+  - `fad-england|government-collections-breastfeeding-statistics|quarter-1-to-quarter-2-2026-to-2027-breastfeeding-data-provisional|2026`: disappeared from the output (previously 3697 rows)
+  - `fad-england|government-collections-cancer-survival-for-england|adultcancerfinal_ods_update051120|latest`: disappeared from the output (previously 570023 rows)
+  - `fad-england|government-collections-cancer-survival-for-england|childhoodcancerfinal_ods|latest`: disappeared from the output (previously 270 rows)
+  - `fad-england|government-collections-child-and-maternal-health-statistics|quarter-1-to-quarter-2-2026-to-2027-child-development-data-provisional|2026`: disappeared from the output (previously 26018 rows)
+  - `fad-england|government-collections-child-and-maternal-health-statistics|quarter-1-to-quarter-2-2026-to-2027-health-visitor-data-provisional|2026`: disappeared from the output (previously 32506 rows)
+  - `fad-england|government-collections-civil-justice-statistics-quarterly|BPC_Main_Table_Q3_2026|2026 Q3`: disappeared from the output (previously 3026 rows)
+  - `fad-england|government-collections-civil-justice-statistics-quarterly|accessible-civil-justice-stats-main-tables-Apr-Jun-2026|2026-06`: disappeared from the output (previously 13052 rows)
+  - `fad-england|government-collections-civil-justice-statistics-quarterly|accessible-civil-justice-stats-main-tables-Jul-Sep-2026|2026-09`: disappeared from the output (previously 11059 rows)
+  - `fad-england|government-collections-civil-justice-statistics-quarterly|accessible_bpc_tables_Q3_2026|2026 Q3`: disappeared from the output (previously 3037 rows)
+  - `fad-england|government-collections-civil-justice-statistics-quarterly|civil-justice-stats-main-tables-Apr-Jun-2026|2026-06`: disappeared from the output (previously 17399 rows)
+  - `fad-england|government-collections-civil-justice-statistics-quarterly|civil-justice-stats-main-tables-Jul-Sep-2026|2026-09`: disappeared from the output (previously 15336 rows)
+  - `fad-england|government-collections-cma-spend-over-25000|CMA_spending_over__25_000__August_2026|2026-08`: disappeared from the output (previously 32 rows)
+  - `fad-england|government-collections-cma-spend-over-25000|_Over_25_Transparency_Report_Sep-26_|2026-09`: disappeared from the output (previously 50 rows)
+  - `fad-england|government-collections-country-and-regional-analysis|CRA_2025_Chapter_A_tables|2025`: disappeared from the output (previously 8196 rows)
+  - `fad-england|government-collections-country-and-regional-analysis|CRA_2025_Chapter_B_tables|2025`: disappeared from the output (previously 4835 rows)
+  - `fad-england|government-collections-country-and-regional-analysis|CRA_2026_Chapter_A_tables_|2026`: disappeared from the output (previously 8200 rows)
+  - `fad-england|government-collections-country-and-regional-analysis|CRA_2026_Chapter_B_tables_|2026`: disappeared from the output (previously 4835 rows)
+  - `fad-england|government-collections-country-and-regional-analysis|CRA_2026_Database_with_population_estimates|2026`: disappeared from the output (previously 104536 rows)
+  - `fad-england|government-collections-country-and-regional-analysis|CRA_2026_Interactive_Table_with_population_estimates|2026`: disappeared from the output (previously 162 rows)
+  - `fad-england|government-collections-criminal-court-statistics|cc_plea_tool|latest`: disappeared from the output (previously 132 rows)
+  - `fad-england|government-collections-criminal-court-statistics|cc_rdos_tool|latest`: disappeared from the output (previously 33 rows)
+  - `fad-england|government-collections-criminal-court-statistics|ccsq_publication_tables_2026_Q3|2026 Q3`: disappeared from the output (previously 28039 rows)
+  - `fad-england|government-collections-criminal-court-statistics|interpreters_tool|latest`: disappeared from the output (previously 143 rows)
+  - `fad-england|government-collections-criminal-court-statistics|mags_rdos_tool|latest`: disappeared from the output (previously 24 rows)
+  - `fad-england|government-collections-criminal-court-statistics|trials_tool|latest`: disappeared from the output (previously 112 rows)
+  - `fad-england|government-collections-dbt-departmental-spending-over-25000|dbt-spending-over-25000-october-2026|2026-10`: disappeared from the output (previously 528 rows)
+  - `fad-england|government-collections-dbt-departmental-spending-over-25000|dbt-spending-over-25000-september-2026|2026-09`: disappeared from the output (previously 300 rows)
+  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_-_April_2026|2026-04`: disappeared from the output (previously 24578 rows)
+  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_-_September_2026|2026-09`: disappeared from the output (previously 19368 rows)
+  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_August_2026|2026-08`: disappeared from the output (previously 23225 rows)
+  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_July_2026|2026-07`: disappeared from the output (previously 34940 rows)
+  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_June_2026|2026-06`: disappeared from the output (previously 21057 rows)
+  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_May_2026|2026-05`: disappeared from the output (previously 24224 rows)
+  - `fad-england|government-collections-dft-departmental-spending-over-25000|dft-25k-spending-jul-26|2026-07`: disappeared from the output (previously 2485 rows)
+  - `fad-england|government-collections-dft-departmental-spending-over-25000|dft-spending-over-25000-august-2026|2026-08`: disappeared from the output (previously 2114 rows)
+  - `fad-england|government-collections-energy-consumption-in-the-uk|ECUK_2026_Consumption_tables|2026`: disappeared from the output (previously 14293 rows)
+  - `fad-england|government-collections-energy-consumption-in-the-uk|ECUK_2026_Intensity_tables|2026`: disappeared from the output (previously 14262 rows)
+  - `fad-england|government-collections-energy-consumption-in-the-uk|ECUK_2026_Primary_energy_tables|2026`: disappeared from the output (previously 672 rows)
+  - `fad-england|government-collections-energy-consumption-in-the-uk|ECUK_2026_Whole_energy_flow_tables|2026`: disappeared from the output (previously 929 rows)
+  - `fad-england|government-collections-family-court-statistics-quarterly|Accessible_Court_of_Protection_Tables__Jul-Sep_2026_|2026-09`: disappeared from the output (previously 1911 rows)
+  - `fad-england|government-collections-family-court-statistics-quarterly|Accessible_Family_Court_Tables__Jul-Sep_2026_|2026-09`: disappeared from the output (previously 45178 rows)
+  - `fad-england|government-collections-family-court-statistics-quarterly|CoP_Q3_2026|2026 Q3`: disappeared from the output (previously 2884 rows)
+  - `fad-england|government-collections-family-court-statistics-quarterly|Court_of_Protection_Tables__Jul-Sep_2026_|2026-09`: disappeared from the output (previously 4334 rows)
 
 ## NHS Oversight Framework derivation
 
 - Status: ok
-- Derived Metric_IDs: OF0001, OF0005, OF0020
-- Derived rows: 621
-- Compared rows: 621; matched: 621
+- Derived Metric_IDs: OF0001, OF0005
+- Derived rows: 488
+- Compared rows: 488; matched: 488
 - Match rate: 100.0000%
-- Published Metric_IDs: 154 total, 3 derived, 151 unverified/not built
-- Atlas measures: 86 total, 2 derived, 84 unverified/not built
+- Published Metric_IDs: 154 total, 2 derived, 152 unverified/not built
+- Atlas measures: 86 total, 1 derived, 85 unverified/not built
 
 ## NHS Oversight Framework reference
 
@@ -214,27 +264,26 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 265,672,525
+- Tidy rows: 921,726,498
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 1,940
-  - Collected now: 849
-  - Already held: 1,091
-- Still open: 452
-- No data found: 700
-- Too big: 24
+- Covered England health entries: 2,226
+  - Collected now: 288
+  - Already held: 1,938
+- Still open: 0
+- No data found: 874
+- Too big: 16
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
-- active England/UK public table not yet collected: 452
-- all reachable data files on this page are over the file guard; see gap_files: 24
+- data files queued for the scheduled big-file workflow; see gap_files: 16
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -244,29 +293,51 @@ Out-of-scope reasons:
 - no source URL: vendor-derived join of NHS Digital ODS SCD tables, no standalone public table: 2
 - no source URL: vendor-generated GP practice map built from UKHF and Ordnance Survey tables: 1
 - non-England geography: 207
+- source page fetch failed: FetchError: HTTP 202: browser challenge (WAF), not the page, for https://improvement.nhs.uk/resources/national-tariff-1719/: 1
+- source page fetch failed: FetchError: HTTP 403 for https://commonslibrary.parliament.uk/constituency-data-broadband-coverage-and-speeds/: 3
+- source page fetch failed: FetchError: HTTP 403 for https://commonslibrary.parliament.uk/research-briefings/cbp-10530/: 1
+- source page fetch failed: FetchError: HTTP 403 for https://datahub.nhsbsa.nhs.uk/data-hub/data-products/public-data/prescription-dashboards-and-reports/3b9efb86-6f88-4e3c-b7e8-02f7184d64c7: 1
+- source page fetch failed: FetchError: HTTP 403 for https://datahub.nhsbsa.nhs.uk/data-hub/data-products/public-data/prescription-dashboards-and-reports/43d5ac67-eb78-4e71-a66b-ae37f7473784: 1
+- source page fetch failed: FetchError: HTTP 403 for https://edt.gmc-uk.org/question/trainee-question-level: 1
+- source page fetch failed: FetchError: HTTP 403 for https://gp-registrations-data.nhs.uk/: 1
+- source page fetch failed: FetchError: HTTP 403 for https://ico.org.uk/about-the-ico/what-we-do/register-of-fee-payers/download-the-register/: 3
+- source page fetch failed: FetchError: HTTP 403 for https://nhs-gp-catchment.scwcsu.nhs.uk/data-download-hub: 1
+- source page fetch failed: FetchError: HTTP 403 for https://openprescribing.net/tariff/: 1
+- source page fetch failed: FetchError: HTTP 403 for https://www.gmc-uk.org/about/what-we-do-and-why/data-and-research/national-training-surveys-reports: 1
 - source page fetch failed: FetchError: HTTP 404 for http://www.ons.gov.uk/ons/rel/ness/local-enterprise-partnership-profiles/index.html: 1
-- source page fetch failed: unknown error: 2
-- source page visited; no downloadable data file or numeric table found: 697
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/lower-layer-super-output-areas-december-2001-population-weighted-centroids: 1
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/lower-layer-super-output-areas-december-2011-population-weighted-centroids: 2
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/middle-layer-super-output-areas-december-2001-population-weighted-centroids: 1
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/ons::lower-layer-super-output-areas-december-2011-ew-population-weighted-centroids-1/about: 1
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/ons::lower-layer-super-output-areas-december-2021-ew-population-weighted-centroids-3/about: 1
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/ons::middle-layer-super-output-areas-december-2011-ew-population-weighted-centroids/about: 1
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/ons::middle-layer-super-output-areas-december-2021-ew-population-weighted-centroids-v2--1/about: 1
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-boundaries-ew-bfe: 1
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-population-weighted-centroids: 1
+- source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-boundaries-ew-bfe: 2
+- source page fetch failed: TypeError: '<' not supported between instances of 'datetime.date' and 'int': 1
+- source page fetch failed: unknown error: 18
+- source page visited; no downloadable data file or numeric table found: 827
 
-Oversized files listed as gaps: 46
-- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6dbf06c4-95ee-4bdb-8c06-8b8be6eb568b/download/sdc_geo_dental_imd_patients_seen_patient_location_201920_202627.csv` (size 438009921 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6ee29a99-14a2-435b-aef4-a31dd173dece/download/geo_patient_location_dental_clinical_treatment_ward_201920_202526.csv` (size 7489032449 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/c7600e52-7bf5-4aa6-aec1-9fe24ddc6b5e/download/geo_patient_location_dental_clinical_201920_202526.csv` (size 511349430 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/85e6339e-0a83-47b1-8f60-7c64a74b014e/download/geo_contract_location_dental_clinical_201920_202526.csv` (size 502665580 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/10acba59-17ae-4d52-95f4-7b69909356b5/download/sdc_dental_patients_seen_individual_contracts_201920_202627.csv` (size 1030814431 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/626c970d-5016-437f-b02b-311645eca03a/download/sdc_geo_dental_patients_seen_patient_location_201920_202627.csv` (size 844611860 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/c0861d07-b0c7-440b-9657-e25b2a9fb769/download/pca_stp_snomed_2021_2022.csv` (size 319563875 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ea753e03-3631-4ab0-99c7-10aad13e4f74/download/pca_stp_snomed_2020_2021.csv` (size 322955758 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/23e8a5b3-da96-47bb-9153-354cf09b2f58/download/pca_stp_snomed_2020.csv` (size 321274015 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/859b5124-7166-4197-9a08-d706e93905c8/download/pca_stp_snomed_2019_2020.csv` (size 337289879 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/5dcd7321-8258-4668-82de-23ced7f6bbbc/download/pca_stp_snomed_2019.csv` (size 335610272 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/30a0d47d-17c9-421c-adbf-7917ca1b911c/download/pca_stp_snomed_2018_2019.csv` (size 358649590 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/b61375e5-ff50-4619-9d3f-b0daf9e2ce3d/download/pca_stp_snomed_2018.csv` (size 355398192 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/772eb4fd-fdfb-42fd-84b8-da18bc762412/download/pca_stp_snomed_2017_2018.csv` (size 357836621 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ed3df1d5-3225-48d1-a030-3b8402da84de/download/pca_stp_snomed_2017.csv` (size 355860020 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/82e7bc60-8a4a-434b-9720-a46135ca34a8/download/pca_stp_snomed_2016_2017.csv` (size 363699474 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/83b95097-3845-46d8-b58d-f53b45cb9b85/download/pca_stp_snomed_2016.csv` (size 359371775 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/2473fd72-465b-411f-817b-dcf766421c83/download/pca_stp_snomed_2015_2016.csv` (size 357195185 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/e1345538-d934-4448-a3cf-e1832daaf14b/download/pca_stp_snomed_2015.csv` (size 350373382 bytes is over the file guard)
-- `https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/38bd586a-da64-44cf-b218-e22307c79827/download/pca_stp_snomed_2014_2015.csv` (size 345696556 bytes is over the file guard)
-- ... and 26 more in the JSON report
+Oversized files listed as gaps: 79
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/management_info_dental_imd_patients_seen_population_201920_202627.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_clinical_treatment_ward_201920_202526.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_clinical_treatment_201920_202526.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_activity_201920_202526.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_activity_201920_202425.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_ward_201920_202425.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_201920_202425.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_dental_clinical_201920_202324.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_contract_location_dental_clinical_treatment_201920_202526.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_cont_dental_clinical_201920_202425.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_patient_location_201920_202627.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_individual_contracts_201920_202627.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_201920_202526.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_201920_202425.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_pat_seen_pat_201920_202526.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_individual_contract_activity_201920_202526.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_imd_patients_seen_patient_location_201920_202627.zip` (queued for the scheduled big-file workflow)
+- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_activity_201920_202425.zip` (queued for the scheduled big-file workflow)
+- `https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_2of2_v1.zip` (queued for the scheduled big-file workflow)
+- `https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_1of2_v1.zip` (queued for the scheduled big-file workflow)
+- ... and 59 more in the JSON report

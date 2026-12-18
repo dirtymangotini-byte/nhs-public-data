@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "services-secondary-uses-service-sus-secondary-uses-services-sus-guidance",
+  "period": "latest",
+  "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/services/sus/wessex_schema_for_xml_suppliers_v4.0.xlsx",
+  "fetched_at": "2026-12-18T17:48:00Z",
+  "sha256": "14cec265102e696589d9aca980e138da8ec819c78576917ad0beea9e9344d64d",
+  "bytes": 120226,
+  "published_sha256": "40ff3f1535feacc4b8ea2858dbc8961b6e7d52e1ee04f30e20dfef3be5a0a497",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 120226 bytes and stays in the run cache"
+}

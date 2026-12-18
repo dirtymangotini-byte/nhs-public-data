@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-deaths-datasets-deathscausedbysuicidebyquarterinengland",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathscausedbysuicidebyquarterinengland/2001to2018registrationsandprovisionaldataforquarter1jantomartoquarter4octtodec2019/quarterlysuicidetables2019q4final.xlsx",
+  "fetched_at": "2026-12-18T18:16:02Z",
+  "sha256": "22588198a8b690f105be5d3cb086cdee26012ad984eef0d8dac3c1377b50e465",
+  "bytes": 441509,
+  "published_sha256": "7f241a28d4d139c29ef286051a03a5670fe28e137cae9a8a7a1697649c0acb6d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 441509 bytes and stays in the run cache"
+}

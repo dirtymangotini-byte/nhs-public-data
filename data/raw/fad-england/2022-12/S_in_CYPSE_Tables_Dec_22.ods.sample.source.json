@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-youth-justice-statistics",
+  "period": "2022-12",
+  "url": "https://assets.publishing.service.gov.uk/media/644263e66dda69000c11e246/S_in_CYPSE_Tables_Dec_22.ods",
+  "fetched_at": "2026-12-18T17:22:15Z",
+  "sha256": "ff5d1fcafe07879c8d75df23f5ac173ead20df4bd8e9ce9018d7545355e2e2b2",
+  "bytes": 117223,
+  "published_sha256": "6850a4e06335c4139f6fce4fd491d15bad9d72ccb6c33ffbb7e3bf92469fe8e8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 117223 bytes and stays in the run cache"
+}

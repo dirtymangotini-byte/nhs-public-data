@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "library-page-1",
+  "period": "2026-08",
+  "url": "https://bnssghealthiertogether.org.uk/wp-content/uploads/2026/09/BNSSG-ICB-25k-report-August-26.xlsx",
+  "fetched_at": "2026-12-18T17:08:55Z",
+  "sha256": "3ecd986d9ef6bdc99cfc59aa8ed1f2222e6bcbc345dfe34c47ca8fba5889ec3c",
+  "bytes": 98424,
+  "published_sha256": "376df237df71b226ec462d6d6ba1d8c98b5a3fef02156b5db611183ac90db954",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 98424 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-public-expenditure-statistical-analyses-pesa",
+  "period": "2012",
+  "url": "https://assets.publishing.service.gov.uk/media/5a7b7ed040f0b645ba3c4b42/pesa_2012_tables_chapter10.xls",
+  "fetched_at": "2026-12-18T17:31:15Z",
+  "sha256": "c911820c259d5125b5147346c0955258b09cd815b9dd559697d120405532cceb",
+  "bytes": 261120,
+  "published_sha256": "06a9a76b4a0bab7e087f5583326dd3296cd3e5df04a3d1ad435540457c9b7852",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 261120 bytes and stays in the run cache"
+}

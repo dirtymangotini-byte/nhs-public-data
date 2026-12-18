@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "employmentandlabourmarket-peopleinwork-workplacepensions-datasets-annualsurveyofhoursandearningspensiontablesemployercontributionbandsbyindustryandbypensiontypep10",
+  "period": "2012",
+  "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/workplacepensions/datasets/annualsurveyofhoursandearningspensiontablesemployercontributionbandsbyindustryandbypensiontypep10/2012revised/2012-revised-table-p10.zip",
+  "fetched_at": "2026-12-18T11:04:51Z",
+  "sha256": "e28c7127a895adf39f2b7f443ecd9de88b3e7cb4a4dfbf1a0028fcf05a68a377",
+  "bytes": 137472,
+  "published_sha256": "b5a1844fc58b0f60030e16df8825fe48f6c925b63601eba734293641c6cd1db1",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 137472 bytes and stays in the run cache"
+}

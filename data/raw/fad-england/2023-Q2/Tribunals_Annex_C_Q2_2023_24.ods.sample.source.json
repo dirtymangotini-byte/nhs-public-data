@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-tribunals-statistics",
+  "period": "2023 Q2",
+  "url": "https://assets.publishing.service.gov.uk/media/65799fcc095987001295dfb9/Tribunals_Annex_C_Q2_2023_24.ods",
+  "fetched_at": "2026-12-18T17:33:32Z",
+  "sha256": "744c78825337662b7fde6d1f96b57ad278cd5e82bb79ec55cfa2067cc05ccfb3",
+  "bytes": 586635,
+  "published_sha256": "fc776d91bfb30320053ca43f681c8db82597ba634fe9eed0628a6402b411274c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 586635 bytes and stays in the run cache"
+}

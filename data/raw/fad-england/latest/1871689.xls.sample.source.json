@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-english-indices-of-deprivation",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/5a79949aed915d0422069858/1871689.xls",
+  "fetched_at": "2026-12-18T17:29:41Z",
+  "sha256": "4032dcbefd8a1b342a7929ed233eb7dc785a17e0b7fdae8e6c824349290a13bb",
+  "bytes": 109568,
+  "published_sha256": "8167c908e039612964b1804c3122b4a68399bedcff0ddbb4908a4728195ac736",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 109568 bytes and stays in the run cache"
+}

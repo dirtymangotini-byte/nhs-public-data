@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "publications",
+  "period": "latest",
+  "url": "https://leicesterleicestershireandrutland.icb.nhs.uk/wp-content/uploads/2024/10/4-LLRICB-25K-Pmts-July-2425.xlsx",
+  "fetched_at": "2026-12-18T17:15:12Z",
+  "sha256": "130d2668000736190bc0f0ccf21d71e4925c800777de23a6789e67a5bdfad6c2",
+  "bytes": 120039,
+  "published_sha256": "81a953ec254eede993c077a5c776466c6abb703b3468681a78faeb1b16b05a50",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 120039 bytes and stays in the run cache"
+}

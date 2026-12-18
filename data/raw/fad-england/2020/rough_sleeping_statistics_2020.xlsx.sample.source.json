@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-homelessness-statistics",
+  "period": "2020",
+  "url": "https://assets.publishing.service.gov.uk/media/6038dae88fa8f50495bda321/rough_sleeping_statistics_2020.xlsx",
+  "fetched_at": "2026-12-18T17:18:51Z",
+  "sha256": "35b0ad8004c07d2d35d13c0b8743f27ab96f350bc0d829b34b25a59d6112a3ee",
+  "bytes": 278979,
+  "published_sha256": "1f151d639e45ec13692dd5db26f7309fcabf98a72e9920410c2313a818185d0c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 278979 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "data-and-information-data-collections-and-data-sets-data-sets-maternity-services-data-set-tools-and-guidance",
+  "period": "latest",
+  "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/datasets/maternity-services/sblcbv3-msds-v.2.0-technical-glossary.xlsx",
+  "fetched_at": "2026-12-18T17:06:26Z",
+  "sha256": "1c9e74a030edd5b681fd6e38d38878dc153028cb20839b5761ef02bb364f090f",
+  "bytes": 85649,
+  "published_sha256": "e12fe967cc2e170add5c317e7870b204cefedf092218d33863c15f823524a049",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 85649 bytes and stays in the run cache"
+}

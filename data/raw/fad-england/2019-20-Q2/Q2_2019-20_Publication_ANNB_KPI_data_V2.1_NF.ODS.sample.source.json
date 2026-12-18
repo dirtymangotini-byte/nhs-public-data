@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-nhs-population-screening-programmes-kpi-reports",
+  "period": "2019-20 Q2",
+  "url": "https://assets.publishing.service.gov.uk/media/5f60860fd3bf7f7231ac64c6/Q2_2019-20_Publication_ANNB_KPI_data_V2.1_NF.ODS",
+  "fetched_at": "2026-12-18T16:55:25Z",
+  "sha256": "99f6fe1660b466e85912f18ee53686d7dcbc15a1797bd6387bfcda314e74a313",
+  "bytes": 297456,
+  "published_sha256": "dab000d8abc6ac5309e867df17c585b6bca9ea041b1655198bb26c4b6342e895",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 297456 bytes and stays in the run cache"
+}

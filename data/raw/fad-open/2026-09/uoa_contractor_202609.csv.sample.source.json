@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "dataset-english-contractor-monthly-orthodontic-activity",
+  "period": "2026-09",
+  "url": "https://opendata.nhsbsa.net/dataset/699c9dda-e3e9-48ae-adb2-ff7fb4f9c027/resource/36573d6f-5e02-4c2a-8245-4f900e38102e/download/uoa_contractor_202609.csv",
+  "fetched_at": "2026-12-18T17:08:16Z",
+  "sha256": "969277fb6d70abd6a22c41e565a09f3119d36cb5289a890dcf866c48901f1cb0",
+  "bytes": 103893,
+  "published_sha256": "f2a7545d9c95feb4f083b30de6c650573a0f630e7c8b203938e44bda14df2ff2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 103893 bytes and stays in the run cache"
+}

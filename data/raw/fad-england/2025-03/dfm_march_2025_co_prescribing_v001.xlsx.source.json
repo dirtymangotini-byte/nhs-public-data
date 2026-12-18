@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dependency-forming-medicines-england",
+  "period": "2025-03",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dfm/dfm_march_2025_co_prescribing_v001.xlsx",
+  "fetched_at": "2026-12-18T18:00:21Z",
+  "sha256": "8bcf556653e633c40651f4dcce1c22e1e8c5e53ec38ae3189e91fb99d6d3f5c5",
+  "bytes": 60030,
+  "published_sha256": "8bcf556653e633c40651f4dcce1c22e1e8c5e53ec38ae3189e91fb99d6d3f5c5",
+  "published_bytes": 60030,
+  "kind": "original",
+  "note": "full original file"
+}

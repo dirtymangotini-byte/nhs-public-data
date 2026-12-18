@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "practice-support-resources-marac-meetings-latest-marac-data",
+  "period": "2021-22",
+  "url": "https://safelives.org.uk/wp-content/uploads/2023/12/Marac-data-2021-2022-for-publication.xls",
+  "fetched_at": "2026-12-18T16:35:09Z",
+  "sha256": "d2b4e0f7bf2f5acd9b9ae58d7e43958c38fccb293ef90ead55e02ff9c90b9258",
+  "bytes": 110592,
+  "published_sha256": "73b69964651eaeba7b00139e843c9ad4eaf868ec887b6b76e2638a0e37de00bc",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 110592 bytes and stays in the run cache"
+}

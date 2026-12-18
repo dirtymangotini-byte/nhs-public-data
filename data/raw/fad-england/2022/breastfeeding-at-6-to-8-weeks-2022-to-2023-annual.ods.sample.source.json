@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-breastfeeding-statistics",
+  "period": "2022",
+  "url": "https://assets.publishing.service.gov.uk/media/66ab4fd3ce1fd0da7b59314c/breastfeeding-at-6-to-8-weeks-2022-to-2023-annual.ods",
+  "fetched_at": "2026-12-18T17:38:36Z",
+  "sha256": "ce2cd2497db3b6364e2ce7f57ffcc6c3d9c03d32cf07ba41bb478348153f4f48",
+  "bytes": 162486,
+  "published_sha256": "f9ecd4ca1517aa14d8d672bc3bfac581d145c01f35a2f23a7c3551700b462b75",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 162486 bytes and stays in the run cache"
+}

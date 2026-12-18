@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-oral-health",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/68adb8ce969253904d155844/fluoride_content_of_toothpastes.xlsx",
+  "fetched_at": "2026-12-18T16:46:59Z",
+  "sha256": "ac76b1d9a5c5a3da61fd49936c48efdc54ddb4f45c0ad26c5477c82eb6edfaa9",
+  "bytes": 667311,
+  "published_sha256": "c303d97acebbd3e1d9de3a4e85400182e42ee259629fd7c6e3febef6dc701eb0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 667311 bytes and stays in the run cache"
+}

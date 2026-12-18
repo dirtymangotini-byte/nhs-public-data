@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "publications-expenditure-over-25000",
+  "period": "2025-10",
+  "url": "https://www.southwestlondon.icb.nhs.uk/wp-content/uploads/2026/01/NHS-South-West-London-expenditure-over-25k-October-2025.xlsx",
+  "fetched_at": "2026-12-18T17:18:35Z",
+  "sha256": "35647f1bcc916a9eb59be9bce522733a6002b49731c92f0c7700cf1074e780e5",
+  "bytes": 71079,
+  "published_sha256": "2ab01c0ad9dead2ae30b1668413f3868cf1b078c55d8c15756a975fab5fc8875",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 71079 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-clinicalcommissioninggroupmidyearpopulationestimates",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates/mid2022revisednov2025tomid2024integratedcareboards2024geography/sapeicb20222024.xlsx",
+  "fetched_at": "2026-12-18T20:23:36Z",
+  "sha256": "33fcc270cade39efe1f5cd6de7a9a478af959eac45898ee8efc21dc0e896501c",
+  "bytes": 402295,
+  "published_sha256": "44213699588caa69d720b55d97c0143fe04f7467f07639257ecd323ce21b77c2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 402295 bytes and stays in the run cache"
+}

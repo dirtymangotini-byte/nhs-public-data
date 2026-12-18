@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-child-and-maternal-health-statistics",
+  "period": "2016",
+  "url": "https://assets.publishing.service.gov.uk/media/6b0569b62d7ef1f7d8ab6173/csds-supporting-indicators-2016-to-2026.ods",
+  "fetched_at": "2026-12-18T17:39:44Z",
+  "sha256": "eb2632aaa974955d5f895d13401833ea43061d507cef46a347fc606df2bf6652",
+  "bytes": 417881,
+  "published_sha256": "d77da3a3dc555eb1c97651e122695b4f3eb1ee0c4c488a032d0669e84c7eaf2b",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 417881 bytes and stays in the run cache"
+}

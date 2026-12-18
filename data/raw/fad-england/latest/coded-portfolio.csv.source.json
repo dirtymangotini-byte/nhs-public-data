@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "explore-dataset-coded-portfolio-information",
+  "period": "latest",
+  "url": "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/coded-portfolio/exports/csv?delimiter=%2C",
+  "fetched_at": "2026-12-18T20:13:29Z",
+  "sha256": "495aee24d26f8f749876e4b79eed8174f3b75a78e493f25b7916933be9658187",
+  "bytes": 45931,
+  "published_sha256": "495aee24d26f8f749876e4b79eed8174f3b75a78e493f25b7916933be9658187",
+  "published_bytes": 45931,
+  "kind": "original",
+  "note": "full original file"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-energy-consumption-in-the-uk",
+  "period": "2026",
+  "url": "https://assets.publishing.service.gov.uk/media/6aac067444ec1aa417346c38/ECUK_2026_End_Use_tables.xlsx",
+  "fetched_at": "2026-12-18T16:31:23Z",
+  "sha256": "c2b5723055960875a1bcc383d35a1bc088ba04f90f0fa107a853fdfe6175f122",
+  "bytes": 612263,
+  "published_sha256": "107cc52c10f0ff869893c5f1fc734ffa37bc67531d076ea67c9ed84313f6d258",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 612263 bytes and stays in the run cache"
+}

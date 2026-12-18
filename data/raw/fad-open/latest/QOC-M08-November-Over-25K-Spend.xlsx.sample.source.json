@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-us-how-we-are-run-publications-2",
+  "period": "latest",
+  "url": "https://www.shropshiretelfordandwrekin.nhs.uk/wp-content/uploads/QOC-M08-November-Over-25K-Spend.xlsx",
+  "fetched_at": "2026-12-18T17:16:59Z",
+  "sha256": "6caa8f5b57d2e45ca2de20736367451756ced48814f4c883eacc95d02705cfa5",
+  "bytes": 97712,
+  "published_sha256": "ce98d2c5bab217ff85a99622e7b04f4c1556a234ee0190ae159e833e5d4b81ff",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 97712 bytes and stays in the run cache"
+}

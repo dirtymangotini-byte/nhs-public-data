@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "latest-publications-reports-spending-reports",
+  "period": "2022-12",
+  "url": "https://www.cheshireandmerseyside.nhs.uk/media/v1vdrv0s/nhs-cheshire-merseyside-expenditure-greater-than-25k-december-2022.xlsx",
+  "fetched_at": "2026-12-18T17:09:57Z",
+  "sha256": "a277beae59ad103be156339b3ae5d49c426c1f8db3929acfd001b13f5a94e874",
+  "bytes": 108064,
+  "published_sha256": "f9a85a5048130ab41ee650c0bd48d478a8cde27cd154f38f1475931559ca2c5f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 108064 bytes and stays in the run cache"
+}

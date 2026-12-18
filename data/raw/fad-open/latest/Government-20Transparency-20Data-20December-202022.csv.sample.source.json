@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "our-organisation-financial-transparency",
+  "period": "latest",
+  "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20December%202022.csv",
+  "fetched_at": "2026-12-18T17:32:38Z",
+  "sha256": "daa83574e4e4d2c894844da45bec0a1d470dbeb66e856a648d082b049757a1b5",
+  "bytes": 61568,
+  "published_sha256": "4116a9fd3762c40c01b18699d0693726d4981978d54bf39b87a76eae70dd394d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 61568 bytes and stays in the run cache"
+}

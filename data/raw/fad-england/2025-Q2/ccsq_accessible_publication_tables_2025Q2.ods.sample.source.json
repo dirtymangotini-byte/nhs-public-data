@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-criminal-court-statistics",
+  "period": "2025 Q2",
+  "url": "https://assets.publishing.service.gov.uk/media/68dbc492c487360cc70c9f45/ccsq_accessible_publication_tables_2025Q2.ods",
+  "fetched_at": "2026-12-18T16:44:32Z",
+  "sha256": "dbc19fb8a20355b5de99d2735161e2c4eee839b21b65919c5d6d87818f667cc3",
+  "bytes": 306425,
+  "published_sha256": "a4fbc4d14171dbb9a7ad3d3031d0dea3608a0017967ad332c51ffa1881243155",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 306425 bytes and stays in the run cache"
+}

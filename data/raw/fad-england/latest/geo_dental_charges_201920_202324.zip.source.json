@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_dental_charges_201920_202324.zip",
+  "fetched_at": "2026-12-18T17:35:51Z",
+  "sha256": "2a8e27dafa6b75c0fc3565724ecd6997b0bbbc92a93f8a74b3f6d356c4171c1f",
+  "bytes": 123538,
+  "published_sha256": "2a8e27dafa6b75c0fc3565724ecd6997b0bbbc92a93f8a74b3f6d356c4171c1f",
+  "published_bytes": 123538,
+  "kind": "original",
+  "note": "full original file"
+}

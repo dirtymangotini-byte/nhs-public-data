@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-us-who-we-are-our-corporate-information-how-we-spend-expenditure-over-25000",
+  "period": "latest",
+  "url": "https://www.gosh.nhs.uk/documents/15984/Publication_Of_Spend_Over_25000_February_dyH3kg1.xls",
+  "fetched_at": "2026-12-18T17:26:19Z",
+  "sha256": "2fd630ab156b0fa3a2c1e7c8bdd4b402af694a2037c3372a85d0f884a1435d30",
+  "bytes": 67072,
+  "published_sha256": "faf8bf856eeab38ac0c9719a59d230d21a1211ea590363aa658e714e1e347f9d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 67072 bytes and stays in the run cache"
+}

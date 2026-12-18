@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-prison-population-statistics",
+  "period": "2010-03",
+  "url": "https://assets.publishing.service.gov.uk/media/5a75983240f0b67b3d5c7b72/mar10-monthly-tables.xls",
+  "fetched_at": "2026-12-18T17:53:43Z",
+  "sha256": "d1f983cfbf8e51ae2ab23d56ad0ce62fa3af89df1456ab0302018280d143f962",
+  "bytes": 185856,
+  "published_sha256": "1f8f6fedfac2c4c720d4a52174a5f5d4647528e390ae3e85e09700ec855afba2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 185856 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-livebirths-datasets-birthsummarytables",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsummarytables/2009/birthsummarytable_tcm77-229596.xls",
+  "fetched_at": "2026-12-18T19:48:44Z",
+  "sha256": "c19e88c211f6d539e3e8faaa07f2d6b4730117e9d41b89061825398720f73036",
+  "bytes": 151552,
+  "published_sha256": "2e59a399f32929a1469ec156453cda21f1312c097cf541cc8d765a106e9ad8d2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 151552 bytes and stays in the run cache"
+}

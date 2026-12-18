@@ -1,0 +1,18 @@
+Entity,Pay date,Expense Type,Expenses Area,Supplier(T),Transaction Number, Amount ,Description
+CMA,31/12/2025,Subscriptions,Know-How,Mergermarket Limited,20055212,"26,372.24",Subscriptions
+CMA,29/12/2025,Accommodation,Centrally Managed,Clarity Travel Limited,20055336,"25,944.69",Accommodation
+CMA,29/12/2025,Air Fare,Centrally Managed,Clarity Travel Limited,20055336,"1,741.96",Air Fare
+CMA,29/12/2025,Rail Travel,Centrally Managed,Clarity Travel Limited,20055336,"5,112.90",Rail Travel
+CMA,29/12/2025,Taxi,Centrally Managed,Clarity Travel Limited,20055336,686.46,Taxi
+CMA,29/12/2025,Market Research Services,Mergers,DJS Research Limited,20055328,"26,937.00",Market Research Services
+CMA,29/12/2025,Refurbishment Fee,Property Transformation,Overbury Plc,20055329,"55,467.78",Refurbishment Fee
+CMA,29/12/2025,IT Storage and Hosting,"Data, Technology and Insight (DTI)",Phoenix Software Limited,20055286,"125,603.04",IT Storage and Hosting
+CMA,22/12/2025,Technical Consultancy ,Markets,Blue Marble Research Limited,20055269,"28,557.60",Technical Consultancy 
+CMA,22/12/2025,Property Transformation,Facilities Management,EMCOR Group (UK) Plc,20055299,"144,613.80",Property Transformation
+CMA,22/12/2025,Consultancy Fees,"Data, Technology and Insight (DTI)",PA Consulting Services Limited,20055308,"174,096.00",Consultancy Fees
+CMA,17/12/2025,Refurbishment Fee,Property Transformation,Overbury Plc,20055105,"61,987.33",Refurbishment Fee
+CMA,17/12/2025,Technical Consultancy ,Microeconomic Unit,Telectica Limited,20055264,"42,042.00",Technical Consultancy 
+CMA,08/12/2025,Licences Fees,"Data, Technology and Insight (DTI)",Capricorn Ventis Limited,20055196,"40,660.92",Licences Fees
+CMA,08/12/2025,Market Research Services,Economists,DJS Research Limited,20055206,"43,200.00",Market Research Services
+CMA,08/12/2025,Market Research Services,Digital Markets Unit,Thinks Insight and Strategy (Britain Thinks) Limited,20055162,"29,905.50",Market Research Services
+CMA,04/12/2025,IT Professional Services,Enterprise Resource Planning,Cadence Innova Limited,20055147,"26,400.00",IT Professional Services

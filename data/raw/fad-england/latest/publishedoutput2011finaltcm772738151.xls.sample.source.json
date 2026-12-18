@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-deaths-datasets-monthlyfiguresondeathsregisteredbyareaofusualresidence",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2011/publishedoutput2011finaltcm772738151.xls",
+  "fetched_at": "2026-12-18T20:20:49Z",
+  "sha256": "475befd0bcb0c239f1f90d1e5f9a3b1d614a63c616f2405356c1a062f75645ca",
+  "bytes": 168448,
+  "published_sha256": "d89bb1962022c450681ec2f441bb63428f4e0638006e7bb0133fe7182452c720",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 168448 bytes and stays in the run cache"
+}

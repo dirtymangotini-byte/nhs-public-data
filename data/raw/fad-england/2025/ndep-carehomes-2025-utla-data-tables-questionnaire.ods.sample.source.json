@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-oral-health",
+  "period": "2025",
+  "url": "https://assets.publishing.service.gov.uk/media/6b117f09fa2e7c5afc3d190d/ndep-carehomes-2025-utla-data-tables-questionnaire.ods",
+  "fetched_at": "2026-12-18T16:45:51Z",
+  "sha256": "98e15093950c2d6489b1e655c2b58981c75874e9ea7238f1a8e42a2a5464bd79",
+  "bytes": 319662,
+  "published_sha256": "9b0e89c1c0fa32b6a4baed16b3992eb7a0915fee8a280ca6ad69d492e5038bcf",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 319662 bytes and stays in the run cache"
+}

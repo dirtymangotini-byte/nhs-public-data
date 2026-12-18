@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-statistical-data-sets-immigration-system-statistics-data-tables",
+  "period": "2026-09",
+  "url": "https://assets.publishing.service.gov.uk/media/6afd7de6f24e0dfc46aa7f74/eu-settlement-scheme-local-authority-tables-sep-2026.ods",
+  "fetched_at": "2026-12-18T16:35:02Z",
+  "sha256": "085d172456de27171b58c67f132e8badb5badd9879d68d4f569d7ab5548853a1",
+  "bytes": 200249,
+  "published_sha256": "0e59b123c89f389e62e486b756c92336c7b91ba73d8e862f5e5be63c11c1c560",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 200249 bytes and stays in the run cache"
+}

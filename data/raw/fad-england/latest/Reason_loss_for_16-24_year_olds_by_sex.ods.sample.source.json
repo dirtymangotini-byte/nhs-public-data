@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-collections-homelessness-statistics",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/691b745c5a253e2c40d7063e/Reason_loss_for_16-24_year_olds_by_sex.ods",
+  "fetched_at": "2026-12-18T17:21:02Z",
+  "sha256": "fd510697c06355de018b48bff79fba7aac11ed2f8638296a155c6b3c25735b8b",
+  "bytes": 415816,
+  "published_sha256": "9a14ca656eafa6d2fd88d082fb12705f2ff6f0c14914c73d5000799626b4af95",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 415816 bytes and stays in the run cache"
+}

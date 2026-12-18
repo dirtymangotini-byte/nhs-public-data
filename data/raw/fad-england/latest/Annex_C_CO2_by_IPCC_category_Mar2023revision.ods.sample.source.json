@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "government-publications-energy-and-emissions-projections-2021-to-2040",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/640af26f8fa8f5560f2ebd8d/Annex_C_CO2_by_IPCC_category_Mar2023revision.ods",
+  "fetched_at": "2026-12-18T16:48:33Z",
+  "sha256": "83a7bb50f428bc28061926489a3d352ae032714cb7d4f022a98eff19541ffe4d",
+  "bytes": 426385,
+  "published_sha256": "8453790774b142a565c3a98d4d2e052cbe123cc04e35d666e9a365d063737107",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 426385 bytes and stays in the run cache"
+}

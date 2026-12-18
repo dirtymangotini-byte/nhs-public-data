@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_contract_national_overview_25_26_v001.xlsx",
+  "fetched_at": "2026-12-18T17:37:05Z",
+  "sha256": "0fd61c00b4c9227b8a05d3a47a319b937325c8456634123347bc5b1dc27b3987",
+  "bytes": 243274,
+  "published_sha256": "d72c787bb13d2b851f1a21f796c0db6a666d8bd2653590fcb14358365ab7ef8d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 243274 bytes and stays in the run cache"
+}
