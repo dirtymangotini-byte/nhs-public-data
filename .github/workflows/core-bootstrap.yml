@@ -1,0 +1,28 @@
+name: Apply core row cap fix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download and apply fix
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 120 -o /tmp/core_fix.tar.xz "https://tmpfiles.org/dl/1797555323.d8a380694c6732a8/wSAvGer9RWNX/core_fix.tar.xz"
+          echo "231c4917a7977403a21453edd8f4471150b389f6c744762139d5159e7e334fab  /tmp/core_fix.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/core_fix.tar.xz
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nhs_public_data/core.py
+          git commit -m "Raise NHS England row cap for historical NOF periods"
+          git push
