@@ -76054,7 +76054,7 @@
             "per-page file cap reached"
           ],
           "error": null,
-          "_oversize": 5
+          "_oversize": 10
         },
         {
           "url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
@@ -76916,7 +76916,7 @@
           ],
           "notes": [],
           "error": null,
-          "_oversize": 3
+          "_oversize": 6
         },
         {
           "url": "https://explore-education-statistics.service.gov.uk/find-statistics/characteristics-of-children-in-need",
@@ -77066,7 +77066,7 @@
           ],
           "notes": [],
           "error": null,
-          "_oversize": 2
+          "_oversize": 4
         },
         {
           "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/infantmortalitybirthcohorttablesinenglandandwales",
@@ -78042,7 +78042,7 @@
             "per-page file cap reached"
           ],
           "error": null,
-          "_oversize": 3
+          "_oversize": 6
         },
         {
           "url": "https://www.ncpes.co.uk/current-results",
@@ -83723,7 +83723,7 @@
             "per-page file cap reached"
           ],
           "error": null,
-          "_oversize": 3
+          "_oversize": 6
         },
         {
           "url": "https://www.england.nhs.uk/long-read/cam-flow-chart-2025-26-accompanying-guidance/#appendix-h-pseudo-postcodes-for-eu-member-states-and-other-states-with-similar-arrangements-starred",
@@ -84567,7 +84567,7 @@
           ],
           "notes": [],
           "error": null,
-          "_oversize": 1
+          "_oversize": 2
         },
         {
           "url": "http://www.ons.gov.uk/ons/rel/ness/local-enterprise-partnership-profiles/index.html",
@@ -115173,8 +115173,8 @@
     "england_health_entries": 3359,
     "covered_entries": 1940,
     "covered_active": 1940,
-    "collected_now": 2,
-    "already_held": 1938,
+    "collected_now": 849,
+    "already_held": 1091,
     "no_data_found": 700,
     "too_big": 24,
     "open": 452,
@@ -115525,6 +115525,6 @@
         "source": "fad-england"
       }
     ],
-    "rows_added_new_datasets": 0
+    "rows_added_new_datasets": 29970366
   }
 }
