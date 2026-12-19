@@ -22,8 +22,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          printf '%s\n\n%s\n\n%s\n' "Build seven more NOF metrics and record unbuilt evidence" "Add NETS, CQC survey, combined finance and published-flag segment derivations; record three published flags with no base data and one-line evidence for the remaining 29 unbuilt metrics." "🤖 Generated with Freebuff
-
-Co-Authored-By: Freebuff <noreply@freebuff.com>" > /tmp/nofpatch/msg.txt
+          printf '%s\n' "Build seven more NOF metrics and record unbuilt evidence" "" "Add NETS, CQC survey, combined finance and published-flag segment derivations; record three published flags with no base data and one-line evidence for the remaining 29 unbuilt metrics." "" "🤖 Generated with Freebuff" "" "Co-Authored-By: Freebuff <noreply@freebuff.com>" > /tmp/nofpatch/msg.txt
           git commit -F /tmp/nofpatch/msg.txt
           git push origin main
