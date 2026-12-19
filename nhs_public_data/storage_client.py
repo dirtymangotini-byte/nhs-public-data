@@ -84,18 +84,25 @@ class GitHubReleaseClient:
             return response
         raise StorageError(f"GitHub API {method} {url} did not return a response")
 
-    def ensure_release(self, tag: str, title: str | None = None, body: str | None = None) -> dict[str, Any]:
+    def find_release(self, tag: str) -> dict[str, Any] | None:
+        """Return a release by tag, or None when the tag has no release."""
         encoded = quote(tag, safe="")
-        for attempt in range(1, 5):
-            response = self._request("GET", f"{self.api_url}/repos/{self.repository}/releases/tags/{encoded}")
-            if response.status_code == 200:
-                return response.json()
-            if response.status_code != 404:
-                detail = response.text[:300]
-                status = response.status_code
-                response.close()
-                raise StorageError(f"could not read release {tag}: HTTP {status}: {detail}")
+        response = self._request("GET", f"{self.api_url}/repos/{self.repository}/releases/tags/{encoded}")
+        if response.status_code == 200:
+            return response.json()
+        if response.status_code == 404:
             response.close()
+            return None
+        detail = response.text[:300]
+        status = response.status_code
+        response.close()
+        raise StorageError(f"could not read release {tag}: HTTP {status}: {detail}")
+
+    def ensure_release(self, tag: str, title: str | None = None, body: str | None = None) -> dict[str, Any]:
+        for attempt in range(1, 5):
+            existing = self.find_release(tag)
+            if existing is not None:
+                return existing
             payload = {
                 "tag_name": tag,
                 "name": title or tag,
@@ -212,13 +219,13 @@ class GitHubReleaseClient:
                 self.list_assets(release_id)
                 existing = self._assets[release_id].get(name)
                 if existing and int(existing.get("size") or -1) == size:
-                    existing_digest = str(existing.get("digest") or "")
-                    if not existing_digest or existing_digest == f"sha256:{digest}":
+                    if not existing.get("digest") or existing.get("digest") == f"sha256:{digest}":
                         return existing
                 raise StorageError(f"GitHub rejected asset {name}: HTTP 422")
             if response.status_code in (429, 500, 502, 503, 504) or response.status_code == 403:
                 last_error = f"HTTP {response.status_code}: {response.text[:200]}"
                 retry_after = response.headers.get("Retry-After")
+                status = response.status_code
                 response.close()
                 try:
                     wait = float(retry_after) if retry_after else min(120, 5 * attempt)

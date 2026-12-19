@@ -5,11 +5,6 @@ from __future__ import annotations
 import argparse
 
 
-def _add_common(parser: argparse.ArgumentParser) -> None:
-    parser.add_argument("--repository", default=None)
-    parser.add_argument("--token", default=None)
-
-
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="python -m nhs_public_data.storage_cli",
@@ -62,4 +57,20 @@ def build_parser() -> argparse.ArgumentParser:
     store_chunk.add_argument("--cache-dir", default=".cache/bigdownloads")
     store_chunk.add_argument("--release-tag", required=True)
     store_chunk.add_argument("--storage-index", default=None)
+
+    build_month = subparsers.add_parser(
+        "build-month",
+        help="build the complete month-YYYY-MM snapshot release after publish",
+    )
+    _add_common(build_month)
+    build_month.add_argument("--out-dir", default="data")
+    build_month.add_argument("--month", default=None, help="month YYYY-MM (default: current UTC month)")
+    build_month.add_argument("--api-url", default=None, help="GitHub API base URL (for mirrors/tests)")
+    build_month.add_argument("--if-missing", action="store_true", help="skip when the month release already exists")
+    build_month.add_argument("--replace", action="store_true", help="replace an existing month release and stale assets")
     return parser
+
+
+def _add_common(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--repository", default=None)
+    parser.add_argument("--token", default=None)
