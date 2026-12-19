@@ -56,7 +56,13 @@ def migrate_raw_artifact(
     raw_out: list[dict[str, Any]] = []
     release: dict[str, Any] | None = None
     try:
-        with zipfile.ZipFile(RemoteRangeFile(zip_url, headers=headers)) as archive:
+        with zipfile.ZipFile(
+            RemoteRangeFile(
+                zip_url,
+                headers=headers,
+                url_refresh=lambda: resolve_artifact_zip_url(artifact, token),
+            )
+        ) as archive:
             names = set(archive.namelist())
             meta_names = sorted(name for name in names if name.endswith(".meta.json"))
             log(f"{artifact_name}: {len(meta_names)} cached raw original(s) in artifact")
@@ -66,7 +72,7 @@ def migrate_raw_artifact(
                     continue
                 try:
                     meta = json.loads(archive.read(meta_name).decode("utf-8"))
-                except Exception as error:
+                except Exception as error:  # noqa: BLE001 - one bad sidecar must not stop the rest
                     log(f"{artifact_name}: skipped {meta_name}: {error}")
                     continue
                 sha = str(meta.get("sha256") or "")
