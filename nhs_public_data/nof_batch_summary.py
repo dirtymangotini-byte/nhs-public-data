@@ -243,6 +243,34 @@ _add_definition(
     rule_source_url=f"{REPO_URL}/blob/{REPO_COMMIT}/src/processing/definitions/scoring_rules.py",
     tolerance_note="Integer segment 1-4; exact match required (difference 1 is a mismatch).",
 )
+_add_definition(
+    "OF5000",
+    formula=(
+        "Adjusted segment: cap the published OF5003 unadjusted segment at 3 when it is "
+        "segment 1 or 2 and the published financial override flag OF5004 is 1; otherwise "
+        "keep OF5003. Matches create_adjusted_segment_score in the public 2025/26 code."
+    ),
+    numerator="Derived OF5003 unadjusted segment and published OF5004 financial override flag",
+    denominator="Segment cap logic (segments 1-2 with flag 1 become segment 3)",
+    unit="segment",
+    period_mapping=_ADD_2025,
+    rule_source_url=f"{REPO_URL}/blob/{REPO_COMMIT}/src/processing/definitions/scoring_rules.py",
+    tolerance_note="Integer segment 1-5; exact match required.",
+)
+_add_definition(
+    "OF5005",
+    formula=(
+        "Final segment score override: equals derived adjusted segment OF5000, set to "
+        "segment 5 where the published Recovery Support Programme flag OF5007 is 1. "
+        "Matches the public 2025/26 scoring repository rule."
+    ),
+    numerator="Derived OF5000 adjusted segment and published OF5007 RSP flag",
+    denominator="Segment override logic (flag 1 becomes segment 5)",
+    unit="segment",
+    period_mapping="Published 2025/26 quarters: Q1 2025/26 to Q2 2025/26 (the published NOF trust CSV has no OF5005 rows for Q3-Q4).",
+    rule_source_url=f"{REPO_URL}/blob/{REPO_COMMIT}/src/processing/definitions/scoring_rules.py",
+    tolerance_note="Integer segment 1-5; exact match required.",
+)
 
 for _domain_id, _spec in DOMAINS_26.items():
     _seg_id = str(_spec["segment"])
@@ -319,6 +347,20 @@ _add_definition(
     rule_source_url=MANUAL_URL,
     tolerance_note="Integer segment 1-4; boundary differences caused by published 2dp component rounding are kept as findings.",
 )
+_add_definition(
+    "OF5200",
+    formula=(
+        "2026/27 adjusted segment: cap the published OF5203 unadjusted segment at 3 "
+        "when it is segment 1 or 2 and the published 2026/27 financial override flag "
+        "OF5204 is 1; otherwise keep OF5203."
+    ),
+    numerator="Derived OF5203 unadjusted segment and published OF5204 financial override flag",
+    denominator="Segment cap logic (segments 1-2 with flag 1 become segment 3)",
+    unit="segment",
+    period_mapping=_ADD_2026,
+    rule_source_url=MANUAL_URL,
+    tolerance_note="Integer segment 1-4; exact match required.",
+)
 
 # Metrics whose required pre-supplied flag inputs are not public.
 _UNBUILT_REASON_BASE = (
@@ -330,7 +372,8 @@ _UNBUILT: dict[str, dict[str, object]] = {
     "OF5004": {
         "formula": "Financial override flag (1 when the trust is in financial deficit; pre-supplied NHS England input).",
         "missing": (
-            "The financial override flag is a pre-supplied NOF input in the public "
+            "Published flag, no base data: "
+                        "The financial override flag is a pre-supplied NOF input in the public "
             "scoring code (pre_processing.py keeps OF5004 as an input value); the "
             "technical annex states finance plan/variance returns are not currently "
             "published. No public trust-level source for the flag or the underlying "
@@ -341,47 +384,23 @@ _UNBUILT: dict[str, dict[str, object]] = {
     "OF5007": {
         "formula": "Recovery Support Programme flag (1 if the organisation is in the Recovery Support Programme; pre-supplied NHS England input).",
         "missing": (
-            "The public scoring code treats OF5007 as a pre-supplied input and the "
+            "Published flag, no base data: "
+                        "The public scoring code treats OF5007 as a pre-supplied input and the "
             "RSP override step is commented out; no public dated trust-level RSP "
             "flag file was found for the 2025/26 quarters."
         ),
         "pages": [f"{REPO_URL}/blob/{REPO_COMMIT}/parameters.py", ANNEX_URL],
     },
-    "OF5005": {
-        "formula": "Final segment score override: equals adjusted segment OF5000, set to 5 where the RSP flag OF5007 is 1.",
-        "missing": (
-            "Needs adjusted segment OF5000 (which needs pre-supplied financial "
-            "override flag OF5004) and pre-supplied RSP flag OF5007; neither public "
-            "flag input was found."
-        ),
-        "pages": [f"{REPO_URL}/blob/{REPO_COMMIT}/src/processing/definitions/scoring_rules.py", ANNEX_URL],
-    },
-    "OF5000": {
-        "formula": "Adjusted segment: OF5003 unadjusted segment capped at 3 when segments 1-2 and financial override flag OF5004 is 1.",
-        "missing": (
-            "Needs the pre-supplied financial override flag OF5004; the flag is not "
-            "derivable from published component scores and the underlying finance "
-            "returns are not published."
-        ),
-        "pages": [f"{REPO_URL}/blob/{REPO_COMMIT}/src/processing/definitions/scoring_rules.py", ANNEX_URL],
-    },
     "OF5204": {
         "formula": "2026/27 financial override flag (pre-supplied NHS England input; 1 for financial deficit).",
         "missing": (
-            "No public source for the 2026/27 pre-supplied financial override flag; "
+            "Published flag, no base data: "
+                        "No public source for the 2026/27 pre-supplied financial override flag; "
             "the 2026/27 technical annex (which would define the flag and finance "
             "inputs) is not published, and finance plan/variance returns are not "
             "currently published."
         ),
         "pages": [MANUAL_URL, ANNEX_URL, f"{REPO_URL}/blob/{REPO_COMMIT}/parameters.py"],
-    },
-    "OF5200": {
-        "formula": "2026/27 adjusted segment: unadjusted segment OF5203 capped at 3 for segments 1-2 where 2026/27 financial override flag OF5204 is 1.",
-        "missing": (
-            "Needs the pre-supplied 2026/27 financial override flag OF5204; no public "
-            "source for that flag or the underlying finance returns was found."
-        ),
-        "pages": [MANUAL_URL, ANNEX_URL],
     },
 }
 for _mid, _item in _UNBUILT.items():
@@ -399,7 +418,12 @@ for _mid, _item in _UNBUILT.items():
         "tolerance_note": _note,
     }
 BATCH_UNBUILT: dict[str, str] = {
-    mid: _UNBUILT_REASON_BASE + str(item["missing"]) for mid, item in _UNBUILT.items()
+    mid: (
+        ("Published flag, no base data. " if mid in ("OF5004", "OF5007", "OF5204") else "")
+        + _UNBUILT_REASON_BASE
+        + str(item["missing"])
+    )
+    for mid, item in _UNBUILT.items()
 }
 
 
@@ -805,9 +829,11 @@ def _derive_2025_period(
             round_dp=2,
         )
         pub_seg = pub_period.get("OF5003") or {}
+        of5003_values: dict[str, tuple[float, list[str], list[dict[str, object]]]] = {}
         if pub_seg:
             seg_values = _quartile_assignments({code: item[0] for code, item in avg_values.items()})
             seg_tuples = {}
+            of5003_values = seg_tuples
             for code, val in seg_values.items():
                 _, used, src_rows = avg_values.get(code, (val, [], []))
                 seg_tuples[code] = (val, ["OF5002"], src_rows)
@@ -837,6 +863,86 @@ def _derive_2025_period(
                 extra_dims={"input_metric": "OF5002"},
             )
 
+    # Adjusted segment OF5000 and final override OF5005 use the published flags
+    # OF5004 and OF5007 from the NOF trust CSV as supplied inputs.
+    pub_adj = pub_period.get("OF5000") or {}
+    of5000_values: dict[str, tuple[float, list[str], list[dict[str, object]]]] = {}
+    flags_5004 = period_rows.get("OF5004") or {}
+    base_5003_rows = period_rows.get("OF5003") or {}
+    if pub_adj and base_5003_rows and flags_5004:
+        for code, base_row in base_5003_rows.items():
+            flag_row = flags_5004.get(code)
+            if flag_row is None or base_row.get("value") is None or flag_row.get("value") is None:
+                continue
+            base_value = float(base_row.get("value"))  # type: ignore[arg-type]
+            flag_value = float(flag_row.get("value"))  # type: ignore[arg-type]
+            adjusted = 3.0 if round(base_value) in (1, 2) and round(flag_value) == 1 else base_value
+            of5000_values[code] = (adjusted, ["OF5003", "OF5004"], [base_row, flag_row])
+        _emit_metric(
+            nd=nd,
+            out_rows=out_rows,
+            out_comps=out_comps,
+            periods=periods,
+            period=period,
+            reporting_date=_reporting_date(pub_adj),
+            metric_id="OF5000",
+            values=of5000_values,
+            pub_rows=pub_adj,
+            definition=BATCH_DEFINITIONS["OF5000"],
+            description=str(
+                definitions.get("OF5000", {}).get("Description", "")
+                or (next(iter(pub_adj.values())).get("dims") or {}).get("Metric_description", "")
+                or ""
+            ),
+            input_basis=(
+                "published OF5003 unadjusted segment plus published OF5004 financial override flag from the "
+                "NHSE NOF trust CSV; published OF5000 row used only for comparison"
+            ),
+            formula_source_url=f"{REPO_URL}/blob/{REPO_COMMIT}/src/processing/definitions/scoring_rules.py",
+            component_metrics=["OF5003", "OF5004"],
+            round_dp=0,
+            extra_dims={"input_metrics": "OF5003;OF5004", "flag_override": "OF5004=1 and OF5003 in 1-2 -> 3"},
+        )
+    pub_final = pub_period.get("OF5005") or {}
+    flags_5007 = period_rows.get("OF5007") or {}
+    if pub_final and of5000_values and flags_5007:
+        final_values: dict[str, tuple[float, list[str], list[dict[str, object]]]] = {}
+        for code, item in of5000_values.items():
+            flag_row = flags_5007.get(code)
+            if flag_row is None or flag_row.get("value") is None:
+                continue
+            base_value = float(item[0])
+            flag_value = float(flag_row.get("value"))  # type: ignore[arg-type]
+            final_value = 5.0 if round(flag_value) == 1 else base_value
+            src_rows = list(item[2])
+            if flag_row not in src_rows:
+                src_rows.append(flag_row)
+            final_values[code] = (final_value, ["OF5000", "OF5007"], src_rows)
+        _emit_metric(
+            nd=nd,
+            out_rows=out_rows,
+            out_comps=out_comps,
+            periods=periods,
+            period=period,
+            reporting_date=_reporting_date(pub_final),
+            metric_id="OF5005",
+            values=final_values,
+            pub_rows=pub_final,
+            definition=BATCH_DEFINITIONS["OF5005"],
+            description=str(
+                definitions.get("OF5005", {}).get("Description", "")
+                or (next(iter(pub_final.values())).get("dims") or {}).get("Metric_description", "")
+                or ""
+            ),
+            input_basis=(
+                "derived OF5000 adjusted segment plus published OF5007 Recovery Support Programme flag from the "
+                "NHSE NOF trust CSV; published OF5005 row used only for comparison"
+            ),
+            formula_source_url=f"{REPO_URL}/blob/{REPO_COMMIT}/src/processing/definitions/scoring_rules.py",
+            component_metrics=["OF5000", "OF5007"],
+            round_dp=0,
+            extra_dims={"input_metrics": "OF5000;OF5007", "flag_override": "OF5007=1 -> 5"},
+        )
 
 def _derive_2026_period(
     nd: object,
@@ -962,8 +1068,10 @@ def _derive_2026_period(
             round_dp=2,
         )
         pub_seg = pub_period.get("OF5203") or {}
+        of5203_values: dict[str, tuple[float, list[str], list[dict[str, object]]]] = {}
         if pub_seg:
             seg_tuples = {}
+            of5203_values = seg_tuples
             for code, item in avg_values.items():
                 value = _round_half_up(item[0])
                 if value < 1.94:
@@ -1001,6 +1109,46 @@ def _derive_2026_period(
                 extra_dims={"input_metric": "OF5202", "segment_thresholds": "1.94; 2.33; 2.77"},
             )
 
+    base_5203_rows = period_rows.get("OF5203") or {}
+    if pub_period.get("OF5200") and base_5203_rows:
+        pub_adj26 = pub_period.get("OF5200") or {}
+        flags_5204 = period_rows.get("OF5204") or {}
+        of5200_values: dict[str, tuple[float, list[str], list[dict[str, object]]]] = {}
+        if flags_5204:
+            for code, base_row in base_5203_rows.items():
+                flag_row = flags_5204.get(code)
+                if flag_row is None or base_row.get("value") is None or flag_row.get("value") is None:
+                    continue
+                base_value = float(base_row.get("value"))  # type: ignore[arg-type]
+                flag_value = float(flag_row.get("value"))  # type: ignore[arg-type]
+                adjusted = 3.0 if round(base_value) in (1, 2) and round(flag_value) == 1 else base_value
+                of5200_values[code] = (adjusted, ["OF5203", "OF5204"], [base_row, flag_row])
+        if of5200_values:
+            _emit_metric(
+                nd=nd,
+                out_rows=out_rows,
+                out_comps=out_comps,
+                periods=periods,
+                period=period,
+                reporting_date=_reporting_date(pub_adj26),
+                metric_id="OF5200",
+                values=of5200_values,
+                pub_rows=pub_adj26,
+                definition=BATCH_DEFINITIONS["OF5200"],
+                description=str(
+                    definitions.get("OF5200", {}).get("Description", "")
+                    or (next(iter(pub_adj26.values())).get("dims") or {}).get("Metric_description", "")
+                    or ""
+                ),
+                input_basis=(
+                    "published OF5203 unadjusted segment plus published OF5204 financial override flag from the "
+                    "NHSE NOF trust CSV; published OF5200 row used only for comparison"
+                ),
+                formula_source_url=MANUAL_URL,
+                component_metrics=["OF5203", "OF5204"],
+                round_dp=0,
+                extra_dims={"input_metrics": "OF5203;OF5204", "flag_override": "OF5204=1 and OF5203 in 1-2 -> 3"},
+            )
 
 def _ensure_definitions(out_dir: Path, definitions: dict[str, dict[str, object]]) -> dict[str, dict[str, object]]:
     if definitions:

@@ -1,0 +1,63 @@
+{
+  "metric": "OF0102",
+  "metric_name": "National Education and Training Survey overall experience sub-score",
+  "source": "Power BI public report querydata export",
+  "report_url": "https://app.powerbi.com/view?r=eyJrIjoiMWZmYjNiYTQtNTQ2OS00YzlhLWIxYWEtOWVkYmY4ZTM3MTM2IiwidCI6IjM3YzM1NGIyLTg1YjAtNDdmNS1iMjIyLTA3YjQ4ZDc3NGVlMyJ9",
+  "report_id": 8546699,
+  "dataset_id": "b462b163-705c-4f0d-b2e7-7c939436336d",
+  "model_id": 6762612,
+  "resource_key": "1ffb3ba4-5469-4c9a-b1aa-9edbf8e37136",
+  "api_endpoint": "https://wabi-uk-south-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+  "models_exploration_endpoint": "https://wabi-uk-south-api.analysis.windows.net/public/reports/1ffb3ba4-5469-4c9a-b1aa-9edbf8e37136/modelsAndExploration?preferReadOnlySession=true",
+  "model_display_name": "2025 NETS Reporting Tool (Published Website Copy)",
+  "model_last_refresh": "2026-04-23T12:14:40.037Z",
+  "export_response_timestamp": "2026-12-19T22:51:31.771Z",
+  "export_date": "2026-12-19",
+  "exported_by": "Freebuff subagent via Power BI public querydata API (no login)",
+  "query": {
+    "entity": "Respondent Indicator Means 25",
+    "columns": [
+      "Organisation",
+      "Org Code corrected",
+      "ind Mean 25 MASKED",
+      "RIM Usercount masked 25"
+    ],
+    "filters": [
+      "HEI_Exclude = false",
+      "Org Code corrected does not start with 'EE'",
+      "Indicator = 'Overall Experience'"
+    ],
+    "page_exclusions": "86 named ICB organisations from the Organisation page visual filter (excluded_orgs.json); 44 of them were present in the raw query and removed",
+    "window_count": 30000
+  },
+  "raw_query_rows": 787,
+  "report_filtered_rows": 743,
+  "raw_query_file": "tmp/research-nets/query_simple.json",
+  "raw_query_sha256": "d4279120fd7596ee112bb0618b4ecb50e97e5e1df8ad0c63aedd1046ea02f618",
+  "raw_query_bytes": 54071,
+  "csv_file": "tmp/research-nets/nets_2025_overall_experience_export_2026-12-19.csv",
+  "csv_sha256": "1e3b5246bc1ec01cd01980bda9e0a16955dd2a0c05e95fcc35951a3d3c99dd56",
+  "csv_bytes": 38826,
+  "match_to_published_nof": {
+    "2026-27 Q1": {
+      "published_rows": 202,
+      "matched": 202,
+      "exact_at_2dp": 202,
+      "within_0.005_only": 0,
+      "missing": 0,
+      "mismatches": 0,
+      "max_abs_diff": 0.004927536231889462
+    },
+    "2026-27 Q2": {
+      "published_rows": 201,
+      "matched": 201,
+      "exact_at_2dp": 201,
+      "within_0.005_only": 0,
+      "missing": 0,
+      "mismatches": 0,
+      "max_abs_diff": 0.004927536231889462
+    }
+  },
+  "notes": "The public Power BI report exposes organization-level 2025 Overall Experience scores (0-100, masked if N<3). Applying the report page filters and named exclusions gives 743 organizations. All 202/201 published NOF OF0102 trust rows match the exported score within 0.005 percentage points (403 exact at published 2dp). The report is refreshed 23 April 2026.",
+  "excluded_orgs_file": "tmp/research-nets/excluded_orgs.json"
+}

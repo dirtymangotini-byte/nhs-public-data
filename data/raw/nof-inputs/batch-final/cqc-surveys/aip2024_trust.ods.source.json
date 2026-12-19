@@ -1,0 +1,13 @@
+{
+  "file": "aip2024_trust.ods",
+  "local_file": "data/raw/nof-inputs/batch-final/cqc-surveys/aip2024_trust.ods",
+  "url": "https://cqc.org.uk/sites/default/files/2025-09/20250909_aip24_Benchmark_TrustLevel.ods",
+  "source": "CQC / NHS Surveys trust-level benchmark data",
+  "fetched_at": "2026-12-19T22:45:00Z",
+  "date_checked": "2026-12-19",
+  "sha256": "110a980add6f67f719b028ef3cc0df744a273a10613dbd2b6938703544698fb1",
+  "bytes": 1748060,
+  "publisher_pages_checked": [
+    "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+  ]
+}

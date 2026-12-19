@@ -75,7 +75,8 @@ def test_summary_2025_26_derives_domain_and_average_and_segments(tmp_path):
     dims = json.loads(_by_metric(derived, "OF4004")[0]["dimensions"])
     assert "published NOF individual OF1xxx" in dims["input_basis"]
     assert "OF1082" in dims["component_metrics"]
-    assert "OF5000" in {gap["metric_id"] for gap in gaps}
+    gap_ids = {gap["metric_id"] for gap in gaps}
+    assert {"OF5004", "OF5007"} <= gap_ids
     assert "OF5000" not in periods
 
 
@@ -137,7 +138,7 @@ def test_summary_2026_27_derives_domains_average_and_segments(tmp_path):
     assert unadjusted == {"E": 1.0, "F": 2.0, "G": 4.0, "H": 4.0}
     assert all(item["matched"] for item in comparisons)
     gap_ids = {gap["metric_id"] for gap in gaps}
-    assert {"OF5200", "OF5204"}.issubset(gap_ids)
+    assert "OF5204" in gap_ids
     assert "OF5200" not in periods and "OF5204" not in periods
 
 
@@ -163,3 +164,42 @@ def test_summary_2026_27_infection_weighting(tmp_path):
     assert round(float(average[0]["value"]), 3) == 1.075
     assert all(item["matched"] for item in comparisons)
     assert any(gap["metric_id"] == "OF5204" for gap in gaps)
+
+
+def test_summary_2025_26_uses_published_segment_flags(tmp_path):
+    period = "2025-26 Q1"
+    date = "Q1 2025/26"
+    rows = []
+    for code, segment in {"A": 1.0, "B": 2.0, "C": 3.0, "D": 4.0}.items():
+        rows.append(_row(period, date, "OF5003", code, segment))
+        rows.append(_row(period, date, "OF5004", code, 1.0 if code in ("A", "C") else 0.0))
+        rows.append(_row(period, date, "OF5007", code, 1.0 if code == "B" else 0.0))
+    for code, value in {"A": 3.0, "B": 2.0, "C": 3.0, "D": 4.0}.items():
+        rows.append(_row(period, date, "OF5000", code, value))
+    for code, value in {"A": 3.0, "B": 5.0, "C": 3.0, "D": 4.0}.items():
+        rows.append(_row(period, date, "OF5005", code, value))
+    derived, comparisons, periods, _ = derive_batch(tmp_path, tmp_path / "tidy", {}, rows)
+    adjusted = {row["org_code"]: float(row["value"]) for row in _by_metric(derived, "OF5000")}
+    final = {row["org_code"]: float(row["value"]) for row in _by_metric(derived, "OF5005")}
+    assert adjusted == {"A": 3.0, "B": 2.0, "C": 3.0, "D": 4.0}
+    assert final == {"A": 3.0, "B": 5.0, "C": 3.0, "D": 4.0}
+    assert all(item["matched"] for item in comparisons)
+    assert set(periods["OF5000"]) == {period}
+    assert set(periods["OF5005"]) == {period}
+
+
+def test_summary_2026_27_uses_published_adjustment_flag(tmp_path):
+    period = "2026-27 Q1"
+    date = "Q1 26/27"
+    rows = []
+    for code, segment in {"E": 1.0, "F": 2.0, "G": 4.0}.items():
+        rows.append(_row(period, date, "OF5203", code, segment))
+        rows.append(_row(period, date, "OF5204", code, 1.0 if code in ("E", "G") else 0.0))
+    for code, value in {"E": 3.0, "F": 2.0, "G": 4.0}.items():
+        rows.append(_row(period, date, "OF5200", code, value))
+    derived, comparisons, periods, gaps = derive_batch(tmp_path, tmp_path / "tidy", {}, rows)
+    adjusted = {row["org_code"]: float(row["value"]) for row in _by_metric(derived, "OF5200")}
+    assert adjusted == {"E": 3.0, "F": 2.0, "G": 4.0}
+    assert all(item["matched"] for item in comparisons)
+    assert "OF5200" in periods
+    assert "OF5204" in {gap["metric_id"] for gap in gaps}
