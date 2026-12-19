@@ -223,10 +223,15 @@ every other source keeps plain HTTP.
   written to `data/bigfiles_queue.json` (or listed in
   `nhs_public_data/fad_bigfiles.json`) with URL, byte size and page metadata.
   `.github/workflows/collect-big.yml` runs eight parallel chunks with
-  `--max-file-mb 0`, streaming download and row-by-row parse, then merges them
-  into `data/tidy/source=fad-bigfiles` and `data/bigfiles_bundle.json` and
-  rebuilds the combined outputs, coverage and raw index. Any file that still
-  fails stays queued and in `gap_files` with its exact URL and size.
+  `--max-file-mb 0`, streaming download and row-by-row parse. Each chunk uploads
+  its big tidy Parquet parts (packed into per-area tar archives below 1.5 GB) and
+  full raw originals (split into parts below 1.8 GB) to GitHub Releases, then a
+  merge job joins only metadata into `data/bigfiles_storage.json`,
+  `data/bigfiles_bundle.json` and the combined outputs, coverage and raw index.
+  Big binaries are not committed to git or uploaded as large workflow artifacts.
+  Any file that still fails stays queued and in `gap_files` with its exact URL
+  and size. Users download the big files with
+  `python -m nhs_public_data.fetch_bigfiles --out-dir data`.
 - **No-URL entries:** entries with no source URL are matched by embedded URL or
   known official page where possible, and the rest are recorded as
   `no_data_found`/`cannot_collect` with the reason (data dictionary definition,
@@ -241,7 +246,10 @@ every other source keeps plain HTTP.
   lists every raw file.
 - **Policy:** files up to 1 MiB are committed in full within a 24 MiB budget.
   Larger files are committed as the first 32 KiB within a 12 MiB sample budget.
-  The full original always stays in the run cache, and the manifest records
+  Small full originals stay in git; full originals for the big-file source are
+  stored in GitHub Releases and indexed in `data/bigfiles_storage.json` (and in
+  the manifest `storage` field), and `fetch-bigfiles` restores them under
+  `data/raw/fad-bigfiles/full/` after checking SHA-256. The manifest records
   every raw file's URL, SHA-256, byte count and published path.
 - **Why:** the raw layer is the untouched record; the tidy layer is the
   consistent schema built from it. Keeping both lets another project re-parse
@@ -389,5 +397,7 @@ every other source keeps plain HTTP.
   publisher's stated licence). Keep the source URL and attribution when reusing
   the data.
 - The raw layer is written before the manifest. If a raw file is a sample, the
-  manifest still records the full original's URL, SHA-256 and byte count; the
-  full file is in `.cache/downloads` for that run.
+  manifest records the full original's URL, SHA-256 and byte count. For
+  `fad-bigfiles` the full original is stored in GitHub Releases and indexed in
+  `data/bigfiles_storage.json`; `fetch-bigfiles` restores it. Other sources'
+  full originals stay in `.cache/downloads` for that run.

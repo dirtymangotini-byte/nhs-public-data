@@ -20,7 +20,7 @@ This repo is the collection layer for [nhs-provider-atlas](https://github.com/di
 | **NHS Oversight Framework (NOF)** | Quarterly trust data (acute, ambulance, mental health and community; older files use `non-acute-hospital`) and trust league tables for every linked quarter, plus metric definitions and the methodology manual URL. | WordPress REST JSON fallback for the current metadata page, archive document and quarter long-read pages (the HTML pages are WAF-blocked); CSV files downloaded directly from `/wp-content/uploads/YYYY/MM/`. Older files without a `Quarter` column take the quarter from the linking page; a newer cumulative file wins over older repeated quarters. |
 | **Facts and Dimensions England pages (`fad-england`)** | Remaining England health-related source pages from the live Facts and Dimensions catalogue that are not already held by the other sources: ONS releases, GOV.UK statistics collections, NHS England statistical pages, NHSBSA statistical collections and plain HTML publication pages. | Adapter per source page: ONS page links, GOV.UK content API attachments, NHS England WordPress REST page bodies, NHSBSA collection publication pages and generic HTML data links. No row cap or per-page file cap. GOV.UK collections keep the newest published edition of each table series (older editions remain on GOV.UK and are counted as superseded). Files over the main-run routing guard (300 MB, or compressed workbooks/ZIPs over 20 MB) are queued with URL and size for the scheduled big-file workflow; nothing is dropped. |
 | **F&D open and no-data pages (`fad-open`)** | The 452 open catalogue source pages plus the retried no-data, failed and no-data-on-page entries (192 pages: Geoportal, NHS Digital via mirror, Nomis, ONS/OBR, NIHR, EES, CKAN, NHSBSA, OS Open Names, HTML pages). | Same page adapters as `fad-england`, in a parallel job. Files over the routing guard go to the big-file workflow. |
-| **F&D big files (`fad-bigfiles`)** | All 46 files over the main-run guard (29 NHSBSA resources up to about 7.5 GB and 17 F&D compressed workbooks/ZIPs over 20 MB, about 21.85 GB total), plus any new file routed to it. | Separate scheduled workflow `.github/workflows/collect-big.yml`: 8 parallel chunks balanced by file size, streaming download and row-by-row parse with no file guard or row cap; a merge job joins chunks and commits. Raw files keep full originals where practical and prefix samples or metadata with URLs and SHA-256 for huge files. |
+| **F&D big files (`fad-bigfiles`)** | All 46 files over the main-run guard (29 NHSBSA resources up to about 7.5 GB and 17 F&D compressed workbooks/ZIPs over 20 MB, about 21.85 GB total), plus any new file routed to it. | Separate scheduled workflow `.github/workflows/collect-big.yml`: 8 parallel chunks balanced by file size, streaming download and row-by-row parse with no file guard or row cap. Big tidy Parquet parts and full raw originals are uploaded to GitHub Releases (see [Big-file storage](#big-file-storage-github-releases)); a merge job joins only metadata and small samples into git. Raw files keep prefix samples in git with URLs and SHA-256. |
 
 See [docs/sources.md](docs/sources.md) for the access method, selection rules and known gaps for each source.
 
@@ -28,9 +28,10 @@ See [docs/sources.md](docs/sources.md) for the access method, selection rules an
 
 Everything is written under `data/`:
 
-- `data/raw/` - the untouched record: original downloaded files, one folder per source and period, exactly as published and not parsed. Each file has a `.source.json` sidecar with its source URL, fetch date and SHA-256. `data/raw/index.json` lists every raw file. Small files are committed in full; large files are committed as a size-capped prefix sample so the repository stays small, while the full copy stays in the run cache and every raw file's URL and checksum is recorded in the manifest.
-- `data/tidy/` - the consistent schema built from the raw files: one tidy long Parquet dataset (zstd), partitioned by `source=.../area=.../part-NNN.parquet`. Parts rotate at 500,000 rows so no file grows unbounded. The folder is replaced only after a clean finish.
-- `data/manifest.json` - small index: run date, row counts, schema, source URLs, periods, checksums, `raw_files` (path, URL, fetch date, SHA-256, published bytes) and `dataset_files` (path, source, area, rows, bytes, SHA-256 for every part).
+- `data/raw/` - the untouched record: original downloaded files, one folder per source and period, exactly as published and not parsed. Each file has a `.source.json` sidecar with its source URL, fetch date and SHA-256. `data/raw/index.json` lists every raw file. Small files are committed in full; large files are committed as a size-capped prefix sample so the repository stays small. The full originals of the big-file source (`fad-bigfiles`) are stored in GitHub Releases (see [Big-file storage](#big-file-storage-github-releases)); every raw file's URL, checksum and storage location are recorded in the manifest and storage index.
+- `data/tidy/` - the consistent schema built from the raw files: one tidy long Parquet dataset (zstd), partitioned by `source=.../area=.../part-NNN.parquet`. Parts rotate at 500,000 rows so no file grows unbounded. The folder is replaced only after a clean finish. Small parts stay in git; `fad-bigfiles` parts and any part of 50 MB or more are stored in GitHub Releases and downloaded with `fetch-bigfiles`.
+- `data/manifest.json` - small index: run date, row counts, schema, source URLs, periods, checksums, `raw_files` (path, URL, fetch date, SHA-256, published bytes, storage location for stored full originals) and `dataset_files` (path, source, area, rows, bytes, SHA-256 and storage location for every part).
+- `data/bigfiles_storage.json` - index of the big files kept outside git: Release tag and asset URL, asset size and SHA-256, tar member or raw part list, dataset, area, rows and the full-original path. `fetch-bigfiles` reads this index.
 - `data/state.json` - per-dataset state (source URLs, file checksums, rows, periods, status) used for change detection and regression checks.
 - `data/report.json` / `data/report.md` - what succeeded, what was empty and why, what failed, unsourceable sources and gaps.
 - `data/reference/facts_and_dimensions_coverage.json` / `.csv` / `.md` - per-entry coverage report for every live F&D catalogue entry: source URL, status (`collected_now`, `already_held`, `no_data_found`, `cannot_collect`, `too_big`, `open`), datasets and rows added, total rows held, reason and oversize gap files with URL and size. Generated after every full collection run.
@@ -89,6 +90,8 @@ tables = [pq.read_table(part).to_pandas() for part in parts]
 df = pd.concat(tables, ignore_index=True)
 ```
 
+For big files stored outside git, read `data/bigfiles_storage.json` or the `storage` field on the manifest entry, then run `python -m nhs_public_data.fetch_bigfiles --out-dir data` once to rebuild the local tidy and raw files with verified checksums. Small files in git stay where they are and need no download.
+
 Useful manifest fields:
 
 - `run_date` - UTC date of the run.
@@ -132,6 +135,39 @@ Exit codes: `0` success, `1` fatal error, `2` regression detected (a dataset dro
 
 The download cache stores the body, SHA-256, ETag, Last-Modified, fetch time and status per URL. Reruns make conditional requests where the server gave a validator and reuse unchanged files. Requests are sequential, with a clear user agent, a 0.5 s delay, timeouts and retries with backoff on 429/5xx.
 
+## Big-file storage (GitHub Releases)
+
+Git history is not a good place for multi-gigabyte data, so the big data lives in **GitHub Releases attached to this repository**. This needs no new account, no payment and no new secret: the existing workflow token has write access and release downloads are public.
+
+GitHub Releases limits (checked against GitHub's documentation): each asset must be **under 2 GiB**, and a release can hold **up to 1,000 assets**, with **no limit on the total size of a release or on download bandwidth**. The current migration fits in one release with far fewer than 1,000 assets. If a future release ever approaches 1,000 assets, a new release tag is opened automatically by `store-large` / `collect-big` (each run uses its own tag `bigfiles-<run_id>`).
+
+What is stored in Releases:
+
+- **Big tidy Parquet parts** (`fad-bigfiles`, and any future tidy part at or above 50 MB), packed into uncompressed tar archives per source and area, each below 1.5 GB. `data/bigfiles_storage.json` records each archive URL, size, SHA-256 and the member path of every Parquet file, with its rows and file SHA-256.
+- **Full raw originals** for `fad-bigfiles` (all 107 cached originals, about 40.6 GB: NHSBSA CSV resources, ONS/GLA ZIPs and F&D workbooks), split into parts below 1.8 GB. Each part has its own SHA-256, and the index records the SHA-256 of the whole original, its dataset and rows, and the path where it is restored under `data/raw/fad-bigfiles/full/`.
+
+Small files stay in git as before. Workflows upload new big files to Releases and commit only metadata, indexes and small samples (`collect-big.yml`, `collect.yml`, `publish-big.yml`, `publish-snapshot.yml`). Existing big files already in git history are not rewritten (see the size note below).
+
+### Download the big files
+
+From a clone of the repository, run:
+
+```bash
+pip install -r requirements.txt
+python -m nhs_public_data.fetch_bigfiles --out-dir data
+```
+
+The command reads `data/bigfiles_storage.json`, downloads the indexed release assets from their public GitHub URLs with plain Python (`requests`), verifies every archive, member, part and whole-original SHA-256, and rebuilds the same local layout:
+
+- tidy parts: `data/tidy/source=fad-bigfiles/area=.../part-NNN.parquet`
+- raw originals: `data/raw/fad-bigfiles/full/<period>/<filename>` plus a `.source.json` sidecar
+
+It is safe to run again: files that are already present and match their SHA-256 are skipped. Useful options: `--tidy-only`, `--raw-only`, and `--path PREFIX` (repeatable, only files whose path or filename contains that text). Big tidy output needs about 13.2 GB of free disk and big raw originals need about 40.6 GB more. No GitHub token is needed for downloads because the repository and its releases are public.
+
+### Repository size and git history
+
+Earlier big-file runs (commits `8555cd7`..`29aa37b`) committed about 13.2 GB of big Parquet to git history. Moving the files out of the current tree stops the repository from growing further, but old git objects stay in history because this change does **not** rewrite history. GitHub reported the repository at about **13.8 GB** before this migration (GitHub recommends repositories stay under 5 GB; the hard limit is 100 GB). A shallow clone (`git clone --depth 1`) downloads only the current tree and stays small; a full clone still downloads the old history. Getting the full repository under 5 GB would need a history rewrite (`git filter-repo` to remove `data/tidy/source=fad-bigfiles` from all commits), a force push, and coordination with any clones or pins. That was not done here.
+
 ## Tests
 
 ```bash
@@ -142,9 +178,11 @@ Tests cover period parsing, value normalisation (zeros, null markers, numeric pa
 
 ## Schedule
 
-`.github/workflows/collect.yml` runs at **05:17 UTC every day** (early morning UK time, after the previous day's NHS England, CQC, NHSBSA, ONS, UKHSA, OHID and NHS Digital publications) and on manual `workflow_dispatch`. It runs the main collection, the `fad-open` pages and the GOV.UK F&D pages in three parallel jobs, then a publish job merges their artifacts with the stored base snapshot and the big-file bundle, runs the tests and commits `data/` only when something changed. The commit step fetches and rebases onto the latest `main` before each push and retries once on rejection. No secrets are stored. Manual test runs can pass a `sources` subset or `dry_run`; those runs do not commit outputs.
+`.github/workflows/collect.yml` runs at **05:17 UTC every day** (early morning UK time, after the previous day's NHS England, CQC, NHSBSA, ONS, UKHSA, OHID and NHS Digital publications) and on manual `workflow_dispatch`. It runs the main collection, the `fad-open` pages and the GOV.UK F&D pages in three parallel jobs, then a publish job merges their artifacts with the stored base snapshot and the big-file bundle, moves any new tidy part of 50 MB or more to GitHub Releases (`store-large`), runs the tests and commits `data/` only when something changed. The commit step fetches and rebases onto the latest `main` before each push and retries once on rejection. No secrets are stored. Manual test runs can pass a `sources` subset or `dry_run`; those runs do not commit outputs.
 
-`.github/workflows/collect-big.yml` runs at **13:43 UTC every day** and on manual dispatch. Eight parallel chunk jobs stream the big-file queue with no size guard or row cap, and a merge job joins them into `data/tidy/source=fad-bigfiles`, `data/bigfiles_bundle.json` and the combined outputs, then commits with the same fetch, rebase and retry logic.
+`.github/workflows/collect-big.yml` runs at **13:43 UTC every day** and on manual dispatch. Eight parallel chunk jobs stream the big-file queue with no size guard or row cap; each chunk uploads its big tidy parts and full raw originals to GitHub Releases (`store-chunk`, release tag `bigfiles-<run_id>`) and uploads only metadata and small samples as workflow artifacts. A merge job joins the chunk metadata into `data/bigfiles_storage.json`, `data/bigfiles_bundle.json` and the combined outputs, then commits small files with `commit_snapshot.py` (batched push with fetch, rebase and retry).
+
+`.github/workflows/store-bigfiles.yml` is the one-off migration workflow that moved the existing big tidy files and the raw originals from the `big-raw-50401810327-{0..7}` workflow artifacts into GitHub Releases, wrote `data/bigfiles_storage.json`, rebuilt the combined outputs and removed `data/tidy/source=fad-bigfiles` from the git tree. `.github/workflows/publish-big.yml` and `.github/workflows/publish-snapshot.yml` are manual recovery workflows for existing run artifacts; they also store any large local tidy parts in Releases.
 
 `.github/workflows/ci.yml` runs the test suite on pushes and pull requests to `main`. It also caches and installs Chromium with Playwright.
 
@@ -190,7 +228,7 @@ The comparison covers 621 same-trust, same-period rows and all 621 match the pub
 - **NHS Digital** uses Playwright headless Chromium because plain HTTP gets a Cloudflare browser challenge. It does not solve CAPTCHAs. When the direct challenge stays up on a hosted runner, discovery reads series and edition pages through the public NHSD mirror (`nhsd-proxy.openprescribing.net`) in the same Chromium session; recorded source URLs stay on `digital.nhs.uk`, and file downloads go direct to `files.digital.nhs.uk`. Pages or files that still block are recorded by exact URL and reason in `data/report.json` and `data/report.md` under NHS Digital `blocked` items rather than dropping the source. In this snapshot 42 pages used the mirror and 0 pages or files were blocked. NHS Digital has no source row cap and no per-file row cap. The NHS Digital file guard is 1024 MB (`--nhs-digital-max-file-mb`), so the six files over 50 MB (up to 776,786,604 bytes) are downloaded. Browser downloads retry on 429/5xx; if a browser download still fails, the file is retried with plain HTTP and recorded under `fallback_downloads` (0 files in this snapshot). Some older or discontinued series have no current data files on NHS Digital (for example monthly A&E attendances and emergency admissions points to NHS England); those series are reported empty with the reason. The monthly A&E series is collected from NHS England as area `ae-waiting-times-and-activity`.
 - Legacy `.xls` files are parsed with `xlrd`; a file that still cannot be read is listed as a gap in the report. XLSX files are read with `openpyxl`. If a published workbook has an error-valued defined name such as `#N/A` in `Print_Titles`, the collector retries after removing only those broken name entries; cell values are unchanged.
 - No source has a row cap. The 300 MB file guard and the 20 MB compressed workbook/ZIP guard are routing thresholds, not drops: files above them are queued in `data/bigfiles_queue.json` (with URL, byte size and metadata) for `.github/workflows/collect-big.yml`, which runs with `--max-file-mb 0` and streams each file row by row. If a file still fails in the big-file job, it stays in the queue and in `gap_files` with its exact URL and size.
-- Raw files above the full-file cap are committed as a prefix sample, not the whole file. The full original stays in the run cache and the manifest records its URL, SHA-256 and byte count. Use `--raw-full-mb` / `--raw-total-mb` to change the policy.
+- Raw files above the full-file cap are committed as a prefix sample, not the whole file. For `fad-bigfiles`, the full originals are stored in GitHub Releases (indexed in `data/bigfiles_storage.json`) and restored by `fetch-bigfiles`; for other sources the full original stays in the run cache for that run. The manifest records every raw file's URL, SHA-256, byte count and storage location. Use `--raw-full-mb` / `--raw-total-mb` to change the small-file policy.
 - Fingertips keeps the latest data point for each indicator and area; older points remain on the API and are not in the snapshot. UKHSA keeps the newest publication and, for HCAI, the newest month per organism; older editions are listed as skipped.
 - Only the newest published period per area/dataset is collected into the snapshot; older periods remain on the source sites and are listed in the report as skipped.
 - **NHS Oversight Framework:** `www.england.nhs.uk` HTML pages return an AWS WAF browser challenge (HTTP 202) to scripted reads, so discovery uses the public WordPress REST JSON endpoints (the same fallback used by the NHS England statistics source) and reports any page or file that fails. CSV files are downloaded directly from `/wp-content/uploads/`. Older files without a `Quarter` column take the quarter from the linking page; files with a `Quarter` column use the row quarter. A newer cumulative file wins over older repeated quarters, and the skipped duplicate files are listed in the report. Derived NOF values are only built where the input period and definition can be evidenced; the rest are listed in `data/nof/unverified_metrics.json` with reasons.
