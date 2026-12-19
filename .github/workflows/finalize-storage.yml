@@ -78,38 +78,21 @@ jobs:
       - name: Run tests
         run: python -m pytest -q
 
-      - name: Stage and commit storage metadata
+      - name: Commit storage metadata via GitHub API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          set -x
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git ls-files -z data/tidy/source=fad-bigfiles | git update-index --force-remove -z --stdin
-          echo "tracked big tidy remaining: $(git ls-files data/tidy/source=fad-bigfiles | wc -l)"
-          git add --sparse data/manifest.json data/report.json data/report.md data/state.json data/raw/index.json data/bigfiles_storage.json data/reference
-          git ls-files --error-unmatch data/bigfiles_storage.json data/raw/index.json data/report.md
-          echo "staged paths: $(git diff-index --cached --no-renames --name-only HEAD | wc -l)"
-          if git diff --cached --quiet; then
-            echo "No output changes to commit."
-            exit 0
-          fi
-          git commit -m "Move big tidy files to GitHub Releases storage (2026-12-19)"
-          git log -1 --oneline
-
-      - name: Push storage commit to main
-        run: |
-          set -x
-          git fetch origin main
-          echo "origin/main=$(git rev-parse origin/main) head=$(git rev-parse HEAD)"
-          if ! git merge-base --is-ancestor origin/main HEAD; then
-            git rebase -X theirs origin/main
-          fi
-          git push origin HEAD:main
+          python -m nhs_public_data.storage_commit \
+            --repository "${{ github.repository }}" \
+            --out-dir data \
+            --remove-prefix data/tidy/source=fad-bigfiles \
+            --message "Move big tidy files to GitHub Releases storage (2026-12-19)"
 
       - name: Upload commit log and report on failure
         if: failure()
         run: |
-          git diff-index --cached --no-renames --name-status HEAD | head -50 > /tmp/finalize-status.txt || true
-          echo "head=$(git rev-parse HEAD 2>/dev/null || true)" >> /tmp/finalize-status.txt
+          echo "run=${{ github.run_id }} head=${{ github.sha }}" > /tmp/finalize-status.txt
+          ls -lh data/manifest.json data/report.json data/report.md data/state.json data/raw/index.json data/bigfiles_storage.json >> /tmp/finalize-status.txt || true
 
       - name: Upload storage report
         if: always()
