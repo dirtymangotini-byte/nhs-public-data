@@ -42,6 +42,16 @@ jobs:
           run-id: ${{ inputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Merge chunk storage indexes into the snapshot storage index
+        run: |
+          args=(--out-dir data)
+          for dir in chunks/big-chunk-*; do
+            if [ -d "$dir" ]; then
+              args+=(--chunk-dir "$dir")
+            fi
+          done
+          python -m nhs_public_data.storage_cli merge "${args[@]}"
+
       - name: Merge big-file chunks into the snapshot
         run: |
           args=(--out-dir data)
@@ -51,6 +61,19 @@ jobs:
             fi
           done
           python -m nhs_public_data merge-bigfiles "${args[@]}"
+
+      - name: Store any local large tidy parts in GitHub Releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli store-large \
+            --out-dir data \
+            --release-tag "bigfiles-${{ github.run_id }}" \
+            --threshold-mb 50
+
+      - name: Attach storage index to manifest and report
+        run: |
+          python -m nhs_public_data.storage_cli apply --out-dir data
 
       - name: Run tests
         run: python -m pytest -q
@@ -74,6 +97,7 @@ jobs:
             data/report.md
             data/reference/facts_and_dimensions_coverage.json
             data/reference/facts_and_dimensions_coverage.md
+            data/bigfiles_storage.json
             data/bigfiles_queue.json
           if-no-files-found: ignore
           retention-days: 14
