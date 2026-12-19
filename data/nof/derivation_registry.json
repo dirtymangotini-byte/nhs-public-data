@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:08:50Z",
+  "generated_at": "2026-12-19T20:07:37Z",
   "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
   "published_source": "nhs-oversight-framework",
   "derived_source": "nhs-oversight-framework-derived",
@@ -11,12 +11,14 @@
       "OF0005",
       "OF0010",
       "OF0011",
-      "OF0020",
       "OF0023",
       "OF0047",
       "OF0061",
+      "OF0082",
       "OF0084",
+      "OF0086",
       "OF0094",
+      "OF0096",
       "OF0120",
       "OF1003",
       "OF1005",
@@ -62,10 +64,10 @@
       "OF2084",
       "OF2086"
     ],
-    "derived_metric_count": 55,
+    "derived_metric_count": 57,
     "verified_metric_count": 19,
-    "mismatch_metric_count": 19,
-    "derived_rows": 24219,
+    "mismatch_metric_count": 21,
+    "derived_rows": 25480,
     "derivation_attempted_metrics": [
       "OF0001",
       "OF0005",
@@ -80,6 +82,7 @@
       "OF0120",
       "OF0082",
       "OF0086",
+      "OF0096",
       "OF0094",
       "OF1003",
       "OF2003",
@@ -127,18 +130,20 @@
       "OF2088",
       "OF1106"
     ],
-    "comparison_rows": 24219,
-    "compared": 19295,
-    "matched": 15883,
-    "exact_matches": 15558,
-    "within_tolerance_only": 325,
-    "mismatches": 3412,
+    "comparison_rows": 25480,
+    "compared": 20556,
+    "matched": 17098,
+    "exact_matches": 16664,
+    "within_tolerance_only": 434,
+    "mismatches": 3458,
     "mismatch_metric_ids": [
       "OF0011",
       "OF0047",
       "OF0061",
+      "OF0082",
       "OF0084",
       "OF0094",
+      "OF0096",
       "OF0120",
       "OF1005",
       "OF1013",
@@ -176,18 +181,18 @@
     ],
     "rule_not_published_metric_count": 17,
     "legacy_rule_unverified_metric_count": 17,
-    "match_rate": 0.8231666234775848,
-    "exact_match_rate": 0.8063228815755377,
+    "match_rate": 0.8317766102354544,
+    "exact_match_rate": 0.8106635532204709,
     "max_abs_diff": 100.0,
     "published_metric_ids_total": 154,
-    "published_metric_ids_derived": 55,
+    "published_metric_ids_derived": 57,
     "published_metric_ids_verified": 19,
-    "published_metric_ids_mismatch": 19,
+    "published_metric_ids_mismatch": 21,
     "published_metric_ids_rule_not_published": 17,
-    "published_metric_ids_unverified": 99,
+    "published_metric_ids_unverified": 97,
     "atlas_measures_total": 86,
-    "atlas_measures_derived": 12,
-    "atlas_measures_unverified": 74,
+    "atlas_measures_derived": 14,
+    "atlas_measures_unverified": 72,
     "unverified_mean_summary_metrics": 32,
     "unverified_mean_summary_label": "UNVERIFIED MEAN-BASED SUMMARY CALCULATIONS - OUR CALCULATION, NOT A MATCH",
     "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
@@ -949,8 +954,8 @@
     "OF0020": {
       "metric_id": "OF0020",
       "description": "Number of cases of MRSA in the last 12 months",
-      "status": "derived",
-      "verification": "exact",
+      "status": "unverified_not_built",
+      "verification": "not_built",
       "formula": "sum over 12 months of UKHSA MRSA bacteraemia counts with healthcare association: 'Hospital-onset, healthcare-associated' + 'Community-onset, healthcare-associated'",
       "numerator": "MRSA bacteraemia cases with healthcare association by trust and month, summed across the 12 months ending with the NOF reporting month",
       "denominator": "Not applicable (count)",
@@ -961,85 +966,7 @@
       "source_dataset_name": "UKHSA HCAI monthly tables (ukhsa-hcai-monthly)",
       "tolerance": 1e-06,
       "tolerance_note": "Counts are compared exactly (tolerance 1e-6).",
-      "periods": {
-        "2025-26 Q1": {
-          "quarter": "2025-26 Q1",
-          "reporting_date": "Jul 24 - Jun 25",
-          "input_window": "",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-        },
-        "2025-26 Q2": {
-          "quarter": "2025-26 Q2",
-          "reporting_date": "Oct 24 - Sep 25",
-          "input_window": "",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-        },
-        "2025-26 Q3": {
-          "quarter": "2025-26 Q3",
-          "reporting_date": "Jan 25 - Dec 25",
-          "input_window": "",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-        },
-        "2025-26 Q4": {
-          "quarter": "2025-26 Q4",
-          "reporting_date": "Mar-26",
-          "input_window": "",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-        },
-        "2026-27 Q1": {
-          "quarter": "2026-27 Q1",
-          "reporting_date": "12 months to June 2026",
-          "input_window": "2025-07 to 2026-06",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; missing 2025-07, 2025-08, 2025-09 for the NOF 12-month window"
-        },
-        "2026-27 Q2": {
-          "quarter": "2026-27 Q2",
-          "reporting_date": "12 months to September 2026",
-          "input_window": "2025-10 to 2026-09",
-          "published_rows": 133,
-          "derived_rows": 133,
-          "compared": 133,
-          "matched": 133,
-          "match_rate": 1.0,
-          "max_abs_diff": 0.0,
-          "tolerance": 1e-06
-        }
-      },
+      "periods": {},
       "published_quarters_available": [
         "2025-26 Q1",
         "2025-26 Q2",
@@ -1048,25 +975,29 @@
         "2026-27 Q1",
         "2026-27 Q2"
       ],
-      "not_compared_quarters": [],
-      "published_rows": 803,
-      "derived_rows": 133,
-      "compared": 133,
-      "matched": 133,
-      "exact_matches": 133,
+      "not_compared_quarters": [
+        "2025-26 Q1",
+        "2025-26 Q2",
+        "2025-26 Q3",
+        "2025-26 Q4",
+        "2026-27 Q1",
+        "2026-27 Q2"
+      ],
+      "published_rows": 0,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "exact_matches": 0,
       "within_tolerance_only": 0,
       "mismatches": 0,
       "rule_not_published_rows": 0,
       "legacy_rule_unverified": false,
-      "match_rate": 1.0,
-      "max_abs_diff": 0.0,
+      "match_rate": null,
+      "max_abs_diff": null,
       "mismatch_details": [],
       "definitional_gaps": [
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window",
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window",
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window",
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window",
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; missing 2025-07, 2025-08, 2025-09 for the NOF 12-month window"
+        "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column",
+        "Published NOF quarter(s) not compared because the input snapshot does not cover that reporting period: 2025-26 Q1, 2025-26 Q2, 2025-26 Q3, 2025-26 Q4, 2026-27 Q1, 2026-27 Q2"
       ]
     },
     "OF0047": {
@@ -5056,8 +4987,8 @@
     "OF0082": {
       "metric_id": "OF0082",
       "description": "Sickness absence rate",
-      "status": "unverified_not_built",
-      "verification": "not_built",
+      "status": "derived",
+      "verification": "mismatch",
       "formula": "Sum of monthly FTE_DAYS_LOST over the three months of the NOF quarter / sum of monthly FTE_DAYS_AVAILABLE over the same months * 100",
       "numerator": "FTE days sick (including non-working days) summed over the quarter",
       "denominator": "FTE days available summed over the quarter",
@@ -5084,7 +5015,7 @@
           "match_rate": null,
           "max_abs_diff": null,
           "tolerance": 0.01,
-          "gap": "No complete quarter: reporting date Q4 2024-25 needs monthly sickness rate files 2025-01, 2025-02, 2025-03; missing 2025-01, 2025-02, 2025-03 (held months: 2026-03, 2026-06, 2026-07)."
+          "gap": "No complete quarter: reporting date Q4 2024-25 needs monthly sickness rate files 2025-01, 2025-02, 2025-03; missing 2025-01, 2025-02, 2025-03 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
         },
         "2025-26 Q2": {
           "quarter": "2025-26 Q2",
@@ -5101,7 +5032,7 @@
           "match_rate": null,
           "max_abs_diff": null,
           "tolerance": 0.01,
-          "gap": "No complete quarter: reporting date Q1 2025/26 needs monthly sickness rate files 2025-04, 2025-05, 2025-06; missing 2025-04, 2025-05, 2025-06 (held months: 2026-03, 2026-06, 2026-07)."
+          "gap": "No complete quarter: reporting date Q1 2025/26 needs monthly sickness rate files 2025-04, 2025-05, 2025-06; missing 2025-04, 2025-05, 2025-06 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
         },
         "2025-26 Q3": {
           "quarter": "2025-26 Q3",
@@ -5118,7 +5049,7 @@
           "match_rate": null,
           "max_abs_diff": null,
           "tolerance": 0.01,
-          "gap": "No complete quarter: reporting date Q2 2025/26 needs monthly sickness rate files 2025-07, 2025-08, 2025-09; missing 2025-07, 2025-08, 2025-09 (held months: 2026-03, 2026-06, 2026-07)."
+          "gap": "No complete quarter: reporting date Q2 2025/26 needs monthly sickness rate files 2025-07, 2025-08, 2025-09; missing 2025-07, 2025-08, 2025-09 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
         },
         "2025-26 Q4": {
           "quarter": "2025-26 Q4",
@@ -5135,7 +5066,7 @@
           "match_rate": null,
           "max_abs_diff": null,
           "tolerance": 0.01,
-          "gap": "No complete quarter: reporting date Q3 2025/26 needs monthly sickness rate files 2025-10, 2025-11, 2025-12; missing 2025-10, 2025-11, 2025-12 (held months: 2026-03, 2026-06, 2026-07)."
+          "gap": "No complete quarter: reporting date Q3 2025/26 needs monthly sickness rate files 2025-10, 2025-11, 2025-12; missing 2025-10, 2025-11, 2025-12 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
         },
         "2026-27 Q1": {
           "quarter": "2026-27 Q1",
@@ -5146,13 +5077,12 @@
             "2026-03"
           ],
           "published_rows": 202,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 0.01,
-          "gap": "No complete quarter: reporting date Mar-26 needs monthly sickness rate files 2026-01, 2026-02, 2026-03; missing 2026-01, 2026-02 (held months: 2026-03, 2026-06, 2026-07)."
+          "derived_rows": 202,
+          "compared": 202,
+          "matched": 157,
+          "match_rate": 0.7772277227722773,
+          "max_abs_diff": 0.053473,
+          "tolerance": 0.01
         },
         "2026-27 Q2": {
           "quarter": "2026-27 Q2",
@@ -5163,13 +5093,12 @@
             "2026-06"
           ],
           "published_rows": 201,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 0.01,
-          "gap": "No complete quarter: reporting date Q1 26/27 needs monthly sickness rate files 2026-04, 2026-05, 2026-06; missing 2026-04, 2026-05 (held months: 2026-03, 2026-06, 2026-07)."
+          "derived_rows": 201,
+          "compared": 201,
+          "matched": 201,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004966,
+          "tolerance": 0.01
         }
       },
       "published_quarters_available": [
@@ -5182,43 +5111,492 @@
       ],
       "not_compared_quarters": [],
       "published_rows": 1223,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "exact_matches": 0,
-      "within_tolerance_only": 0,
-      "mismatches": 0,
+      "derived_rows": 403,
+      "compared": 403,
+      "matched": 358,
+      "exact_matches": 306,
+      "within_tolerance_only": 52,
+      "mismatches": 45,
       "rule_not_published_rows": 0,
       "legacy_rule_unverified": false,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "mismatch_details": [],
+      "match_rate": 0.8883374689826302,
+      "max_abs_diff": 0.053473,
+      "mismatch_details": [
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "R1D",
+          "published_value": "5.57",
+          "derived_value": "5.554419",
+          "abs_diff": "0.015581",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RGD",
+          "published_value": "7.05",
+          "derived_value": "7.034299",
+          "abs_diff": "0.015701",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RJ8",
+          "published_value": "6.39",
+          "derived_value": "6.37687",
+          "abs_diff": "0.013130",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RLY",
+          "published_value": "6.28",
+          "derived_value": "6.265038",
+          "abs_diff": "0.014962",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RP1",
+          "published_value": "6.79",
+          "derived_value": "6.779009",
+          "abs_diff": "0.010991",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RP7",
+          "published_value": "5.72",
+          "derived_value": "5.70995",
+          "abs_diff": "0.010050",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RQY",
+          "published_value": "4.66",
+          "derived_value": "4.647764",
+          "abs_diff": "0.012236",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RT2",
+          "published_value": "6.89",
+          "derived_value": "6.879376",
+          "abs_diff": "0.010624",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RV5",
+          "published_value": "4.67",
+          "derived_value": "4.659984",
+          "abs_diff": "0.010016",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RWV",
+          "published_value": "6.69",
+          "derived_value": "6.677176",
+          "abs_diff": "0.012824",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RX2",
+          "published_value": "5.78",
+          "derived_value": "5.765182",
+          "abs_diff": "0.014818",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RX4",
+          "published_value": "6.37",
+          "derived_value": "6.3573",
+          "abs_diff": "0.012700",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXV",
+          "published_value": "7.39",
+          "derived_value": "7.377289",
+          "abs_diff": "0.012711",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXX",
+          "published_value": "4.57",
+          "derived_value": "4.558541",
+          "abs_diff": "0.011459",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXY",
+          "published_value": "5.35",
+          "derived_value": "5.333426",
+          "abs_diff": "0.016574",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RY6",
+          "published_value": "7.65",
+          "derived_value": "7.633833",
+          "abs_diff": "0.016167",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RY7",
+          "published_value": "6.94",
+          "derived_value": "6.901328",
+          "abs_diff": "0.038672",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RYW",
+          "published_value": "6.81",
+          "derived_value": "6.799317",
+          "abs_diff": "0.010683",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "TAH",
+          "published_value": "6.55",
+          "derived_value": "6.535001",
+          "abs_diff": "0.014999",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "TAJ",
+          "published_value": "7.21",
+          "derived_value": "7.195133",
+          "abs_diff": "0.014867",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RYD",
+          "published_value": "7.57",
+          "derived_value": "7.55254",
+          "abs_diff": "0.017460",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RA2",
+          "published_value": "3.93",
+          "derived_value": "3.91907",
+          "abs_diff": "0.010930",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RBL",
+          "published_value": "5.72",
+          "derived_value": "5.709824",
+          "abs_diff": "0.010176",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RCD",
+          "published_value": "5.52",
+          "derived_value": "5.509879",
+          "abs_diff": "0.010121",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RCF",
+          "published_value": "5.79",
+          "derived_value": "5.779024",
+          "abs_diff": "0.010976",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RCU",
+          "published_value": "5.43",
+          "derived_value": "5.418939",
+          "abs_diff": "0.011061",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RD8",
+          "published_value": "5.57",
+          "derived_value": "5.555538",
+          "abs_diff": "0.014462",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "REF",
+          "published_value": "5.5",
+          "derived_value": "5.48929",
+          "abs_diff": "0.010710",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "REN",
+          "published_value": "5.38",
+          "derived_value": "5.365126",
+          "abs_diff": "0.014874",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RET",
+          "published_value": "5.89",
+          "derived_value": "5.865722",
+          "abs_diff": "0.024278",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RFR",
+          "published_value": "6.36",
+          "derived_value": "6.345757",
+          "abs_diff": "0.014243",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RGM",
+          "published_value": "4.85",
+          "derived_value": "4.796527",
+          "abs_diff": "0.053473",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RJC",
+          "published_value": "5.8",
+          "derived_value": "5.788048",
+          "abs_diff": "0.011952",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RL1",
+          "published_value": "5.18",
+          "derived_value": "5.149922",
+          "abs_diff": "0.030078",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RMP",
+          "published_value": "5.72",
+          "derived_value": "5.709625",
+          "abs_diff": "0.010375",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RNZ",
+          "published_value": "4.3",
+          "derived_value": "4.287528",
+          "abs_diff": "0.012472",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RP6",
+          "published_value": "4.55",
+          "derived_value": "4.533701",
+          "abs_diff": "0.016299",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RPC",
+          "published_value": "4.58",
+          "derived_value": "4.542736",
+          "abs_diff": "0.037264",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RPY",
+          "published_value": "4.08",
+          "derived_value": "4.069216",
+          "abs_diff": "0.010784",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RQW",
+          "published_value": "4.37",
+          "derived_value": "4.356175",
+          "abs_diff": "0.013825",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RTE",
+          "published_value": "4.83",
+          "derived_value": "4.819864",
+          "abs_diff": "0.010136",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RWW",
+          "published_value": "6.18",
+          "derived_value": "6.169136",
+          "abs_diff": "0.010864",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXF",
+          "published_value": "6.54",
+          "derived_value": "6.499832",
+          "abs_diff": "0.040168",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXN",
+          "published_value": "5.81",
+          "derived_value": "5.788654",
+          "abs_diff": "0.021346",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXP",
+          "published_value": "6.27",
+          "derived_value": "6.259277",
+          "abs_diff": "0.010723",
+          "tolerance": "0.01"
+        }
+      ],
       "definitional_gaps": [
-        "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter.",
-        "No complete quarter: reporting date Q4 2024-25 needs monthly sickness rate files 2025-01, 2025-02, 2025-03; missing 2025-01, 2025-02, 2025-03 (held months: 2026-03, 2026-06, 2026-07).",
-        "No complete quarter: reporting date Q1 2025/26 needs monthly sickness rate files 2025-04, 2025-05, 2025-06; missing 2025-04, 2025-05, 2025-06 (held months: 2026-03, 2026-06, 2026-07).",
-        "No complete quarter: reporting date Q2 2025/26 needs monthly sickness rate files 2025-07, 2025-08, 2025-09; missing 2025-07, 2025-08, 2025-09 (held months: 2026-03, 2026-06, 2026-07).",
-        "No complete quarter: reporting date Q3 2025/26 needs monthly sickness rate files 2025-10, 2025-11, 2025-12; missing 2025-10, 2025-11, 2025-12 (held months: 2026-03, 2026-06, 2026-07).",
-        "No complete quarter: reporting date Mar-26 needs monthly sickness rate files 2026-01, 2026-02, 2026-03; missing 2026-01, 2026-02 (held months: 2026-03, 2026-06, 2026-07).",
-        "No complete quarter: reporting date Q1 26/27 needs monthly sickness rate files 2026-04, 2026-05, 2026-06; missing 2026-04, 2026-05 (held months: 2026-03, 2026-06, 2026-07)."
+        "No complete quarter: reporting date Q4 2024-25 needs monthly sickness rate files 2025-01, 2025-02, 2025-03; missing 2025-01, 2025-02, 2025-03 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07).",
+        "No complete quarter: reporting date Q1 2025/26 needs monthly sickness rate files 2025-04, 2025-05, 2025-06; missing 2025-04, 2025-05, 2025-06 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07).",
+        "No complete quarter: reporting date Q2 2025/26 needs monthly sickness rate files 2025-07, 2025-08, 2025-09; missing 2025-07, 2025-08, 2025-09 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07).",
+        "No complete quarter: reporting date Q3 2025/26 needs monthly sickness rate files 2025-10, 2025-11, 2025-12; missing 2025-10, 2025-11, 2025-12 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07).",
+        "Monthly sickness rate files for Jan-Jul 2026 make the 2026/27 Q1 (Jan-Mar 2026) and Q2 (Apr-Jun 2026) quarters complete. Q2 matches all 201 published rows (within tolerance; 201 exact at published 2dp). Q1 has 45 mismatches up to 0.053 percentage points, kept as a real source/vintage finding, not tuned. The four 2025/26 quarters still lack all three monthly files and are not built."
       ]
     },
     "OF0086": {
       "metric_id": "OF0086",
       "description": "Relative cost difference (National Cost Collection Index)",
-      "status": "unverified_not_built",
-      "verification": "not_built",
-      "formula": "Trust-level provider actual cost / provider expected cost * 100 (National Cost Collection Index adjusted for Market Forces Factor)",
-      "numerator": "Trust/provider actual cost from NCCI trust-level data",
-      "denominator": "Trust/provider expected cost from NCCI trust-level data",
-      "period_mapping": "Published OF0086 reporting year 2025/26 -> annual National Cost Collection trust-level NCCI data",
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Provider overall National Cost Collection Index (NCCI) Total from the MFF-adjusted NCCI by Mapping Pot workbook (NCCI = actual cost / expected cost * 100 across the provider's cost lines)",
+      "numerator": "NCCI provider Total from the MFF-adjusted NCCI by Mapping Pot workbook",
+      "denominator": "NCCI index is an actual-cost / expected-cost ratio * 100 (not a count denominator)",
+      "period_mapping": "Published reporting date 2024/25 -> 2024/25 NCCI ZIP; 2025/26 -> 2025/26 NCCI ZIP; reporting date 2025 (2026/27 Q1) -> 2024/25 NCCI ZIP (checked against published rows); reporting date 2023/24 -> no 2023/24 NCCI ZIP held",
       "rule_source_url": "",
       "units": "percent",
-      "source_dataset": "nof-inputs/national-cost-collection-national-schedule",
-      "source_dataset_name": "National Cost Collection National Schedule workbooks",
+      "source_dataset": "nof-inputs/national-cost-collection-ncci",
+      "source_dataset_name": "National Cost Collection Index (NCCI) trust-level files",
       "tolerance": 0.01,
-      "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 index points.",
-      "periods": {},
+      "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "2023/24",
+          "ncci_year": null,
+          "published_rows": 70,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "No trust-level NCCI ZIP held for published reporting date 2023/24."
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "2024/25",
+          "ncci_year": "2024-25",
+          "published_rows": 71,
+          "derived_rows": 70,
+          "compared": 70,
+          "matched": 70,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004781,
+          "tolerance": 0.01,
+          "missing_input_trusts": 1,
+          "missing_input_codes": [
+            "G6V2S"
+          ]
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "2024/25",
+          "ncci_year": "2024-25",
+          "published_rows": 71,
+          "derived_rows": 70,
+          "compared": 70,
+          "matched": 70,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004781,
+          "tolerance": 0.01,
+          "missing_input_trusts": 1,
+          "missing_input_codes": [
+            "G6V2S"
+          ]
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "2024/25",
+          "ncci_year": "2024-25",
+          "published_rows": 71,
+          "derived_rows": 70,
+          "compared": 70,
+          "matched": 70,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004781,
+          "tolerance": 0.01,
+          "missing_input_trusts": 1,
+          "missing_input_codes": [
+            "G6V2S"
+          ]
+        },
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "2025",
+          "ncci_year": "2024-25",
+          "published_rows": 202,
+          "derived_rows": 201,
+          "compared": 201,
+          "matched": 201,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004989,
+          "tolerance": 0.01,
+          "missing_input_trusts": 1,
+          "missing_input_codes": [
+            "G6V2S"
+          ]
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "2025/26",
+          "ncci_year": "2025-26",
+          "published_rows": 201,
+          "derived_rows": 201,
+          "compared": 201,
+          "matched": 201,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004943,
+          "tolerance": 0.01
+        }
+      },
       "published_quarters_available": [
         "2025-26 Q1",
         "2025-26 Q2",
@@ -5227,29 +5605,93 @@
         "2026-27 Q1",
         "2026-27 Q2"
       ],
-      "not_compared_quarters": [
-        "2025-26 Q1",
-        "2025-26 Q2",
-        "2025-26 Q3",
-        "2025-26 Q4",
-        "2026-27 Q1",
-        "2026-27 Q2"
-      ],
-      "published_rows": 0,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "exact_matches": 0,
+      "not_compared_quarters": [],
+      "published_rows": 686,
+      "derived_rows": 612,
+      "compared": 612,
+      "matched": 612,
+      "exact_matches": 612,
       "within_tolerance_only": 0,
       "mismatches": 0,
       "rule_not_published_rows": 0,
       "legacy_rule_unverified": false,
-      "match_rate": null,
-      "max_abs_diff": null,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.004989,
       "mismatch_details": [],
       "definitional_gaps": [
-        "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files.",
-        "Published NOF quarter(s) not compared because the input snapshot does not cover that reporting period: 2025-26 Q1, 2025-26 Q2, 2025-26 Q3, 2025-26 Q4, 2026-27 Q1, 2026-27 Q2"
+        "No trust-level NCCI ZIP held for published reporting date 2023/24.",
+        "Trust-level NCCI ZIPs from the 2024/25 and 2025/26 National Cost Collection publications are held in nof-inputs. OF0086 uses the provider overall NCCI Total from the MFF-adjusted NCCI by Mapping Pot workbook (NCCI = actual cost / expected cost * 100). All 612 built rows match published values exactly: 70 each for 2025/26 Q2-Q4 and 201 for 2026/27 Q1 and Q2. G6V2S is absent from the 2024/25 NCCI workbook (4 missing trust rows); the 2023/24 NCCI ZIP was not published, so 2025/26 Q1 is not built."
+      ]
+    },
+    "OF0096": {
+      "metric_id": "OF0096",
+      "description": "Overall Data Quality Maturity Index",
+      "status": "derived",
+      "verification": "mismatch",
+      "formula": "Provider DQMI = mean of standard data item scores * coverage factor. Mean data item score = weighted mean of dataset scores using the number of Standard Item=1 rows in each dataset; coverage factor = row-weighted mean of Coverage per dataset across all provider rows in the DQMI extract",
+      "numerator": "Mean of standard data item scores across expected datasets (coverage 0 datasets contribute dataset score 0)",
+      "denominator": "Provider coverage factor (row-weighted mean of Coverage per dataset)",
+      "period_mapping": "Published reporting date Apr-26 -> DQMI-103 (April 2026); Jul-26 -> DQMI-106 (July 2026)",
+      "rule_source_url": "",
+      "units": "index",
+      "source_dataset": "nof-inputs/data-quality-maturity-index",
+      "source_dataset_name": "Data Quality Maturity Index monthly CSV files (DQMI-103, DQMI-106)",
+      "tolerance": 0.1,
+      "tolerance_note": "Published NOF values are rounded to 1 decimal place; tolerance 0.1 index points covers dataset score 1dp rounding. The Q1 RMY row (published 96.5 vs derived 59.6) is kept as a real coverage/source finding, not tuned.",
+      "periods": {
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "Apr-26",
+          "input_month": "2026-04",
+          "published_rows": 193,
+          "derived_rows": 193,
+          "compared": 193,
+          "matched": 192,
+          "match_rate": 0.9948186528497409,
+          "max_abs_diff": 36.90154,
+          "tolerance": 0.1
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "Jul-26",
+          "input_month": "2026-07",
+          "published_rows": 186,
+          "derived_rows": 186,
+          "compared": 186,
+          "matched": 186,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.082051,
+          "tolerance": 0.1
+        }
+      },
+      "published_quarters_available": [
+        "2026-27 Q1",
+        "2026-27 Q2"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 379,
+      "derived_rows": 379,
+      "compared": 379,
+      "matched": 378,
+      "exact_matches": 321,
+      "within_tolerance_only": 57,
+      "mismatches": 1,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 0.9973614775725593,
+      "max_abs_diff": 36.90154,
+      "mismatch_details": [
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RMY",
+          "published_value": "96.5",
+          "derived_value": "59.59846",
+          "abs_diff": "36.901540",
+          "tolerance": "0.1"
+        }
+      ],
+      "definitional_gaps": [
+        "DQMI is derived from the monthly DQMI-103 (April 2026) and DQMI-106 (July 2026) CSVs downloaded through a real browser navigation because plain HTTP gets HTTP 403 from Cloudflare. Provider DQMI = mean of standard data item scores (dataset score weighted by Standard Item=1 row count) * row-weighted coverage factor. Q1/Q2 2026/27 published rows all match except Q1 RMY (published 96.5 vs derived 59.6 because RMY's OP dataset has coverage 0); RMY is kept as a real coverage/source finding."
       ]
     },
     "OF0094": {
@@ -33093,110 +33535,8 @@
       "domain": "Patient safety",
       "sub_domain": "Safe outcomes",
       "units": "count",
-      "status": "derived",
-      "verification": "exact",
-      "formula": "sum over 12 months of UKHSA MRSA bacteraemia counts with healthcare association: 'Hospital-onset, healthcare-associated' + 'Community-onset, healthcare-associated'",
-      "numerator": "MRSA bacteraemia cases with healthcare association by trust and month, summed across the 12 months ending with the NOF reporting month",
-      "denominator": "Not applicable (count)",
-      "period_mapping": "NOF reporting date '12 months to September 2026' -> UKHSA monthly Year/Month rows October 2025 through September 2026",
-      "rule_source_url": "",
-      "source_dataset": "ukhsa/healthcare-associated-infections",
-      "periods": {
-        "2025-26 Q1": {
-          "quarter": "2025-26 Q1",
-          "reporting_date": "Jul 24 - Jun 25",
-          "input_window": "",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-        },
-        "2025-26 Q2": {
-          "quarter": "2025-26 Q2",
-          "reporting_date": "Oct 24 - Sep 25",
-          "input_window": "",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-        },
-        "2025-26 Q3": {
-          "quarter": "2025-26 Q3",
-          "reporting_date": "Jan 25 - Dec 25",
-          "input_window": "",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-        },
-        "2025-26 Q4": {
-          "quarter": "2025-26 Q4",
-          "reporting_date": "Mar-26",
-          "input_window": "",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-        },
-        "2026-27 Q1": {
-          "quarter": "2026-27 Q1",
-          "reporting_date": "12 months to June 2026",
-          "input_window": "2025-07 to 2026-06",
-          "published_rows": 134,
-          "derived_rows": 0,
-          "compared": 0,
-          "matched": 0,
-          "match_rate": null,
-          "max_abs_diff": null,
-          "tolerance": 1e-06,
-          "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; missing 2025-07, 2025-08, 2025-09 for the NOF 12-month window"
-        },
-        "2026-27 Q2": {
-          "quarter": "2026-27 Q2",
-          "reporting_date": "12 months to September 2026",
-          "input_window": "2025-10 to 2026-09",
-          "published_rows": 133,
-          "derived_rows": 133,
-          "compared": 133,
-          "matched": 133,
-          "match_rate": 1.0,
-          "max_abs_diff": 0.0,
-          "tolerance": 1e-06
-        }
-      },
-      "compared": 133,
-      "matched": 133,
-      "exact_matches": 133,
-      "within_tolerance_only": 0,
-      "mismatches": 0,
-      "rule_not_published_rows": 0,
-      "legacy_rule_unverified": false,
-      "match_rate": 1.0,
-      "max_abs_diff": 0.0,
-      "mismatch_details": [],
-      "definitional_gaps": [
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window",
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window",
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window",
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window",
-        "UKHSA monthly ODS covers 2025-10 to 2026-10; missing 2025-07, 2025-08, 2025-09 for the NOF 12-month window"
-      ]
+      "status": "unverified_not_built",
+      "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column"
     },
     {
       "metric_id": "OF0023",
@@ -33973,8 +34313,494 @@
       "domain": "People",
       "sub_domain": "People and culture",
       "units": "%",
-      "status": "unverified_not_built",
-      "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
+      "status": "derived",
+      "verification": "mismatch",
+      "formula": "Sum of monthly FTE_DAYS_LOST over the three months of the NOF quarter / sum of monthly FTE_DAYS_AVAILABLE over the same months * 100",
+      "numerator": "FTE days sick (including non-working days) summed over the quarter",
+      "denominator": "FTE days available summed over the quarter",
+      "period_mapping": "Published reporting date Mar-26 -> Jan-Feb-Mar 2026; Q1 26/27 -> Apr-May-Jun 2026; Q4 2024-25 -> Jan-Feb-Mar 2025; Q1 2025/26 -> Apr-May-Jun 2025; Q2 2025/26 -> Jul-Aug-Sep 2025; Q3 2025/26 -> Oct-Nov-Dec 2025",
+      "rule_source_url": "",
+      "source_dataset": "nof-inputs/nhs-sickness-absence-rates",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Q4 2024-25",
+          "input_months": [
+            "2025-01",
+            "2025-02",
+            "2025-03"
+          ],
+          "published_rows": 205,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "No complete quarter: reporting date Q4 2024-25 needs monthly sickness rate files 2025-01, 2025-02, 2025-03; missing 2025-01, 2025-02, 2025-03 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Q1 2025/26",
+          "input_months": [
+            "2025-04",
+            "2025-05",
+            "2025-06"
+          ],
+          "published_rows": 205,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "No complete quarter: reporting date Q1 2025/26 needs monthly sickness rate files 2025-04, 2025-05, 2025-06; missing 2025-04, 2025-05, 2025-06 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "Q2 2025/26",
+          "input_months": [
+            "2025-07",
+            "2025-08",
+            "2025-09"
+          ],
+          "published_rows": 205,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "No complete quarter: reporting date Q2 2025/26 needs monthly sickness rate files 2025-07, 2025-08, 2025-09; missing 2025-07, 2025-08, 2025-09 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "Q3 2025/26",
+          "input_months": [
+            "2025-10",
+            "2025-11",
+            "2025-12"
+          ],
+          "published_rows": 205,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "No complete quarter: reporting date Q3 2025/26 needs monthly sickness rate files 2025-10, 2025-11, 2025-12; missing 2025-10, 2025-11, 2025-12 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
+        },
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "Mar-26",
+          "input_months": [
+            "2026-01",
+            "2026-02",
+            "2026-03"
+          ],
+          "published_rows": 202,
+          "derived_rows": 202,
+          "compared": 202,
+          "matched": 157,
+          "match_rate": 0.7772277227722773,
+          "max_abs_diff": 0.053473,
+          "tolerance": 0.01
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "Q1 26/27",
+          "input_months": [
+            "2026-04",
+            "2026-05",
+            "2026-06"
+          ],
+          "published_rows": 201,
+          "derived_rows": 201,
+          "compared": 201,
+          "matched": 201,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004966,
+          "tolerance": 0.01
+        }
+      },
+      "compared": 403,
+      "matched": 358,
+      "exact_matches": 306,
+      "within_tolerance_only": 52,
+      "mismatches": 45,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 0.8883374689826302,
+      "max_abs_diff": 0.053473,
+      "mismatch_details": [
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "R1D",
+          "published_value": "5.57",
+          "derived_value": "5.554419",
+          "abs_diff": "0.015581",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RGD",
+          "published_value": "7.05",
+          "derived_value": "7.034299",
+          "abs_diff": "0.015701",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RJ8",
+          "published_value": "6.39",
+          "derived_value": "6.37687",
+          "abs_diff": "0.013130",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RLY",
+          "published_value": "6.28",
+          "derived_value": "6.265038",
+          "abs_diff": "0.014962",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RP1",
+          "published_value": "6.79",
+          "derived_value": "6.779009",
+          "abs_diff": "0.010991",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RP7",
+          "published_value": "5.72",
+          "derived_value": "5.70995",
+          "abs_diff": "0.010050",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RQY",
+          "published_value": "4.66",
+          "derived_value": "4.647764",
+          "abs_diff": "0.012236",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RT2",
+          "published_value": "6.89",
+          "derived_value": "6.879376",
+          "abs_diff": "0.010624",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RV5",
+          "published_value": "4.67",
+          "derived_value": "4.659984",
+          "abs_diff": "0.010016",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RWV",
+          "published_value": "6.69",
+          "derived_value": "6.677176",
+          "abs_diff": "0.012824",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RX2",
+          "published_value": "5.78",
+          "derived_value": "5.765182",
+          "abs_diff": "0.014818",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RX4",
+          "published_value": "6.37",
+          "derived_value": "6.3573",
+          "abs_diff": "0.012700",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXV",
+          "published_value": "7.39",
+          "derived_value": "7.377289",
+          "abs_diff": "0.012711",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXX",
+          "published_value": "4.57",
+          "derived_value": "4.558541",
+          "abs_diff": "0.011459",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXY",
+          "published_value": "5.35",
+          "derived_value": "5.333426",
+          "abs_diff": "0.016574",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RY6",
+          "published_value": "7.65",
+          "derived_value": "7.633833",
+          "abs_diff": "0.016167",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RY7",
+          "published_value": "6.94",
+          "derived_value": "6.901328",
+          "abs_diff": "0.038672",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RYW",
+          "published_value": "6.81",
+          "derived_value": "6.799317",
+          "abs_diff": "0.010683",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "TAH",
+          "published_value": "6.55",
+          "derived_value": "6.535001",
+          "abs_diff": "0.014999",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "TAJ",
+          "published_value": "7.21",
+          "derived_value": "7.195133",
+          "abs_diff": "0.014867",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RYD",
+          "published_value": "7.57",
+          "derived_value": "7.55254",
+          "abs_diff": "0.017460",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RA2",
+          "published_value": "3.93",
+          "derived_value": "3.91907",
+          "abs_diff": "0.010930",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RBL",
+          "published_value": "5.72",
+          "derived_value": "5.709824",
+          "abs_diff": "0.010176",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RCD",
+          "published_value": "5.52",
+          "derived_value": "5.509879",
+          "abs_diff": "0.010121",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RCF",
+          "published_value": "5.79",
+          "derived_value": "5.779024",
+          "abs_diff": "0.010976",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RCU",
+          "published_value": "5.43",
+          "derived_value": "5.418939",
+          "abs_diff": "0.011061",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RD8",
+          "published_value": "5.57",
+          "derived_value": "5.555538",
+          "abs_diff": "0.014462",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "REF",
+          "published_value": "5.5",
+          "derived_value": "5.48929",
+          "abs_diff": "0.010710",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "REN",
+          "published_value": "5.38",
+          "derived_value": "5.365126",
+          "abs_diff": "0.014874",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RET",
+          "published_value": "5.89",
+          "derived_value": "5.865722",
+          "abs_diff": "0.024278",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RFR",
+          "published_value": "6.36",
+          "derived_value": "6.345757",
+          "abs_diff": "0.014243",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RGM",
+          "published_value": "4.85",
+          "derived_value": "4.796527",
+          "abs_diff": "0.053473",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RJC",
+          "published_value": "5.8",
+          "derived_value": "5.788048",
+          "abs_diff": "0.011952",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RL1",
+          "published_value": "5.18",
+          "derived_value": "5.149922",
+          "abs_diff": "0.030078",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RMP",
+          "published_value": "5.72",
+          "derived_value": "5.709625",
+          "abs_diff": "0.010375",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RNZ",
+          "published_value": "4.3",
+          "derived_value": "4.287528",
+          "abs_diff": "0.012472",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RP6",
+          "published_value": "4.55",
+          "derived_value": "4.533701",
+          "abs_diff": "0.016299",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RPC",
+          "published_value": "4.58",
+          "derived_value": "4.542736",
+          "abs_diff": "0.037264",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RPY",
+          "published_value": "4.08",
+          "derived_value": "4.069216",
+          "abs_diff": "0.010784",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RQW",
+          "published_value": "4.37",
+          "derived_value": "4.356175",
+          "abs_diff": "0.013825",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RTE",
+          "published_value": "4.83",
+          "derived_value": "4.819864",
+          "abs_diff": "0.010136",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RWW",
+          "published_value": "6.18",
+          "derived_value": "6.169136",
+          "abs_diff": "0.010864",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXF",
+          "published_value": "6.54",
+          "derived_value": "6.499832",
+          "abs_diff": "0.040168",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXN",
+          "published_value": "5.81",
+          "derived_value": "5.788654",
+          "abs_diff": "0.021346",
+          "tolerance": "0.01"
+        },
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RXP",
+          "published_value": "6.27",
+          "derived_value": "6.259277",
+          "abs_diff": "0.010723",
+          "tolerance": "0.01"
+        }
+      ],
+      "definitional_gaps": [
+        "No complete quarter: reporting date Q4 2024-25 needs monthly sickness rate files 2025-01, 2025-02, 2025-03; missing 2025-01, 2025-02, 2025-03 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07).",
+        "No complete quarter: reporting date Q1 2025/26 needs monthly sickness rate files 2025-04, 2025-05, 2025-06; missing 2025-04, 2025-05, 2025-06 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07).",
+        "No complete quarter: reporting date Q2 2025/26 needs monthly sickness rate files 2025-07, 2025-08, 2025-09; missing 2025-07, 2025-08, 2025-09 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07).",
+        "No complete quarter: reporting date Q3 2025/26 needs monthly sickness rate files 2025-10, 2025-11, 2025-12; missing 2025-10, 2025-11, 2025-12 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07).",
+        "Monthly sickness rate files for Jan-Jul 2026 make the 2026/27 Q1 (Jan-Mar 2026) and Q2 (Apr-Jun 2026) quarters complete. Q2 matches all 201 published rows (within tolerance; 201 exact at published 2dp). Q1 has 45 mismatches up to 0.053 percentage points, kept as a real source/vintage finding, not tuned. The four 2025/26 quarters still lack all three monthly files and are not built."
+      ]
     },
     {
       "metric_id": "OF0084",
@@ -34251,8 +35077,119 @@
       "domain": "Finance, productivity and innovation",
       "sub_domain": "Productivity",
       "units": "%",
-      "status": "unverified_not_built",
-      "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Provider overall National Cost Collection Index (NCCI) Total from the MFF-adjusted NCCI by Mapping Pot workbook (NCCI = actual cost / expected cost * 100 across the provider's cost lines)",
+      "numerator": "NCCI provider Total from the MFF-adjusted NCCI by Mapping Pot workbook",
+      "denominator": "NCCI index is an actual-cost / expected-cost ratio * 100 (not a count denominator)",
+      "period_mapping": "Published reporting date 2024/25 -> 2024/25 NCCI ZIP; 2025/26 -> 2025/26 NCCI ZIP; reporting date 2025 (2026/27 Q1) -> 2024/25 NCCI ZIP (checked against published rows); reporting date 2023/24 -> no 2023/24 NCCI ZIP held",
+      "rule_source_url": "",
+      "source_dataset": "nof-inputs/national-cost-collection-ncci",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "2023/24",
+          "ncci_year": null,
+          "published_rows": 70,
+          "derived_rows": 0,
+          "compared": 0,
+          "matched": 0,
+          "match_rate": null,
+          "max_abs_diff": null,
+          "tolerance": 0.01,
+          "gap": "No trust-level NCCI ZIP held for published reporting date 2023/24."
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "2024/25",
+          "ncci_year": "2024-25",
+          "published_rows": 71,
+          "derived_rows": 70,
+          "compared": 70,
+          "matched": 70,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004781,
+          "tolerance": 0.01,
+          "missing_input_trusts": 1,
+          "missing_input_codes": [
+            "G6V2S"
+          ]
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "2024/25",
+          "ncci_year": "2024-25",
+          "published_rows": 71,
+          "derived_rows": 70,
+          "compared": 70,
+          "matched": 70,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004781,
+          "tolerance": 0.01,
+          "missing_input_trusts": 1,
+          "missing_input_codes": [
+            "G6V2S"
+          ]
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "2024/25",
+          "ncci_year": "2024-25",
+          "published_rows": 71,
+          "derived_rows": 70,
+          "compared": 70,
+          "matched": 70,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004781,
+          "tolerance": 0.01,
+          "missing_input_trusts": 1,
+          "missing_input_codes": [
+            "G6V2S"
+          ]
+        },
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "2025",
+          "ncci_year": "2024-25",
+          "published_rows": 202,
+          "derived_rows": 201,
+          "compared": 201,
+          "matched": 201,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004989,
+          "tolerance": 0.01,
+          "missing_input_trusts": 1,
+          "missing_input_codes": [
+            "G6V2S"
+          ]
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "2025/26",
+          "ncci_year": "2025-26",
+          "published_rows": 201,
+          "derived_rows": 201,
+          "compared": 201,
+          "matched": 201,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004943,
+          "tolerance": 0.01
+        }
+      },
+      "compared": 612,
+      "matched": 612,
+      "exact_matches": 612,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.004989,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "No trust-level NCCI ZIP held for published reporting date 2023/24.",
+        "Trust-level NCCI ZIPs from the 2024/25 and 2025/26 National Cost Collection publications are held in nof-inputs. OF0086 uses the provider overall NCCI Total from the MFF-adjusted NCCI by Mapping Pot workbook (NCCI = actual cost / expected cost * 100). All 612 built rows match published values exactly: 70 each for 2025/26 Q2-Q4 and 201 for 2026/27 Q1 and Q2. G6V2S is absent from the 2024/25 NCCI workbook (4 missing trust rows); the 2023/24 NCCI ZIP was not published, so 2025/26 Q1 is not built."
+      ]
     },
     {
       "metric_id": "OF0088",
@@ -34748,8 +35685,62 @@
       "domain": "Finance, productivity and innovation",
       "sub_domain": "Innovation",
       "units": "index",
-      "status": "unverified_not_built",
-      "reason": "Data Quality Maturity Index data are not collected by the pipeline."
+      "status": "derived",
+      "verification": "mismatch",
+      "formula": "Provider DQMI = mean of standard data item scores * coverage factor. Mean data item score = weighted mean of dataset scores using the number of Standard Item=1 rows in each dataset; coverage factor = row-weighted mean of Coverage per dataset across all provider rows in the DQMI extract",
+      "numerator": "Mean of standard data item scores across expected datasets (coverage 0 datasets contribute dataset score 0)",
+      "denominator": "Provider coverage factor (row-weighted mean of Coverage per dataset)",
+      "period_mapping": "Published reporting date Apr-26 -> DQMI-103 (April 2026); Jul-26 -> DQMI-106 (July 2026)",
+      "rule_source_url": "",
+      "source_dataset": "nof-inputs/data-quality-maturity-index",
+      "periods": {
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "Apr-26",
+          "input_month": "2026-04",
+          "published_rows": 193,
+          "derived_rows": 193,
+          "compared": 193,
+          "matched": 192,
+          "match_rate": 0.9948186528497409,
+          "max_abs_diff": 36.90154,
+          "tolerance": 0.1
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "Jul-26",
+          "input_month": "2026-07",
+          "published_rows": 186,
+          "derived_rows": 186,
+          "compared": 186,
+          "matched": 186,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.082051,
+          "tolerance": 0.1
+        }
+      },
+      "compared": 379,
+      "matched": 378,
+      "exact_matches": 321,
+      "within_tolerance_only": 57,
+      "mismatches": 1,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 0.9973614775725593,
+      "max_abs_diff": 36.90154,
+      "mismatch_details": [
+        {
+          "quarter": "2026-27 Q1",
+          "trust_code": "RMY",
+          "published_value": "96.5",
+          "derived_value": "59.59846",
+          "abs_diff": "36.901540",
+          "tolerance": "0.1"
+        }
+      ],
+      "definitional_gaps": [
+        "DQMI is derived from the monthly DQMI-103 (April 2026) and DQMI-106 (July 2026) CSVs downloaded through a real browser navigation because plain HTTP gets HTTP 403 from Cloudflare. Provider DQMI = mean of standard data item scores (dataset score weighted by Standard Item=1 row count) * row-weighted coverage factor. Q1/Q2 2026/27 published rows all match except Q1 RMY (published 96.5 vs derived 59.6 because RMY's OP dataset has coverage 0); RMY is kept as a real coverage/source finding."
+      ]
     },
     {
       "metric_id": "OF0101",
@@ -43357,10 +44348,8 @@
       "metric_ids": [
         "OF0020"
       ],
-      "status": "derived",
-      "formula": "sum over 12 months of UKHSA MRSA bacteraemia counts with healthcare association: 'Hospital-onset, healthcare-associated' + 'Community-onset, healthcare-associated'",
-      "period_mapping": "NOF reporting date '12 months to September 2026' -> UKHSA monthly Year/Month rows October 2025 through September 2026",
-      "match_rate": 1.0
+      "status": "unverified_not_built",
+      "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column"
     },
     {
       "key": "ecoli",
@@ -43483,8 +44472,10 @@
       "metric_ids": [
         "OF0086"
       ],
-      "status": "unverified_not_built",
-      "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
+      "status": "derived",
+      "formula": "Provider overall National Cost Collection Index (NCCI) Total from the MFF-adjusted NCCI by Mapping Pot workbook (NCCI = actual cost / expected cost * 100 across the provider's cost lines)",
+      "period_mapping": "Published reporting date 2024/25 -> 2024/25 NCCI ZIP; 2025/26 -> 2025/26 NCCI ZIP; reporting date 2025 (2026/27 Q1) -> 2024/25 NCCI ZIP (checked against published rows); reporting date 2023/24 -> no 2023/24 NCCI ZIP held",
+      "match_rate": 1.0
     },
     {
       "key": "productivity_growth",
@@ -43524,8 +44515,10 @@
       "metric_ids": [
         "OF0096"
       ],
-      "status": "unverified_not_built",
-      "reason": "Data Quality Maturity Index data are not collected by the pipeline."
+      "status": "derived",
+      "formula": "Provider DQMI = mean of standard data item scores * coverage factor. Mean data item score = weighted mean of dataset scores using the number of Standard Item=1 rows in each dataset; coverage factor = row-weighted mean of Coverage per dataset across all provider rows in the DQMI extract",
+      "period_mapping": "Published reporting date Apr-26 -> DQMI-103 (April 2026); Jul-26 -> DQMI-106 (July 2026)",
+      "match_rate": 0.9973614775725593
     },
     {
       "key": "sickness_absence",
@@ -43537,8 +44530,10 @@
       "metric_ids": [
         "OF0082"
       ],
-      "status": "unverified_not_built",
-      "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
+      "status": "derived",
+      "formula": "Sum of monthly FTE_DAYS_LOST over the three months of the NOF quarter / sum of monthly FTE_DAYS_AVAILABLE over the same months * 100",
+      "period_mapping": "Published reporting date Mar-26 -> Jan-Feb-Mar 2026; Q1 26/27 -> Apr-May-Jun 2026; Q4 2024-25 -> Jan-Feb-Mar 2025; Q1 2025/26 -> Apr-May-Jun 2025; Q2 2025/26 -> Jul-Aug-Sep 2025; Q3 2025/26 -> Oct-Nov-Dec 2025",
+      "match_rate": 0.8883374689826302
     },
     {
       "key": "staff_engagement",
@@ -43680,6 +44675,14 @@
         "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September category 2 mean response definition was evidenced."
       },
       {
+        "metric_id": "OF0020",
+        "description": "Number of cases of MRSA in the last 12 months",
+        "domain": "Patient safety",
+        "sub_domain": "Safe outcomes",
+        "units": "count",
+        "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column"
+      },
+      {
         "metric_id": "OF0025",
         "description": "Average number of days from discharge ready date to actual discharge date (including zero days)",
         "domain": "Effectiveness and experience",
@@ -43792,28 +44795,12 @@
         "reason": "Finance plan variance data are not collected by the pipeline."
       },
       {
-        "metric_id": "OF0082",
-        "description": "Sickness absence rate",
-        "domain": "People",
-        "sub_domain": "People and culture",
-        "units": "%",
-        "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
-      },
-      {
         "metric_id": "OF0085",
         "description": "Implied productivity level",
         "domain": "Finance and productivity",
         "sub_domain": "Productivity",
         "units": "%",
         "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
-      },
-      {
-        "metric_id": "OF0086",
-        "description": "Relative cost difference (National Cost Collection Index)",
-        "domain": "Finance, productivity and innovation",
-        "sub_domain": "Productivity",
-        "units": "%",
-        "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
       },
       {
         "metric_id": "OF0088",
@@ -43838,14 +44825,6 @@
         "sub_domain": "Patient flow",
         "units": "days",
         "reason": "MHSDS length-of-stay cohort data are not held in the current local snapshot and the NOF older adult definition is not exposed in the pipeline tables."
-      },
-      {
-        "metric_id": "OF0096",
-        "description": "Overall Data Quality Maturity Index",
-        "domain": "Finance, productivity and innovation",
-        "sub_domain": "Innovation",
-        "units": "index",
-        "reason": "Data Quality Maturity Index data are not collected by the pipeline."
       },
       {
         "metric_id": "OF0101",
@@ -44981,6 +45960,17 @@
         "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; the input dataset/definition is not held by the pipeline."
       },
       {
+        "key": "mrsa",
+        "id": "nof.mrsa",
+        "label": "Cases of MRSA in the last 12 months",
+        "domain": "safety",
+        "applies_to": "Trusts",
+        "metric_ids": [
+          "OF0020"
+        ],
+        "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column"
+      },
+      {
         "key": "ecoli",
         "id": "nof.ecoli",
         "label": "Rate of E. coli",
@@ -45061,17 +46051,6 @@
         "reason": "Finance plan variance data are not collected by the pipeline."
       },
       {
-        "key": "relative_cost",
-        "id": "nof.relative_cost",
-        "label": "Relative cost difference (National Cost Collection Index)",
-        "domain": "finance",
-        "applies_to": "All trusts",
-        "metric_ids": [
-          "OF0086"
-        ],
-        "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
-      },
-      {
         "key": "productivity_growth",
         "id": "nof.productivity_growth",
         "label": "Implied productivity growth",
@@ -45081,28 +46060,6 @@
           "OF0085"
         ],
         "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
-      },
-      {
-        "key": "dqmi",
-        "id": "nof.dqmi",
-        "label": "Data Quality Maturity Index",
-        "domain": "finance",
-        "applies_to": "All trusts",
-        "metric_ids": [
-          "OF0096"
-        ],
-        "reason": "Data Quality Maturity Index data are not collected by the pipeline."
-      },
-      {
-        "key": "sickness_absence",
-        "id": "nof.sickness_absence",
-        "label": "Sickness absence rate",
-        "domain": "people",
-        "applies_to": "All organisations",
-        "metric_ids": [
-          "OF0082"
-        ],
-        "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
       },
       {
         "key": "nets",
@@ -45206,78 +46163,10 @@
       "gap": "no community waiting-list workbook for reporting month Mar-26 in the snapshot"
     },
     {
-      "metric_id": "OF0020",
-      "quarter": "2025-26 Q1",
-      "reporting_date": "Jul 24 - Jun 25",
-      "input_window": "",
-      "published_rows": 134,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "tolerance": 1e-06,
-      "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-    },
-    {
-      "metric_id": "OF0020",
-      "quarter": "2025-26 Q2",
-      "reporting_date": "Oct 24 - Sep 25",
-      "input_window": "",
-      "published_rows": 134,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "tolerance": 1e-06,
-      "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-    },
-    {
-      "metric_id": "OF0020",
-      "quarter": "2025-26 Q3",
-      "reporting_date": "Jan 25 - Dec 25",
-      "input_window": "",
-      "published_rows": 134,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "tolerance": 1e-06,
-      "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-    },
-    {
-      "metric_id": "OF0020",
-      "quarter": "2025-26 Q4",
-      "reporting_date": "Mar-26",
-      "input_window": "",
-      "published_rows": 134,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "tolerance": 1e-06,
-      "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; could not map the reporting date to a 12-month window"
-    },
-    {
-      "metric_id": "OF0020",
-      "quarter": "2026-27 Q1",
-      "reporting_date": "12 months to June 2026",
-      "input_window": "2025-07 to 2026-06",
-      "published_rows": 134,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "tolerance": 1e-06,
-      "gap": "UKHSA monthly ODS covers 2025-10 to 2026-10; missing 2025-07, 2025-08, 2025-09 for the NOF 12-month window"
-    },
-    {
-      "metric_id": "OF0082",
-      "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
+      "metric_ids": [
+        "OF0020"
+      ],
+      "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column"
     },
     {
       "metric_id": "OF0082",
@@ -45295,7 +46184,7 @@
       "match_rate": null,
       "max_abs_diff": null,
       "tolerance": 0.01,
-      "gap": "No complete quarter: reporting date Q4 2024-25 needs monthly sickness rate files 2025-01, 2025-02, 2025-03; missing 2025-01, 2025-02, 2025-03 (held months: 2026-03, 2026-06, 2026-07)."
+      "gap": "No complete quarter: reporting date Q4 2024-25 needs monthly sickness rate files 2025-01, 2025-02, 2025-03; missing 2025-01, 2025-02, 2025-03 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
     },
     {
       "metric_id": "OF0082",
@@ -45313,7 +46202,7 @@
       "match_rate": null,
       "max_abs_diff": null,
       "tolerance": 0.01,
-      "gap": "No complete quarter: reporting date Q1 2025/26 needs monthly sickness rate files 2025-04, 2025-05, 2025-06; missing 2025-04, 2025-05, 2025-06 (held months: 2026-03, 2026-06, 2026-07)."
+      "gap": "No complete quarter: reporting date Q1 2025/26 needs monthly sickness rate files 2025-04, 2025-05, 2025-06; missing 2025-04, 2025-05, 2025-06 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
     },
     {
       "metric_id": "OF0082",
@@ -45331,7 +46220,7 @@
       "match_rate": null,
       "max_abs_diff": null,
       "tolerance": 0.01,
-      "gap": "No complete quarter: reporting date Q2 2025/26 needs monthly sickness rate files 2025-07, 2025-08, 2025-09; missing 2025-07, 2025-08, 2025-09 (held months: 2026-03, 2026-06, 2026-07)."
+      "gap": "No complete quarter: reporting date Q2 2025/26 needs monthly sickness rate files 2025-07, 2025-08, 2025-09; missing 2025-07, 2025-08, 2025-09 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
     },
     {
       "metric_id": "OF0082",
@@ -45349,47 +46238,21 @@
       "match_rate": null,
       "max_abs_diff": null,
       "tolerance": 0.01,
-      "gap": "No complete quarter: reporting date Q3 2025/26 needs monthly sickness rate files 2025-10, 2025-11, 2025-12; missing 2025-10, 2025-11, 2025-12 (held months: 2026-03, 2026-06, 2026-07)."
-    },
-    {
-      "metric_id": "OF0082",
-      "quarter": "2026-27 Q1",
-      "reporting_date": "Mar-26",
-      "input_months": [
-        "2026-01",
-        "2026-02",
-        "2026-03"
-      ],
-      "published_rows": 202,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "tolerance": 0.01,
-      "gap": "No complete quarter: reporting date Mar-26 needs monthly sickness rate files 2026-01, 2026-02, 2026-03; missing 2026-01, 2026-02 (held months: 2026-03, 2026-06, 2026-07)."
-    },
-    {
-      "metric_id": "OF0082",
-      "quarter": "2026-27 Q2",
-      "reporting_date": "Q1 26/27",
-      "input_months": [
-        "2026-04",
-        "2026-05",
-        "2026-06"
-      ],
-      "published_rows": 201,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "tolerance": 0.01,
-      "gap": "No complete quarter: reporting date Q1 26/27 needs monthly sickness rate files 2026-04, 2026-05, 2026-06; missing 2026-04, 2026-05 (held months: 2026-03, 2026-06, 2026-07)."
+      "gap": "No complete quarter: reporting date Q3 2025/26 needs monthly sickness rate files 2025-10, 2025-11, 2025-12; missing 2025-10, 2025-11, 2025-12 (held months: 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07)."
     },
     {
       "metric_id": "OF0086",
-      "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
+      "quarter": "2025-26 Q1",
+      "reporting_date": "2023/24",
+      "ncci_year": null,
+      "published_rows": 70,
+      "derived_rows": 0,
+      "compared": 0,
+      "matched": 0,
+      "match_rate": null,
+      "max_abs_diff": null,
+      "tolerance": 0.01,
+      "gap": "No trust-level NCCI ZIP held for published reporting date 2023/24."
     },
     {
       "metric_id": "OF2048",

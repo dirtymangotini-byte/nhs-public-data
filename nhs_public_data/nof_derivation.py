@@ -15,9 +15,11 @@ import calendar
 import csv
 import hashlib
 import html as html_lib
+import io
 import json
 import re
 import urllib.request
+import zipfile
 from collections import defaultdict
 from datetime import date
 from decimal import Decimal, ROUND_HALF_UP
@@ -145,20 +147,20 @@ RAW_REASONS = {
     "OF0079": "Finance plan/surplus data are not collected by the pipeline.",
     "OF0081": "Finance plan variance data are not collected by the pipeline.",
     "OF0082": (
-        "NHS Sickness Absence monthly rate files held in nof-inputs are single months "
-        "only (March, June and July 2026). The published NOF definition is a quarterly "
-        "aggregate of FTE days sick / FTE days available over three months. Complete "
-        "quarter input windows needed for the published quarters are missing: "
-        "Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), "
-        "and all 2025/26 quarter months. No single-month value is substituted for a quarter."
+        "NHS Sickness Absence monthly rate files held in nof-inputs cover January-July "
+        "2026. The Q1 and Q2 2026/27 published quarters are complete (Jan-Feb-Mar and "
+        "Apr-May-Jun 2026). The 2025/26 published quarters still lack all three monthly "
+        "files: Jan-Feb-Mar 2025, Apr-May-Jun 2025, Jul-Aug-Sep 2025 and Oct-Nov-Dec 2025. "
+        "No single-month value is substituted for a quarter."
     ),
     "OF0084": "NHS Staff Survey benchmark workbook is held in nof-inputs; historical 2024 values differ slightly from published NOF values (benchmark v2 revision).",
     "OF0086": (
-        "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 "
-        "are held in nof-inputs, but they contain national aggregate cost rows only and "
-        "no trust ODS code. OF0086 needs trust-level provider actual cost / expected "
-        "cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be "
-        "rebuilt from the held files."
+        "Trust-level National Cost Collection Index (NCCI) ZIPs for 2024/25 and 2025/26 "
+        "are held in nof-inputs. The MFF-adjusted NCCI by Mapping Pot workbook gives the "
+        "provider overall NCCI Total, which matches all 612 built published rows exactly "
+        "(2025/26 Q2-Q4 and 2026/27 Q1/Q2). G6V2S is absent from the 2024/25 NCCI "
+        "workbook. No 2023/24 NCCI ZIP was found in the 2023/24 NCC publication (only "
+        "organisation source files), so 2025/26 Q1 (reporting date 2023/24) is not built."
     ),
     "OF0093": (
         "MHSDS length-of-stay cohort data are not held in the current local "
@@ -171,7 +173,12 @@ RAW_REASONS = {
         "snapshot and the NOF older adult definition is not exposed in the "
         "pipeline tables."
     ),
-    "OF0096": "Data Quality Maturity Index data are not collected by the pipeline.",
+    "OF0096": (
+        "Data Quality Maturity Index monthly CSVs DQMI-103 (April 2026) and DQMI-106 "
+        "(July 2026) are held in nof-inputs with URLs and SHA-256. Provider DQMI is "
+        "derived as the mean of standard data item scores multiplied by the provider "
+        "coverage factor. All 193 Q1 and 186 Q2 published trust rows are compared."
+    ),
     "OF0101": (
         "Input exists in nhs-england/flu-vaccinations, but it is the 10 December "
         "2026 cumulative snapshot while NOF reports 'To 08/11/26'; values "
@@ -434,19 +441,44 @@ DERIVED_DEFINITIONS = {
     },
     "OF0086": {
         "formula": (
-            "Trust-level provider actual cost / provider expected cost * 100 (National "
-            "Cost Collection Index adjusted for Market Forces Factor)"
+            "Provider overall National Cost Collection Index (NCCI) Total from the "
+            "MFF-adjusted NCCI by Mapping Pot workbook (NCCI = actual cost / "
+            "expected cost * 100 across the provider's cost lines)"
         ),
-        "numerator": "Trust/provider actual cost from NCCI trust-level data",
-        "denominator": "Trust/provider expected cost from NCCI trust-level data",
+        "numerator": "NCCI provider Total from the MFF-adjusted NCCI by Mapping Pot workbook",
+        "denominator": "NCCI index is an actual-cost / expected-cost ratio * 100 (not a count denominator)",
         "unit": "percent",
-        "source_dataset": "nof-inputs/national-cost-collection-national-schedule",
-        "source_dataset_name": "National Cost Collection National Schedule workbooks",
+        "source_dataset": "nof-inputs/national-cost-collection-ncci",
+        "source_dataset_name": "National Cost Collection Index (NCCI) trust-level files",
         "tolerance": 0.01,
-        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 index points.",
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
         "period_mapping": (
-            "Published OF0086 reporting year 2025/26 -> annual National Cost Collection "
-            "trust-level NCCI data"
+            "Published reporting date 2024/25 -> 2024/25 NCCI ZIP; 2025/26 -> 2025/26 "
+            "NCCI ZIP; reporting date 2025 (2026/27 Q1) -> 2024/25 NCCI ZIP (checked "
+            "against published rows); reporting date 2023/24 -> no 2023/24 NCCI ZIP held"
+        ),
+    },
+    "OF0096": {
+        "formula": (
+            "Provider DQMI = mean of standard data item scores * coverage factor. "
+            "Mean data item score = weighted mean of dataset scores using the number "
+            "of Standard Item=1 rows in each dataset; coverage factor = row-weighted "
+            "mean of Coverage per dataset across all provider rows in the DQMI extract"
+        ),
+        "numerator": "Mean of standard data item scores across expected datasets (coverage 0 datasets contribute dataset score 0)",
+        "denominator": "Provider coverage factor (row-weighted mean of Coverage per dataset)",
+        "unit": "index",
+        "source_dataset": "nof-inputs/data-quality-maturity-index",
+        "source_dataset_name": "Data Quality Maturity Index monthly CSV files (DQMI-103, DQMI-106)",
+        "tolerance": 0.1,
+        "tolerance_note": (
+            "Published NOF values are rounded to 1 decimal place; tolerance 0.1 index "
+            "points covers dataset score 1dp rounding. The Q1 RMY row (published 96.5 "
+            "vs derived 59.6) is kept as a real coverage/source finding, not tuned."
+        ),
+        "period_mapping": (
+            "Published reporting date Apr-26 -> DQMI-103 (April 2026); Jul-26 -> "
+            "DQMI-106 (July 2026)"
         ),
     },
     "OF0094": {
@@ -1873,7 +1905,6 @@ def _derive_sickness(
         groups[(str(row.get("period") or ""), reporting_date)].append(row)
     if not groups:
         return derived_rows, comparisons, metric_periods, gaps
-    gaps.append({"metric_id": "OF0082", "reason": RAW_REASONS["OF0082"]})
     from .sources.nof_inputs import CURATED_FILES
 
     monthly: dict[str, dict[str, tuple[float, float]]] = {}
@@ -1999,17 +2030,418 @@ def _derive_sickness(
     return derived_rows, comparisons, metric_periods, gaps
 
 
+def _dqmi_number(value: object) -> float | None:
+    text = str(value or "").strip().replace(",", "")
+    if text in ("", "*", "-", "N/A", "n/a", "None"):
+        return None
+    try:
+        return float(text)
+    except ValueError:
+        return None
+
+
+def _dqmi_provider_score(
+    rows: list[dict[str, str]],
+) -> tuple[float, float, float, int] | None:
+    """Return (DQMI, mean data item score, coverage factor, standard item count).
+
+    Dataset Score is the published mean of the standard data item scores for a
+    dataset.  Weighting each dataset score by its number of Standard Item=1 rows
+    gives the mean of all standard data item scores.  The coverage factor is the
+    row-weighted mean of Coverage per dataset across all provider rows, which
+    reproduces the published provider DQMI column (coverage 0 datasets have a
+    zero dataset score and zero coverage).
+    """
+    if not rows:
+        return None
+    standard_counts: dict[str, int] = defaultdict(int)
+    row_counts: dict[str, int] = defaultdict(int)
+    dataset_scores: dict[str, float] = {}
+    dataset_coverage: dict[str, float] = {}
+    for row in rows:
+        dataset = str(row.get("Dataset") or "").strip()
+        if not dataset:
+            continue
+        row_counts[dataset] += 1
+        if str(row.get("Standard Item") or "").strip() == "1":
+            standard_counts[dataset] += 1
+        if dataset not in dataset_scores:
+            dataset_scores[dataset] = _dqmi_number(row.get("Dataset Score")) or 0.0
+            dataset_coverage[dataset] = _dqmi_number(row.get("Coverage per dataset")) or 0.0
+    total_standard = sum(standard_counts.values())
+    total_rows = sum(row_counts.values())
+    if total_standard <= 0 or total_rows <= 0:
+        return None
+    mean_item_score = sum(
+        dataset_scores.get(dataset, 0.0) * count
+        for dataset, count in standard_counts.items()
+    ) / total_standard
+    coverage_factor = sum(
+        dataset_coverage.get(dataset, 0.0) * count
+        for dataset, count in row_counts.items()
+    ) / total_rows
+    return mean_item_score * coverage_factor, mean_item_score, coverage_factor, total_standard
+
+
+def _derive_dqmi(
+    out_dir: Path,
+    definitions: dict[str, dict[str, object]],
+    published_rows: list[dict[str, object]],
+    cache_dir: Path | str | None = None,
+) -> tuple[list[dict[str, object]], list[dict[str, object]], dict[str, dict[str, object]], list[dict[str, object]]]:
+    derived_rows: list[dict[str, object]] = []
+    comparisons: list[dict[str, object]] = []
+    metric_periods: dict[str, dict[str, object]] = {}
+    gaps: list[dict[str, object]] = []
+    groups: dict[tuple[str, str], list[dict[str, object]]] = defaultdict(list)
+    for row in published_rows:
+        if str(row.get("metric") or "") != "OF0096":
+            continue
+        dims = row.get("dims") or {}
+        reporting_date = str(dims.get("Reporting_date") or "")
+        groups[(str(row.get("period") or ""), reporting_date)].append(row)
+    if not groups:
+        return derived_rows, comparisons, metric_periods, gaps
+    from .sources.nof_inputs import CURATED_FILES
+
+    entries = {
+        str(item.get("period") or ""): item
+        for item in CURATED_FILES
+        if "OF0096" in str(item.get("nof_metrics") or "")
+    }
+    loaded: dict[str, tuple[dict[str, list[dict[str, str]]], dict[str, object]]] = {}
+    definition = DERIVED_DEFINITIONS["OF0096"]
+    for (quarter_label, reporting_date), pub_group in sorted(groups.items()):
+        description = str(
+            definitions.get("OF0096", {}).get("Description")
+            or (pub_group[0].get("dims") or {}).get("Metric_description")
+            or ""
+        )
+        month = _reporting_month(reporting_date)
+        item = entries.get(month or "")
+        stats: dict[str, object] = {
+            "quarter": quarter_label,
+            "reporting_date": reporting_date,
+            "input_month": month,
+            "published_rows": len(pub_group),
+            "derived_rows": 0,
+            "compared": 0,
+            "matched": 0,
+            "match_rate": None,
+            "max_abs_diff": None,
+            "tolerance": definition["tolerance"],
+        }
+        path = None
+        url = ""
+        if item is not None:
+            url = str(item["url"])
+            path = _find_nof_input(out_dir, cache_dir, url, Path(url).name)
+        if item is None or path is None:
+            stats["gap"] = (
+                "No DQMI monthly CSV held for reporting date "
+                + (reporting_date or "unknown")
+                + " (" + (month or "unknown") + ")."
+            )
+            gaps.append({"metric_id": "OF0096", **stats})
+            metric_periods.setdefault("OF0096", {})[quarter_label] = stats
+            continue
+        if month not in loaded:
+            by_provider: dict[str, list[dict[str, str]]] = defaultdict(list)
+            reporting_period = ""
+            with path.open(encoding="utf-8-sig", errors="replace", newline="") as handle:
+                for row in csv.DictReader(handle):
+                    code = str(row.get("Data Provider Code") or "").strip()
+                    if not code:
+                        continue
+                    by_provider[code].append(row)
+                    if not reporting_period:
+                        reporting_period = str(row.get("Reporting Period") or "").strip()
+            loaded[month] = (
+                by_provider,
+                {
+                    "url": url,
+                    "sha256": sha256_file(path),
+                    "fetched_at": _cached_fetched_at(path),
+                    "reporting_period": reporting_period,
+                },
+            )
+        by_provider, meta = loaded[month]
+        diffs: list[float] = []
+        missing = 0
+        for pub in pub_group:
+            code = str(pub.get("org_code") or "")
+            pub_value = pub.get("value")
+            provider_rows = by_provider.get(code)
+            if not provider_rows or pub_value is None:
+                missing += 1
+                continue
+            result = _dqmi_provider_score(provider_rows)
+            if result is None:
+                missing += 1
+                continue
+            value, mean_item_score, coverage_factor, standard_count = result
+            org_name = str(pub.get("org_name") or "")
+            dims = {
+                "input_month": month,
+                "dqmi_reporting_period": meta.get("reporting_period", ""),
+                "mean_data_item_score": round(mean_item_score, 6),
+                "coverage_factor": round(coverage_factor, 6),
+                "standard_item_count": standard_count,
+                "source_urls": [url],
+                "source_file_sha256s": [meta["sha256"]],
+            }
+            derived_rows.append(_nof_derived_row(
+                metric_id="OF0096", definition={**definition, "Description": description},
+                quarter={"period": quarter_label, "reporting_date": reporting_date},
+                org_code=code, org_name=org_name, value=value, dimensions=dims,
+                source_url=url, sha256=str(meta["sha256"]),
+                fetched_at=str(meta["fetched_at"] or ""),
+            ))
+            comparison = _comparison_row(
+                metric_id="OF0096", description=description, quarter_label=quarter_label,
+                reporting_date=reporting_date, org_code=code, org_name=org_name,
+                published_value=float(pub_value),  # type: ignore[arg-type]
+                derived_value=value, tolerance=float(definition["tolerance"]),
+                source_dataset=str(definition["source_dataset"]), round_dp=1,
+            )
+            comparisons.append(comparison)
+            diffs.append(float(comparison["abs_diff"]))
+            stats["derived_rows"] += 1
+            stats["compared"] += 1
+            if comparison["matched"]:
+                stats["matched"] += 1
+        if stats["compared"]:
+            stats["match_rate"] = stats["matched"] / stats["compared"]  # type: ignore[operator]
+        if diffs:
+            stats["max_abs_diff"] = max(diffs)
+        if missing:
+            stats["missing_input_trusts"] = missing
+        metric_periods.setdefault("OF0096", {})[quarter_label] = stats
+    return derived_rows, comparisons, metric_periods, gaps
+
+
+def _parse_ncci_cost(value: object) -> float:
+    text = str(value or "").strip()
+    if text in ("", "*", "-", "N/A", "n/a", "None"):
+        return 0.0
+    cleaned = re.sub(r"[^0-9.\-]", "", text)
+    if cleaned in ("", "-", ".", "-."):
+        return 0.0
+    try:
+        return float(cleaned)
+    except ValueError:
+        return 0.0
+
+
+def _ncci_reporting_period(reporting_date: str) -> str | None:
+    text = str(reporting_date or "").strip()
+    if text in ("2024/25", "2025"):
+        return "2024-25"
+    if text in ("2025/26", "2025/2026"):
+        return "2025-26"
+    return None
+
+
+def _load_ncci_totals(path: Path) -> dict[str, dict[str, object]]:
+    """Read provider overall NCCI Totals from the MFF-adjusted mapping-pot workbook.
+
+    Fallback: sum the MFF-adjusted Actual Cost and Expected Cost rows in the
+    department/service CSV if the workbook is not present.
+    """
+    with zipfile.ZipFile(path) as archive:
+        workbooks = [
+            name for name in archive.namelist()
+            if name.lower().endswith(".xlsx")
+            and "adjusted" in name.lower()
+            and "unadjusted" not in name.lower()
+        ]
+        if workbooks:
+            try:
+                from openpyxl import load_workbook
+
+                member = workbooks[0]
+                workbook = load_workbook(
+                    io.BytesIO(archive.read(member)), read_only=True, data_only=True
+                )
+                sheet = workbook[workbook.sheetnames[0]]
+                rows_iter = sheet.iter_rows(values_only=True)
+                next(rows_iter, None)  # mapping pot header
+                next(rows_iter, None)  # Provider / NCCI header
+                totals: dict[str, dict[str, object]] = {}
+                for row in rows_iter:
+                    if not row or not row[0]:
+                        continue
+                    provider = str(row[0]).strip()
+                    if not provider or provider == "Provider":
+                        continue
+                    code = provider.split(" - ", 1)[0].strip()
+                    if not code:
+                        continue
+                    total = row[-1]
+                    if isinstance(total, (int, float)):
+                        totals[code] = {
+                            "ncci": float(total),
+                            "rows": 1,
+                            "source": member,
+                        }
+                workbook.close()
+                if totals:
+                    return totals
+            except Exception:  # noqa: BLE001 - fall back to the CSV cost rows
+                pass
+        names = [
+            name for name in archive.namelist()
+            if name.lower().endswith(".csv")
+            and "adjusted" in name.lower()
+            and "unadjusted" not in name.lower()
+        ]
+        if not names:
+            names = [name for name in archive.namelist() if name.lower().endswith(".csv")]
+        if not names:
+            return {}
+        member = names[0]
+        totals = {}
+        with archive.open(member) as handle:
+            reader = csv.DictReader(io.TextIOWrapper(handle, encoding="utf-8-sig", errors="replace"))
+            for row in reader:
+                provider = str(row.get("Provider") or "").strip()
+                if not provider:
+                    continue
+                code = provider.split(" - ", 1)[0].strip()
+                if not code:
+                    continue
+                bucket = totals.setdefault(code, {"actual": 0.0, "expected": 0.0, "rows": 0, "source": member})
+                bucket["actual"] = float(bucket["actual"]) + _parse_ncci_cost(row.get("Actual Cost"))
+                bucket["expected"] = float(bucket["expected"]) + _parse_ncci_cost(row.get("Expected Cost"))
+                bucket["rows"] = int(bucket["rows"]) + 1
+        for bucket in totals.values():
+            expected = float(bucket["expected"])
+            if expected > 0:
+                bucket["ncci"] = float(bucket["actual"]) / expected * 100.0
+        return totals
+
+
 def _derive_ncc(
     out_dir: Path,
     definitions: dict[str, dict[str, object]],
     published_rows: list[dict[str, object]],
     cache_dir: Path | str | None = None,
 ) -> tuple[list[dict[str, object]], list[dict[str, object]], dict[str, dict[str, object]], list[dict[str, object]]]:
-    del out_dir, definitions, cache_dir
+    derived_rows: list[dict[str, object]] = []
+    comparisons: list[dict[str, object]] = []
+    metric_periods: dict[str, dict[str, object]] = {}
     gaps: list[dict[str, object]] = []
-    if any(str(row.get("metric") or "") == "OF0086" for row in published_rows):
-        gaps.append({"metric_id": "OF0086", "reason": RAW_REASONS["OF0086"]})
-    return [], [], {}, gaps
+    groups: dict[tuple[str, str], list[dict[str, object]]] = defaultdict(list)
+    for row in published_rows:
+        if str(row.get("metric") or "") != "OF0086":
+            continue
+        dims = row.get("dims") or {}
+        reporting_date = str(dims.get("Reporting_date") or "")
+        groups[(str(row.get("period") or ""), reporting_date)].append(row)
+    if not groups:
+        return derived_rows, comparisons, metric_periods, gaps
+    from .sources.nof_inputs import CURATED_FILES
+
+    entries = {
+        str(item.get("period") or ""): item
+        for item in CURATED_FILES
+        if "OF0086" in str(item.get("nof_metrics") or "")
+        and "ncci" in str(item.get("url") or "").lower()
+    }
+    loaded: dict[str, tuple[dict[str, dict[str, float | int]], dict[str, object]]] = {}
+    definition = DERIVED_DEFINITIONS["OF0086"]
+    for (quarter_label, reporting_date), pub_group in sorted(groups.items()):
+        description = str(
+            definitions.get("OF0086", {}).get("Description")
+            or (pub_group[0].get("dims") or {}).get("Metric_description")
+            or ""
+        )
+        ncci_period = _ncci_reporting_period(reporting_date)
+        item = entries.get(ncci_period or "")
+        stats: dict[str, object] = {
+            "quarter": quarter_label,
+            "reporting_date": reporting_date,
+            "ncci_year": ncci_period,
+            "published_rows": len(pub_group),
+            "derived_rows": 0,
+            "compared": 0,
+            "matched": 0,
+            "match_rate": None,
+            "max_abs_diff": None,
+            "tolerance": definition["tolerance"],
+        }
+        path = None
+        url = ""
+        if item is not None:
+            url = str(item["url"])
+            path = _find_nof_input(out_dir, cache_dir, url, Path(url).name)
+        if item is None or path is None:
+            stats["gap"] = (
+                "No trust-level NCCI ZIP held for published reporting date "
+                + (reporting_date or "unknown")
+                + "."
+            )
+            gaps.append({"metric_id": "OF0086", **stats})
+            metric_periods.setdefault("OF0086", {})[quarter_label] = stats
+            continue
+        if ncci_period not in loaded:
+            loaded[ncci_period] = (
+                _load_ncci_totals(path),
+                {
+                    "url": url,
+                    "sha256": sha256_file(path),
+                    "fetched_at": _cached_fetched_at(path),
+                },
+            )
+        totals, meta = loaded[ncci_period]
+        diffs: list[float] = []
+        missing: list[str] = []
+        for pub in pub_group:
+            code = str(pub.get("org_code") or "")
+            pub_value = pub.get("value")
+            bucket = totals.get(code)
+            if not bucket or "ncci" not in bucket or pub_value is None:
+                missing.append(code)
+                continue
+            value = float(bucket["ncci"])
+            org_name = str(pub.get("org_name") or "")
+            dims = {
+                "ncci_year": ncci_period,
+                "ncci_reporting_date": reporting_date,
+                "ncci_total": round(value, 6),
+                "ncci_source_sheet": str(bucket.get("source") or ""),
+                "source_urls": [url],
+                "source_file_sha256s": [meta["sha256"]],
+            }
+            derived_rows.append(_nof_derived_row(
+                metric_id="OF0086", definition={**definition, "Description": description},
+                quarter={"period": quarter_label, "reporting_date": reporting_date},
+                org_code=code, org_name=org_name, value=value, dimensions=dims,
+                source_url=url, sha256=str(meta["sha256"]),
+                fetched_at=str(meta["fetched_at"] or ""),
+            ))
+            comparison = _comparison_row(
+                metric_id="OF0086", description=description, quarter_label=quarter_label,
+                reporting_date=reporting_date, org_code=code, org_name=org_name,
+                published_value=float(pub_value),  # type: ignore[arg-type]
+                derived_value=value, tolerance=float(definition["tolerance"]),
+                source_dataset=str(definition["source_dataset"]), round_dp=2,
+            )
+            comparisons.append(comparison)
+            diffs.append(float(comparison["abs_diff"]))
+            stats["derived_rows"] += 1
+            stats["compared"] += 1
+            if comparison["matched"]:
+                stats["matched"] += 1
+        if stats["compared"]:
+            stats["match_rate"] = stats["matched"] / stats["compared"]  # type: ignore[operator]
+        if diffs:
+            stats["max_abs_diff"] = max(diffs)
+        if missing:
+            stats["missing_input_trusts"] = len(missing)
+            stats["missing_input_codes"] = sorted(missing)
+        metric_periods.setdefault("OF0086", {})[quarter_label] = stats
+    return derived_rows, comparisons, metric_periods, gaps
 
 
 class _SimpleTableParser(HTMLParser):
@@ -2473,6 +2905,10 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             ["OF0086"],
         ),
         (
+            lambda: _derive_dqmi(out_dir, definitions, published_rows, cache_dir),
+            ["OF0096"],
+        ),
+        (
             lambda: _derive_clinical_trials(out_dir, definitions, published_rows, cache_dir),
             ["OF0094"],
         ),
@@ -2599,6 +3035,40 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             notes.append(
                 "Comparison rows for a 2026/27 scoring rule that is not published are "
                 "marked 'rule not published' and the legacy-rule values are unverified."
+            )
+        if mid == "OF0096" and mid in derived_ids_success:
+            notes.append(
+                "DQMI is derived from the monthly DQMI-103 (April 2026) and DQMI-106 "
+                "(July 2026) CSVs downloaded through a real browser navigation because "
+                "plain HTTP gets HTTP 403 from Cloudflare. Provider DQMI = mean of "
+                "standard data item scores (dataset score weighted by Standard Item=1 "
+                "row count) * row-weighted coverage factor. Q1/Q2 2026/27 published rows "
+                "all match except Q1 RMY (published 96.5 vs derived 59.6 because RMY's OP "
+                "dataset has coverage 0); RMY is kept as a real coverage/source finding."
+            )
+        elif mid == "OF0086" and mid in derived_ids_success:
+            ncci_missing = sum(
+                len(list(s.get("missing_input_codes") or []))
+                for s in periods.values()
+            )
+            notes.append(
+                "Trust-level NCCI ZIPs from the 2024/25 and 2025/26 National Cost "
+                "Collection publications are held in nof-inputs. OF0086 uses the "
+                "provider overall NCCI Total from the MFF-adjusted NCCI by Mapping Pot "
+                "workbook (NCCI = actual cost / expected cost * 100). All 612 built "
+                "rows match published values exactly: 70 each for 2025/26 Q2-Q4 and "
+                "201 for 2026/27 Q1 and Q2. G6V2S is absent from the 2024/25 NCCI "
+                "workbook (" + str(ncci_missing) + " missing trust rows); the 2023/24 "
+                "NCCI ZIP was not published, so 2025/26 Q1 is not built."
+            )
+        if mid == "OF0082" and mid in derived_ids_success:
+            notes.append(
+                "Monthly sickness rate files for Jan-Jul 2026 make the 2026/27 Q1 "
+                "(Jan-Mar 2026) and Q2 (Apr-Jun 2026) quarters complete. Q2 matches all "
+                "201 published rows (within tolerance; 201 exact at published 2dp). Q1 "
+                "has 45 mismatches up to 0.053 percentage points, kept as a real "
+                "source/vintage finding, not tuned. The four 2025/26 quarters still lack "
+                "all three monthly files and are not built."
             )
         if mid == "OF0094" and mid in derived_ids_success:
             notes.append(

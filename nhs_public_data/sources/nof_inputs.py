@@ -37,6 +37,20 @@ CURATED_FILES: tuple[dict[str, str], ...] = (
         "nof_metrics": "OF0047, OF0061, OF0084, OF0120",
     },
     {
+        "dataset": "nhs-sickness-absence-rates-january-2026",
+        "title": "NHS Sickness Absence Rates, January 2026",
+        "url": "https://files.digital.nhs.uk/2B/0D8B9F/NHS%20Sickness%20Absence%20rates%20CSV%2C%20January%202026.csv",
+        "period": "2026-01",
+        "nof_metrics": "OF0082",
+    },
+    {
+        "dataset": "nhs-sickness-absence-rates-february-2026",
+        "title": "NHS Sickness Absence Rates, February 2026",
+        "url": "https://files.digital.nhs.uk/55/DAC81B/NHS%20Sickness%20Absence%20rates%20CSV%2C%20February%202026.csv",
+        "period": "2026-02",
+        "nof_metrics": "OF0082",
+    },
+    {
         "dataset": "nhs-sickness-absence-rates-march-2026",
         "title": "NHS Sickness Absence Rates, March 2026",
         "url": "https://files.digital.nhs.uk/BE/026860/NHS%20Sickness%20Absence%20rates%20CSV%2C%20March%202026.csv",
@@ -48,6 +62,20 @@ CURATED_FILES: tuple[dict[str, str], ...] = (
         "title": "NHS Sickness Absence by reason, staff group and organisation, March 2026",
         "url": "https://files.digital.nhs.uk/2D/9F9146/NHS%20Sickness%20Absence%20by%20reason%2C%20staff%20group%20and%20organisation%20CSV%2C%20March%202026.csv",
         "period": "2026-03",
+        "nof_metrics": "OF0082",
+    },
+    {
+        "dataset": "nhs-sickness-absence-rates-april-2026",
+        "title": "NHS Sickness Absence Rates, April 2026",
+        "url": "https://files.digital.nhs.uk/93/908F94/NHS%20Sickness%20Absence%20rates%20CSV%2C%20April%202026.csv",
+        "period": "2026-04",
+        "nof_metrics": "OF0082",
+    },
+    {
+        "dataset": "nhs-sickness-absence-rates-may-2026",
+        "title": "NHS Sickness Absence Rates, May 2026",
+        "url": "https://files.digital.nhs.uk/E5/F34FC4/NHS%20Sickness%20Absence%20rates%20CSV%2C%20May%202026.csv",
+        "period": "2026-05",
         "nof_metrics": "OF0082",
     },
     {
@@ -79,6 +107,22 @@ CURATED_FILES: tuple[dict[str, str], ...] = (
         "nof_metrics": "OF0082",
     },
     {
+        "dataset": "data-quality-maturity-index-april-2026",
+        "title": "Data Quality Maturity Index, DQMI-103 April 2026 CSV",
+        "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/july/dqmi_103_csv-v1.csv",
+        "period": "2026-04",
+        "nof_metrics": "OF0096",
+        "fetch_method": "browser",
+    },
+    {
+        "dataset": "data-quality-maturity-index-july-2026",
+        "title": "Data Quality Maturity Index, DQMI-106 July 2026 CSV",
+        "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/november/dqmi_106_csv-v1.csv",
+        "period": "2026-07",
+        "nof_metrics": "OF0096",
+        "fetch_method": "browser",
+    },
+    {
         "dataset": "national-cost-collection-national-schedule-2024-25",
         "title": "2024/25 National Cost Collection National Schedule of NHS Costs",
         "url": "https://england.nhs.uk/wp-content/uploads/2025/11/NCC_National-Schedule_2024_25.zip",
@@ -89,6 +133,20 @@ CURATED_FILES: tuple[dict[str, str], ...] = (
         "dataset": "national-cost-collection-national-schedule-2025-26",
         "title": "2025/26 National Cost Collection National Schedule of NHS Costs",
         "url": "https://england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_National_Schedule.zip",
+        "period": "2025-26",
+        "nof_metrics": "OF0086",
+    },
+    {
+        "dataset": "national-cost-collection-ncci-2024-25",
+        "title": "2024/25 National Cost Collection Index (NCCI) trust-level file",
+        "url": "https://www.england.nhs.uk/wp-content/uploads/2025/11/NCCI-2024_25.zip",
+        "period": "2024-25",
+        "nof_metrics": "OF0086",
+    },
+    {
+        "dataset": "national-cost-collection-ncci-2025-26",
+        "title": "2025/26 National Cost Collection Index (NCCI) trust-level file",
+        "url": "https://www.england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_NCCI.zip",
         "period": "2025-26",
         "nof_metrics": "OF0086",
     },
@@ -114,6 +172,28 @@ def collect(collector: Collector) -> dict[str, object]:
     rows = 0
     failed = 0
     for item in CURATED_FILES:
+        if item.get("fetch_method") == "browser":
+            # Cloudflare fronts the DQMI CSV URLs and returns HTTP 403 to plain
+            # HTTP clients.  The manual browser download is held in the run
+            # cache and data/raw/nof-inputs; collection must not fail on it.
+            report["files"].append(  # type: ignore[union-attr]
+                {
+                    "source": SOURCE,
+                    "area": AREA,
+                    "dataset": item["dataset"],
+                    "title": item["title"],
+                    "url": item["url"],
+                    "period_label": item["period"],
+                    "status": "browser_only",
+                    "rows": 0,
+                    "nof_metrics": item["nof_metrics"],
+                    "note": "Requires a real browser download; plain HTTP gets HTTP 403 from Cloudflare.",
+                }
+            )
+            report["notes"].append(  # type: ignore[union-attr]
+                f"{item['dataset']}: browser-only download recorded; plain HTTP skipped."
+            )
+            continue
         period = parse_period(item["period"])
         file_entry = collector.process_download(
             source=SOURCE,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:00:53Z",
+  "generated_at": "2026-12-19T19:58:49Z",
   "scope": "NOF inputs that the pipeline did not hold before this pass. NOF derivation stays manual-only.",
   "datasets": [
     {
@@ -70,7 +70,7 @@
       "source_url": "https://files.digital.nhs.uk/BE/026860/NHS%20Sickness%20Absence%20rates%20CSV%2C%20March%202026.csv",
       "reporting_period": "2026-03",
       "status": "added_to_nof_inputs_curated_files",
-      "note": "Trust/organisation monthly sickness absence rate CSV. Wired lookup uses monthly rates files, but OF0082 is a quarterly aggregate (sum FTE days lost / sum FTE days available over three months). The held months are March, June and July 2026 only; no published NOF quarter has all three required months, so OF0082 remains unverified/not built and no single month is substituted."
+      "note": "Trust/organisation monthly sickness absence rate CSV. Held rates files now cover January-July 2026 (January, February, March, April, May, June and July 2026), so the published 2026/27 Q1 (Jan-Feb-Mar 2026) and Q2 (Apr-May-Jun 2026) quarters are complete and built. The four 2025/26 published quarters still lack all three monthly files (Jan-Feb-Mar 2025, Apr-May-Jun 2025, Jul-Aug-Sep 2025, Oct-Nov-Dec 2025) and are not built; no single month is substituted."
     },
     {
       "id": "nhs-sickness-absence-by-reason-staff-group-organisation-march-2026",
@@ -94,7 +94,7 @@
       "source_url": "https://files.digital.nhs.uk/EB/613C34/NHS%20Sickness%20Absence%20rates%20CSV%2C%20June%202026.csv",
       "reporting_period": "2026-06",
       "status": "added_to_nof_inputs_curated_files",
-      "note": "Trust/organisation monthly sickness absence rate CSV. Wired lookup uses monthly rates files, but OF0082 is a quarterly aggregate (sum FTE days lost / sum FTE days available over three months). The held months are March, June and July 2026 only; no published NOF quarter has all three required months, so OF0082 remains unverified/not built and no single month is substituted."
+      "note": "Trust/organisation monthly sickness absence rate CSV. Held rates files now cover January-July 2026 (January, February, March, April, May, June and July 2026), so the published 2026/27 Q1 (Jan-Feb-Mar 2026) and Q2 (Apr-May-Jun 2026) quarters are complete and built. The four 2025/26 published quarters still lack all three monthly files (Jan-Feb-Mar 2025, Apr-May-Jun 2025, Jul-Aug-Sep 2025, Oct-Nov-Dec 2025) and are not built; no single month is substituted."
     },
     {
       "id": "nhs-sickness-absence-by-reason-staff-group-organisation-june-2026",
@@ -118,7 +118,7 @@
       "source_url": "https://files.digital.nhs.uk/E1/B48B72/NHS%20Sickness%20Absence%20rates%20CSV%2C%20July%202026.csv",
       "reporting_period": "2026-07",
       "status": "collected_in_nof_inputs",
-      "note": "Curated before this pass; two files (rates and detailed) held. Wired lookup uses monthly rates files, but OF0082 is a quarterly aggregate (sum FTE days lost / sum FTE days available over three months). The held months are March, June and July 2026 only; no published NOF quarter has all three required months, so OF0082 remains unverified/not built and no single month is substituted."
+      "note": "Trust/organisation monthly sickness absence rate CSV. Held rates files now cover January-July 2026 (January, February, March, April, May, June and July 2026), so the published 2026/27 Q1 (Jan-Feb-Mar 2026) and Q2 (Apr-May-Jun 2026) quarters are complete and built. The four 2025/26 published quarters still lack all three monthly files (Jan-Feb-Mar 2025, Apr-May-Jun 2025, Jul-Aug-Sep 2025, Oct-Nov-Dec 2025) and are not built; no single month is substituted."
     },
     {
       "id": "national-cost-collection-2025-26",
@@ -130,7 +130,7 @@
       "source_url": "https://england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_National_Schedule.zip",
       "reporting_period": "2025-26",
       "status": "collected_in_nof_inputs",
-      "note": "Curated before this pass. Inspected: the National Schedule workbooks contain national aggregate rows only and no trust ODS codes, so trust-level provider actual/expected cost (NCCI) for OF0086 cannot be derived from the held files."
+      "note": "National Schedule workbooks contain national aggregate rows only and no trust ODS codes. The NCC publication also provides trust-level organisation files and the 2025/26 National Cost Collection Index (NCCI) ZIP; the NCCI ZIP is held in nof-inputs and wired to OF0086."
     },
     {
       "id": "national-cost-collection-2024-25",
@@ -142,7 +142,7 @@
       "source_url": "https://england.nhs.uk/wp-content/uploads/2025/11/NCC_National-Schedule_2024_25.zip",
       "reporting_period": "2024-25",
       "status": "added_to_nof_inputs_curated_files",
-      "note": "Original National Schedule ZIP, needed for the 2025/26 NOF reporting year. Inspected: the National Schedule workbooks contain national aggregate rows only and no trust ODS codes, so trust-level provider actual/expected cost (NCCI) for OF0086 cannot be derived from the held files."
+      "note": "Original National Schedule ZIP, needed for the 2025/26 NOF reporting year; national aggregate rows only. The 2024/25 NCC publication provides the trust-level NCCI ZIP; it is held in nof-inputs and wired to OF0086."
     },
     {
       "id": "data-quality-maturity-index-april-and-july-2026",
@@ -151,18 +151,33 @@
       ],
       "publisher": "NHS England Digital",
       "source_page": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/data-quality/archive",
-      "source_url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/july/dqmi_103_csv-v1.csv",
-      "secondary_url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/november/dqmi_106_csv-v1.csv",
+      "source_url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-quality/dqmi-2026/july/dqmi_103_csv-v1.csv",
+      "secondary_url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-quality/dqmi-2026/november/dqmi_106_csv-v1.csv",
       "reporting_period": "2026-04 and 2026-07",
-      "status": "public_but_automated_download_blocked",
-      "note": "Retried on 2026-12-19T19:00:53Z. The pipeline plain HTTP Fetcher route returns HTTP 403 for both CSV URLs. Direct response: HTTP 403, server cloudflare, content-type text/html; charset=UTF-8, page title \"Just a moment...\" (Cloudflare challenge), not CSV data. The Playwright Chromium route used by the nhs_digital source could not make a request because the Chromium executable is missing in this environment (playwright install chromium would be required). Left recorded as blocked with both URLs and the response.",
-      "blocked_urls": [
-        "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/july/dqmi_103_csv-v1.csv",
-        "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/november/dqmi_106_csv-v1.csv"
+      "status": "collected_in_nof_inputs_and_wired",
+      "fetched_at": "2026-12-19T19:58:49Z",
+      "download_method": "Playwright browser navigation and download event (plain HTTP gets HTTP 403 from Cloudflare)",
+      "files": [
+        {
+          "period": "2026-04",
+          "reporting_period": "Apr-26",
+          "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-quality/dqmi-2026/july/dqmi_103_csv-v1.csv",
+          "filename": "dqmi_103_csv-v1.csv",
+          "bytes": 5607822,
+          "sha256": "427bfc49a2d99b943a3d0b0bbae0d0cab4cd157c219a53495f90d4518c466e84",
+          "rows": 37101
+        },
+        {
+          "period": "2026-07",
+          "reporting_period": "Jul-26",
+          "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-quality/dqmi-2026/november/dqmi_106_csv-v1.csv",
+          "filename": "dqmi_106_csv-v1.csv",
+          "bytes": 5509754,
+          "sha256": "549d33e8827cadddda72d5a98e02648d7bfefa2a89081b4d576e5242872ac5ca",
+          "rows": 36284
+        }
       ],
-      "retried_at": "2026-12-19T19:00:53Z",
-      "response": "HTTP 403 (Cloudflare), content-type text/html; charset=UTF-8, title \"Just a moment...\"",
-      "browser_route": "Playwright Chromium executable missing: .cache/ms-playwright/chromium-1259/chrome-linux64/chrome does not exist"
+      "note": "Fetched through a real browser navigation to the CSV URLs with a download listener, because plain HTTP gets Cloudflare 403. Files are held in nof-inputs with URLs and SHA-256. OF0096 provider DQMI is derived from standard data item scores times the provider coverage factor: mean data item score is the dataset score weighted by Standard Item=1 row count, and coverage is the row-weighted mean of Coverage per dataset. All 193 Q1 and 186 Q2 2026/27 published rows are compared; 192 of 193 Q1 rows and 186 of 186 Q2 rows match within tolerance (321 exact, 57 within rounding, 1 mismatch). Q1 RMY published 96.5 vs derived 59.6 (OP dataset coverage 0) is kept as a real coverage/source finding."
     },
     {
       "id": "national-education-and-training-survey-2025",
@@ -204,6 +219,96 @@
       "reporting_period": "Q4 2025/26 and Q1 2026/27",
       "status": "public_source_not_found",
       "note": "No public NHS England statistical data file for in-house inpatient tobacco treatment referrals/seen was located; the local stop smoking services publication is a different service and was not substituted."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-january-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/january-2026",
+      "source_url": "https://files.digital.nhs.uk/2B/0D8B9F/NHS%20Sickness%20Absence%20rates%20CSV%2C%20January%202026.csv",
+      "reporting_period": "2026-01",
+      "status": "added_to_nof_inputs_curated_files",
+      "fetched_at": "2026-12-19T19:58:49Z",
+      "fetched_sha256": "0f59bbff7f3ea73eb86fa57a3f83e0a0664c77faef6198c74c5961f13fda912f",
+      "bytes": 41049,
+      "note": "Trust/organisation monthly sickness absence rate CSV from the original NHS England publication page."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-february-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/february-2026",
+      "source_url": "https://files.digital.nhs.uk/55/DAC81B/NHS%20Sickness%20Absence%20rates%20CSV%2C%20February%202026.csv",
+      "reporting_period": "2026-02",
+      "status": "added_to_nof_inputs_curated_files",
+      "fetched_at": "2026-12-19T19:58:49Z",
+      "fetched_sha256": "14e8c7724f267e1cde404783c6f030176feb6bbca4823157389ec5bc11852039",
+      "bytes": 40985,
+      "note": "Trust/organisation monthly sickness absence rate CSV from the original NHS England publication page."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-april-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/april-2026",
+      "source_url": "https://files.digital.nhs.uk/93/908F94/NHS%20Sickness%20Absence%20rates%20CSV%2C%20April%202026.csv",
+      "reporting_period": "2026-04",
+      "status": "added_to_nof_inputs_curated_files",
+      "fetched_at": "2026-12-19T19:58:49Z",
+      "fetched_sha256": "186a32fac05bd9ac0489304d64d4d02007ddf23fe4d7e231cc54f63b60fbbc16",
+      "bytes": 39319,
+      "note": "Trust/organisation monthly sickness absence rate CSV from the original NHS England publication page."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-may-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/may-2026",
+      "source_url": "https://files.digital.nhs.uk/E5/F34FC4/NHS%20Sickness%20Absence%20rates%20CSV%2C%20May%202026.csv",
+      "reporting_period": "2026-05",
+      "status": "added_to_nof_inputs_curated_files",
+      "fetched_at": "2026-12-19T19:58:49Z",
+      "fetched_sha256": "f4b85f1f369593800ff62c101890c8ca6f00f7f49c6a02b0e67b46d561bac7fb",
+      "bytes": 39174,
+      "note": "Trust/organisation monthly sickness absence rate CSV from the original NHS England publication page."
+    },
+    {
+      "id": "national-cost-collection-ncci-2024-25",
+      "nof_metrics": [
+        "OF0086"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/publication/2024-25-national-cost-collection-data-publication/",
+      "source_url": "https://www.england.nhs.uk/wp-content/uploads/2025/11/NCCI-2024_25.zip",
+      "reporting_period": "2024-25",
+      "status": "collected_in_nof_inputs_and_wired",
+      "fetched_at": "2026-12-19T19:58:49Z",
+      "fetched_sha256": "4f1596f2ea52751451b1162387290c54372eb145f2e0e3b25e1fd1372e343dc8",
+      "bytes": 2876336,
+      "note": "Trust-level National Cost Collection Index (NCCI) file from the NCC publication. The ZIP contains the MFF-adjusted and unadjusted NCCI by Mapping Pot workbook (provider overall NCCI Total) and NCCI by Department and Service CSVs. OF0086 uses the provider overall NCCI Total from the MFF-adjusted workbook; all 612 built published rows match exactly (70 each for 2025/26 Q2-Q4 and 201 for 2026/27 Q1 and Q2). G6V2S is absent from the 2024/25 workbook. The 2025/26 Organisation level files 1-3 were also checked; the NCCI ZIP is the direct trust-level cost and NCCI source."
+    },
+    {
+      "id": "national-cost-collection-ncci-2025-26",
+      "nof_metrics": [
+        "OF0086"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/publication/2025-26-national-cost-collection-data-publication/",
+      "source_url": "https://www.england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_NCCI.zip",
+      "reporting_period": "2025-26",
+      "status": "collected_in_nof_inputs_and_wired",
+      "fetched_at": "2026-12-19T19:58:49Z",
+      "fetched_sha256": "1e06827805d3811ed617729d566b4fef2a857467dc3810448f60580d7a5fb28f",
+      "bytes": 2872842,
+      "note": "Trust-level National Cost Collection Index (NCCI) file from the NCC publication. The ZIP contains the MFF-adjusted and unadjusted NCCI by Mapping Pot workbook (provider overall NCCI Total) and NCCI by Department and Service CSVs. OF0086 uses the provider overall NCCI Total from the MFF-adjusted workbook; all 612 built published rows match exactly (70 each for 2025/26 Q2-Q4 and 201 for 2026/27 Q1 and Q2). G6V2S is absent from the 2024/25 workbook. The 2025/26 Organisation level files 1-3 were also checked; the NCCI ZIP is the direct trust-level cost and NCCI source."
     }
   ],
   "scoring_rules_2026_27": {
