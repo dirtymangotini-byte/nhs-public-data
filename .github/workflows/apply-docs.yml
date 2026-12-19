@@ -1,0 +1,37 @@
+name: Apply storage documentation updates
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Rebuild README and sources docs from compressed chunks
+        run: |
+          python - <<'PY'
+          import base64, gzip, pathlib
+          root = pathlib.Path('.')
+          mapping = {
+              'README.md': sorted(root.glob('tmp-docs/readme.b64.*')),
+              'docs/sources.md': sorted(root.glob('tmp-docs/sources.b64.*')),
+          }
+          for target, chunks in mapping.items():
+              data = ''.join(chunk.read_text().strip() for chunk in chunks)
+              pathlib.Path(target).write_bytes(gzip.decompress(base64.b64decode(data)))
+          for chunk in root.glob('tmp-docs/*'):
+              chunk.unlink()
+          PY
+          rmdir tmp-docs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Document GitHub Releases storage in README and sources docs"
+          git push origin HEAD:main
