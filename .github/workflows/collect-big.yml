@@ -47,22 +47,22 @@ jobs:
             --chunk-total 8 \
             --max-file-mb 0
 
-      - name: Upload full raw big originals as workflow artifact
+      - name: Upload chunk big outputs to GitHub Releases
         if: always()
-        continue-on-error: true
-        uses: actions/upload-artifact@v4
-        with:
-          name: big-raw-${{ github.run_id }}-${{ matrix.chunk }}
-          path: .cache/bigdownloads
-          compression-level: 0
-          if-no-files-found: ignore
-          retention-days: 90
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli store-chunk \
+            --out-dir big-out \
+            --cache-dir .cache/bigdownloads \
+            --release-tag "bigfiles-${{ github.run_id }}" \
+            --storage-index data/bigfiles_storage.json
 
-      - name: Remove big download cache
+      - name: Remove big download cache and uploaded tidy parts
         if: always()
-        run: rm -rf .cache/bigdownloads
+        run: rm -rf .cache/bigdownloads big-out/tidy
 
-      - name: Upload chunk output
+      - name: Upload chunk output metadata
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -70,7 +70,7 @@ jobs:
           path: |
             big-out/chunk.json
             big-out/report.json
-            big-out/tidy
+            big-out/storage_chunk.json
             big-out/raw
           if-no-files-found: ignore
           retention-days: 3
@@ -101,7 +101,17 @@ jobs:
           path: chunks
           merge-multiple: false
 
-      - name: Merge big-file chunks into the snapshot
+      - name: Merge chunk storage indexes into the snapshot storage index
+        run: |
+          args=(--out-dir data)
+          for dir in chunks/big-chunk-*; do
+            if [ -d "$dir" ]; then
+              args+=(--chunk-dir "$dir")
+            fi
+          done
+          python -m nhs_public_data.storage_cli merge "${args[@]}"
+
+      - name: Merge big-file chunks into the snapshot metadata
         run: |
           args=(--out-dir data)
           for dir in chunks/big-chunk-*; do
@@ -110,6 +120,10 @@ jobs:
             fi
           done
           python -m nhs_public_data merge-bigfiles "${args[@]}"
+
+      - name: Attach storage index to manifest and report
+        run: |
+          python -m nhs_public_data.storage_cli apply --out-dir data
 
       - name: Run tests
         run: python -m pytest -q
@@ -133,6 +147,7 @@ jobs:
             data/report.md
             data/reference/facts_and_dimensions_coverage.json
             data/reference/facts_and_dimensions_coverage.md
+            data/bigfiles_storage.json
             data/bigfiles_queue.json
           if-no-files-found: ignore
           retention-days: 14
