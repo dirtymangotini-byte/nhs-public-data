@@ -2310,6 +2310,44 @@
       "source": "fad-bigfiles",
       "dataset": "Over-25k-Payments-December-24",
       "size": 22805151
+     },
+     {
+      "url": "https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip",
+      "file_name": "Transparency_files.zip",
+      "format": "zip",
+      "status": "failed",
+      "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5",
+      "bytes": 326654991,
+      "from_cache": false,
+      "rows": 0,
+      "rows_in": 0,
+      "gaps": {},
+      "metrics": 0,
+      "note": "",
+      "error": "NotImplementedError: That compression method is not supported",
+      "fetched_at": "2026-12-19T17:57:39Z",
+      "changed": false,
+      "source": "fad-bigfiles",
+      "dataset": "Transparency_files",
+      "size": 326654991
+     },
+     {
+      "url": "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
+      "file_name": "Treatment_combinations_All_geographies.csv",
+      "format": "csv",
+      "status": "failed",
+      "sha256": "",
+      "bytes": 0,
+      "from_cache": false,
+      "rows": 0,
+      "rows_in": 0,
+      "gaps": {},
+      "metrics": 0,
+      "note": "",
+      "error": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
+      "source": "fad-bigfiles",
+      "dataset": "Treatment_combinations_All_geographies",
+      "size": 0
      }
     ],
     "notes": [],
@@ -2318,50 +2356,50 @@
      {
       "chunk": 0,
       "files": 1,
-      "rows": 83052270,
-      "status": "ok"
+      "rows": 0,
+      "status": "failed"
      },
      {
       "chunk": 1,
-      "files": 14,
-      "rows": 116725530,
-      "status": "ok"
+      "files": 1,
+      "rows": 0,
+      "status": "failed"
      },
      {
       "chunk": 2,
-      "files": 15,
-      "rows": 778256345,
-      "status": "ok"
+      "files": 0,
+      "rows": 0,
+      "status": "empty"
      },
      {
       "chunk": 3,
-      "files": 15,
-      "rows": 652550082,
-      "status": "ok"
+      "files": 0,
+      "rows": 0,
+      "status": "empty"
      },
      {
       "chunk": 4,
-      "files": 18,
-      "rows": 832187610,
-      "status": "ok"
+      "files": 0,
+      "rows": 0,
+      "status": "empty"
      },
      {
       "chunk": 5,
-      "files": 15,
-      "rows": 460696949,
-      "status": "ok"
+      "files": 0,
+      "rows": 0,
+      "status": "empty"
      },
      {
       "chunk": 6,
-      "files": 15,
-      "rows": 918298296,
-      "status": "ok"
+      "files": 0,
+      "rows": 0,
+      "status": "empty"
      },
      {
       "chunk": 7,
-      "files": 15,
-      "rows": 543529116,
-      "status": "ok"
+      "files": 0,
+      "rows": 0,
+      "status": "empty"
      }
     ],
     "chunks_total": 8
@@ -4669,6 +4707,44 @@
     "source": "fad-bigfiles",
     "dataset": "Over-25k-Payments-December-24",
     "size": 22805151
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip",
+    "file_name": "Transparency_files.zip",
+    "format": "zip",
+    "status": "failed",
+    "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5",
+    "bytes": 326654991,
+    "from_cache": false,
+    "rows": 0,
+    "rows_in": 0,
+    "gaps": {},
+    "metrics": 0,
+    "note": "",
+    "error": "NotImplementedError: That compression method is not supported",
+    "fetched_at": "2026-12-19T17:57:39Z",
+    "changed": false,
+    "source": "fad-bigfiles",
+    "dataset": "Transparency_files",
+    "size": 326654991
+   },
+   {
+    "url": "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
+    "file_name": "Treatment_combinations_All_geographies.csv",
+    "format": "csv",
+    "status": "failed",
+    "sha256": "",
+    "bytes": 0,
+    "from_cache": false,
+    "rows": 0,
+    "rows_in": 0,
+    "gaps": {},
+    "metrics": 0,
+    "note": "",
+    "error": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
+    "source": "fad-bigfiles",
+    "dataset": "Treatment_combinations_All_geographies",
+    "size": 0
    }
   ],
   "gaps": [
@@ -7274,6 +7350,42 @@
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
    "license": "Open Government Licence v3.0 (OGL)"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "Transparency_files",
+   "period": "latest",
+   "rows": 0,
+   "rows_in": 0,
+   "metrics": 0,
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip"
+   ],
+   "file_sha256": [
+    "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5"
+   ],
+   "status": "failed",
+   "note": "NotImplementedError: That compression method is not supported",
+   "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
+   "license": "Open Government Licence v3.0 (OGL)"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "rcrd",
+   "dataset": "Treatment_combinations_All_geographies",
+   "period": "latest",
+   "rows": 0,
+   "rows_in": 0,
+   "metrics": 0,
+   "source_urls": [
+    "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv"
+   ],
+   "file_sha256": [],
+   "status": "failed",
+   "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
+   "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
+   "license": "Open Government Licence v3.0 (OGL)"
   }
  ],
  "state": {
@@ -7281,7 +7393,7 @@
    "fad-bigfiles": {
     "status": "ok",
     "rows": 4385296198,
-    "datasets": 108
+    "datasets": 110
    }
   },
   "datasets": {
@@ -81441,17 +81553,51 @@
    "published_bytes": 32768,
    "published_sha256": "1e997b85d0f44c759c5c1b553c6c0f505987c0fb3aa9d18b9f0938fd74a55b3c",
    "note": "size-capped sample of the first 32768 bytes; full original is 33953821 bytes and stays in the run cache"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "period": "latest",
+   "url": "https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip",
+   "filename": "Transparency_files.zip",
+   "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5",
+   "bytes": 326654991,
+   "fetched_at": "2026-12-19T17:57:39Z",
+   "raw_path": "big-out/raw/fad-bigfiles/latest/Transparency_files.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-0-r1/latest/Transparency_files.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "0d867c2c6eba8f9b954e2ae6e2485c5e10d809676ed981271f42b45602799de0",
+   "note": "size-capped sample of the first 32768 bytes; full original is 326654991 bytes and stays in the run cache",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d23df6cbf545da4eafff0ed5-part-000",
+    "parts": [
+     {
+      "name": "raw-d23df6cbf545da4eafff0ed5-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d23df6cbf545da4eafff0ed5-part-000",
+      "bytes": 326654991,
+      "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5"
+     }
+    ],
+    "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5",
+    "bytes": 326654991
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/Transparency_files.zip",
+   "full_original_available": true
   }
  ],
  "raw_summary": {
   "raw_path": "data/raw",
   "raw_index_path": "data/raw/index.json",
-  "raw_files_total": 107,
+  "raw_files_total": 108,
   "raw_originals": 0,
-  "raw_samples": 107,
+  "raw_samples": 108,
   "raw_metadata_only": 0,
-  "raw_committed_bytes": 3506176,
-  "raw_sha256": "0f7713d6d2e98740678d9e4738eff49b3f96fb1c90e7a57f4e172b97889a0732"
+  "raw_committed_bytes": 3538944,
+  "raw_sha256": "fd82f4b0d4488686359c8d066346dde6f719e04f704d4e386929a50ec755f237"
  },
  "rows": 4385296198
 }
