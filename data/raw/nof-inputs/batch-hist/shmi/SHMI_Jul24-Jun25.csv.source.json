@@ -1,0 +1,10 @@
+{
+  "dataset": "Summary Hospital-level Mortality Indicator (SHMI) trust-level data",
+  "publisher": "NHS England Digital",
+  "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/shmi/2025-11/shmi-data",
+  "source_url": "https://files.digital.nhs.uk/23/09F01E/SHMI_data_at_trust_level_Jul24-Jun25_csv.csv",
+  "fetched_at": "2026-12-19T20:37:21.985316Z",
+  "sha256": "12fc154d017ec6a86d20ce8a943bfdf5b09dfae7adf186cac216141e9a2a9002",
+  "reporting_period": "Jul 2024 - Jun 2025",
+  "rows": 118
+}

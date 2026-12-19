@@ -1,0 +1,9 @@
+{
+  "dataset": "NHS Productivity Growth Estimates - December 2025 (Month 9 YTD)",
+  "publisher": "NHS England Digital",
+  "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/mi-nhs-productivity-growth-estimates/december-2025",
+  "source_url": "https://files.digital.nhs.uk/63/8DD2E5/NHS%20Productivity%20Growth%20Estimates%20from%20April%202025%20to%20December%202025%20for%20NHS%20Trusts.xlsx",
+  "fetched_at": "2026-12-19T20:37:21.985071Z",
+  "sha256": "6c6d42f58cf1f868bdd44da87f2256b8b65d18bc44e84090ab04b87c319e8b82",
+  "rows": "Table 1a productivity growth estimates by trust; monthly year-to-date columns Jun-25, Sep-25, Dec-25"
+}

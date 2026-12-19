@@ -1,0 +1,12 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "",
+  "url": "https://assets.publishing.service.gov.uk/media/67977239cbd1e3a508a22c83/Ecoli-monthly-table-2024-december.ods",
+  "fetched_at": "2026-12-19T21:03:33Z",
+  "sha256": "e029e7b825dcf533f9560e929b2a2ae4f4bbfe2ad84a23bc2099ab104f102c9d",
+  "bytes": 693448,
+  "kind": "original",
+  "note": "UKHSA HCAI monthly table extracted from GOV.UK publication asset",
+  "source_page": "https://www.gov.uk/government/statistics/e-coli-bacteraemia-monthly-data-by-location-of-onset"
+}

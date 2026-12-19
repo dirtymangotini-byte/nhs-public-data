@@ -1,0 +1,12 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "",
+  "url": "https://assets.publishing.service.gov.uk/media/697758fef909df76c5e71efe/E-coli-monthly-table-2025-december.ods",
+  "fetched_at": "2026-12-19T21:03:33Z",
+  "sha256": "2ace9b563d0fe113142bfe6beaa64eca920d1f72c70d537c5aae60f0059893df",
+  "bytes": 680795,
+  "kind": "original",
+  "note": "UKHSA HCAI monthly table extracted from GOV.UK publication asset",
+  "source_page": "https://www.gov.uk/government/statistics/e-coli-bacteraemia-monthly-data-by-location-of-onset"
+}
