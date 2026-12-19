@@ -77,4 +77,18 @@ def run_command(args: argparse.Namespace) -> int:
             token=args.token,
         )
         return 0
+    if args.command == "build-month":
+        from .month_snapshot import build_month_snapshot
+        from .storage_core import API_URL
+
+        build_month_snapshot(
+            args.out_dir,
+            args.month,
+            repository=repository,
+            token=_token(args),
+            api_url=args.api_url or API_URL,
+            if_missing=args.if_missing,
+            replace=args.replace,
+        )
+        return 0
     raise ValueError(f"unknown command {args.command}")
