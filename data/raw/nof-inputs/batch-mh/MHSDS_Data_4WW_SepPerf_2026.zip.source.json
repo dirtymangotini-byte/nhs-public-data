@@ -1,0 +1,14 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "2026-09",
+  "url": "https://files.digital.nhs.uk/87/1DAA20/MHSDS%20Data_4WW_SepPerf_2026.zip",
+  "fetched_at": "2026-12-19T20:49:34Z",
+  "sha256": "0b10391159f5c48c14672964ac2233397b22590fef267408186b0ce99a06b01b",
+  "bytes": 808184,
+  "published_sha256": "0b10391159f5c48c14672964ac2233397b22590fef267408186b0ce99a06b01b",
+  "published_bytes": 808184,
+  "kind": "original",
+  "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026",
+  "note": "Original MHSDS monthly publication file downloaded from NHS England Digital."
+}
