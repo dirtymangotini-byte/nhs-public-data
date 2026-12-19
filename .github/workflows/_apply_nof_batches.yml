@@ -1,0 +1,50 @@
+name: _apply_nof_batches
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Apply NOF batches
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/nofpatches
+          curl -fsSL -o /tmp/nofpatches/p1.gz "https://tmpfiles.org/dl/1797719500.77999e4f59bfaa5e/wAAFsLbYgU4W/p1.patch.gz"
+          curl -fsSL -o /tmp/nofpatches/p2.gz "https://tmpfiles.org/dl/1797719498.147909a079a08212/wjAPsWbIePkP/p2.patch.gz"
+          curl -fsSL -o /tmp/nofpatches/p3.gz "https://tmpfiles.org/dl/1797719499.ad3fd65ae66e0c8f/wRAesNbqexxS/p3.patch.gz"
+          curl -fsSL -o /tmp/nofpatches/p4.gz "https://tmpfiles.org/dl/1797719499.09c8937f0ca82183/wSAmsIbif8Kz/p4.patch.gz"
+          curl -fsSL -o /tmp/nofpatches/p5.gz "https://tmpfiles.org/dl/1797719499.79d4e40fbf34ccb6/wJAks1bXfPHz/p5.patch.gz"
+          echo "e2983145585057cbf8575db04ed1a5724767bcf02c2adbbc028a940510984804  /tmp/nofpatches/p1.gz"
+          echo "9943f3488515c5435eb3cf134f371292ca6eb8d26b8b311f172af0efa0e979a3  /tmp/nofpatches/p2.gz"
+          echo "a726176cc1ce244828bfd57587e9ead4b97eb11610ca8589e45d849ed1daf588  /tmp/nofpatches/p3.gz"
+          echo "2f72306d035ba44b3655216e84b21150072567ec9ef528119d9a011934498c47  /tmp/nofpatches/p4.gz"
+          echo "c9b597a3a77f9ec5411549786c3080621bd14fef1fac7999c407d08fbe2cf160  /tmp/nofpatches/p5.gz"
+          sha256sum -c <<'EOF'
+e2983145585057cbf8575db04ed1a5724767bcf02c2adbbc028a940510984804  /tmp/nofpatches/p1.gz
+9943f3488515c5435eb3cf134f371292ca6eb8d26b8b311f172af0efa0e979a3  /tmp/nofpatches/p2.gz
+a726176cc1ce244828bfd57587e9ead4b97eb11610ca8589e45d849ed1daf588  /tmp/nofpatches/p3.gz
+2f72306d035ba44b3655216e84b21150072567ec9ef528119d9a011934498c47  /tmp/nofpatches/p4.gz
+c9b597a3a77f9ec5411549786c3080621bd14fef1fac7999c407d08fbe2cf160  /tmp/nofpatches/p5.gz
+EOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            gunzip -c /tmp/nofpatches/p${i}.gz > /tmp/nofpatches/p${i}.patch
+            git apply --binary /tmp/nofpatches/p${i}.patch
+            git add -A
+            case $i in
+              1) MSG="Add NOF first-wave urgent, other and historical batch inputs" ;;
+              2) MSG="Add NOF first-wave mental health batch derivation and MHSDS inputs" ;;
+              3) MSG="Add NOF MHSDS annual, SHMI and HCAI batch derivations" ;;
+              4) MSG="Add NOF summary, finance and CQC batch derivations and inputs" ;;
+              5) MSG="Integrate all NOF batches and close 2025 sickness, 2023/24 NCCI and DQMI gaps" ;;
+            esac
+            printf '%s\n\n🤖 Generated with Freebuff\n\nCo-Authored-By: Freebuff <noreply@freebuff.com>\n' "$MSG" > /tmp/nofpatches/msg.txt
+            git commit -F /tmp/nofpatches/msg.txt
+          done
+          git push origin main
