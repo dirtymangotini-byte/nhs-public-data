@@ -28,6 +28,7 @@ jobs:
             /requirements.txt
             /pyproject.toml
             /data/manifest.json
+            /data/bigfiles_storage.json
             /data/bigfiles_bundle.json
             /data/bigfiles_queue.json
             /data/report.json
@@ -77,22 +78,26 @@ jobs:
       - name: Run tests
         run: python -m pytest -q
 
-      - name: Commit storage index and remove big tidy files from git tree
+      - name: Stage and commit storage metadata
         run: |
           set -x
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git ls-files -z data/tidy/source=fad-bigfiles | git update-index --force-remove -z --stdin
           echo "tracked big tidy remaining: $(git ls-files data/tidy/source=fad-bigfiles | wc -l)"
-          git add data/manifest.json data/report.json data/report.md data/state.json data/raw/index.json data/bigfiles_storage.json data/reference
-          git status --short | head -30
-          git diff --cached --stat | tail -5
+          git add --sparse data/manifest.json data/report.json data/report.md data/state.json data/raw/index.json data/bigfiles_storage.json data/reference
+          git diff --cached --name-status | grep -v '^D[[:space:]]data/tidy/source=fad-bigfiles/' | head -30
+          echo "staged paths: $(git diff --cached --name-only | wc -l)"
           if git diff --cached --quiet; then
             echo "No output changes to commit."
             exit 0
           fi
           git commit -m "Move big tidy files to GitHub Releases storage (2026-12-19)"
           git log -1 --oneline
+
+      - name: Push storage commit to main
+        run: |
+          set -x
           git fetch origin main
           echo "origin/main=$(git rev-parse origin/main) head=$(git rev-parse HEAD)"
           if ! git merge-base --is-ancestor origin/main HEAD; then
@@ -103,8 +108,7 @@ jobs:
       - name: Upload commit log and report on failure
         if: failure()
         run: |
-          git status --short | head -50 > /tmp/finalize-status.txt || true
-          git diff --cached --stat | tail -20 >> /tmp/finalize-status.txt || true
+          git diff --cached --name-status | head -50 > /tmp/finalize-status.txt || true
           echo "head=$(git rev-parse HEAD 2>/dev/null || true)" >> /tmp/finalize-status.txt
 
       - name: Upload storage report
