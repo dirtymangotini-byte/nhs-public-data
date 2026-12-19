@@ -216,17 +216,20 @@ every other source keeps plain HTTP.
   dimensions and listed under `rule_not_published_metrics` in
   `data/nof/unverified_metrics.json`. Such rows are excluded from compared and
   mismatch totals; all 2025/26 comparisons remain unchanged. Current result:
-  115 of 154 Metric_IDs derived (41 raw, 48 individual scores, 26 summaries);
-  50,715 comparison rows, of which 45,022 are compared: 36,455 exact, 1,964
+  122 of 154 Metric_IDs derived (42 raw, 51 individual scores, 29 summaries);
+  54,286 comparison rows, of which 48,593 are compared: 40,026 exact, 1,964
   within rounding tolerance only, 6,603 real mismatches (kept as findings) and
-  5,693 rows across 20 `OF2xxx` metrics marked `rule not published`. Of the 115
-  derived metrics, 35 pass every comparison, 60 have at least one real
-  mismatch, 20 are unverified legacy-rule 2026/27 scores, and 39 Metric_IDs
+  5,693 rows across 20 `OF2xxx` metrics marked `rule not published`. Of the 122
+  derived metrics, 42 pass every comparison, 60 have at least one real
+  mismatch, 20 are unverified legacy-rule 2026/27 scores, and 29 Metric_IDs
   remain on the unverified, not built list in `data/nof/unverified_metrics.json`
-  with reasons. The legacy unverified mean-based calculations remain in
-  `data/nof/unverified_summary_derivations.json` for traceability; 26 summary
-  metrics now have formal derivations from published component scores. All 86
-  atlas NOF measures are registered; 36 are derived and 50 unverified.
+  with reasons; 3 further Metric_IDs (`OF5004`/`OF5007`/`OF5204`) are recorded
+  separately as published flag, no base data. The legacy unverified mean-based
+  calculations remain in `data/nof/unverified_summary_derivations.json` for
+  traceability; 29 summary metrics now have formal derivations from published
+  component scores, segment rows and supplied flag rows. All 86 atlas NOF
+  measures are registered; 39 are derived and 47 unverified. One-line evidence for
+  each still-unbuilt metric is in `data/nof/not_built_evidence.md`.
 - **Newly wired inputs:** NHS Staff Survey benchmark (`OF0047`, `OF0061`,
   `OF0084`, `OF0120`) derives 2025 values that match published rows and 2024
   values that differ for some trusts because of benchmark v2 vintage
@@ -269,11 +272,22 @@ every other source keeps plain HTTP.
   workbooks (403/403 exact; 2025/26 HTML-only reports are not built); `OF2046`
   SHMI band score and raw `OF0048`/`OF0088` 2026/27 inputs feeding
   `OF2048`/`OF2088` (20 OF2xxx score metrics remain rule-not-published and
-  unverified); and 26 summary metrics from published component scores using
-  the published 2025/26 scoring code or 2026/27 methodology manual (15,400
-  rows: 14,416 exact, 944 within tolerance, 40 segment-boundary mismatches
-  kept; 2026/27 membership validated against published component rows because
-  the technical annex is unpublished).
+  unverified); and 29 summary metrics from published component scores, segment
+  rows and supplied flag rows using the published 2025/26 scoring code or
+  2026/27 methodology manual (17,033 rows: 16,049 exact, 944 within
+  tolerance, 40 segment-boundary mismatches kept; 2026/27 membership
+  validated against published component rows because the technical annex is
+  unpublished). New builds: `OF0102` from the trust-level 2025 NETS Overall
+  Experience export of the public Power BI report (exported 2026-12-19; CSV
+  SHA-256 recorded; 403/403 exact); `OF1035` and `OF1069` from CQC/NHS Surveys
+  trust benchmark ODS files using the published CQC band -> NOF 1-4 mapping
+  (`OF1035` 195/195 exact with the published G6V2S -> TAF/RRP merger alias for
+  2024; `OF1069` 520/520 exact); `OF1080` from the public 2025/26 4x4 combined
+  finance grid applied to published OF1079/OF1081 (820/820 exact); and
+  `OF5000`/`OF5005`/`OF5200` from published OF5003/OF5203 segment rows and
+  published OF5004/OF5007/OF5204 flag rows (820/820, 410/410 and 403/403
+  exact). `OF5004`/`OF5007`/`OF5204` are recorded as published flag, no base
+  data.
   Clinical trials (`OF0094`) parses the public UKCRD trust-level HTML tables
   directly (tables 0+1: 208 trust rows including 0-study `-` rows taken as 0%;
   report date 03 Dec 2026; whole-percent values; tolerance 0.5) and records the

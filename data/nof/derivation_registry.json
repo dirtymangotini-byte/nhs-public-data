@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:12:39Z",
+  "generated_at": "2026-12-19T23:23:36Z",
   "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
   "published_source": "nhs-oversight-framework",
   "derived_source": "nhs-oversight-framework-derived",
@@ -44,6 +44,7 @@
       "OF0095",
       "OF0096",
       "OF0101",
+      "OF0102",
       "OF0113",
       "OF0116",
       "OF0120",
@@ -59,6 +60,7 @@
       "OF1023",
       "OF1025",
       "OF1028",
+      "OF1035",
       "OF1041",
       "OF1046",
       "OF1047",
@@ -67,7 +69,9 @@
       "OF1061",
       "OF1063",
       "OF1067",
+      "OF1069",
       "OF1079",
+      "OF1080",
       "OF1081",
       "OF1082",
       "OF1084",
@@ -117,15 +121,18 @@
       "OF4304",
       "OF4305",
       "OF4309",
+      "OF5000",
       "OF5002",
       "OF5003",
+      "OF5005",
+      "OF5200",
       "OF5202",
       "OF5203"
     ],
-    "derived_metric_count": 115,
-    "verified_metric_count": 35,
+    "derived_metric_count": 122,
+    "verified_metric_count": 42,
     "mismatch_metric_count": 60,
-    "derived_rows": 51249,
+    "derived_rows": 54842,
     "derivation_attempted_metrics": [
       "OF0001",
       "OF0005",
@@ -180,6 +187,8 @@
       "OF4105",
       "OF5002",
       "OF5003",
+      "OF5000",
+      "OF5005",
       "OF4200",
       "OF4300",
       "OF4202",
@@ -194,12 +203,14 @@
       "OF4309",
       "OF5202",
       "OF5203",
+      "OF5200",
       "OF5004",
       "OF5007",
-      "OF5005",
-      "OF5000",
       "OF5204",
-      "OF5200",
+      "OF0102",
+      "OF1035",
+      "OF1069",
+      "OF1080",
       "OF0077",
       "OF0081",
       "OF1067",
@@ -249,10 +260,10 @@
       "OF2088",
       "OF1106"
     ],
-    "comparison_rows": 50715,
-    "compared": 45022,
-    "matched": 38419,
-    "exact_matches": 36455,
+    "comparison_rows": 54286,
+    "compared": 48593,
+    "matched": 41990,
+    "exact_matches": 40026,
     "within_tolerance_only": 1964,
     "mismatches": 6603,
     "mismatch_metric_ids": [
@@ -342,18 +353,24 @@
     ],
     "rule_not_published_metric_count": 20,
     "legacy_rule_unverified_metric_count": 20,
-    "match_rate": 0.8533383679090223,
-    "exact_match_rate": 0.8097152503220648,
+    "match_rate": 0.8641162307328216,
+    "exact_match_rate": 0.8236988866709197,
     "max_abs_diff": 100.0,
     "published_metric_ids_total": 154,
-    "published_metric_ids_derived": 115,
-    "published_metric_ids_verified": 35,
+    "published_metric_ids_derived": 122,
+    "published_metric_ids_verified": 42,
     "published_metric_ids_mismatch": 60,
     "published_metric_ids_rule_not_published": 20,
-    "published_metric_ids_unverified": 39,
+    "published_metric_ids_unverified": 29,
+    "published_metric_ids_published_flag_no_base_data": 3,
+    "published_metric_ids_published_flag_no_base_data_ids": [
+      "OF5004",
+      "OF5007",
+      "OF5204"
+    ],
     "atlas_measures_total": 86,
-    "atlas_measures_derived": 36,
-    "atlas_measures_unverified": 50,
+    "atlas_measures_derived": 39,
+    "atlas_measures_unverified": 47,
     "unverified_mean_summary_metrics": 32,
     "unverified_mean_summary_label": "UNVERIFIED MEAN-BASED SUMMARY CALCULATIONS - OUR CALCULATION, NOT A MATCH",
     "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
@@ -27948,6 +27965,188 @@
         "Summary values use the published individual NOF metric scores as inputs with the published 2025/26 scoring-code formulas or 2026/27 methodology-manual formulas; the published summary value is never an input. 2026/27 component membership/exclusions were validated against the published component rows because the 2026/27 technical annex is unpublished. Residual segment-boundary mismatches (about 40 rows) are kept as findings."
       ]
     },
+    "OF5000": {
+      "metric_id": "OF5000",
+      "description": "Adjusted segment",
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Adjusted segment: cap the published OF5003 unadjusted segment at 3 when it is segment 1 or 2 and the published financial override flag OF5004 is 1; otherwise keep OF5003. Matches create_adjusted_segment_score in the public 2025/26 code.",
+      "numerator": "Derived OF5003 unadjusted segment and published OF5004 financial override flag",
+      "denominator": "Segment cap logic (segments 1-2 with flag 1 become segment 3)",
+      "period_mapping": "Published 2025/26 quarters: Q1 2025/26 to Q4 2025/26. Input is the published individual OF1xxx metric scores for the same quarter and trust; published summary rows are used only for comparison.",
+      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+      "units": "segment",
+      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
+      "source_dataset_name": "NHS England published NOF individual metric scores and public NOF summary formulas",
+      "tolerance": 0.01,
+      "tolerance_note": "Integer segment 1-5; exact match required.",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Q1 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5003",
+            "OF5004"
+          ],
+          "input_basis": "published OF5003 unadjusted segment plus published OF5004 financial override flag from the NHSE NOF trust CSV; published OF5000 row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Q2 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5003",
+            "OF5004"
+          ],
+          "input_basis": "published OF5003 unadjusted segment plus published OF5004 financial override flag from the NHSE NOF trust CSV; published OF5000 row used only for comparison"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "Q3 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5003",
+            "OF5004"
+          ],
+          "input_basis": "published OF5003 unadjusted segment plus published OF5004 financial override flag from the NHSE NOF trust CSV; published OF5000 row used only for comparison"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "Q4 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5003",
+            "OF5004"
+          ],
+          "input_basis": "published OF5003 unadjusted segment plus published OF5004 financial override flag from the NHSE NOF trust CSV; published OF5000 row used only for comparison"
+        }
+      },
+      "published_quarters_available": [
+        "2025-26 Q1",
+        "2025-26 Q2",
+        "2025-26 Q3",
+        "2025-26 Q4"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 820,
+      "derived_rows": 820,
+      "compared": 820,
+      "matched": 820,
+      "exact_matches": 820,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "OF5000 uses the published unadjusted segment OF5003 and published supplied flag rows from the NOF trust CSV (OF5004). Comparisons: 820 compared, 820 exact.",
+        "Summary values use the published individual NOF metric scores as inputs with the published 2025/26 scoring-code formulas or 2026/27 methodology-manual formulas; the published summary value is never an input. 2026/27 component membership/exclusions were validated against the published component rows because the 2026/27 technical annex is unpublished. Residual segment-boundary mismatches (about 40 rows) are kept as findings."
+      ]
+    },
+    "OF5005": {
+      "metric_id": "OF5005",
+      "description": "Final segment score override",
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Final segment score override: equals derived adjusted segment OF5000, set to segment 5 where the published Recovery Support Programme flag OF5007 is 1. Matches the public 2025/26 scoring repository rule.",
+      "numerator": "Derived OF5000 adjusted segment and published OF5007 RSP flag",
+      "denominator": "Segment override logic (flag 1 becomes segment 5)",
+      "period_mapping": "Published 2025/26 quarters: Q1 2025/26 to Q2 2025/26 (the published NOF trust CSV has no OF5005 rows for Q3-Q4).",
+      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+      "units": "segment",
+      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
+      "source_dataset_name": "NHS England published NOF individual metric scores and public NOF summary formulas",
+      "tolerance": 0.01,
+      "tolerance_note": "Integer segment 1-5; exact match required.",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Q1 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5000",
+            "OF5007"
+          ],
+          "input_basis": "derived OF5000 adjusted segment plus published OF5007 Recovery Support Programme flag from the NHSE NOF trust CSV; published OF5005 row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Q2 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5000",
+            "OF5007"
+          ],
+          "input_basis": "derived OF5000 adjusted segment plus published OF5007 Recovery Support Programme flag from the NHSE NOF trust CSV; published OF5005 row used only for comparison"
+        }
+      },
+      "published_quarters_available": [
+        "2025-26 Q1",
+        "2025-26 Q2"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 410,
+      "derived_rows": 410,
+      "compared": 410,
+      "matched": 410,
+      "exact_matches": 410,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "OF5005 uses the published unadjusted segment OF5003 and published supplied flag rows from the NOF trust CSV (OF5007). Comparisons: 410 compared, 410 exact.",
+        "Summary values use the published individual NOF metric scores as inputs with the published 2025/26 scoring-code formulas or 2026/27 methodology-manual formulas; the published summary value is never an input. 2026/27 component membership/exclusions were validated against the published component rows because the 2026/27 technical annex is unpublished. Residual segment-boundary mismatches (about 40 rows) are kept as findings."
+      ]
+    },
     "OF4200": {
       "metric_id": "OF4200",
       "description": "Access to services domain score",
@@ -29273,11 +29472,84 @@
         "Summary values use the published individual NOF metric scores as inputs with the published 2025/26 scoring-code formulas or 2026/27 methodology-manual formulas; the published summary value is never an input. 2026/27 component membership/exclusions were validated against the published component rows because the 2026/27 technical annex is unpublished. Residual segment-boundary mismatches (about 40 rows) are kept as findings."
       ]
     },
+    "OF5200": {
+      "metric_id": "OF5200",
+      "description": "Adjusted segment",
+      "status": "derived",
+      "verification": "exact",
+      "formula": "2026/27 adjusted segment: cap the published OF5203 unadjusted segment at 3 when it is segment 1 or 2 and the published 2026/27 financial override flag OF5204 is 1; otherwise keep OF5203.",
+      "numerator": "Derived OF5203 unadjusted segment and published OF5204 financial override flag",
+      "denominator": "Segment cap logic (segments 1-2 with flag 1 become segment 3)",
+      "period_mapping": "Published 2026/27 quarters: Q1 2026/27 and Q2 2026/27. Input is the published individual OF2xxx metric scores for the same quarter and trust; published summary rows are used only for comparison.",
+      "rule_source_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "units": "segment",
+      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
+      "source_dataset_name": "NHS England published NOF individual metric scores and public NOF summary formulas",
+      "tolerance": 0.01,
+      "tolerance_note": "Integer segment 1-4; exact match required.",
+      "periods": {
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "Q1 26/27",
+          "published_rows": 202,
+          "derived_rows": 202,
+          "compared": 202,
+          "matched": 202,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5203",
+            "OF5204"
+          ],
+          "input_basis": "published OF5203 unadjusted segment plus published OF5204 financial override flag from the NHSE NOF trust CSV; published OF5200 row used only for comparison"
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "Q2 26/27",
+          "published_rows": 201,
+          "derived_rows": 201,
+          "compared": 201,
+          "matched": 201,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5203",
+            "OF5204"
+          ],
+          "input_basis": "published OF5203 unadjusted segment plus published OF5204 financial override flag from the NHSE NOF trust CSV; published OF5200 row used only for comparison"
+        }
+      },
+      "published_quarters_available": [
+        "2026-27 Q1",
+        "2026-27 Q2"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 403,
+      "derived_rows": 403,
+      "compared": 403,
+      "matched": 403,
+      "exact_matches": 403,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "OF5200 uses the published unadjusted segment OF5203 and published supplied flag rows from the NOF trust CSV (OF5204). Comparisons: 403 compared, 403 exact.",
+        "Summary values use the published individual NOF metric scores as inputs with the published 2025/26 scoring-code formulas or 2026/27 methodology-manual formulas; the published summary value is never an input. 2026/27 component membership/exclusions were validated against the published component rows because the 2026/27 technical annex is unpublished. Residual segment-boundary mismatches (about 40 rows) are kept as findings."
+      ]
+    },
     "OF5004": {
       "metric_id": "OF5004",
       "description": "Financial override",
-      "status": "unverified_not_built",
-      "verification": "not_built",
+      "status": "published_flag_no_base_data",
+      "verification": "published_flag_no_base_data",
       "formula": "Financial override flag (1 when the trust is in financial deficit; pre-supplied NHS England input).",
       "numerator": "Pre-supplied NHS England flag input",
       "denominator": "Not applicable",
@@ -29314,15 +29586,15 @@
       "max_abs_diff": null,
       "mismatch_details": [],
       "definitional_gaps": [
-        "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found.",
+        "Published flag, no base data. Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Published flag, no base data: The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found.",
         "Published NOF quarter(s) not compared because the input snapshot does not cover that reporting period: 2025-26 Q1, 2025-26 Q2, 2025-26 Q3, 2025-26 Q4"
       ]
     },
     "OF5007": {
       "metric_id": "OF5007",
       "description": "Is the organisation in the Recovery Support Programme?",
-      "status": "unverified_not_built",
-      "verification": "not_built",
+      "status": "published_flag_no_base_data",
+      "verification": "published_flag_no_base_data",
       "formula": "Recovery Support Programme flag (1 if the organisation is in the Recovery Support Programme; pre-supplied NHS England input).",
       "numerator": "Pre-supplied NHS England flag input",
       "denominator": "Not applicable",
@@ -29355,101 +29627,15 @@
       "max_abs_diff": null,
       "mismatch_details": [],
       "definitional_gaps": [
-        "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters.",
+        "Published flag, no base data. Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Published flag, no base data: The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters.",
         "Published NOF quarter(s) not compared because the input snapshot does not cover that reporting period: 2025-26 Q1, 2025-26 Q2"
-      ]
-    },
-    "OF5005": {
-      "metric_id": "OF5005",
-      "description": "Final segment score override",
-      "status": "unverified_not_built",
-      "verification": "not_built",
-      "formula": "Final segment score override: equals adjusted segment OF5000, set to 5 where the RSP flag OF5007 is 1.",
-      "numerator": "Derived segment input",
-      "denominator": "Segment cap logic",
-      "period_mapping": "Published 2025/26 quarters: Q1 2025/26 to Q4 2025/26. Input is the published individual OF1xxx metric scores for the same quarter and trust; published summary rows are used only for comparison.",
-      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework",
-      "units": "segment",
-      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
-      "source_dataset_name": "NHS England published NOF individual metric scores and public NOF summary formulas",
-      "tolerance": 0.01,
-      "tolerance_note": "Integer segment 1-5; exact match required.",
-      "periods": {},
-      "published_quarters_available": [
-        "2025-26 Q1",
-        "2025-26 Q2"
-      ],
-      "not_compared_quarters": [
-        "2025-26 Q1",
-        "2025-26 Q2"
-      ],
-      "published_rows": 0,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "exact_matches": 0,
-      "within_tolerance_only": 0,
-      "mismatches": 0,
-      "rule_not_published_rows": 0,
-      "legacy_rule_unverified": false,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "mismatch_details": [],
-      "definitional_gaps": [
-        "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs adjusted segment OF5000 (which needs pre-supplied financial override flag OF5004) and pre-supplied RSP flag OF5007; neither public flag input was found.",
-        "Published NOF quarter(s) not compared because the input snapshot does not cover that reporting period: 2025-26 Q1, 2025-26 Q2"
-      ]
-    },
-    "OF5000": {
-      "metric_id": "OF5000",
-      "description": "Adjusted segment",
-      "status": "unverified_not_built",
-      "verification": "not_built",
-      "formula": "Adjusted segment: OF5003 unadjusted segment capped at 3 when segments 1-2 and financial override flag OF5004 is 1.",
-      "numerator": "Derived segment input",
-      "denominator": "Segment cap logic",
-      "period_mapping": "Published 2025/26 quarters: Q1 2025/26 to Q4 2025/26. Input is the published individual OF1xxx metric scores for the same quarter and trust; published summary rows are used only for comparison.",
-      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework",
-      "units": "segment",
-      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
-      "source_dataset_name": "NHS England published NOF individual metric scores and public NOF summary formulas",
-      "tolerance": 0.01,
-      "tolerance_note": "Integer segment 1-5; exact match required.",
-      "periods": {},
-      "published_quarters_available": [
-        "2025-26 Q1",
-        "2025-26 Q2",
-        "2025-26 Q3",
-        "2025-26 Q4"
-      ],
-      "not_compared_quarters": [
-        "2025-26 Q1",
-        "2025-26 Q2",
-        "2025-26 Q3",
-        "2025-26 Q4"
-      ],
-      "published_rows": 0,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "exact_matches": 0,
-      "within_tolerance_only": 0,
-      "mismatches": 0,
-      "rule_not_published_rows": 0,
-      "legacy_rule_unverified": false,
-      "match_rate": null,
-      "max_abs_diff": null,
-      "mismatch_details": [],
-      "definitional_gaps": [
-        "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied financial override flag OF5004; the flag is not derivable from published component scores and the underlying finance returns are not published.",
-        "Published NOF quarter(s) not compared because the input snapshot does not cover that reporting period: 2025-26 Q1, 2025-26 Q2, 2025-26 Q3, 2025-26 Q4"
       ]
     },
     "OF5204": {
       "metric_id": "OF5204",
       "description": "Financial override",
-      "status": "unverified_not_built",
-      "verification": "not_built",
+      "status": "published_flag_no_base_data",
+      "verification": "published_flag_no_base_data",
       "formula": "2026/27 financial override flag (pre-supplied NHS England input; 1 for financial deficit).",
       "numerator": "Pre-supplied NHS England flag input",
       "denominator": "Not applicable",
@@ -29482,49 +29668,352 @@
       "max_abs_diff": null,
       "mismatch_details": [],
       "definitional_gaps": [
-        "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published.",
+        "Published flag, no base data. Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Published flag, no base data: No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published.",
         "Published NOF quarter(s) not compared because the input snapshot does not cover that reporting period: 2026-27 Q1, 2026-27 Q2"
       ]
     },
-    "OF5200": {
-      "metric_id": "OF5200",
-      "description": "Adjusted segment",
-      "status": "unverified_not_built",
-      "verification": "not_built",
-      "formula": "2026/27 adjusted segment: unadjusted segment OF5203 capped at 3 for segments 1-2 where 2026/27 financial override flag OF5204 is 1.",
-      "numerator": "Derived segment input",
-      "denominator": "Segment cap logic",
-      "period_mapping": "Published 2025/26 quarters: Q1 2025/26 to Q4 2025/26. Input is the published individual OF1xxx metric scores for the same quarter and trust; published summary rows are used only for comparison.",
-      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework",
-      "units": "segment",
-      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
-      "source_dataset_name": "NHS England published NOF individual metric scores and public NOF summary formulas",
+    "OF0102": {
+      "metric_id": "OF0102",
+      "description": "National Education and Training Survey overall experience sub-score",
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Trust-level 2025 National Education and Training Survey Overall Experience sub-score exported from the public NETS Power BI report (public querydata API with the report page filters and named organisation exclusions). Values are on the published 0-100 percentage scale and are rounded to 2dp only for comparison.",
+      "numerator": "NETS 2025 respondent mean Overall Experience score, trust level",
+      "denominator": "Respondents answering the Overall Experience indicator",
+      "period_mapping": "Published 2026/27 Q1 and Q2 NOF rows both use the 2025 NETS survey (Reporting_date 2025); the same 2026-04-23-refreshed public report export is used for both quarters.",
+      "rule_source_url": "https://app.powerbi.com/view?r=eyJrIjoiMWZmYjNiYTQtNTQ2OS00YzlhLWIxYWEtOWVkYmY4ZTM3MTM2IiwidCI6IjM3YzM1NGIyLTg1YjAtNDdmNS1iMjIyLTA3YjQ4ZDc3NGVlMyJ9",
+      "units": "percent",
+      "source_dataset": "nof-inputs/batch-final",
+      "source_dataset_name": "Public Power BI NETS export, CQC/NHS Surveys benchmark ODS files, and published NHS England 2025/26 combined finance scoring grid",
       "tolerance": 0.01,
-      "tolerance_note": "Integer segment 1-5; exact match required.",
-      "periods": {},
+      "tolerance_note": "Published NOF values are 2dp percentages; tolerance is 0.01 percentage points.",
+      "periods": {
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "2025",
+          "published_rows": 202,
+          "derived_rows": 202,
+          "compared": 202,
+          "matched": 202,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004928,
+          "tolerance": 0.01,
+          "input_basis": "trust-level 2025 NETS Overall Experience exported from the public Power BI report on 2026-12-19 (same export for Q1 and Q2); published OF0102 row used only for comparison"
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "2025",
+          "published_rows": 201,
+          "derived_rows": 202,
+          "compared": 201,
+          "matched": 201,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004928,
+          "tolerance": 0.01,
+          "input_basis": "trust-level 2025 NETS Overall Experience exported from the public Power BI report on 2026-12-19 (same export for Q1 and Q2); published OF0102 row used only for comparison"
+        }
+      },
       "published_quarters_available": [
         "2026-27 Q1",
         "2026-27 Q2"
       ],
-      "not_compared_quarters": [
-        "2026-27 Q1",
-        "2026-27 Q2"
-      ],
-      "published_rows": 0,
-      "derived_rows": 0,
-      "compared": 0,
-      "matched": 0,
-      "exact_matches": 0,
+      "not_compared_quarters": [],
+      "published_rows": 403,
+      "derived_rows": 404,
+      "compared": 403,
+      "matched": 403,
+      "exact_matches": 403,
       "within_tolerance_only": 0,
       "mismatches": 0,
       "rule_not_published_rows": 0,
       "legacy_rule_unverified": false,
-      "match_rate": null,
-      "max_abs_diff": null,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.004928,
       "mismatch_details": [],
       "definitional_gaps": [
-        "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied 2026/27 financial override flag OF5204; no public source for that flag or the underlying finance returns was found.",
-        "Published NOF quarter(s) not compared because the input snapshot does not cover that reporting period: 2026-27 Q1, 2026-27 Q2"
+        "NETS 2025 is published only in the interactive Power BI reporting tool; the tool guide says downloadable Excel files are generated inside the reporting tool. The reporting page has no static CSV/XLSX download URL, and the public Power BI viewer does not expose an anonymous data-file endpoint without a session. No static publisher data file was found.",
+        "OF0102 uses the trust-level 2025 Overall Experience export from the public NETS Power BI report (report refreshed 2026-04-23; exported 2026-12-19; CSV SHA-256 recorded). Comparisons: 403 compared, 403 exact."
+      ]
+    },
+    "OF1035": {
+      "metric_id": "OF1035",
+      "description": "CQC community mental health survey satisfaction rate",
+      "status": "derived",
+      "verification": "exact",
+      "formula": "CQC Community Mental Health Survey trust-level S12 (2024) / S11 (2025) Overall Experience band translated to the published NOF 1-4 score: bands 1-2 -> 4, band 3 -> 3, bands 4-5 -> 2, bands 6-7 -> 1. The 2024 survey uses the published North London merger alias G6V2S -> predecessor TAF/RRP (both band 4 -> score 2).",
+      "numerator": "CQC community mental health survey trust Overall Experience band",
+      "denominator": "Not applicable (banded survey score)",
+      "period_mapping": "2025/26 Q1-Q3 NOF rows use Reporting_date 2024 -> Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results (s12_band); 2025/26 Q4 uses Reporting_date 2025 -> Community Mental Health Survey 2025 trust benchmark sheet CMH25_trust_results (S11_band).",
+      "rule_source_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "units": "score",
+      "source_dataset": "nof-inputs/batch-final",
+      "source_dataset_name": "Public Power BI NETS export, CQC/NHS Surveys benchmark ODS files, and published NHS England 2025/26 combined finance scoring grid",
+      "tolerance": 0.01,
+      "tolerance_note": "Integer NOF 1-4 score; exact match required (tolerance 0.01).",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "2024",
+          "published_rows": 49,
+          "derived_rows": 54,
+          "compared": 49,
+          "matched": 49,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "2024",
+          "published_rows": 49,
+          "derived_rows": 54,
+          "compared": 49,
+          "matched": 49,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "2024",
+          "published_rows": 49,
+          "derived_rows": 54,
+          "compared": 49,
+          "matched": 49,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "2025",
+          "published_rows": 48,
+          "derived_rows": 50,
+          "compared": 48,
+          "matched": 48,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Community Mental Health Survey 2025 trust benchmark sheet CMH25_trust_results column S11_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        }
+      },
+      "published_quarters_available": [
+        "2025-26 Q1",
+        "2025-26 Q2",
+        "2025-26 Q3",
+        "2025-26 Q4"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 195,
+      "derived_rows": 212,
+      "compared": 195,
+      "matched": 195,
+      "exact_matches": 195,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "Checked the CQC community mental health survey 2025 publication page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 12 overall-experience band uses proprietary CQC methodology. The public CQC benchmark ODS section-12/question-40 bands do not reproduce the published NOF scores (for example, trusts published as 1.0 and 4.0 both have public band 4), so no exact documented scoring mapping is public and the metric is not built rather than guessed.",
+        "OF1035 uses CQC Community Mental Health Survey trust benchmark ODS files and the published CQC band -> NOF 1-4 mapping. OF1035 uses the published North London merger alias G6V2S -> TAF/RRP (both predecessor bands 4 -> score 2) for the 2024 survey. Comparisons: 195 compared, 195 exact."
+      ]
+    },
+    "OF1069": {
+      "metric_id": "OF1069",
+      "description": "CQC inpatient survey satisfaction rate",
+      "status": "derived",
+      "verification": "exact",
+      "formula": "CQC Adult Inpatient Survey trust-level S11 (2023) / S12 (2024) Overall Experience band translated to the published NOF 1-4 score: bands 1-2 -> 4, band 3 -> 3, bands 4-5 -> 2, bands 6-7 -> 1.",
+      "numerator": "CQC adult inpatient survey trust Overall Experience band",
+      "denominator": "Not applicable (banded survey score)",
+      "period_mapping": "2025/26 Q1 NOF rows use Reporting_date 2023 -> Adult Inpatient Survey 2023 trust benchmark sheet IP23_trustcode_scores (bandS11); 2025/26 Q2-Q4 use Reporting_date 2024 -> Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results (s12_band).",
+      "rule_source_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "units": "score",
+      "source_dataset": "nof-inputs/batch-final",
+      "source_dataset_name": "Public Power BI NETS export, CQC/NHS Surveys benchmark ODS files, and published NHS England 2025/26 combined finance scoring grid",
+      "tolerance": 0.01,
+      "tolerance_note": "Integer NOF 1-4 score; exact match required (tolerance 0.01).",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "2023",
+          "published_rows": 130,
+          "derived_rows": 131,
+          "compared": 130,
+          "matched": 130,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Adult Inpatient Survey 2023 trust benchmark sheet IP23_trustcode_scores column bandS11 (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "2024",
+          "published_rows": 130,
+          "derived_rows": 131,
+          "compared": 130,
+          "matched": 130,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "2024",
+          "published_rows": 130,
+          "derived_rows": 131,
+          "compared": 130,
+          "matched": 130,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "2024",
+          "published_rows": 130,
+          "derived_rows": 131,
+          "compared": 130,
+          "matched": 130,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        }
+      },
+      "published_quarters_available": [
+        "2025-26 Q1",
+        "2025-26 Q2",
+        "2025-26 Q3",
+        "2025-26 Q4"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 520,
+      "derived_rows": 524,
+      "compared": 520,
+      "matched": 520,
+      "exact_matches": 520,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "Checked the CQC adult inpatient survey 2024 page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 11 band uses proprietary CQC methodology. The public ODS bands and question scores do not reproduce the published NOF score mapping exactly, so no exact documented rule is public and the metric is not built rather than guessed.",
+        "OF1069 uses CQC Adult Inpatient Survey trust benchmark ODS files and the published CQC band -> NOF 1-4 mapping. Comparisons: 520 compared, 520 exact."
+      ]
+    },
+    "OF1080": {
+      "metric_id": "OF1080",
+      "description": "Combined finance",
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Combined finance score from the published 2025/26 4x4 grid: rows are the published OF1081 YTD variance score (1 on plan, 2 <0.5% variance, 3 0.5-1%, 4 >1%) and columns are the published OF1079 planned surplus/deficit score (1-4). Grid rows: 1,2,2,2 / 1,2,3,3 / 2,3,3,4 / 3,4,4,4. Matches create_combined_finance_score in the public Oversight Framework scoring code.",
+      "numerator": "Published individual NOF scores OF1079 and OF1081",
+      "denominator": "Not applicable (4x4 published scoring grid)",
+      "period_mapping": "Published 2025/26 quarters Q1-Q4. Inputs are the published individual scores OF1079 and OF1081 for the same trust and quarter; the published OF1080 row is loaded only for comparison.",
+      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+      "units": "score",
+      "source_dataset": "nof-inputs/batch-final",
+      "source_dataset_name": "Public Power BI NETS export, CQC/NHS Surveys benchmark ODS files, and published NHS England 2025/26 combined finance scoring grid",
+      "tolerance": 0.01,
+      "tolerance_note": "Integer NOF 1-4 score; exact match required (tolerance 0.01).",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Q1 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "published individual NOF scores OF1079 (planned surplus/deficit) and OF1081 (YTD variance) from the NHSE NOF trust CSV; 4x4 grid from the public 2025/26 scoring code and technical specification image; published OF1080 row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Q2 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "published individual NOF scores OF1079 (planned surplus/deficit) and OF1081 (YTD variance) from the NHSE NOF trust CSV; 4x4 grid from the public 2025/26 scoring code and technical specification image; published OF1080 row used only for comparison"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "Q3 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "published individual NOF scores OF1079 (planned surplus/deficit) and OF1081 (YTD variance) from the NHSE NOF trust CSV; 4x4 grid from the public 2025/26 scoring code and technical specification image; published OF1080 row used only for comparison"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "Q4 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "published individual NOF scores OF1079 (planned surplus/deficit) and OF1081 (YTD variance) from the NHSE NOF trust CSV; 4x4 grid from the public 2025/26 scoring code and technical specification image; published OF1080 row used only for comparison"
+        }
+      },
+      "published_quarters_available": [
+        "2025-26 Q1",
+        "2025-26 Q2",
+        "2025-26 Q3",
+        "2025-26 Q4"
+      ],
+      "not_compared_quarters": [],
+      "published_rows": 820,
+      "derived_rows": 820,
+      "compared": 820,
+      "matched": 820,
+      "exact_matches": 820,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "Checked the NHS oversight framework technical metric specification 2025/26 on 2026-12-19: OF1080 combines the planned surplus/deficit score and the variance-to-plan score, and the specification states both are based on annual and monthly financial returns that are 'not currently published'. Without those two underlying scores the sixteen-box combined finance score cannot be built.",
+        "OF1080 uses the published individual NOF scores OF1079 and OF1081 with the public 2025/26 4x4 combined finance grid (scoring code and technical specification image). Comparisons: 820 compared, 820 exact."
       ]
     },
     "OF0077": {
@@ -71389,6 +71878,7 @@
       "sub_domain": "Preventing ill health",
       "units": "%",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "No public trust-level aggregate file was found. NHS England collects the Tobacco Dependence Programme patient-level/aggregate data through SDCS; the commissioner dataset page does not publish a downloadable trust file. The NOF CSV/dashboard publishes only the derived NOF value."
     },
     {
@@ -72187,6 +72677,7 @@
       "sub_domain": "Finance",
       "units": "%",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "No public trust-level annual plan return file is published (the technical specification says planned surplus/deficit is 'not currently published and is based on annual financial plan returns'). The 2026/27 Q1/Q2 Financial performance workbooks publish 'Plan Surplus/Deficit excl. DSF' for each provider but do not publish the annual planned turnover/DSF denominator that the NOF definition requires. The 2025/26 quarterly reports are HTML-only long-read pages and show one-decimal variance percentages, with no turnover column. A value using annualised YTD turnover would be a proxy, so OF0079 is not built."
     },
     {
@@ -75038,8 +75529,56 @@
       "domain": "People",
       "sub_domain": "People and culture",
       "units": "%",
-      "status": "unverified_not_built",
-      "reason": "NETS 2025 is published only in the interactive Power BI reporting tool; the tool guide says downloadable Excel files are generated inside the reporting tool. The reporting page has no static CSV/XLSX download URL, and the public Power BI viewer does not expose an anonymous data-file endpoint without a session. No static publisher data file was found."
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Trust-level 2025 National Education and Training Survey Overall Experience sub-score exported from the public NETS Power BI report (public querydata API with the report page filters and named organisation exclusions). Values are on the published 0-100 percentage scale and are rounded to 2dp only for comparison.",
+      "numerator": "NETS 2025 respondent mean Overall Experience score, trust level",
+      "denominator": "Respondents answering the Overall Experience indicator",
+      "period_mapping": "Published 2026/27 Q1 and Q2 NOF rows both use the 2025 NETS survey (Reporting_date 2025); the same 2026-04-23-refreshed public report export is used for both quarters.",
+      "rule_source_url": "https://app.powerbi.com/view?r=eyJrIjoiMWZmYjNiYTQtNTQ2OS00YzlhLWIxYWEtOWVkYmY4ZTM3MTM2IiwidCI6IjM3YzM1NGIyLTg1YjAtNDdmNS1iMjIyLTA3YjQ4ZDc3NGVlMyJ9",
+      "source_dataset": "nof-inputs/batch-final",
+      "periods": {
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "2025",
+          "published_rows": 202,
+          "derived_rows": 202,
+          "compared": 202,
+          "matched": 202,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004928,
+          "tolerance": 0.01,
+          "input_basis": "trust-level 2025 NETS Overall Experience exported from the public Power BI report on 2026-12-19 (same export for Q1 and Q2); published OF0102 row used only for comparison"
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "2025",
+          "published_rows": 201,
+          "derived_rows": 202,
+          "compared": 201,
+          "matched": 201,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.004928,
+          "tolerance": 0.01,
+          "input_basis": "trust-level 2025 NETS Overall Experience exported from the public Power BI report on 2026-12-19 (same export for Q1 and Q2); published OF0102 row used only for comparison"
+        }
+      },
+      "compared": 403,
+      "matched": 403,
+      "exact_matches": 403,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.004928,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "NETS 2025 is published only in the interactive Power BI reporting tool; the tool guide says downloadable Excel files are generated inside the reporting tool. The reporting page has no static CSV/XLSX download URL, and the public Power BI viewer does not expose an anonymous data-file endpoint without a session. No static publisher data file was found.",
+        "OF0102 uses the trust-level 2025 Overall Experience export from the public NETS Power BI report (report refreshed 2026-04-23; exported 2026-12-19; CSV SHA-256 recorded). Comparisons: 403 compared, 403 exact."
+      ]
     },
     {
       "metric_id": "OF0106",
@@ -75048,6 +75587,7 @@
       "sub_domain": "Elective care",
       "units": "percentage points",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "Checked the NHS oversight framework technical metric specification 2025/26 on 2026-12-19 (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/): the published source says 'NHS England does not currently publish operational plan data, this metric is based on internal management information and published 18 week performance'. The planned 18-week performance denominator is not public, so OF0106 cannot be built."
     },
     {
@@ -79367,8 +79907,82 @@
       "domain": "Effectiveness and experience",
       "sub_domain": "Patient experience",
       "units": "score",
-      "status": "unverified_not_built",
-      "reason": "Checked the CQC community mental health survey 2025 publication page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 12 overall-experience band uses proprietary CQC methodology. The public CQC benchmark ODS section-12/question-40 bands do not reproduce the published NOF scores (for example, trusts published as 1.0 and 4.0 both have public band 4), so no exact documented scoring mapping is public and the metric is not built rather than guessed."
+      "status": "derived",
+      "verification": "exact",
+      "formula": "CQC Community Mental Health Survey trust-level S12 (2024) / S11 (2025) Overall Experience band translated to the published NOF 1-4 score: bands 1-2 -> 4, band 3 -> 3, bands 4-5 -> 2, bands 6-7 -> 1. The 2024 survey uses the published North London merger alias G6V2S -> predecessor TAF/RRP (both band 4 -> score 2).",
+      "numerator": "CQC community mental health survey trust Overall Experience band",
+      "denominator": "Not applicable (banded survey score)",
+      "period_mapping": "2025/26 Q1-Q3 NOF rows use Reporting_date 2024 -> Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results (s12_band); 2025/26 Q4 uses Reporting_date 2025 -> Community Mental Health Survey 2025 trust benchmark sheet CMH25_trust_results (S11_band).",
+      "rule_source_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_dataset": "nof-inputs/batch-final",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "2024",
+          "published_rows": 49,
+          "derived_rows": 54,
+          "compared": 49,
+          "matched": 49,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "2024",
+          "published_rows": 49,
+          "derived_rows": 54,
+          "compared": 49,
+          "matched": 49,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "2024",
+          "published_rows": 49,
+          "derived_rows": 54,
+          "compared": 49,
+          "matched": 49,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "2025",
+          "published_rows": 48,
+          "derived_rows": 50,
+          "compared": 48,
+          "matched": 48,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Community Mental Health Survey 2025 trust benchmark sheet CMH25_trust_results column S11_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        }
+      },
+      "compared": 195,
+      "matched": 195,
+      "exact_matches": 195,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "Checked the CQC community mental health survey 2025 publication page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 12 overall-experience band uses proprietary CQC methodology. The public CQC benchmark ODS section-12/question-40 bands do not reproduce the published NOF scores (for example, trusts published as 1.0 and 4.0 both have public band 4), so no exact documented scoring mapping is public and the metric is not built rather than guessed.",
+        "OF1035 uses CQC Community Mental Health Survey trust benchmark ODS files and the published CQC band -> NOF 1-4 mapping. OF1035 uses the published North London merger alias G6V2S -> TAF/RRP (both predecessor bands 4 -> score 2) for the 2024 survey. Comparisons: 195 compared, 195 exact."
+      ]
     },
     {
       "metric_id": "OF1041",
@@ -82033,8 +82647,82 @@
       "domain": "Effectiveness and experience",
       "sub_domain": "Patient experience",
       "units": "score",
-      "status": "unverified_not_built",
-      "reason": "Checked the CQC adult inpatient survey 2024 page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 11 band uses proprietary CQC methodology. The public ODS bands and question scores do not reproduce the published NOF score mapping exactly, so no exact documented rule is public and the metric is not built rather than guessed."
+      "status": "derived",
+      "verification": "exact",
+      "formula": "CQC Adult Inpatient Survey trust-level S11 (2023) / S12 (2024) Overall Experience band translated to the published NOF 1-4 score: bands 1-2 -> 4, band 3 -> 3, bands 4-5 -> 2, bands 6-7 -> 1.",
+      "numerator": "CQC adult inpatient survey trust Overall Experience band",
+      "denominator": "Not applicable (banded survey score)",
+      "period_mapping": "2025/26 Q1 NOF rows use Reporting_date 2023 -> Adult Inpatient Survey 2023 trust benchmark sheet IP23_trustcode_scores (bandS11); 2025/26 Q2-Q4 use Reporting_date 2024 -> Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results (s12_band).",
+      "rule_source_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_dataset": "nof-inputs/batch-final",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "2023",
+          "published_rows": 130,
+          "derived_rows": 131,
+          "compared": 130,
+          "matched": 130,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Adult Inpatient Survey 2023 trust benchmark sheet IP23_trustcode_scores column bandS11 (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "2024",
+          "published_rows": 130,
+          "derived_rows": 131,
+          "compared": 130,
+          "matched": 130,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "2024",
+          "published_rows": 130,
+          "derived_rows": 131,
+          "compared": 130,
+          "matched": 130,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "2024",
+          "published_rows": 130,
+          "derived_rows": 131,
+          "compared": 130,
+          "matched": 130,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results column s12_band (published CQC band -> NOF 1-4 mapping); published NOF row used only for comparison"
+        }
+      },
+      "compared": 520,
+      "matched": 520,
+      "exact_matches": 520,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "Checked the CQC adult inpatient survey 2024 page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 11 band uses proprietary CQC methodology. The public ODS bands and question scores do not reproduce the published NOF score mapping exactly, so no exact documented rule is public and the metric is not built rather than guessed.",
+        "OF1069 uses CQC Adult Inpatient Survey trust benchmark ODS files and the published CQC band -> NOF 1-4 mapping. Comparisons: 520 compared, 520 exact."
+      ]
     },
     {
       "metric_id": "OF1079",
@@ -82122,8 +82810,82 @@
       "domain": "Finance and productivity",
       "sub_domain": "Finance",
       "units": "score",
-      "status": "unverified_not_built",
-      "reason": "Checked the NHS oversight framework technical metric specification 2025/26 on 2026-12-19: OF1080 combines the planned surplus/deficit score and the variance-to-plan score, and the specification states both are based on annual and monthly financial returns that are 'not currently published'. Without those two underlying scores the sixteen-box combined finance score cannot be built."
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Combined finance score from the published 2025/26 4x4 grid: rows are the published OF1081 YTD variance score (1 on plan, 2 <0.5% variance, 3 0.5-1%, 4 >1%) and columns are the published OF1079 planned surplus/deficit score (1-4). Grid rows: 1,2,2,2 / 1,2,3,3 / 2,3,3,4 / 3,4,4,4. Matches create_combined_finance_score in the public Oversight Framework scoring code.",
+      "numerator": "Published individual NOF scores OF1079 and OF1081",
+      "denominator": "Not applicable (4x4 published scoring grid)",
+      "period_mapping": "Published 2025/26 quarters Q1-Q4. Inputs are the published individual scores OF1079 and OF1081 for the same trust and quarter; the published OF1080 row is loaded only for comparison.",
+      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+      "source_dataset": "nof-inputs/batch-final",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Q1 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "published individual NOF scores OF1079 (planned surplus/deficit) and OF1081 (YTD variance) from the NHSE NOF trust CSV; 4x4 grid from the public 2025/26 scoring code and technical specification image; published OF1080 row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Q2 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "published individual NOF scores OF1079 (planned surplus/deficit) and OF1081 (YTD variance) from the NHSE NOF trust CSV; 4x4 grid from the public 2025/26 scoring code and technical specification image; published OF1080 row used only for comparison"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "Q3 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "published individual NOF scores OF1079 (planned surplus/deficit) and OF1081 (YTD variance) from the NHSE NOF trust CSV; 4x4 grid from the public 2025/26 scoring code and technical specification image; published OF1080 row used only for comparison"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "Q4 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "input_basis": "published individual NOF scores OF1079 (planned surplus/deficit) and OF1081 (YTD variance) from the NHSE NOF trust CSV; 4x4 grid from the public 2025/26 scoring code and technical specification image; published OF1080 row used only for comparison"
+        }
+      },
+      "compared": 820,
+      "matched": 820,
+      "exact_matches": 820,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "Checked the NHS oversight framework technical metric specification 2025/26 on 2026-12-19: OF1080 combines the planned surplus/deficit score and the variance-to-plan score, and the specification states both are based on annual and monthly financial returns that are 'not currently published'. Without those two underlying scores the sixteen-box combined finance score cannot be built.",
+        "OF1080 uses the published individual NOF scores OF1079 and OF1081 with the public 2025/26 4x4 combined finance grid (scoring code and technical specification image). Comparisons: 820 compared, 820 exact."
+      ]
     },
     {
       "metric_id": "OF1081",
@@ -84598,6 +85360,7 @@
       "sub_domain": "Elective care",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -84663,6 +85426,7 @@
       "sub_domain": "Urgent care",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -84728,6 +85492,7 @@
       "sub_domain": "Diagnostics",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -84961,6 +85726,7 @@
       "sub_domain": "Outcomes",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85194,6 +85960,7 @@
       "sub_domain": "Mental health care",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85203,6 +85970,7 @@
       "sub_domain": "Experience",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85212,6 +85980,7 @@
       "sub_domain": "Mental health care",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85221,6 +85990,7 @@
       "sub_domain": "Effective discharge",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85230,6 +86000,7 @@
       "sub_domain": "Effective discharge",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "The NHS Digital emergency readmissions compendium (I02040/I00712) provider file is public and has a funnel-plot 'Banding' column (A1/A5/B1/B5/W), but NOF OF2045 publishes only a 1-4 comparative band score and the public mapping from compendium bands/rates to 1-4 is not published. A simple mapping B1/B5=1, W=2, A5=3, A1=4 disagrees with published NOF for 11 of 156 trusts (2024/25 file), and the 2026/27 technical metric specification is withheld. Mapping would require guessing the band rule, so it is not built."
     },
     {
@@ -85407,6 +86178,7 @@
       "sub_domain": "Preventing ill health",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85472,6 +86244,7 @@
       "sub_domain": "Experience",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85481,6 +86254,7 @@
       "sub_domain": "Patient flow",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85546,6 +86320,7 @@
       "sub_domain": "Finance",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85835,6 +86610,7 @@
       "sub_domain": "Patient flow",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85844,6 +86620,7 @@
       "sub_domain": "Innovation",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85853,6 +86630,7 @@
       "sub_domain": "Patient flow",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85862,6 +86640,7 @@
       "sub_domain": "Innovation",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85871,6 +86650,7 @@
       "sub_domain": "High quality care",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "NHS England's November 2026 Integrated Performance Report states for 'Breadth and depth of clinical audit outliers': 'No published data currently available.' No trust-level clinical audit outlier dataset or 2026/27 band thresholds were found public."
     },
     {
@@ -85880,6 +86660,7 @@
       "sub_domain": "People and culture",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85889,6 +86670,7 @@
       "sub_domain": "People and culture",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85898,6 +86680,7 @@
       "sub_domain": "Workforce",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "The monthly Temporary Staffing Data Collection page describes an internal monthly collection; no public trust-level bank/agency spend dataset was found. The November 2026 Integrated Performance Report states for temporary staffing costs as a percentage of the total pay bill: 'No published data currently available.'"
     },
     {
@@ -85907,6 +86690,7 @@
       "sub_domain": "Outcomes",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85916,6 +86700,7 @@
       "sub_domain": "Outcomes",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85925,6 +86710,7 @@
       "sub_domain": "People and culture",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
@@ -85934,6 +86720,7 @@
       "sub_domain": "Workforce",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "Temporary staffing bank score uses the same unpublished temporary staffing data collection. No public trust-level bank spend dataset or 2026/27 scoring bands were found; the November 2026 NHSE board report says no published data currently available."
     },
     {
@@ -85943,6 +86730,7 @@
       "sub_domain": "Workforce",
       "units": "score",
       "status": "unverified_not_built",
+      "status_label": "",
       "reason": "Temporary staffing agency score uses the same unpublished temporary staffing data collection. No public trust-level agency spend dataset or 2026/27 scoring bands were found; the November 2026 NHSE board report says no published data currently available."
     },
     {
@@ -88057,8 +88845,98 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "segment",
-      "status": "unverified_not_built",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied financial override flag OF5004; the flag is not derivable from published component scores and the underlying finance returns are not published."
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Adjusted segment: cap the published OF5003 unadjusted segment at 3 when it is segment 1 or 2 and the published financial override flag OF5004 is 1; otherwise keep OF5003. Matches create_adjusted_segment_score in the public 2025/26 code.",
+      "numerator": "Derived OF5003 unadjusted segment and published OF5004 financial override flag",
+      "denominator": "Segment cap logic (segments 1-2 with flag 1 become segment 3)",
+      "period_mapping": "Published 2025/26 quarters: Q1 2025/26 to Q4 2025/26. Input is the published individual OF1xxx metric scores for the same quarter and trust; published summary rows are used only for comparison.",
+      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Q1 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5003",
+            "OF5004"
+          ],
+          "input_basis": "published OF5003 unadjusted segment plus published OF5004 financial override flag from the NHSE NOF trust CSV; published OF5000 row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Q2 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5003",
+            "OF5004"
+          ],
+          "input_basis": "published OF5003 unadjusted segment plus published OF5004 financial override flag from the NHSE NOF trust CSV; published OF5000 row used only for comparison"
+        },
+        "2025-26 Q3": {
+          "quarter": "2025-26 Q3",
+          "reporting_date": "Q3 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5003",
+            "OF5004"
+          ],
+          "input_basis": "published OF5003 unadjusted segment plus published OF5004 financial override flag from the NHSE NOF trust CSV; published OF5000 row used only for comparison"
+        },
+        "2025-26 Q4": {
+          "quarter": "2025-26 Q4",
+          "reporting_date": "Q4 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5003",
+            "OF5004"
+          ],
+          "input_basis": "published OF5003 unadjusted segment plus published OF5004 financial override flag from the NHSE NOF trust CSV; published OF5000 row used only for comparison"
+        }
+      },
+      "compared": 820,
+      "matched": 820,
+      "exact_matches": 820,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "OF5000 uses the published unadjusted segment OF5003 and published supplied flag rows from the NOF trust CSV (OF5004). Comparisons: 820 compared, 820 exact.",
+        "Summary values use the published individual NOF metric scores as inputs with the published 2025/26 scoring-code formulas or 2026/27 methodology-manual formulas; the published summary value is never an input. 2026/27 component membership/exclusions were validated against the published component rows because the 2026/27 technical annex is unpublished. Residual segment-boundary mismatches (about 40 rows) are kept as findings."
+      ]
     },
     {
       "metric_id": "OF5002",
@@ -88407,8 +89285,9 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "flag",
-      "status": "unverified_not_built",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found."
+      "status": "published_flag_no_base_data",
+      "status_label": "Published flag, no base data",
+      "reason": "Published flag, no base data: the published NOF dataset carries OF5004 as a supplied financial override flag (1 when the trust is in financial deficit). NHS England does not publish the trust-level base finance plan/deficit determination; no public source for the underlying finance data was found."
     },
     {
       "metric_id": "OF5005",
@@ -88416,8 +89295,64 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "segment",
-      "status": "unverified_not_built",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs adjusted segment OF5000 (which needs pre-supplied financial override flag OF5004) and pre-supplied RSP flag OF5007; neither public flag input was found."
+      "status": "derived",
+      "verification": "exact",
+      "formula": "Final segment score override: equals derived adjusted segment OF5000, set to segment 5 where the published Recovery Support Programme flag OF5007 is 1. Matches the public 2025/26 scoring repository rule.",
+      "numerator": "Derived OF5000 adjusted segment and published OF5007 RSP flag",
+      "denominator": "Segment override logic (flag 1 becomes segment 5)",
+      "period_mapping": "Published 2025/26 quarters: Q1 2025/26 to Q2 2025/26 (the published NOF trust CSV has no OF5005 rows for Q3-Q4).",
+      "rule_source_url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
+      "periods": {
+        "2025-26 Q1": {
+          "quarter": "2025-26 Q1",
+          "reporting_date": "Q1 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5000",
+            "OF5007"
+          ],
+          "input_basis": "derived OF5000 adjusted segment plus published OF5007 Recovery Support Programme flag from the NHSE NOF trust CSV; published OF5005 row used only for comparison"
+        },
+        "2025-26 Q2": {
+          "quarter": "2025-26 Q2",
+          "reporting_date": "Q2 2025/26",
+          "published_rows": 205,
+          "derived_rows": 205,
+          "compared": 205,
+          "matched": 205,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5000",
+            "OF5007"
+          ],
+          "input_basis": "derived OF5000 adjusted segment plus published OF5007 Recovery Support Programme flag from the NHSE NOF trust CSV; published OF5005 row used only for comparison"
+        }
+      },
+      "compared": 410,
+      "matched": 410,
+      "exact_matches": 410,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "OF5005 uses the published unadjusted segment OF5003 and published supplied flag rows from the NOF trust CSV (OF5007). Comparisons: 410 compared, 410 exact.",
+        "Summary values use the published individual NOF metric scores as inputs with the published 2025/26 scoring-code formulas or 2026/27 methodology-manual formulas; the published summary value is never an input. 2026/27 component membership/exclusions were validated against the published component rows because the 2026/27 technical annex is unpublished. Residual segment-boundary mismatches (about 40 rows) are kept as findings."
+      ]
     },
     {
       "metric_id": "OF5007",
@@ -88425,8 +89360,9 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "flag",
-      "status": "unverified_not_built",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters."
+      "status": "published_flag_no_base_data",
+      "status_label": "Published flag, no base data",
+      "reason": "Published flag, no base data: the published NOF dataset carries OF5007 as a supplied Recovery Support Programme flag. No public dated trust-level RSP flag or underlying base file was found for the published quarters."
     },
     {
       "metric_id": "OF5200",
@@ -88434,8 +89370,64 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "segment",
-      "status": "unverified_not_built",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied 2026/27 financial override flag OF5204; no public source for that flag or the underlying finance returns was found."
+      "status": "derived",
+      "verification": "exact",
+      "formula": "2026/27 adjusted segment: cap the published OF5203 unadjusted segment at 3 when it is segment 1 or 2 and the published 2026/27 financial override flag OF5204 is 1; otherwise keep OF5203.",
+      "numerator": "Derived OF5203 unadjusted segment and published OF5204 financial override flag",
+      "denominator": "Segment cap logic (segments 1-2 with flag 1 become segment 3)",
+      "period_mapping": "Published 2026/27 quarters: Q1 2026/27 and Q2 2026/27. Input is the published individual OF2xxx metric scores for the same quarter and trust; published summary rows are used only for comparison.",
+      "rule_source_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_dataset": "nof-inputs/batch-summary/nof-summary-components",
+      "periods": {
+        "2026-27 Q1": {
+          "quarter": "2026-27 Q1",
+          "reporting_date": "Q1 26/27",
+          "published_rows": 202,
+          "derived_rows": 202,
+          "compared": 202,
+          "matched": 202,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5203",
+            "OF5204"
+          ],
+          "input_basis": "published OF5203 unadjusted segment plus published OF5204 financial override flag from the NHSE NOF trust CSV; published OF5200 row used only for comparison"
+        },
+        "2026-27 Q2": {
+          "quarter": "2026-27 Q2",
+          "reporting_date": "Q2 26/27",
+          "published_rows": 201,
+          "derived_rows": 201,
+          "compared": 201,
+          "matched": 201,
+          "rule_not_published_rows": 0,
+          "match_rate": 1.0,
+          "max_abs_diff": 0.0,
+          "tolerance": 0.01,
+          "component_metrics": [
+            "OF5203",
+            "OF5204"
+          ],
+          "input_basis": "published OF5203 unadjusted segment plus published OF5204 financial override flag from the NHSE NOF trust CSV; published OF5200 row used only for comparison"
+        }
+      },
+      "compared": 403,
+      "matched": 403,
+      "exact_matches": 403,
+      "within_tolerance_only": 0,
+      "mismatches": 0,
+      "rule_not_published_rows": 0,
+      "legacy_rule_unverified": false,
+      "match_rate": 1.0,
+      "max_abs_diff": 0.0,
+      "mismatch_details": [],
+      "definitional_gaps": [
+        "OF5200 uses the published unadjusted segment OF5203 and published supplied flag rows from the NOF trust CSV (OF5204). Comparisons: 403 compared, 403 exact.",
+        "Summary values use the published individual NOF metric scores as inputs with the published 2025/26 scoring-code formulas or 2026/27 methodology-manual formulas; the published summary value is never an input. 2026/27 component membership/exclusions were validated against the published component rows because the 2026/27 technical annex is unpublished. Residual segment-boundary mismatches (about 40 rows) are kept as findings."
+      ]
     },
     {
       "metric_id": "OF5202",
@@ -88662,8 +89654,9 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "flag",
-      "status": "unverified_not_built",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published."
+      "status": "published_flag_no_base_data",
+      "status_label": "Published flag, no base data",
+      "reason": "Published flag, no base data: the published NOF dataset carries OF5204 as a supplied 2026/27 financial override flag (1 for financial deficit). The 2026/27 technical annex and trust-level base finance returns are not published."
     }
   ],
   "atlas_measures": [
@@ -89106,8 +90099,10 @@
       "metric_ids": [
         "OF1069"
       ],
-      "status": "unverified_not_built",
-      "reason": "Checked the CQC adult inpatient survey 2024 page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 11 band uses proprietary CQC methodology. The public ODS bands and question scores do not reproduce the published NOF score mapping exactly, so no exact documented rule is public and the metric is not built rather than guessed."
+      "status": "derived",
+      "formula": "CQC Adult Inpatient Survey trust-level S11 (2023) / S12 (2024) Overall Experience band translated to the published NOF 1-4 score: bands 1-2 -> 4, band 3 -> 3, bands 4-5 -> 2, bands 6-7 -> 1.",
+      "period_mapping": "2025/26 Q1 NOF rows use Reporting_date 2023 -> Adult Inpatient Survey 2023 trust benchmark sheet IP23_trustcode_scores (bandS11); 2025/26 Q2-Q4 use Reporting_date 2024 -> Adult Inpatient Survey 2024 trust benchmark sheet IP24_trust_results (s12_band).",
+      "match_rate": 1.0
     },
     {
       "key": "cqc_community_mh_survey",
@@ -89119,8 +90114,10 @@
       "metric_ids": [
         "OF1035"
       ],
-      "status": "unverified_not_built",
-      "reason": "Checked the CQC community mental health survey 2025 publication page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 12 overall-experience band uses proprietary CQC methodology. The public CQC benchmark ODS section-12/question-40 bands do not reproduce the published NOF scores (for example, trusts published as 1.0 and 4.0 both have public band 4), so no exact documented scoring mapping is public and the metric is not built rather than guessed."
+      "status": "derived",
+      "formula": "CQC Community Mental Health Survey trust-level S12 (2024) / S11 (2025) Overall Experience band translated to the published NOF 1-4 score: bands 1-2 -> 4, band 3 -> 3, bands 4-5 -> 2, bands 6-7 -> 1. The 2024 survey uses the published North London merger alias G6V2S -> predecessor TAF/RRP (both band 4 -> score 2).",
+      "period_mapping": "2025/26 Q1-Q3 NOF rows use Reporting_date 2024 -> Community Mental Health Survey 2024 trust benchmark sheet CMH24_trust_results (s12_band); 2025/26 Q4 uses Reporting_date 2025 -> Community Mental Health Survey 2025 trust benchmark sheet CMH25_trust_results (S11_band).",
+      "match_rate": 1.0
     },
     {
       "key": "gp_access_easy",
@@ -89715,8 +90712,10 @@
       "metric_ids": [
         "OF0102"
       ],
-      "status": "unverified_not_built",
-      "reason": "NETS 2025 is published only in the interactive Power BI reporting tool; the tool guide says downloadable Excel files are generated inside the reporting tool. The reporting page has no static CSV/XLSX download URL, and the public Power BI viewer does not expose an anonymous data-file endpoint without a session. No static publisher data file was found."
+      "status": "derived",
+      "formula": "Trust-level 2025 National Education and Training Survey Overall Experience sub-score exported from the public NETS Power BI report (public querydata API with the report page filters and named organisation exclusions). Values are on the published 0-100 percentage scale and are rounded to 2dp only for comparison.",
+      "period_mapping": "Published 2026/27 Q1 and Q2 NOF rows both use the 2025 NETS survey (Reporting_date 2025); the same 2026-04-23-refreshed public report export is used for both quarters.",
+      "match_rate": 1.0
     },
     {
       "key": "staff_standards",
@@ -89792,44 +90791,12 @@
         "reason": "No public trust-level annual plan return file is published (the technical specification says planned surplus/deficit is 'not currently published and is based on annual financial plan returns'). The 2026/27 Q1/Q2 Financial performance workbooks publish 'Plan Surplus/Deficit excl. DSF' for each provider but do not publish the annual planned turnover/DSF denominator that the NOF definition requires. The 2025/26 quarterly reports are HTML-only long-read pages and show one-decimal variance percentages, with no turnover column. A value using annualised YTD turnover would be a proxy, so OF0079 is not built."
       },
       {
-        "metric_id": "OF0102",
-        "description": "National Education and Training Survey overall experience sub-score",
-        "domain": "People",
-        "sub_domain": "People and culture",
-        "units": "%",
-        "reason": "NETS 2025 is published only in the interactive Power BI reporting tool; the tool guide says downloadable Excel files are generated inside the reporting tool. The reporting page has no static CSV/XLSX download URL, and the public Power BI viewer does not expose an anonymous data-file endpoint without a session. No static publisher data file was found."
-      },
-      {
         "metric_id": "OF0106",
         "description": "Difference between planned and actual 18 week performance",
         "domain": "Access to services",
         "sub_domain": "Elective care",
         "units": "percentage points",
         "reason": "Checked the NHS oversight framework technical metric specification 2025/26 on 2026-12-19 (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/): the published source says 'NHS England does not currently publish operational plan data, this metric is based on internal management information and published 18 week performance'. The planned 18-week performance denominator is not public, so OF0106 cannot be built."
-      },
-      {
-        "metric_id": "OF1035",
-        "description": "CQC community mental health survey satisfaction rate",
-        "domain": "Effectiveness and experience",
-        "sub_domain": "Patient experience",
-        "units": "score",
-        "reason": "Checked the CQC community mental health survey 2025 publication page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 12 overall-experience band uses proprietary CQC methodology. The public CQC benchmark ODS section-12/question-40 bands do not reproduce the published NOF scores (for example, trusts published as 1.0 and 4.0 both have public band 4), so no exact documented scoring mapping is public and the metric is not built rather than guessed."
-      },
-      {
-        "metric_id": "OF1069",
-        "description": "CQC inpatient survey satisfaction rate",
-        "domain": "Effectiveness and experience",
-        "sub_domain": "Patient experience",
-        "units": "score",
-        "reason": "Checked the CQC adult inpatient survey 2024 page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 11 band uses proprietary CQC methodology. The public ODS bands and question scores do not reproduce the published NOF score mapping exactly, so no exact documented rule is public and the metric is not built rather than guessed."
-      },
-      {
-        "metric_id": "OF1080",
-        "description": "Combined finance",
-        "domain": "Finance and productivity",
-        "sub_domain": "Finance",
-        "units": "score",
-        "reason": "Checked the NHS oversight framework technical metric specification 2025/26 on 2026-12-19: OF1080 combines the planned surplus/deficit score and the variance-to-plan score, and the specification states both are based on annual and monthly financial returns that are 'not currently published'. Without those two underlying scores the sixteen-box combined finance score cannot be built."
       },
       {
         "metric_id": "OF2001",
@@ -90038,54 +91005,6 @@
         "sub_domain": "Workforce",
         "units": "score",
         "reason": "Temporary staffing agency score uses the same unpublished temporary staffing data collection. No public trust-level agency spend dataset or 2026/27 scoring bands were found; the November 2026 NHSE board report says no published data currently available."
-      },
-      {
-        "metric_id": "OF5000",
-        "description": "Adjusted segment",
-        "domain": "Summary",
-        "sub_domain": "Summary",
-        "units": "segment",
-        "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied financial override flag OF5004; the flag is not derivable from published component scores and the underlying finance returns are not published."
-      },
-      {
-        "metric_id": "OF5004",
-        "description": "Financial override",
-        "domain": "Summary",
-        "sub_domain": "Summary",
-        "units": "flag",
-        "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found."
-      },
-      {
-        "metric_id": "OF5005",
-        "description": "Final segment score override",
-        "domain": "Summary",
-        "sub_domain": "Summary",
-        "units": "segment",
-        "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs adjusted segment OF5000 (which needs pre-supplied financial override flag OF5004) and pre-supplied RSP flag OF5007; neither public flag input was found."
-      },
-      {
-        "metric_id": "OF5007",
-        "description": "Is the organisation in the Recovery Support Programme?",
-        "domain": "Summary",
-        "sub_domain": "Summary",
-        "units": "flag",
-        "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters."
-      },
-      {
-        "metric_id": "OF5200",
-        "description": "Adjusted segment",
-        "domain": "Summary",
-        "sub_domain": "Summary",
-        "units": "segment",
-        "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied 2026/27 financial override flag OF5204; no public source for that flag or the underlying finance returns was found."
-      },
-      {
-        "metric_id": "OF5204",
-        "description": "Financial override",
-        "domain": "Summary",
-        "sub_domain": "Summary",
-        "units": "flag",
-        "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published."
       }
     ],
     "atlas_measures": [
@@ -90279,28 +91198,6 @@
         "applies_to": "ICB",
         "metric_ids": [],
         "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
-      },
-      {
-        "key": "cqc_inpatient_survey",
-        "id": "nof.cqc_inpatient_survey",
-        "label": "CQC inpatient survey satisfaction rate",
-        "domain": "experience",
-        "applies_to": "Trusts",
-        "metric_ids": [
-          "OF1069"
-        ],
-        "reason": "Checked the CQC adult inpatient survey 2024 page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 11 band uses proprietary CQC methodology. The public ODS bands and question scores do not reproduce the published NOF score mapping exactly, so no exact documented rule is public and the metric is not built rather than guessed."
-      },
-      {
-        "key": "cqc_community_mh_survey",
-        "id": "nof.cqc_community_mh_survey",
-        "label": "CQC community mental health survey satisfaction rate",
-        "domain": "experience",
-        "applies_to": "Trusts",
-        "metric_ids": [
-          "OF1035"
-        ],
-        "reason": "Checked the CQC community mental health survey 2025 publication page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 12 overall-experience band uses proprietary CQC methodology. The public CQC benchmark ODS section-12/question-40 bands do not reproduce the published NOF scores (for example, trusts published as 1.0 and 4.0 both have public band 4), so no exact documented scoring mapping is public and the metric is not built rather than guessed."
       },
       {
         "key": "gp_access_easy",
@@ -90523,17 +91420,6 @@
         "reason": "No public trust-level annual plan return file is published (the technical specification says planned surplus/deficit is 'not currently published and is based on annual financial plan returns'). The 2026/27 Q1/Q2 Financial performance workbooks publish 'Plan Surplus/Deficit excl. DSF' for each provider but do not publish the annual planned turnover/DSF denominator that the NOF definition requires. The 2025/26 quarterly reports are HTML-only long-read pages and show one-decimal variance percentages, with no turnover column. A value using annualised YTD turnover would be a proxy, so OF0079 is not built."
       },
       {
-        "key": "nets",
-        "id": "nof.nets",
-        "label": "National education and training survey satisfaction rate",
-        "domain": "people",
-        "applies_to": "All trusts",
-        "metric_ids": [
-          "OF0102"
-        ],
-        "reason": "NETS 2025 is published only in the interactive Power BI reporting tool; the tool guide says downloadable Excel files are generated inside the reporting tool. The reporting page has no static CSV/XLSX download URL, and the public Power BI viewer does not expose an anonymous data-file endpoint without a session. No static publisher data file was found."
-      },
-      {
         "key": "gp_headcount",
         "id": "nof.gp_headcount",
         "label": "GP headcount per capita",
@@ -90552,6 +91438,41 @@
           "OF2108"
         ],
         "reason": "The monthly Temporary Staffing Data Collection page describes an internal monthly collection; no public trust-level bank/agency spend dataset was found. The November 2026 Integrated Performance Report states for temporary staffing costs as a percentage of the total pay bill: 'No published data currently available.'"
+      }
+    ]
+  },
+  "published_flags_no_base_data": {
+    "label": "Published flag, no base data",
+    "metrics": [
+      {
+        "metric_id": "OF5004",
+        "description": "Financial override",
+        "domain": "Summary",
+        "sub_domain": "Summary",
+        "units": "flag",
+        "status": "published_flag_no_base_data",
+        "status_label": "Published flag, no base data",
+        "reason": "Published flag, no base data: the published NOF dataset carries OF5004 as a supplied financial override flag (1 when the trust is in financial deficit). NHS England does not publish the trust-level base finance plan/deficit determination; no public source for the underlying finance data was found."
+      },
+      {
+        "metric_id": "OF5007",
+        "description": "Is the organisation in the Recovery Support Programme?",
+        "domain": "Summary",
+        "sub_domain": "Summary",
+        "units": "flag",
+        "status": "published_flag_no_base_data",
+        "status_label": "Published flag, no base data",
+        "reason": "Published flag, no base data: the published NOF dataset carries OF5007 as a supplied Recovery Support Programme flag. No public dated trust-level RSP flag or underlying base file was found for the published quarters."
+      },
+      {
+        "metric_id": "OF5204",
+        "description": "Financial override",
+        "domain": "Summary",
+        "sub_domain": "Summary",
+        "units": "flag",
+        "status": "published_flag_no_base_data",
+        "status_label": "Published flag, no base data",
+        "reason": "Published flag, no base data: the published NOF dataset carries OF5204 as a supplied 2026/27 financial override flag (1 for financial deficit). The 2026/27 technical annex and trust-level base finance returns are not published."
       }
     ]
   },
@@ -90702,64 +91623,34 @@
     },
     {
       "metric_id": "OF5004",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found.",
+      "reason": "Published flag, no base data. Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Published flag, no base data: The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found.",
       "publisher_pages_checked": [
         "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/data_ingestion/pre_processing.py",
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
       ],
       "date_checked": "2026-12-19",
-      "missing": "The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found."
+      "missing": "Published flag, no base data: The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found."
     },
     {
       "metric_id": "OF5007",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters.",
+      "reason": "Published flag, no base data. Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Published flag, no base data: The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters.",
       "publisher_pages_checked": [
         "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py",
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
       ],
       "date_checked": "2026-12-19",
-      "missing": "The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters."
-    },
-    {
-      "metric_id": "OF5005",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs adjusted segment OF5000 (which needs pre-supplied financial override flag OF5004) and pre-supplied RSP flag OF5007; neither public flag input was found.",
-      "publisher_pages_checked": [
-        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
-      ],
-      "date_checked": "2026-12-19",
-      "missing": "Needs adjusted segment OF5000 (which needs pre-supplied financial override flag OF5004) and pre-supplied RSP flag OF5007; neither public flag input was found."
-    },
-    {
-      "metric_id": "OF5000",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied financial override flag OF5004; the flag is not derivable from published component scores and the underlying finance returns are not published.",
-      "publisher_pages_checked": [
-        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
-      ],
-      "date_checked": "2026-12-19",
-      "missing": "Needs the pre-supplied financial override flag OF5004; the flag is not derivable from published component scores and the underlying finance returns are not published."
+      "missing": "Published flag, no base data: The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters."
     },
     {
       "metric_id": "OF5204",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published.",
+      "reason": "Published flag, no base data. Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Published flag, no base data: No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published.",
       "publisher_pages_checked": [
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
         "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py"
       ],
       "date_checked": "2026-12-19",
-      "missing": "No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published."
-    },
-    {
-      "metric_id": "OF5200",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied 2026/27 financial override flag OF5204; no public source for that flag or the underlying finance returns was found.",
-      "publisher_pages_checked": [
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
-      ],
-      "date_checked": "2026-12-19",
-      "missing": "Needs the pre-supplied 2026/27 financial override flag OF5204; no public source for that flag or the underlying finance returns was found."
+      "missing": "Published flag, no base data: No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published."
     },
     {
       "metric_id": "OF0060",

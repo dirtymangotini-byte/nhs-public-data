@@ -1,0 +1,14 @@
+{
+  "file": "scoring-methodology.png",
+  "local_file": "data/raw/nof-inputs/batch-final/scoring-grid/scoring-methodology.png",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2025/09/scoring-methodology.png",
+  "source": "NHS England Oversight Framework technical metric specification 2025/26 - published combined finance 16-box grid",
+  "publisher_pages_checked": [
+    "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+    "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py"
+  ],
+  "fetched_at": "2026-12-19T22:45:00Z",
+  "date_checked": "2026-12-19",
+  "sha256": "74447780a69bf1066a19f96464621773448f75bbd2cd124eea40c487edd1e04e",
+  "bytes": 43719
+}

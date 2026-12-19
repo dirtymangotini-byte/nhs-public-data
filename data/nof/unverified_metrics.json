@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:12:39Z",
+  "generated_at": "2026-12-19T23:23:36Z",
   "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
   "published_metric_ids": [
     {
@@ -19,44 +19,12 @@
       "reason": "No public trust-level annual plan return file is published (the technical specification says planned surplus/deficit is 'not currently published and is based on annual financial plan returns'). The 2026/27 Q1/Q2 Financial performance workbooks publish 'Plan Surplus/Deficit excl. DSF' for each provider but do not publish the annual planned turnover/DSF denominator that the NOF definition requires. The 2025/26 quarterly reports are HTML-only long-read pages and show one-decimal variance percentages, with no turnover column. A value using annualised YTD turnover would be a proxy, so OF0079 is not built."
     },
     {
-      "metric_id": "OF0102",
-      "description": "National Education and Training Survey overall experience sub-score",
-      "domain": "People",
-      "sub_domain": "People and culture",
-      "units": "%",
-      "reason": "NETS 2025 is published only in the interactive Power BI reporting tool; the tool guide says downloadable Excel files are generated inside the reporting tool. The reporting page has no static CSV/XLSX download URL, and the public Power BI viewer does not expose an anonymous data-file endpoint without a session. No static publisher data file was found."
-    },
-    {
       "metric_id": "OF0106",
       "description": "Difference between planned and actual 18 week performance",
       "domain": "Access to services",
       "sub_domain": "Elective care",
       "units": "percentage points",
       "reason": "Checked the NHS oversight framework technical metric specification 2025/26 on 2026-12-19 (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/): the published source says 'NHS England does not currently publish operational plan data, this metric is based on internal management information and published 18 week performance'. The planned 18-week performance denominator is not public, so OF0106 cannot be built."
-    },
-    {
-      "metric_id": "OF1035",
-      "description": "CQC community mental health survey satisfaction rate",
-      "domain": "Effectiveness and experience",
-      "sub_domain": "Patient experience",
-      "units": "score",
-      "reason": "Checked the CQC community mental health survey 2025 publication page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 12 overall-experience band uses proprietary CQC methodology. The public CQC benchmark ODS section-12/question-40 bands do not reproduce the published NOF scores (for example, trusts published as 1.0 and 4.0 both have public band 4), so no exact documented scoring mapping is public and the metric is not built rather than guessed."
-    },
-    {
-      "metric_id": "OF1069",
-      "description": "CQC inpatient survey satisfaction rate",
-      "domain": "Effectiveness and experience",
-      "sub_domain": "Patient experience",
-      "units": "score",
-      "reason": "Checked the CQC adult inpatient survey 2024 page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 11 band uses proprietary CQC methodology. The public ODS bands and question scores do not reproduce the published NOF score mapping exactly, so no exact documented rule is public and the metric is not built rather than guessed."
-    },
-    {
-      "metric_id": "OF1080",
-      "description": "Combined finance",
-      "domain": "Finance and productivity",
-      "sub_domain": "Finance",
-      "units": "score",
-      "reason": "Checked the NHS oversight framework technical metric specification 2025/26 on 2026-12-19: OF1080 combines the planned surplus/deficit score and the variance-to-plan score, and the specification states both are based on annual and monthly financial returns that are 'not currently published'. Without those two underlying scores the sixteen-box combined finance score cannot be built."
     },
     {
       "metric_id": "OF2001",
@@ -265,54 +233,6 @@
       "sub_domain": "Workforce",
       "units": "score",
       "reason": "Temporary staffing agency score uses the same unpublished temporary staffing data collection. No public trust-level agency spend dataset or 2026/27 scoring bands were found; the November 2026 NHSE board report says no published data currently available."
-    },
-    {
-      "metric_id": "OF5000",
-      "description": "Adjusted segment",
-      "domain": "Summary",
-      "sub_domain": "Summary",
-      "units": "segment",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied financial override flag OF5004; the flag is not derivable from published component scores and the underlying finance returns are not published."
-    },
-    {
-      "metric_id": "OF5004",
-      "description": "Financial override",
-      "domain": "Summary",
-      "sub_domain": "Summary",
-      "units": "flag",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The financial override flag is a pre-supplied NOF input in the public scoring code (pre_processing.py keeps OF5004 as an input value); the technical annex states finance plan/variance returns are not currently published. No public trust-level source for the flag or the underlying deficit determination was found."
-    },
-    {
-      "metric_id": "OF5005",
-      "description": "Final segment score override",
-      "domain": "Summary",
-      "sub_domain": "Summary",
-      "units": "segment",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs adjusted segment OF5000 (which needs pre-supplied financial override flag OF5004) and pre-supplied RSP flag OF5007; neither public flag input was found."
-    },
-    {
-      "metric_id": "OF5007",
-      "description": "Is the organisation in the Recovery Support Programme?",
-      "domain": "Summary",
-      "sub_domain": "Summary",
-      "units": "flag",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. The public scoring code treats OF5007 as a pre-supplied input and the RSP override step is commented out; no public dated trust-level RSP flag file was found for the 2025/26 quarters."
-    },
-    {
-      "metric_id": "OF5200",
-      "description": "Adjusted segment",
-      "domain": "Summary",
-      "sub_domain": "Summary",
-      "units": "segment",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. Needs the pre-supplied 2026/27 financial override flag OF5204; no public source for that flag or the underlying finance returns was found."
-    },
-    {
-      "metric_id": "OF5204",
-      "description": "Financial override",
-      "domain": "Summary",
-      "sub_domain": "Summary",
-      "units": "flag",
-      "reason": "Checked NHS England Oversight Framework public scoring repository (https://github.com/nhsengland/Oversight-Framework, commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da), the 2026/27 methodology manual (https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/) and the 2025/26 technical annex (https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/) on 2026-12-19. No public source for the 2026/27 pre-supplied financial override flag; the 2026/27 technical annex (which would define the flag and finance inputs) is not published, and finance plan/variance returns are not currently published."
     }
   ],
   "atlas_measures": [
@@ -506,28 +426,6 @@
       "applies_to": "ICB",
       "metric_ids": [],
       "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
-    },
-    {
-      "key": "cqc_inpatient_survey",
-      "id": "nof.cqc_inpatient_survey",
-      "label": "CQC inpatient survey satisfaction rate",
-      "domain": "experience",
-      "applies_to": "Trusts",
-      "metric_ids": [
-        "OF1069"
-      ],
-      "reason": "Checked the CQC adult inpatient survey 2024 page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 11 band uses proprietary CQC methodology. The public ODS bands and question scores do not reproduce the published NOF score mapping exactly, so no exact documented rule is public and the metric is not built rather than guessed."
-    },
-    {
-      "key": "cqc_community_mh_survey",
-      "id": "nof.cqc_community_mh_survey",
-      "label": "CQC community mental health survey satisfaction rate",
-      "domain": "experience",
-      "applies_to": "Trusts",
-      "metric_ids": [
-        "OF1035"
-      ],
-      "reason": "Checked the CQC community mental health survey 2025 publication page and trust-level benchmark ODS on 2026-12-19; technical specification says the section 12 overall-experience band uses proprietary CQC methodology. The public CQC benchmark ODS section-12/question-40 bands do not reproduce the published NOF scores (for example, trusts published as 1.0 and 4.0 both have public band 4), so no exact documented scoring mapping is public and the metric is not built rather than guessed."
     },
     {
       "key": "gp_access_easy",
@@ -750,17 +648,6 @@
       "reason": "No public trust-level annual plan return file is published (the technical specification says planned surplus/deficit is 'not currently published and is based on annual financial plan returns'). The 2026/27 Q1/Q2 Financial performance workbooks publish 'Plan Surplus/Deficit excl. DSF' for each provider but do not publish the annual planned turnover/DSF denominator that the NOF definition requires. The 2025/26 quarterly reports are HTML-only long-read pages and show one-decimal variance percentages, with no turnover column. A value using annualised YTD turnover would be a proxy, so OF0079 is not built."
     },
     {
-      "key": "nets",
-      "id": "nof.nets",
-      "label": "National education and training survey satisfaction rate",
-      "domain": "people",
-      "applies_to": "All trusts",
-      "metric_ids": [
-        "OF0102"
-      ],
-      "reason": "NETS 2025 is published only in the interactive Power BI reporting tool; the tool guide says downloadable Excel files are generated inside the reporting tool. The reporting page has no static CSV/XLSX download URL, and the public Power BI viewer does not expose an anonymous data-file endpoint without a session. No static publisher data file was found."
-    },
-    {
       "key": "gp_headcount",
       "id": "nof.gp_headcount",
       "label": "GP headcount per capita",
@@ -781,6 +668,39 @@
       "reason": "The monthly Temporary Staffing Data Collection page describes an internal monthly collection; no public trust-level bank/agency spend dataset was found. The November 2026 Integrated Performance Report states for temporary staffing costs as a percentage of the total pay bill: 'No published data currently available.'"
     }
   ],
+  "published_flags_no_base_data": [
+    {
+      "metric_id": "OF5004",
+      "description": "Financial override",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "flag",
+      "status": "published_flag_no_base_data",
+      "status_label": "Published flag, no base data",
+      "reason": "Published flag, no base data: the published NOF dataset carries OF5004 as a supplied financial override flag (1 when the trust is in financial deficit). NHS England does not publish the trust-level base finance plan/deficit determination; no public source for the underlying finance data was found."
+    },
+    {
+      "metric_id": "OF5007",
+      "description": "Is the organisation in the Recovery Support Programme?",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "flag",
+      "status": "published_flag_no_base_data",
+      "status_label": "Published flag, no base data",
+      "reason": "Published flag, no base data: the published NOF dataset carries OF5007 as a supplied Recovery Support Programme flag. No public dated trust-level RSP flag or underlying base file was found for the published quarters."
+    },
+    {
+      "metric_id": "OF5204",
+      "description": "Financial override",
+      "domain": "Summary",
+      "sub_domain": "Summary",
+      "units": "flag",
+      "status": "published_flag_no_base_data",
+      "status_label": "Published flag, no base data",
+      "reason": "Published flag, no base data: the published NOF dataset carries OF5204 as a supplied 2026/27 financial override flag (1 for financial deficit). The 2026/27 technical annex and trust-level base finance returns are not published."
+    }
+  ],
+  "published_flags_no_base_data_note": "These three metrics are published supplied flag columns in the NOF trust CSV with no public trust-level base finance data. They are recorded as 'Published flag, no base data', not as not built.",
   "rule_not_published_metrics": [
     {
       "metric_id": "OF2003",

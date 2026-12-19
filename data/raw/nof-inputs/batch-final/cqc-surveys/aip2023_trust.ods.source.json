@@ -1,0 +1,13 @@
+{
+  "file": "aip2023_trust.ods",
+  "local_file": "data/raw/nof-inputs/batch-final/cqc-surveys/aip2023_trust.ods",
+  "url": "https://nhssurveys.org/wp-content/surveys/02-adults-inpatients/04-analysis-reporting/2023/Trust%20level%20benchmark%20data_V3.ods",
+  "source": "CQC / NHS Surveys trust-level benchmark data",
+  "fetched_at": "2026-12-19T22:45:00Z",
+  "date_checked": "2026-12-19",
+  "sha256": "a87da188b23d12341e8402dca8b1140e1a032a0e92fbcc1d7f1d7247643a9c3c",
+  "bytes": 1664840,
+  "publisher_pages_checked": [
+    "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+  ]
+}

@@ -199,19 +199,24 @@
       "nof_metrics": [
         "OF0102"
       ],
-      "publisher": "NHS England Workforce, Training and Education",
+      "publisher": "NHS England / National Education and Training Survey",
       "source_page": "https://www.hee.nhs.uk/our-work/quality/national-education-training-survey-nets/nets-2025-reporting",
-      "source_url": "",
+      "source_url": "https://app.powerbi.com/view?r=eyJrIjoiMWZmYjNiYTQtNTQ2OS00YzlhLWIxYWEtOWVkYmY4ZTM3MTM2IiwidCI6IjM3YzM1NGIyLTg1YjAtNDdmNS1iMjIyLTA3YjQ4ZDc3NGVlMyJ9",
       "reporting_period": "2025",
-      "status": "not_public",
-      "note": "NETS 2025 reporting page links only to a Power BI reporting tool and PPTX guidance; no CSV/XLSX data download was found on the page.",
+      "status": "collected_in_nof_inputs_and_wired",
+      "note": "Exported trust-level 2025 NETS Overall Experience scores from the public Power BI report via the public querydata API (no login), applying the report page filters and named organisation exclusions. All 403 published OF0102 rows (2026/27 Q1 and Q2) match exactly at 2dp. Source and API details are recorded in the CSV sidecar.",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://www.hee.nhs.uk/our-work/quality/national-education-training-survey-nets/nets-2025-reporting",
-        "https://www.hee.nhs.uk/sites/default/files/2026-03/NETS%202025%20Reporting%20Tool%20Guidance%20_0.pptx",
-        "https://app.powerbi.com/view?r=eyJrIjoiMWZmYjNiYTQtNTQ2OS00YzlhLWIxYWEtOWVkYmY4ZTM3MTM2IiwidCI6IjM3YzM1NGIyLTg1YjAtNDdmNS1iMjIyLTA3YjQ4ZDc3NGVlMyJ9"
+        "https://www.hee.nhs.uk/sites/default/files/2026-03/NETS%202025%20Reporting%20Tool%20Guidance%20_0.pptx"
       ],
-      "missing": "NETS 2025 is published only as an interactive Power BI reporting tool plus guidance PPTX; no static CSV/XLSX download URL and no anonymous Power BI data-file endpoint. No static publisher trust-level file found."
+      "missing": "",
+      "local_file": "data/raw/nof-inputs/batch-final/nets/nets_2025_overall_experience_export_2026-12-19.csv",
+      "sha256": "1e3b5246bc1ec01cd01980bda9e0a16955dd2a0c05e95fcc35951a3d3c99dd56",
+      "raw_query_sha256": "d4279120fd7596ee112bb0618b4ecb50e97e5e1df8ad0c63aedd1046ea02f618",
+      "export_date": "2026-12-19",
+      "export_timestamp": "2026-12-19T22:51:31.771Z",
+      "report_refresh": "2026-04-23T12:14:40.037Z"
     },
     {
       "id": "clinical-trials-set-up-within-90-days",
@@ -244,11 +249,13 @@
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/tobacco-dependence",
+        "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/tobacco-dependence/guidance/background",
         "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/tobacco-dependence/guidance/cohorts-and-reporting-periods",
         "https://digital.nhs.uk/services/data-services-for-commissioners/datasets/tobacco-dependence",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+        "https://www.england.nhs.uk/wp-content/uploads/2026/09/board-meeting-oct-26-item-5-integrated-performance-report.pdf",
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf"
       ],
-      "missing": "No public trust-level aggregate numerator/denominator file. NHS England collects the Tobacco Dependence Programme data through SDCS; public pages describe the collection only. Local Stop Smoking Services statistics are a different service and are not substituted."
+      "missing": "No public trust-level numerator/denominator file. Published NOF rows carry the derived percentage only; base data is internal SDCS/UDAL and the NHS Futures dashboard requires login. Board reports state the measure is internal MI with no current plans to publish."
     },
     {
       "id": "nhs-sickness-absence-rates-january-2026",
@@ -1406,12 +1413,13 @@
       "status": "not_public",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
         "https://digital.nhs.uk/data-and-information/publications/statistical/compendium-emergency-readmissions/current",
-        "https://digital.nhs.uk/data-and-information/publications/statistical/compendium-emergency-readmissions/current/emergency-readmissions-to-hospital-within-30-days-of-discharge",
-        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf"
       ],
-      "missing": "Emergency readmissions provider file is public with a funnel-plot Banding column (A1/A5/B1/B5/W), but NOF OF2045 publishes only a 1-4 comparative band score and the mapping to 1-4 is not published; a guessed mapping disagrees with 11 of 156 trusts in 2024/25 and the 2026/27 technical specification is withheld.",
+      "missing": "Published compendium provider file has funnel-plot Banding (A1/A5/B1/B5/W) and rates, but no published crosswalk to NOF 1-4 score; 2026/27 technical annex unavailable. A simple mapping disagrees with published NOF rows, so not built.",
       "note": "Emergency readmissions provider file is public with a funnel-plot Banding column (A1/A5/B1/B5/W), but NOF OF2045 publishes only a 1-4 comparative band score and the mapping to 1-4 is not published; a guessed mapping disagrees with 11 of 156 trusts in 2024/25 and the 2026/27 technical specification is withheld."
     },
     {
@@ -1423,13 +1431,13 @@
       "source_page": "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
       "source_url": "",
       "reporting_period": "2026/27",
-      "status": "not_public",
+      "status": "trust_level_outliers_public_band_rule_missing",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
-        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+        "https://hqip.org.uk/further-resources/outlier-management",
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf"
       ],
-      "missing": "November 2026 Integrated Performance Report states for clinical audit outliers: \"No published data currently available.\" No public trust-level clinical audit outlier dataset or 2026/27 band thresholds found.",
+      "missing": "HQIP trust-level outlier spreadsheet is public, but the NOF 1-4 scoring/band rule (range, severity, duration) and 2026/27 technical annex are not published; band mapping cannot be guessed.",
       "note": "November 2026 Integrated Performance Report states for clinical audit outliers: \"No published data currently available.\" No public trust-level clinical audit outlier dataset or 2026/27 band thresholds found."
     },
     {
@@ -1445,11 +1453,11 @@
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
-        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
         "https://standards.nhs.uk/published-standards/temporary-staffing-data-collection",
-        "https://www.england.nhs.uk/long-read/agency-rules/"
+        "https://www.england.nhs.uk/long-read/agency-rules/",
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf"
       ],
-      "missing": "Temporary Staffing Data Collection is an internal monthly collection; no public trust-level bank/agency spend dataset found. November 2026 board report says no published data currently available.",
+      "missing": "No public trust-level temporary staffing bank/agency spend, shift counts or total pay bill table for temporary staffing cost relative band; the collection and Provider Financial Return are internal and public NOF rows publish score values only. The 2026/27 scoring bands/rules are also unpublished.",
       "note": "Temporary Staffing Data Collection is an internal monthly collection; no public trust-level bank/agency spend dataset found. November 2026 board report says no published data currently available."
     },
     {
@@ -1465,9 +1473,11 @@
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
+        "https://standards.nhs.uk/published-standards/temporary-staffing-data-collection",
+        "https://www.england.nhs.uk/long-read/agency-rules/",
         "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf"
       ],
-      "missing": "Temporary staffing bank score uses the same unpublished collection; no public trust-level bank spend dataset or 2026/27 scoring bands found.",
+      "missing": "No public trust-level temporary staffing bank/agency spend, shift counts or total pay bill table for temporary staffing bank score; the collection and Provider Financial Return are internal and public NOF rows publish score values only. The 2026/27 scoring bands/rules are also unpublished.",
       "note": "Temporary staffing bank score uses the same unpublished collection; no public trust-level bank spend dataset or 2026/27 scoring bands found."
     },
     {
@@ -1483,9 +1493,11 @@
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
+        "https://standards.nhs.uk/published-standards/temporary-staffing-data-collection",
+        "https://www.england.nhs.uk/long-read/agency-rules/",
         "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf"
       ],
-      "missing": "Temporary staffing agency score uses the same unpublished collection; no public trust-level agency spend dataset or 2026/27 scoring bands found.",
+      "missing": "No public trust-level temporary staffing bank/agency spend, shift counts or total pay bill table for temporary staffing agency score; the collection and Provider Financial Return are internal and public NOF rows publish score values only. The 2026/27 scoring bands/rules are also unpublished.",
       "note": "Temporary staffing agency score uses the same unpublished collection; no public trust-level agency spend dataset or 2026/27 scoring bands found."
     },
     {
@@ -1497,13 +1509,13 @@
       "source_page": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/data_ingestion/pre_processing.py",
       "source_url": "",
       "reporting_period": "2025/26",
-      "status": "not_public",
+      "status": "published_flag_no_base_data",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
-        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/data_ingestion/pre_processing.py",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/data_ingestion/pre_processing.py"
       ],
-      "missing": "Financial override flag (1 when trust in financial deficit) is a pre-supplied NOF input in public scoring code; technical annex states finance plan/variance returns are not currently published. No public trust-level flag or underlying deficit determination found.",
+      "missing": "Published flag, no base data: published NOF trust CSV supplies OF5004 financial override flag; no public trust-level base finance deficit data or independent flag source found.",
       "note": "Financial override flag (1 when trust in financial deficit) is a pre-supplied NOF input in public scoring code; technical annex states finance plan/variance returns are not currently published. No public trust-level flag or underlying deficit determination found."
     },
     {
@@ -1515,13 +1527,13 @@
       "source_page": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py",
       "source_url": "",
       "reporting_period": "2025/26",
-      "status": "not_public",
+      "status": "published_flag_no_base_data",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
-        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py"
       ],
-      "missing": "Recovery Support Programme flag is a pre-supplied input in public scoring code (RSP override step commented out); no public dated trust-level RSP flag file found.",
+      "missing": "Published flag, no base data: published NOF trust CSV supplies OF5007 Recovery Support Programme flag; no public dated trust-level RSP flag or base file found.",
       "note": "Recovery Support Programme flag is a pre-supplied input in public scoring code (RSP override step commented out); no public dated trust-level RSP flag file found."
     },
     {
@@ -1533,14 +1545,14 @@
       "source_page": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
       "source_url": "",
       "reporting_period": "2025/26",
-      "status": "not_public",
+      "status": "collected_in_nof_inputs_and_wired",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
       ],
-      "missing": "Needs adjusted segment OF5000 (needs pre-supplied financial override flag OF5004) and RSP flag OF5007; neither public flag input found.",
-      "note": "Needs adjusted segment OF5000 (needs pre-supplied financial override flag OF5004) and RSP flag OF5007; neither public flag input found."
+      "missing": "",
+      "note": "Derived exactly from the published unadjusted segment and published supplied flag(s) OF5000/OF5007 in the NOF trust CSV; all published rows match exactly. Base flag data is still internal, so only the derived segment is built from published rows."
     },
     {
       "id": "unbuilt-of5000",
@@ -1551,14 +1563,14 @@
       "source_page": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
       "source_url": "",
       "reporting_period": "2025/26",
-      "status": "not_public",
+      "status": "collected_in_nof_inputs_and_wired",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
       ],
-      "missing": "Adjusted segment needs pre-supplied financial override flag OF5004; flag is not derivable from published component scores and underlying finance returns are not published.",
-      "note": "Adjusted segment needs pre-supplied financial override flag OF5004; flag is not derivable from published component scores and underlying finance returns are not published."
+      "missing": "",
+      "note": "Derived exactly from the published unadjusted segment and published supplied flag(s) OF5003/OF5004 in the NOF trust CSV; all published rows match exactly. Base flag data is still internal, so only the derived segment is built from published rows."
     },
     {
       "id": "unbuilt-of5204",
@@ -1569,14 +1581,13 @@
       "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
       "source_url": "",
       "reporting_period": "2026/27",
-      "status": "not_public",
+      "status": "published_flag_no_base_data",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
-        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
-        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py"
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
       ],
-      "missing": "No public source for 2026/27 pre-supplied financial override flag; 2026/27 technical annex is unpublished and finance plan/variance returns are not currently published.",
+      "missing": "Published flag, no base data: published NOF trust CSV supplies 2026/27 OF5204 financial override flag; 2026/27 technical annex and base finance returns are not published.",
       "note": "No public source for 2026/27 pre-supplied financial override flag; 2026/27 technical annex is unpublished and finance plan/variance returns are not currently published."
     },
     {
@@ -1588,14 +1599,14 @@
       "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
       "source_url": "",
       "reporting_period": "2026/27",
-      "status": "not_public",
+      "status": "collected_in_nof_inputs_and_wired",
       "date_checked": "2026-12-19",
       "publisher_pages_checked": [
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
         "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
       ],
-      "missing": "Needs pre-supplied 2026/27 financial override flag OF5204; no public source for flag or underlying finance returns found.",
-      "note": "Needs pre-supplied 2026/27 financial override flag OF5204; no public source for flag or underlying finance returns found."
+      "missing": "",
+      "note": "Derived exactly from the published unadjusted segment and published supplied flag(s) OF5203/OF5204 in the NOF trust CSV; all published rows match exactly. Base flag data is still internal, so only the derived segment is built from published rows."
     },
     {
       "id": "unbuilt-of1035",
@@ -2025,11 +2036,139 @@
         "https://github.com/nhsengland/Oversight-Framework"
       ],
       "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "cqc-adult-inpatient-survey-trust-benchmark-2023-2024",
+      "nof_metrics": [
+        "OF1069"
+      ],
+      "publisher": "Care Quality Commission / NHS Surveys",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_url": "https://nhssurveys.org/wp-content/surveys/02-adults-inpatients/04-analysis-reporting/2023/Trust%20level%20benchmark%20data_V3.ods; https://cqc.org.uk/sites/default/files/2025-09/20250909_aip24_Benchmark_TrustLevel.ods",
+      "reporting_period": "2023, 2024",
+      "status": "collected_in_nof_inputs_and_wired",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://www.cqc.org.uk/publications/surveys/adult-inpatient-survey"
+      ],
+      "local_files": [
+        "data/raw/nof-inputs/batch-final/cqc-surveys/aip2023_trust.ods",
+        "data/raw/nof-inputs/batch-final/cqc-surveys/aip2024_trust.ods"
+      ],
+      "sha256s": [
+        "a87da188b23d12341e8402dca8b1140e1a032a0e92fbcc1d7f1d7247643a9c3c",
+        "110a980add6f67f719b028ef3cc0df744a273a10613dbd2b6938703544698fb1"
+      ],
+      "missing": "",
+      "note": "CQC band -> NOF 1-4 mapping (bands 1-2->4, 3->3, 4-5->2, 6-7->1) from published technical specification and survey key. 2023 survey sheet IP23_trustcode_scores bandS11; 2024 survey sheet IP24_trust_results s12_band. All 520/520 published OF1069 rows match exactly."
+    },
+    {
+      "id": "cqc-community-mental-health-survey-trust-benchmark-2024-2025",
+      "nof_metrics": [
+        "OF1035"
+      ],
+      "publisher": "Care Quality Commission / NHS Surveys",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_url": "https://nhssurveys.org/wp-content/surveys/05-community-mental-health/04-analysis-reporting/2024/Benchmark%20data_Trust.ods; https://nhssurveys.org/wp-content/surveys/99-data-library/05-community-mental-health/2025/Benchmark%20data_Trust.ods",
+      "reporting_period": "2024, 2025",
+      "status": "collected_in_nof_inputs_and_wired",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://www.cqc.org.uk/publications/surveys/community-mental-health-survey"
+      ],
+      "local_files": [
+        "data/raw/nof-inputs/batch-final/cqc-surveys/cmh2024_trust.ods",
+        "data/raw/nof-inputs/batch-final/cqc-surveys/cmh2025_trust.ods"
+      ],
+      "sha256s": [
+        "5c04b37e9bdfcdab058284bd6537171997c752a41c1661690a123c4c25b22e5d",
+        "2af906d14d365d140a3f1dc99dffd901c59e1c7551d5361e62f8d4592d45eb90"
+      ],
+      "missing": "",
+      "note": "CQC band -> NOF 1-4 mapping. 2024 survey sheet CMH24_trust_results s12_band; 2025 survey sheet CMH25_trust_results S11_band. The 2024 survey lists predecessor trusts TAF and RRP separately for G6V2S (both band 4 -> score 2); the published merger alias G6V2S -> TAF/RRP is used and recorded. All 195/195 published OF1035 rows match exactly."
+    },
+    {
+      "id": "nhse-combined-finance-scoring-grid-2025-26",
+      "nof_metrics": [
+        "OF1080"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_url": "https://www.england.nhs.uk/wp-content/uploads/2025/09/scoring-methodology.png",
+      "reporting_period": "2025/26",
+      "status": "collected_in_nof_inputs_and_wired",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py"
+      ],
+      "local_file": "data/raw/nof-inputs/batch-final/scoring-grid/scoring-methodology.png",
+      "sha256": "74447780a69bf1066a19f96464621773448f75bbd2cd124eea40c487edd1e04e",
+      "missing": "",
+      "note": "Public 4x4 combined finance grid (rows OF1081 YTD variance score, columns OF1079 planned surplus/deficit score) matches create_combined_finance_score at repo commit d0d6612. Applied to published individual NOF scores OF1079/OF1081; all 820/820 published OF1080 rows for 2025/26 Q1-Q4 match exactly."
+    },
+    {
+      "id": "nof-published-supplied-financial-flags",
+      "nof_metrics": [
+        "OF5004",
+        "OF5007",
+        "OF5204"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-mental-health-and-community-trust-league-table.csv",
+      "reporting_period": "2025/26 and 2026/27",
+      "status": "published_flag_no_base_data",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/data_ingestion/pre_processing.py"
+      ],
+      "missing": "Published flag, no base data: the published NOF trust dataset carries OF5004, OF5007 and OF5204 as supplied flag columns, but no public trust-level base finance plan/deficit or RSP flag file exists.",
+      "note": "Recorded as published flag, no base data rather than not built. Published segment rows OF5000 and OF5005 (2025/26) and OF5200 (2026/27) are derived exactly from the published unadjusted segment OF5003/OF5203 and the published supplied flags OF5004/OF5007/OF5204."
+    },
+    {
+      "id": "hqip-clinical-audit-outliers-2026-Q2",
+      "nof_metrics": [
+        "OF2097"
+      ],
+      "publisher": "HQIP",
+      "source_page": "https://hqip.org.uk/further-resources/outlier-management",
+      "source_url": "https://hqip.org.uk/wp-content/uploads/2026/09/HQIP-outliers-2026-Q2.xlsx",
+      "reporting_period": "2026/27 Q1-Q2",
+      "status": "trust_level_outliers_public_band_rule_missing",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://hqip.org.uk/further-resources/outlier-management",
+        "https://www.hqip.org.uk/outlier-management-for-national-clinical-audits",
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "local_file": "tmp/research-tobacco-audit-temp/HQIP-outliers-2026-Q2.xlsx",
+      "sha256": "e6a9f726b2aa7d98f4145bb8b9247aef03f56c64d036c464acbe8d13af7f4e8c",
+      "missing": "HQIP publishes trust-level outlier rows (Alert/Alarm/persistent/non-participation) but no trust-level NOF 1-4 banded score and no published NOF scoring rule/thresholds for range x severity x duration. The 2026/27 technical annex is unpublished."
+    },
+    {
+      "id": "unbuilt-of0106",
+      "nof_metrics": [
+        "OF0106"
+      ],
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/"
+      ],
+      "missing": "Technical specification states planned operational plan data is internal management information and not published; no public trust-level planned 18-week percentage was found."
     }
   ],
   "scoring_rules_2026_27": {
     "status": "not_public_found",
-    "finding": "Rechecked 2026-12-19: no 2026/27 per-metric scoring rule/model/threshold found public. The public nhsengland/Oversight-Framework repository is a 2025/26 snapshot (commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da); the linked technical metric specification annex is 2025/26 and says 2026/27 metric details are pending accessibility. 20 OF2xxx metrics (17 legacy plus OF2046/OF2048/OF2088) keep legacy-rule values labelled rule-not-published/unverified; 21 further OF2xxx score metrics remain unbuilt.",
+    "finding": "Rechecked 2026-12-19: no 2026/27 per-metric scoring rule/model/threshold found public. The public nhsengland/Oversight-Framework repository is a 2025/26 snapshot (commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da); the linked technical metric specification annex is 2025/26 and says 2026/27 metric details are pending accessibility. 20 OF2xxx metrics keep legacy-rule values labelled rule-not-published/unverified; 21 further OF2xxx score metrics remain unbuilt because their 2026/27 scoring rule is not public; 5 further OF2xxx metrics (OF2045, OF2097, OF2108, OF2207, OF2208) remain unbuilt for specific missing inputs or band rules recorded separately.",
     "urls_checked": [
       "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
       "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
@@ -2038,7 +2177,7 @@
       "https://data.england.nhs.uk/nhs-oversight-framework/reference",
       "https://www.england.nhs.uk/wp-json/wp/v2/long-read?slug=nhs-oversight-framework-technical-metric-specification-document-2026-27"
     ],
-    "handling": "2026/27 OF2xxx comparison rows (17 score metrics, 4,924 rows) are marked status \"rule not published\" with matched/exact_match blank and are excluded from compared/mismatch totals. Their derived legacy-rule values are labelled UNVERIFIED in dimensions and listed under rule_not_published_metrics in unverified_metrics.json; registry entries list 19 verified, 19 mismatch and 17 rule-not-published derived metrics. All 2025/26 OF1xxx comparisons are unchanged.",
+    "handling": "2026/27 OF2xxx comparison rows (20 score metrics, 5,693 rows) are marked status \"rule not published\" with matched/exact_match blank and are excluded from compared/mismatch totals. Their derived legacy-rule values are labelled UNVERIFIED in dimensions and listed under rule_not_published_metrics in unverified_metrics.json; the 21 still-unbuilt OF2xxx metrics remain in the unverified, not built list.",
     "checked_on": "2026-12-19",
     "repo_commit": "d0d6612dd000b9db9fb4263cc9f0e79f1f8840da"
   }

@@ -2916,6 +2916,7 @@ def _derive_unverified_summaries(
 def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, object]:
     """Run the manual-only NOF derivation/comparison and write nof/ outputs."""
     from . import (
+        nof_batch_final,
         nof_batch_finance,
         nof_batch_hist,
         nof_batch_mh,
@@ -2948,6 +2949,7 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
         nof_batch_mh_annual,
         nof_batch_shmi_hcai,
         nof_batch_summary,
+        nof_batch_final,
         nof_batch_finance,
         nof_batch_remaining,
     ):
@@ -3041,6 +3043,10 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             lambda: _safe_batch(nof_batch_summary, "batch-summary"),
             sorted(nof_batch_summary.BATCH_DEFINITIONS),
         ),
+        (
+            lambda: _safe_batch(nof_batch_final, "batch-final"),
+            sorted(nof_batch_final.BATCH_DEFINITIONS),
+        ),
     ]
     if not (out_dir / "raw" / "nof-inputs" / "batch-other").exists():
         derive_calls.insert(1, (lambda: _derive_mrsa(out_dir, definitions, published_rows, cache_dir), ["OF0020"]))
@@ -3084,6 +3090,25 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
     )
     unverified_summaries = _derive_unverified_summaries(all_derived, definitions)
 
+    PUBLISHED_FLAGS_NO_BASE_DATA: dict[str, str] = {
+        "OF5004": (
+            "Published flag, no base data: the published NOF dataset carries OF5004 as a "
+            "supplied financial override flag (1 when the trust is in financial deficit). "
+            "NHS England does not publish the trust-level base finance plan/deficit "
+            "determination; no public source for the underlying finance data was found."
+        ),
+        "OF5007": (
+            "Published flag, no base data: the published NOF dataset carries OF5007 as a "
+            "supplied Recovery Support Programme flag. No public dated trust-level RSP "
+            "flag or underlying base file was found for the published quarters."
+        ),
+        "OF5204": (
+            "Published flag, no base data: the published NOF dataset carries OF5204 as a "
+            "supplied 2026/27 financial override flag (1 for financial deficit). The "
+            "2026/27 technical annex and trust-level base finance returns are not published."
+        ),
+    }
+
     # Build per-metric derivation stats, including published periods not attempted.
     published_by_metric: dict[str, set[str]] = defaultdict(set)
     for row in published_rows:
@@ -3122,19 +3147,34 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
                 "Published NOF quarter(s) not compared because the input snapshot "
                 "does not cover that reporting period: " + ", ".join(untried)
             )
-        verification = (
-            "not_built"
-            if mid not in derived_ids_success
-            else (
-                "mismatch"
-                if mismatch_count > 0
-                else ("exact" if compared and exact_count == compared else "within_tolerance" if compared else "rule not published" if rule_rows > 0 else "derived_no_comparison")
+        if mid not in derived_ids_success:
+            verification = (
+                "published_flag_no_base_data"
+                if mid in PUBLISHED_FLAGS_NO_BASE_DATA
+                else "not_built"
             )
-        )
+        elif mismatch_count > 0:
+            verification = "mismatch"
+        elif compared and exact_count == compared:
+            verification = "exact"
+        elif compared:
+            verification = "within_tolerance"
+        elif rule_rows > 0:
+            verification = "rule not published"
+        else:
+            verification = "derived_no_comparison"
         metric_stats[mid] = {
             "metric_id": mid,
             "description": str(definitions.get(mid, {}).get("Description", "")),
-            "status": "derived" if mid in derived_ids_success else "unverified_not_built",
+            "status": (
+                "derived"
+                if mid in derived_ids_success
+                else (
+                    "published_flag_no_base_data"
+                    if mid in PUBLISHED_FLAGS_NO_BASE_DATA
+                    else "unverified_not_built"
+                )
+            ),
             "verification": verification,
             "formula": definition["formula"],
             "numerator": definition["numerator"],
@@ -3176,6 +3216,38 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
         }
         if metric_stats[mid]["status"] == "unverified_not_built" and not metric_stats[mid]["definitional_gaps"]:
             metric_stats[mid]["definitional_gaps"] = [_metric_reason(mid)]
+        if mid == "OF0102" and mid in derived_ids_success:
+            notes.append(
+                "OF0102 uses the trust-level 2025 Overall Experience export from the public "
+                "NETS Power BI report (report refreshed 2026-04-23; exported 2026-12-19; "
+                f"CSV SHA-256 recorded). Comparisons: {compared} compared, {exact_count} exact."
+            )
+        elif mid in ("OF1035", "OF1069") and mid in derived_ids_success:
+            label = "Community Mental Health Survey" if mid == "OF1035" else "Adult Inpatient Survey"
+            alias_note = (
+                " OF1035 uses the published North London merger alias G6V2S -> TAF/RRP "
+                "(both predecessor bands 4 -> score 2) for the 2024 survey."
+                if mid == "OF1035" else ""
+            )
+            notes.append(
+                f"{mid} uses CQC {label} trust benchmark ODS files and the published CQC "
+                "band -> NOF 1-4 mapping." + alias_note
+                + f" Comparisons: {compared} compared, {exact_count} exact."
+            )
+        elif mid == "OF1080" and mid in derived_ids_success:
+            notes.append(
+                "OF1080 uses the published individual NOF scores OF1079 and OF1081 with "
+                "the public 2025/26 4x4 combined finance grid (scoring code and technical "
+                f"specification image). Comparisons: {compared} compared, {exact_count} exact."
+            )
+        elif mid in ("OF5000", "OF5005", "OF5200") and mid in derived_ids_success:
+            notes.append(
+                f"{mid} uses the published unadjusted segment "
+                + ("OF5003" if mid != "OF5200" else "OF5203")
+                + " and published supplied flag rows from the NOF trust CSV ("
+                + ("OF5004" if mid == "OF5000" else "OF5007" if mid == "OF5005" else "OF5204")
+                + f"). Comparisons: {compared} compared, {exact_count} exact."
+            )
         if rule_rows > 0 and mid.startswith("OF2"):
             notes.append(
                 "2026/27 per-metric scoring rule is not published. The legacy 2025/26 "
@@ -3321,6 +3393,7 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
         if gmid and greason:
             gap_reason_by_metric.setdefault(gmid, greason)
 
+
     # Published Metric_ID registry (all definitions observed in the NOF CSVs).
     published_registry: list[dict[str, object]] = []
     for mid in sorted(definitions):
@@ -3362,6 +3435,17 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             if mid in metric_stats and metric_stats[mid]["definitional_gaps"]
             else gap_reason_by_metric.get(mid) or _metric_reason(mid)
         )
+        item_status = (
+            metric_stats[mid]["status"]
+            if mid in metric_stats
+            else (
+                "published_flag_no_base_data"
+                if mid in PUBLISHED_FLAGS_NO_BASE_DATA
+                else "unverified_not_built"
+            )
+        )
+        if item_status == "published_flag_no_base_data":
+            reason = PUBLISHED_FLAGS_NO_BASE_DATA[mid]
         published_registry.append(
             {
                 "metric_id": mid,
@@ -3369,7 +3453,12 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
                 "domain": defn.get("Domain", ""),
                 "sub_domain": defn.get("Sub-domain", ""),
                 "units": defn.get("Units", ""),
-                "status": "unverified_not_built",
+                "status": item_status,
+                "status_label": (
+                    "Published flag, no base data"
+                    if item_status == "published_flag_no_base_data"
+                    else ""
+                ),
                 "reason": reason,
             }
         )
@@ -3438,7 +3527,21 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             "reason": item.get("reason", ""),
         }
         for item in published_registry
-        if item["status"] != "derived"
+        if item["status"] == "unverified_not_built"
+    ]
+    published_flags_no_base_data = [
+        {
+            "metric_id": item["metric_id"],
+            "description": item.get("description", ""),
+            "domain": item.get("domain", ""),
+            "sub_domain": item.get("sub_domain", ""),
+            "units": item.get("units", ""),
+            "status": "published_flag_no_base_data",
+            "status_label": "Published flag, no base data",
+            "reason": item.get("reason", ""),
+        }
+        for item in published_registry
+        if item["status"] == "published_flag_no_base_data"
     ]
     unverified_atlas = [
         {
@@ -3547,6 +3650,10 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             if item["status"] == "derived" and item.get("verification") == "rule not published"
         ),
         "published_metric_ids_unverified": len(unverified_published),
+        "published_metric_ids_published_flag_no_base_data": len(published_flags_no_base_data),
+        "published_metric_ids_published_flag_no_base_data_ids": [
+            item["metric_id"] for item in published_flags_no_base_data
+        ],
         "atlas_measures_total": len(atlas_measures),
         "atlas_measures_derived": sum(1 for item in atlas_measures if item["status"] == "derived"),
         "atlas_measures_unverified": len(unverified_atlas),
@@ -3582,6 +3689,10 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             "published_metric_ids": unverified_published,
             "atlas_measures": unverified_atlas,
         },
+        "published_flags_no_base_data": {
+            "label": "Published flag, no base data",
+            "metrics": published_flags_no_base_data,
+        },
         "derivation_gaps": derivation_gaps,
         "rule_not_published": {
             "label": "UNVERIFIED LEGACY-RULE VALUES - 2026/27 SCORING RULE NOT PUBLISHED",
@@ -3602,6 +3713,12 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
                 "method_manual_url": METHOD_MANUAL_URL,
                 "published_metric_ids": unverified_published,
                 "atlas_measures": unverified_atlas,
+                "published_flags_no_base_data": published_flags_no_base_data,
+                "published_flags_no_base_data_note": (
+                    "These three metrics are published supplied flag columns in the NOF "
+                    "trust CSV with no public trust-level base finance data. They are "
+                    "recorded as 'Published flag, no base data', not as not built."
+                ),
                 "rule_not_published_metrics": legacy_rule_unverified,
                 "rule_not_published_note": (
                     "These derived score values use the legacy 2025/26 technical annex "

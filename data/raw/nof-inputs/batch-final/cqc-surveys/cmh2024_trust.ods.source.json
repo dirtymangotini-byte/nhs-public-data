@@ -1,0 +1,13 @@
+{
+  "file": "cmh2024_trust.ods",
+  "local_file": "data/raw/nof-inputs/batch-final/cqc-surveys/cmh2024_trust.ods",
+  "url": "https://nhssurveys.org/wp-content/surveys/05-community-mental-health/04-analysis-reporting/2024/Benchmark%20data_Trust.ods",
+  "source": "CQC / NHS Surveys trust-level benchmark data",
+  "fetched_at": "2026-12-19T22:45:00Z",
+  "date_checked": "2026-12-19",
+  "sha256": "5c04b37e9bdfcdab058284bd6537171997c752a41c1661690a123c4c25b22e5d",
+  "bytes": 487811,
+  "publisher_pages_checked": [
+    "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+  ]
+}
