@@ -5,8 +5,8 @@
 - Duration: 20543.2 seconds
 - Mode: collection
 - Rows in tidy dataset: 5,307,022,696
-- Raw files recorded: 5,554 (2,078 full, 1,259 samples, 2,217 metadata only)
-- Raw committed bytes: 116,640,982
+- Raw files recorded: 5,555 (2,078 full, 1,260 samples, 2,217 metadata only)
+- Raw committed bytes: 116,673,750
 
 ## Sources
 
@@ -23,7 +23,7 @@
 | nof-inputs | ok | 4 | 4 | 339,043 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue. |
 | fad-england | ok | 1320 | 3,030 | 526,154,384 |  |
 | fad-open | ok | 2231 | 2,338 | 156,116,015 |  |
-| fad-bigfiles | ok |  | 108 | 4,385,296,198 |  |
+| fad-bigfiles | ok |  | 110 | 4,385,296,198 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
@@ -148,8 +148,8 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 1,655
-- Failed files: 83
+- Empty or skipped datasets: 1,657
+- Failed files: 85
 - Blocked files: 0
 - Files with no numeric values: 7
 - Files over the size guard: 0
