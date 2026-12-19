@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_ward_201920_202425.zip",
+  "fetched_at": "2026-12-19T00:58:32Z",
+  "sha256": "a53f980bd8e2fb7acb2e31b8da356988c3b40638b471a0f43f80372d34493130",
+  "bytes": 451786629,
+  "published_sha256": "a29a2ba944afa99106297f4b36ede22e6b9fffc435ae729d5583cef0bf39b096",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 451786629 bytes and stays in the run cache"
+}

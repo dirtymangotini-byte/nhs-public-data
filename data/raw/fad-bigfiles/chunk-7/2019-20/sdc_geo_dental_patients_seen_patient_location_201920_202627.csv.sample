@@ -1,0 +1,384 @@
+PSEEN_END_DATE,GEOGRAPHY_TYPE,GEOGRAPHY_ODS_CODE,GEOGRAPHY_ONS_CODE,GEOGRAPHY_NAME,PATIENT_TYPE,AGE_BAND,PATIENTS_SEEN,POPULATION
+2019-04-30,REGION,Y56,E40000003,London,Child,0,2693,116575
+2019-04-30,REGION,Y56,E40000003,London,Child,1,21977,115726
+2019-04-30,REGION,Y56,E40000003,London,Child,2,37715,114663
+2019-04-30,REGION,Y56,E40000003,London,Child,3,48144,113892
+2019-04-30,REGION,Y56,E40000003,London,Child,4,53315,110196
+2019-04-30,REGION,Y56,E40000003,London,Child,5,60600,108550
+2019-04-30,REGION,Y56,E40000003,London,Child,6,68697,110207
+2019-04-30,REGION,Y56,E40000003,London,Child,7,71197,113014
+2019-04-30,REGION,Y56,E40000003,London,Child,8,71002,111775
+2019-04-30,REGION,Y56,E40000003,London,Child,9,70197,110411
+2019-04-30,REGION,Y56,E40000003,London,Child,10,68661,109309
+2019-04-30,REGION,Y56,E40000003,London,Child,11,68077,109188
+2019-04-30,REGION,Y56,E40000003,London,Child,12,64454,104854
+2019-04-30,REGION,Y56,E40000003,London,Child,13,61006,100697
+2019-04-30,REGION,Y56,E40000003,London,Child,14,57715,99811
+2019-04-30,REGION,Y56,E40000003,London,Child,15,53459,98524
+2019-04-30,REGION,Y56,E40000003,London,Child,16,48248,96391
+2019-04-30,REGION,Y56,E40000003,London,Child,17,43753,93492
+2019-04-30,REGION,Y56,E40000003,London,Adult,18-64,2402442,5923761
+2019-04-30,REGION,Y56,E40000003,London,Adult,65-74,260046,561532
+2019-04-30,REGION,Y56,E40000003,London,Adult,75-84,148439,328260
+2019-04-30,REGION,Y56,E40000003,London,Adult,85+,54130,138915
+2019-04-30,REGION,Y58,E40000006,South West,Child,0,1094,53353
+2019-04-30,REGION,Y58,E40000006,South West,Child,1,11283,55444
+2019-04-30,REGION,Y58,E40000006,South West,Child,2,23306,56807
+2019-04-30,REGION,Y58,E40000006,South West,Child,3,32339,59922
+2019-04-30,REGION,Y58,E40000006,South West,Child,4,35962,59712
+2019-04-30,REGION,Y58,E40000006,South West,Child,5,39515,60710
+2019-04-30,REGION,Y58,E40000006,South West,Child,6,43795,62343
+2019-04-30,REGION,Y58,E40000006,South West,Child,7,46043,64814
+2019-04-30,REGION,Y58,E40000006,South West,Child,8,46550,64527
+2019-04-30,REGION,Y58,E40000006,South West,Child,9,46269,63942
+2019-04-30,REGION,Y58,E40000006,South West,Child,10,45786,62954
+2019-04-30,REGION,Y58,E40000006,South West,Child,11,46055,63783
+2019-04-30,REGION,Y58,E40000006,South West,Child,12,44584,62025
+2019-04-30,REGION,Y58,E40000006,South West,Child,13,43108,60161
+2019-04-30,REGION,Y58,E40000006,South West,Child,14,42059,60504
+2019-04-30,REGION,Y58,E40000006,South West,Child,15,41232,60417
+2019-04-30,REGION,Y58,E40000006,South West,Child,16,38161,59636
+2019-04-30,REGION,Y58,E40000006,South West,Child,17,34484,58482
+2019-04-30,REGION,Y58,E40000006,South West,Adult,18-64,1646182,3310871
+2019-04-30,REGION,Y58,E40000006,South West,Adult,65-74,329043,665109
+2019-04-30,REGION,Y58,E40000006,South West,Adult,75-84,193095,408737
+2019-04-30,REGION,Y58,E40000006,South West,Adult,85+,69814,174550
+2019-04-30,REGION,Y59,E40000005,South East,Child,0,2177,91658
+2019-04-30,REGION,Y59,E40000005,South East,Child,1,19670,95038
+2019-04-30,REGION,Y59,E40000005,South East,Child,2,37707,97848
+2019-04-30,REGION,Y59,E40000005,South East,Child,3,52212,101519
+2019-04-30,REGION,Y59,E40000005,South East,Child,4,59038,102221
+2019-04-30,REGION,Y59,E40000005,South East,Child,5,64986,102681
+2019-04-30,REGION,Y59,E40000005,South East,Child,6,72573,105878
+2019-04-30,REGION,Y59,E40000005,South East,Child,7,76885,110045
+2019-04-30,REGION,Y59,E40000005,South East,Child,8,78083,110490
+2019-04-30,REGION,Y59,E40000005,South East,Child,9,77421,109289
+2019-04-30,REGION,Y59,E40000005,South East,Child,10,76193,107771
+2019-04-30,REGION,Y59,E40000005,South East,Child,11,76948,109264
+2019-04-30,REGION,Y59,E40000005,South East,Child,12,74780,106109
+2019-04-30,REGION,Y59,E40000005,South East,Child,13,71934,103241
+2019-04-30,REGION,Y59,E40000005,South East,Child,14,69283,102101
+2019-04-30,REGION,Y59,E40000005,South East,Child,15,66954,102072
+2019-04-30,REGION,Y59,E40000005,South East,Child,16,60675,100221
+2019-04-30,REGION,Y59,E40000005,South East,Child,17,54578,98487
+2019-04-30,REGION,Y59,E40000005,South East,Adult,18-64,2395300,5311442
+2019-04-30,REGION,Y59,E40000005,South East,Adult,65-74,401373,915042
+2019-04-30,REGION,Y59,E40000005,South East,Adult,75-84,240809,569052
+2019-04-30,REGION,Y59,E40000005,South East,Adult,85+,89819,248302
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,0,4298,115735
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,1,30921,119499
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,2,51749,122993
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,3,64608,126639
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,4,71803,125952
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,5,78961,128010
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,6,88308,131471
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,7,92530,134919
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,8,93356,135188
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,9,91565,132058
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,10,91922,131972
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,11,92096,133909
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,12,88226,128043
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,13,85951,126031
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,14,83289,125593
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,15,81073,124523
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,16,73918,120350
+2019-04-30,REGION,Y60,E40000011,Midlands,Child,17,67278,118271
+2019-04-30,REGION,Y60,E40000011,Midlands,Adult,18-64,3246514,6441905
+2019-04-30,REGION,Y60,E40000011,Midlands,Adult,65-74,571741,1100541
+2019-04-30,REGION,Y60,E40000011,Midlands,Adult,75-84,320629,676593
+2019-04-30,REGION,Y60,E40000011,Midlands,Adult,85+,101858,264783
+2019-04-30,REGION,Y61,E40000013,East of England,Child,0,1405,71221
+2019-04-30,REGION,Y61,E40000013,East of England,Child,1,13553,74244
+2019-04-30,REGION,Y61,E40000013,East of England,Child,2,27563,75787
+2019-04-30,REGION,Y61,E40000013,East of England,Child,3,38994,78728
+2019-04-30,REGION,Y61,E40000013,East of England,Child,4,43680,77918
+2019-04-30,REGION,Y61,E40000013,East of England,Child,5,48528,78631
+2019-04-30,REGION,Y61,E40000013,East of England,Child,6,53641,80451
+2019-04-30,REGION,Y61,E40000013,East of England,Child,7,56621,82645
+2019-04-30,REGION,Y61,E40000013,East of England,Child,8,57470,82266
+2019-04-30,REGION,Y61,E40000013,East of England,Child,9,57044,81612
+2019-04-30,REGION,Y61,E40000013,East of England,Child,10,56863,81029
+2019-04-30,REGION,Y61,E40000013,East of England,Child,11,56970,81615
+2019-04-30,REGION,Y61,E40000013,East of England,Child,12,54892,77750
+2019-04-30,REGION,Y61,E40000013,East of England,Child,13,53076,76068
+2019-04-30,REGION,Y61,E40000013,East of England,Child,14,50979,74928
+2019-04-30,REGION,Y61,E40000013,East of England,Child,15,49325,75049
+2019-04-30,REGION,Y61,E40000013,East of England,Child,16,44619,72267
+2019-04-30,REGION,Y61,E40000013,East of England,Child,17,40479,71941
+2019-04-30,REGION,Y61,E40000013,East of England,Adult,18-64,1914010,3902620
+2019-04-30,REGION,Y61,E40000013,East of England,Adult,65-74,351047,677704
+2019-04-30,REGION,Y61,E40000013,East of England,Adult,75-84,203049,413507
+2019-04-30,REGION,Y61,E40000013,East of England,Adult,85+,69225,174186
+2019-04-30,REGION,Y62,E40000014,North West,Child,0,5272,78073
+2019-04-30,REGION,Y62,E40000014,North West,Child,1,28745,79217
+2019-04-30,REGION,Y62,E40000014,North West,Child,2,41518,81935
+2019-04-30,REGION,Y62,E40000014,North West,Child,3,48320,84139
+2019-04-30,REGION,Y62,E40000014,North West,Child,4,52386,83755
+2019-04-30,REGION,Y62,E40000014,North West,Child,5,56871,84221
+2019-04-30,REGION,Y62,E40000014,North West,Child,6,61715,86225
+2019-04-30,REGION,Y62,E40000014,North West,Child,7,63602,88094
+2019-04-30,REGION,Y62,E40000014,North West,Child,8,63942,88335
+2019-04-30,REGION,Y62,E40000014,North West,Child,9,62722,87009
+2019-04-30,REGION,Y62,E40000014,North West,Child,10,62055,86485
+2019-04-30,REGION,Y62,E40000014,North West,Child,11,61815,87156
+2019-04-30,REGION,Y62,E40000014,North West,Child,12,59145,83705
+2019-04-30,REGION,Y62,E40000014,North West,Child,13,58021,83068
+2019-04-30,REGION,Y62,E40000014,North West,Child,14,56410,82544
+2019-04-30,REGION,Y62,E40000014,North West,Child,15,53941,80610
+2019-04-30,REGION,Y62,E40000014,North West,Child,16,49142,77804
+2019-04-30,REGION,Y62,E40000014,North West,Child,17,44735,76838
+2019-04-30,REGION,Y62,E40000014,North West,Adult,18-64,2319421,4254484
+2019-04-30,REGION,Y62,E40000014,North West,Adult,65-74,390309,709818
+2019-04-30,REGION,Y62,E40000014,North West,Adult,75-84,214384,426359
+2019-04-30,REGION,Y62,E40000014,North West,Adult,85+,64317,161192
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,0,5312,88150
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,1,33723,90718
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,2,49942,94080
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,3,57586,96349
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,4,62350,95828
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,5,67214,96808
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,6,72492,99591
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,7,74963,102113
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,8,75324,102448
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,9,74658,101642
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,10,73679,100489
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,11,73155,101059
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,12,70406,97402
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,13,68951,96105
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,14,66719,94837
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,15,64324,94006
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,16,59226,91035
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Child,17,54247,90569
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Adult,18-64,2781570,5051260
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Adult,65-74,506743,894297
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Adult,75-84,271690,528649
+2019-04-30,REGION,Y63,E40000012,North East and Yorkshire,Adult,85+,88533,206093
+2019-04-30,REGION,,,Other/unknown,Child,0,450,
+2019-04-30,REGION,,,Other/unknown,Child,1,2930,
+2019-04-30,REGION,,,Other/unknown,Child,2,4695,
+2019-04-30,REGION,,,Other/unknown,Child,3,5781,
+2019-04-30,REGION,,,Other/unknown,Child,4,6164,
+2019-04-30,REGION,,,Other/unknown,Child,5,6657,
+2019-04-30,REGION,,,Other/unknown,Child,6,6995,
+2019-04-30,REGION,,,Other/unknown,Child,7,7275,
+2019-04-30,REGION,,,Other/unknown,Child,8,7237,
+2019-04-30,REGION,,,Other/unknown,Child,9,7107,
+2019-04-30,REGION,,,Other/unknown,Child,10,6932,
+2019-04-30,REGION,,,Other/unknown,Child,11,7013,
+2019-04-30,REGION,,,Other/unknown,Child,12,6566,
+2019-04-30,REGION,,,Other/unknown,Child,13,6498,
+2019-04-30,REGION,,,Other/unknown,Child,14,6621,
+2019-04-30,REGION,,,Other/unknown,Child,15,6224,
+2019-04-30,REGION,,,Other/unknown,Child,16,5741,
+2019-04-30,REGION,,,Other/unknown,Child,17,5515,
+2019-04-30,REGION,,,Other/unknown,Adult,18-64,302018,
+2019-04-30,REGION,,,Other/unknown,Adult,65-74,58482,
+2019-04-30,REGION,,,Other/unknown,Adult,75-84,37237,
+2019-04-30,REGION,,,Other/unknown,Adult,85+,17697,
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,0,938,17672
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,1,5753,17515
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,2,9132,18555
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,3,10985,19123
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,4,12126,19118
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,5,13003,19098
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,6,14126,19920
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,7,14615,20144
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,8,14743,20272
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,9,14651,20240
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,10,14740,20388
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,11,14703,20486
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,12,14246,19774
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,13,13934,19908
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,14,13885,20180
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,15,13311,19647
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,16,12308,18801
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Child,17,11432,18823
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Adult,18-64,534213,1000311
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Adult,65-74,97807,191225
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Adult,75-84,53528,115554
+2019-04-30,ICB,QE1,E54000048,NHS Lancashire and South Cumbria Integrated Care Board,Adult,85+,15646,44073
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,0,1051,14911
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,1,6266,15334
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,2,8719,15726
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,3,9889,15865
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,4,10594,15720
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,5,11406,15766
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,6,12295,16365
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,7,12693,16826
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,8,12602,16650
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,9,12457,16401
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,10,12382,16498
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,11,12333,16523
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,12,11640,15742
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,13,11293,15397
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,14,10900,15390
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,15,10747,15199
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,16,9785,14646
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Child,17,9070,14771
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Adult,18-64,497030,838044
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Adult,65-74,87593,136918
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Adult,75-84,46803,83716
+2019-04-30,ICB,QF7,E54000061,NHS South Yorkshire Integrated Care Board,Adult,85+,14138,31978
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,0,276,7353
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,1,2305,7634
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,2,3702,7831
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,3,4620,8123
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,4,4939,8151
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,5,5453,8315
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,6,6175,8712
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,7,6201,8869
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,8,6430,8944
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,9,6227,8719
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,10,6216,8758
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,11,6388,8962
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,12,6206,8820
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,13,6205,8534
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,14,6091,8812
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,15,5894,8726
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,16,5211,8256
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Child,17,4952,8362
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Adult,18-64,230277,450003
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Adult,65-74,46854,98550
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Adult,75-84,26472,60151
+2019-04-30,ICB,QGH,E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,Adult,85+,8732,24038
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,0,230,13460
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,1,2401,14037
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,2,4855,14107
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,3,7038,14560
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,4,7962,14276
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,5,8874,14307
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,6,9699,14512
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,7,10045,14885
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,8,10237,14882
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,9,10322,14743
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,10,10384,14821
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,11,10359,15000
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,12,10150,14268
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,13,9891,14196
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,14,9437,13903
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,15,9036,13841
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,16,8162,13281
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Child,17,7320,13166
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Adult,18-64,373094,707643
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Adult,65-74,69119,124759
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Adult,75-84,38815,74999
+2019-04-30,ICB,QH8,E54000026,NHS Mid and South Essex Integrated Care Board,Adult,85+,12798,31049
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,0,322,12217
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,1,2731,12429
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,2,4918,12930
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,3,6526,13327
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,4,7225,13144
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,5,8038,13285
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,6,8807,13541
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,7,9433,13795
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,8,9490,13801
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,9,9545,13594
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,10,9352,13570
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,11,9418,13538
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,12,8837,12694
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,13,8512,12428
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,14,8110,12217
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,15,7732,11945
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,16,6975,11603
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Child,17,6188,11359
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Adult,18-64,270405,597384
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Adult,65-74,39671,82290
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Adult,75-84,21511,46983
+2019-04-30,ICB,QHG,E54000024,"NHS Bedfordshire, Luton and Milton Keynes Integrated Care Board",Adult,85+,6629,18359
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,0,424,17789
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,1,3487,18051
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,2,6131,18692
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,3,7801,18920
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,4,9185,18863
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,5,10310,19162
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,6,11797,19592
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,7,12430,19883
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,8,12532,19886
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,9,12240,19113
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,10,12645,19651
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,11,12274,19569
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,12,11688,18917
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,13,11339,18623
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,14,10783,18603
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,15,10498,18480
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,16,9415,17800
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Child,17,8502,16827
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Adult,18-64,386498,832299
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Adult,65-74,50384,102352
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Adult,75-84,29538,65329
+2019-04-30,ICB,QHL,E54000055,NHS Birmingham and Solihull Integrated Care Board,Adult,85+,11008,28568
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,0,1840,29251
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,1,11904,30149
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,2,16768,31332
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,3,19029,32376
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,4,20273,31992
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,5,22135,32842
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,6,23928,33685
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,7,24524,34526
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,8,24880,35031
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,9,24212,34542
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,10,23867,33820
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,11,24005,34530
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,12,23182,32999
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,13,22941,32755
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,14,21927,31696
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,15,21224,31503
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,16,19230,30909
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Child,17,17422,30287
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Adult,18-64,983005,1765899
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Adult,65-74,190314,334680
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Adult,75-84,100857,194796
+2019-04-30,ICB,QHM,E54000050,NHS North East and North Cumbria Integrated Care Board,Adult,85+,35164,75312
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,0,572,10487
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,1,3680,10742
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,2,5904,11067
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,3,6997,11459
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,4,7715,11469
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,5,8078,11673
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,6,9120,12034
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,7,9544,12548
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,8,9475,12556
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,9,9359,12376
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,10,9327,12129
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,11,9529,12617
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,12,8933,12005
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,13,8811,11717
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,14,8512,11706
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,15,8341,11642
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,16,7785,11295
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Child,17,7002,11125
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Adult,18-64,342919,625806
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Adult,65-74,63353,117800
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Adult,75-84,34098,70644
+2019-04-30,ICB,QJ2,E54000058,NHS Derby and Derbyshire Integrated Care Board,Adult,85+,10087,26997
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,0,114,9537
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,1,1617,10154
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,2,3549,10201
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,3,5208,10702
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,4,5866,10708
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,5,6543,10892
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,6,7204,10899
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,7,7638,11378
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,8,7738,11412
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,9,7796,11357
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,10,7846,11200
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,11,7820,11251
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,12,7638,10851
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,13,7628,10799
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,14,7375,10714
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,15,7222,10927
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,16,6471,10228
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Child,17,5896,9938
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Adult,18-64,277110,562156
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Adult,65-74,60238,118253
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Adult,75-84,35518,73518
+2019-04-30,ICB,QJG,E54000023,NHS Suffolk and North East Essex Integrated Care Board,Adult,85+,11909,30052
+2019-04-30,ICB,QJK,E54000037,NHS Devon Integrated Care Board,Child,0,180,10630
+2019-04-30,ICB,QJK,E54000037,NHS Devon Integrated Care Board,Child,1,2213,10963
+2019-04-30,ICB,QJK,E54000037,NHS Devon Integrated Care Board,Child,2,4461,11274
+2019-04-30,ICB,QJK,E54000037,NHS Devon Integrated Care Board,Child,3,6439,12102
+2019-04-30,ICB,QJK,E54000037,NHS Devon Integrated Care Board,Child,4,7099,11968
+2019-04-30,ICB,QJK,E54000037,NHS Devon Integrated Care Board,Child,5,7944,12341
+2019-04-30,ICB,QJK,E54000037,NHS Devon Integrated Care Board,Child,6,8963,12751
+2019-04-30,ICB,QJK,E54000037,NHS Devon Integrated Care Board,Child,7,9358,13241
+2019-04-30,ICB,QJK,E54000037,NHS

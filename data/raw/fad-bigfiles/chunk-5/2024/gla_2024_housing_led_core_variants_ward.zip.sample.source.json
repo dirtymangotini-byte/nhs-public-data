@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dataset-housing-led-population-projections",
+  "period": "2024",
+  "url": "https://data.london.gov.uk/download/2zp76/jvh/gla_2024_housing_led_core_variants_ward.zip",
+  "fetched_at": "2026-12-18T22:37:13Z",
+  "sha256": "c0481959528956a66063a618f823dd012ac64746506c6f5d51e3f3ab1936f1f1",
+  "bytes": 710227640,
+  "published_sha256": "0c585dd04e2dd1bd5467716932153271d6af89395961fb80a32765d49d7b95c3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 710227640 bytes and stays in the run cache"
+}

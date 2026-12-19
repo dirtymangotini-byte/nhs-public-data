@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dataset-housing-led-population-projections",
+  "period": "2022",
+  "url": "https://data.london.gov.uk/download/2zp76/71254da7-bd46-4b7c-998f-1ab6a0f63d4b/2022_Identified_Capacity_15yr_high_fert_std.xlsx",
+  "fetched_at": "2026-12-19T00:47:15Z",
+  "sha256": "c819ed0c4aa5dc70a598c8b4b4622d4c1d0c836ff8cd0b73c4f9da1820e2dc2f",
+  "bytes": 57440741,
+  "published_sha256": "fc9af74228433fc11aaae3775dc3a9ac2ac8d6dd18647e8c6879b7fce9bb7493",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 57440741 bytes and stays in the run cache"
+}

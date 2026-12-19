@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "find-statistics-special-educational-needs-in-england",
+  "period": "latest",
+  "url": "https://content.explore-education-statistics.service.gov.uk/api/all-files/ab86a50f-6c96-46f2-853f-74dd2196fc1a/v1",
+  "fetched_at": "2026-12-19T02:13:14Z",
+  "sha256": "fc958b8aa3c812bb291349669e8367e07f1e1b3ebcd8ee17149fae511857d5c1",
+  "bytes": 341633810,
+  "published_sha256": "89b785914180310d5ebd50d398da6027cee7a1875972ad150beb333ce9caa6e3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 341633810 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dental-official-statistics",
+  "period": "2019-20",
+  "url": "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6ee29a99-14a2-435b-aef4-a31dd173dece/download/geo_patient_location_dental_clinical_treatment_ward_201920_202526.csv",
+  "fetched_at": "2026-12-18T22:34:11Z",
+  "sha256": "0a672674f09b0f5bbf034bb03346a6a95dfff31440491fa7a3fdabf3dfec7546",
+  "bytes": 7489032449,
+  "published_sha256": "cfa3adf78c5bfea91dda431a5475f3047666b5ea03c4fb01bb413448b9b4d1d6",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 7489032449 bytes and stays in the run cache"
+}

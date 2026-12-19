@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dataset-housing-led-population-projections",
+  "period": "2024",
+  "url": "https://data.london.gov.uk/download/2zp76/d2x/gla_2024_housing_led_mortality_variants_msoa.zip",
+  "fetched_at": "2026-12-18T22:30:25Z",
+  "sha256": "4f902cf7ca74fac5c9e6769e38ca1e585e172dd89ce07350c18b9d3db38d300d",
+  "bytes": 862723322,
+  "published_sha256": "e5ed9bf131f33c83a35516fa2ca687302222090b791fadae5dcf8f896aa2f20e",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 862723322 bytes and stays in the run cache"
+}

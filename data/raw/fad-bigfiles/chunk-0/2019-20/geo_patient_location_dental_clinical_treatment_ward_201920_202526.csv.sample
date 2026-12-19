@@ -1,0 +1,391 @@
+FINANCIAL_YEAR,FINANCIAL_QUARTER,GEOGRAPHY_TYPE,GEOGRAPHY_ODS_CODE,GEOGRAPHY_ONS_CODE,GEOGRAPHY_NAME,AGE_BAND,DENTAL_TREATMENT_BAND,MEASURE,VALUE
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Antibiotic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Denture,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Extractions,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Fillings,2
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Fluoride,15
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_LDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_LDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_NoCDS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Radiographs,298
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_ScalePolish,1076
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Sedation,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_UDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Cl_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Examination,1173
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Num_BridgeUnits,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Num_Radiographs,572
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Other_Treatments,52
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Te_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Te_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Te_Extractions,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Te_Fillings,2
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Te_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Te_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Te_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 1,Total_Cl,1290
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Antibiotic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_AMS,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Denture,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Endodontic,23
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Extractions,110
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Fillings,465
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Fluoride,7
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_LDent_Ac,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_LDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_NoCDS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Radiographs,232
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_ScalePolish,373
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Sedation,3
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_UDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Cl_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Examination,557
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Num_BridgeUnits,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Num_Radiographs,452
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Other_Treatments,113
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Te_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Te_Endodontic,26
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Te_Extractions,126
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Te_Fillings,692
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Te_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Te_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Te_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 2,Total_Cl,614
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Antibiotic,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Bridges,8
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Crowns,99
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Denture,47
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Endodontic,25
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Extractions,28
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Fillings,50
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Fluoride,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Inlays,3
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_LDent_Ac,17
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_LDent_Met,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_NoCDS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Radiographs,96
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_ScalePolish,78
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Sedation,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_UDent_Ac,37
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Cl_Veneers,2
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Examination,158
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Num_BridgeUnits,21
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Num_Radiographs,177
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Other_Treatments,48
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Te_Crowns,110
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Te_Endodontic,28
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Te_Extractions,64
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Te_Fillings,91
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Te_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Te_Inlays,3
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Te_Veneers,2
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Band 3,Total_Cl,166
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Antibiotic,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Denture,2
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Extractions,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Fillings,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Fluoride,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_LDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_LDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_NoCDS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Radiographs,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_ScalePolish,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Sedation,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_UDent_Ac,2
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Cl_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Examination,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Num_BridgeUnits,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Num_Radiographs,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Other_Treatments,28
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Te_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Te_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Te_Extractions,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Te_Fillings,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Te_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Te_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Te_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Free,Total_Cl,35
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Antibiotic,11
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Denture,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Extractions,27
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Fillings,34
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Fluoride,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_LDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_LDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_NoCDS,3
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Radiographs,79
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_ScalePolish,5
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Sedation,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_UDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Cl_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Examination,132
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Num_BridgeUnits,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Num_Radiographs,88
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Other_Treatments,162
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Te_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Te_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Te_Extractions,27
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Te_Fillings,34
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Te_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Te_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Te_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Adult,Urgent Treatment,Total_Cl,267
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Antibiotic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Denture,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Extractions,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Fillings,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Fissure,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Fluoride,325
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_LDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_LDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_NoCDS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Radiographs,28
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_ScalePolish,80
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Sedation,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_UDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Cl_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Examination,505
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Num_BridgeUnits,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Num_Radiographs,46
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Other_Treatments,27
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Te_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Te_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Te_Extractions,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Te_Fillings,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Te_Fissure,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Te_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Te_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 1,Total_Cl,526
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Antibiotic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Denture,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Endodontic,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Extractions,25
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Fillings,98
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Fissure,11
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Fluoride,72
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_LDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_LDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_NoCDS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Radiographs,21
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_ScalePolish,19
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Sedation,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_UDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Cl_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Examination,115
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Num_BridgeUnits,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Num_Radiographs,38
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Other_Treatments,8
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Te_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Te_Endodontic,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Te_Extractions,69
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Te_Fillings,155
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Te_Fissure,27
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Te_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Te_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Band 2,Total_Cl,121
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Antibiotic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Denture,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Extractions,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Fillings,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Fluoride,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_LDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_LDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_NoCDS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Radiographs,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_ScalePolish,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Sedation,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_UDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Cl_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Examination,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Num_BridgeUnits,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Num_Radiographs,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Other_Treatments,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Te_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Te_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Te_Extractions,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Te_Fillings,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Te_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Te_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Te_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Free,Total_Cl,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Antibiotic,2
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Denture,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_DomVisit,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Extractions,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Fillings,3
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Fluoride,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_LDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_LDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_NoCDS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Radiographs,3
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_ScalePolish,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Sedation,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_UDent_Ac,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_UDent_Met,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Cl_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Examination,17
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Num_BridgeUnits,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Num_Radiographs,3
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Other_Treatments,16
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Te_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Te_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Te_Extractions,1
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Te_Fillings,4
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Te_Fissure,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Te_Inlays,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Te_Veneers,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Teeth_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Teeth_Non_Molar_Endodontic,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000932,Ainsdale,Child,Urgent Treatment,Total_Cl,28
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Adv_perio_RSD_sextants,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Antibiotic,2
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_AMS,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_Adv_perio_RSD,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_Bridges,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_Crowns,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_Custom_Oclusal_Hard_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_Custom_Oclusal_Soft_Bite,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_Denture,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_Denture_Adds_Reline_Rebase,0
+2019/2020,2019/2020 Q1,WARD,N/A,E05000933,Birkdale,Adult,Band 1,Cl_DomVisit,0
+2019/20

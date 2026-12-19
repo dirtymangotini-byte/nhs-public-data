@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dataset-housing-led-population-projections",
+  "period": "2024",
+  "url": "https://data.london.gov.uk/download/2zp76/66h/gla_2024_housing_led_migration_variants_msoa.zip",
+  "fetched_at": "2026-12-18T22:30:18Z",
+  "sha256": "fb736eeba7e52500c0579c8820f49ea476496a5cf6ce6d2da715236965f2fea7",
+  "bytes": 1068090196,
+  "published_sha256": "cc0753c739e7cae0df210adafd2aa0ca64e0f1a8f1a57b238befcc446e013faa",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1068090196 bytes and stays in the run cache"
+}

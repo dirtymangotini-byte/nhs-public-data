@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+  "period": "2024-25",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2026/04/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2024-25.xlsx",
+  "fetched_at": "2026-12-19T00:20:48Z",
+  "sha256": "b733c8444203b75954adb5635245cf2ee844ea3d63564811d6870586cf88962b",
+  "bytes": 38977462,
+  "published_sha256": "6050ea347ffd5c8dd6c78a308b51139cfe76fdecc799947b57ffa8848ecdb19a",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 38977462 bytes and stays in the run cache"
+}

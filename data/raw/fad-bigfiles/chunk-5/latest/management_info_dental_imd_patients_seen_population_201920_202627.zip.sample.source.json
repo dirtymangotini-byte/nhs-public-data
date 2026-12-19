@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/management_info_dental_imd_patients_seen_population_201920_202627.zip",
+  "fetched_at": "2026-12-18T23:55:47Z",
+  "sha256": "2b1dc9819fbdadd4a2df5ca02f109386ab39d25de449979a34b935603b4a72b3",
+  "bytes": 60084005,
+  "published_sha256": "dd48f4bb5f61f41028c7d3a760044e0e0741fb7e7a604756a3ff15d2f44bd9e0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 60084005 bytes and stays in the run cache"
+}

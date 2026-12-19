@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "results-interactive-results",
+  "period": "2025",
+  "url": "https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_ICS_data_files_v1.zip",
+  "fetched_at": "2026-12-19T00:06:31Z",
+  "sha256": "a1e5fd0cb6f4321712f656372600d43177de063fae2e99809824114a3ec788eb",
+  "bytes": 51225716,
+  "published_sha256": "baa440ac5e401365281175f07585a5c2074915c16b12d6e382d8c52ef92066ae",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 51225716 bytes and stays in the run cache"
+}

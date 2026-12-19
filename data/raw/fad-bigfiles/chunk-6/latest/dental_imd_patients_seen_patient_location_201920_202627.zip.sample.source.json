@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_imd_patients_seen_patient_location_201920_202627.zip",
+  "fetched_at": "2026-12-19T00:48:40Z",
+  "sha256": "ec904b0449946f9b4973217bc97379981703238b4362873c3feaee93488cb48b",
+  "bytes": 44862207,
+  "published_sha256": "472edad15dca7def2b6a01b181a7b94b7f5b4e02c1673f2482f206c4f847acb5",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 44862207 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dataset-housing-led-population-projections",
+  "period": "2010",
+  "url": "https://data.london.gov.uk/download/2zp76/57ff8539-c875-499f-86ed-c8399b2f8f4b/Past%20Delivery%2010-year%20migration.xlsx",
+  "fetched_at": "2026-12-19T00:17:35Z",
+  "sha256": "5989029b82804cde77c95d33c7e96f102da7732cb88268f916e303a3aa9345ac",
+  "bytes": 67304710,
+  "published_sha256": "dd47f8649420e3d51d36a63ac8d762d160e21cdfd357561ef645d40f276559b0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 67304710 bytes and stays in the run cache"
+}

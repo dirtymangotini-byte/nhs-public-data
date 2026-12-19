@@ -4,9 +4,9 @@
 - Run finished: 2026-12-18T22:05:08Z
 - Duration: 20543.2 seconds
 - Mode: collection
-- Rows in tidy dataset: 921,726,498
-- Raw files recorded: 5,447 (2,078 full, 1,152 samples, 2,217 metadata only)
-- Raw committed bytes: 113,134,806
+- Rows in tidy dataset: 5,307,022,696
+- Raw files recorded: 5,554 (2,078 full, 1,259 samples, 2,217 metadata only)
+- Raw committed bytes: 116,640,982
 
 ## Sources
 
@@ -23,6 +23,7 @@
 | nof-inputs | ok | 4 | 4 | 339,043 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue. |
 | fad-england | ok | 1320 | 3,030 | 526,154,384 |  |
 | fad-open | ok | 2231 | 2,338 | 156,116,015 |  |
+| fad-bigfiles | ok |  | 108 | 4,385,296,198 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
@@ -147,27 +148,27 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 1,634
-- Failed files: 81
+- Empty or skipped datasets: 1,655
+- Failed files: 83
 - Blocked files: 0
 - Files with no numeric values: 7
 - Files over the size guard: 0
 - Files without a published period: 277
-- Reported gaps (cells left out, not zero): 135,876,996
+- Reported gaps (cells left out, not zero): 264,657,780
 
 | Gap reason | Count |
 | --- | ---: |
-| blank cell | 75,848,689 |
-| no period for row | 29,406,515 |
-| not a number | 8,160,204 |
-| marker '*' in the source | 7,681,828 |
+| no period for row | 129,175,303 |
+| blank cell | 80,434,885 |
+| not a number | 18,401,603 |
+| marker '*' in the source | 13,497,966 |
+| marker 'NA' in the source | 8,921,239 |
 | marker 'NaN' in the source | 6,585,454 |
 | marker 'UNKNOWN' in the source | 4,071,042 |
 | marker '[c]' in the source | 829,779 |
-| marker 'NA' in the source | 810,184 |
 | marker 'NONE' in the source | 755,585 |
-| marker '-' in the source | 473,888 |
-| marker '..' in the source | 298,637 |
+| marker '-' in the source | 670,440 |
+| marker '..' in the source | 356,317 |
 | marker '[x]' in the source | 295,242 |
 | marker '.' in the source | 135,823 |
 | marker 'N/A' in the source | 114,968 |
@@ -264,26 +265,25 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 921,726,498
+- Tidy rows: 5,307,022,696
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,226
-  - Collected now: 288
-  - Already held: 1,938
+- Covered England health entries: 2,242
+  - Collected now: 19
+  - Already held: 2,223
 - Still open: 0
 - No data found: 874
-- Too big: 16
+- Too big: 0
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
-- data files queued for the scheduled big-file workflow; see gap_files: 16
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -319,25 +319,6 @@ Out-of-scope reasons:
 - source page fetch failed: unknown error: 18
 - source page visited; no downloadable data file or numeric table found: 827
 
-Oversized files listed as gaps: 79
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/management_info_dental_imd_patients_seen_population_201920_202627.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_clinical_treatment_ward_201920_202526.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_clinical_treatment_201920_202526.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_activity_201920_202526.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_activity_201920_202425.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_ward_201920_202425.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_201920_202425.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_dental_clinical_201920_202324.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_contract_location_dental_clinical_treatment_201920_202526.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_cont_dental_clinical_201920_202425.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_patient_location_201920_202627.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_individual_contracts_201920_202627.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_201920_202526.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_201920_202425.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_pat_seen_pat_201920_202526.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_individual_contract_activity_201920_202526.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_imd_patients_seen_patient_location_201920_202627.zip` (queued for the scheduled big-file workflow)
-- `https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_activity_201920_202425.zip` (queued for the scheduled big-file workflow)
-- `https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_2of2_v1.zip` (queued for the scheduled big-file workflow)
-- `https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_1of2_v1.zip` (queued for the scheduled big-file workflow)
-- ... and 59 more in the JSON report
+Oversized files listed as gaps: 2
+- `https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip` (queued for the scheduled big-file workflow)
+- `https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv` (queued for the scheduled big-file workflow)

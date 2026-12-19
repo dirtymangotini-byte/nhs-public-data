@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_contract_location_dental_clinical_treatment_201920_202526.zip",
+  "fetched_at": "2026-12-19T00:52:16Z",
+  "sha256": "f0b75c8971118e9d5c44bd174f204a3fa02996f885b65cb7cad500b162d2ce1c",
+  "bytes": 34668536,
+  "published_sha256": "27a71f98b28848c5118e80c063122646b351420fc0eb574092b790dfd8b4fbc7",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 34668536 bytes and stays in the run cache"
+}

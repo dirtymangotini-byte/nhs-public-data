@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dental-official-statistics",
+  "period": "2019-20",
+  "url": "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/626c970d-5016-437f-b02b-311645eca03a/download/sdc_geo_dental_patients_seen_patient_location_201920_202627.csv",
+  "fetched_at": "2026-12-18T23:48:18Z",
+  "sha256": "4a13315aade1730ba71a17e641b7d1b31c378dcc756edfb09c85ecca3443d6c5",
+  "bytes": 844611860,
+  "published_sha256": "3ff65428285600e47082447a036724300b12fc6b0b9bd8725ad8d5fed68aec8d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 844611860 bytes and stays in the run cache"
+}

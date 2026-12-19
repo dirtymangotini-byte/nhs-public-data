@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_201920_202425.zip",
+  "fetched_at": "2026-12-19T00:09:09Z",
+  "sha256": "bd024b5e26181c916fc5cd1653355bcc4d7d95ef8d56d7e6132a6d2c22f0fd75",
+  "bytes": 29592727,
+  "published_sha256": "4e63b415812eeef76a4f5c57f8a2f939dc2450f67a4c8509a6efd81d9d4c593e",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 29592727 bytes and stays in the run cache"
+}

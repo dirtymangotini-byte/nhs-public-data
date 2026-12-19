@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "government-collections-criminal-court-statistics",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/685c0e7c4cd6b03168709838/transparency.zip",
+  "fetched_at": "2026-12-19T00:35:08Z",
+  "sha256": "d46ab96c2d2db62259b561d91e45626db5094a42b4e39756af0dbecb866ab9ef",
+  "bytes": 74148362,
+  "published_sha256": "11ae7518882ffc8be06a8267844e963e4bec66469e9b7e4e00787b04d71edbbf",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 74148362 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dataset-english-prescribing-dataset-epd-with-snomed-code",
+  "period": "2026-10",
+  "url": "https://opendata.nhsbsa.net/dataset/906115a6-4155-44be-8b81-f8e83cebfb84/resource/c43edecd-f549-400f-aaf7-a77e8d2f28eb/download/epd_snomed_202610.csv",
+  "fetched_at": "2026-12-19T02:25:52Z",
+  "sha256": "2ca3811ac676384b2793dcf2d9be1da12653cdae6e856314cd05975373173d4a",
+  "bytes": 7688694445,
+  "published_sha256": "bd51b00d6b1059d54e997023685bad64be4935ae8df9ecef10a55f26aee30899",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 7688694445 bytes and stays in the run cache"
+}

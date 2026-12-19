@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "adult-social-care-workforce-data-workforceintelligence-about-our-data-data-downloads-aspx",
+  "period": "2025-26",
+  "url": "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/Local-area-data-download-2025-26.xlsx",
+  "fetched_at": "2026-12-19T00:05:12Z",
+  "sha256": "b598a721c7b220e53bbe3ce92b4a360176d3b2d10aff04802fc7bdbde485e18c",
+  "bytes": 61275914,
+  "published_sha256": "6d0c104c878ba1bc20589a74df04a01d4a28e2a6ef94f8c48ddfc9dd763a3cb6",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 61275914 bytes and stays in the run cache"
+}
