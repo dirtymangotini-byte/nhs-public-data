@@ -181,7 +181,11 @@ def _state_sources(source_reports: list[dict[str, object]], datasets_by_key: dic
     return sources
 
 
-def _merge_changes(reports: list[dict[str, object]]) -> dict[str, object]:
+def _merge_changes(
+    reports: list[dict[str, object]],
+    state_datasets: dict[str, object] | None = None,
+    sources: list[dict[str, object]] | None = None,
+) -> dict[str, object]:
     merged: dict[str, object] = {
         "new_datasets": [],
         "disappeared_datasets": [],
@@ -202,6 +206,43 @@ def _merge_changes(reports: list[dict[str, object]]) -> dict[str, object]:
             for item in changes.get(key) or []:
                 if item not in current:
                     current.append(item)
+    # Split jobs compare their shard against the whole previous state, so a
+    # dataset owned by a sibling shard looks disappeared or regressed there.
+    # Keep only changes that still hold in the combined state.
+    datasets = state_datasets or {}
+    ok_sources = {
+        str(item.get("source"))
+        for item in (sources or [])
+        if isinstance(item, dict) and item.get("status") in ("ok", "unsourceable")
+    }
+    ok_keys = {
+        key
+        for key, value in datasets.items()
+        if isinstance(value, dict)
+        and value.get("status") == "ok"
+        and int(value.get("rows") or 0) > 0
+    }
+    disappeared = merged["disappeared_datasets"]
+    assert isinstance(disappeared, list)
+    merged["disappeared_datasets"] = [key for key in disappeared if key not in datasets]
+    superseded = merged["superseded_datasets"]
+    assert isinstance(superseded, list)
+    merged["superseded_datasets"] = [
+        item for item in superseded
+        if not (isinstance(item, dict) and item.get("dataset") in datasets)
+    ]
+    regressions = merged["regressions"]
+    assert isinstance(regressions, list)
+    merged["regressions"] = [
+        item for item in regressions
+        if not (
+            isinstance(item, dict)
+            and (
+                item.get("dataset") in ok_keys
+                or ("source" in item and str(item.get("source")) in ok_sources)
+            )
+        )
+    ]
     return merged
 
 
@@ -266,7 +307,7 @@ def _combine_base(
     report["raw_files"] = raw_files
     report["raw"] = raw_summary
     report["rows"] = rows
-    report["changes"] = _merge_changes(reports)
+    report["changes"] = _merge_changes(reports, state_datasets, sources)
     report["summary"] = _recompute_summary(report, datasets, raw_summary)
     # Keep source-specific summary fields from the main run that were overridden.
     report["summary"]["files_downloaded"] = sum(
