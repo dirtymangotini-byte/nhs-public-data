@@ -1,0 +1,12 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "",
+  "url": "https://assets.publishing.service.gov.uk/media/69775940276692606c013813/MRSA-monthly-table-2025-december.ods",
+  "fetched_at": "2026-12-19T21:03:33Z",
+  "sha256": "35e517c7db04071622b9d262f313731ff638e4322b964e210c0f479949d92d4b",
+  "bytes": 641700,
+  "kind": "original",
+  "note": "UKHSA HCAI monthly table extracted from GOV.UK publication asset",
+  "source_page": "https://www.gov.uk/government/statistics/mrsa-mssa-gram-negative-bacteraemia-and-cdi-monthly-data-2024-to-2025"
+}

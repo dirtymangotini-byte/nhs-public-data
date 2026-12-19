@@ -1,0 +1,12 @@
+{
+  "dataset": "Ambulance Systems Indicators (AmbSYS) time series",
+  "publisher": "NHS England",
+  "source_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/",
+  "source_url": "https://england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/AmbSYS-Time-Series-to-20261130-akrj6.xlsx",
+  "fetched_at": "2026-12-19T20:37:21.983950Z",
+  "sha256": "197ab2a3d663ba8ef6e3cff3301fa396d2887402982d6167a26616c025af5428",
+  "source_file_size_bytes": 3754009,
+  "extracted_file": "aqi_2025_26_provider_incidents.csv",
+  "extraction": "Raw worksheet rows for 2025-26 by ambulance trust; indicators A7 (all incidents) and A53 (convey to emergency department).",
+  "rows": 180
+}

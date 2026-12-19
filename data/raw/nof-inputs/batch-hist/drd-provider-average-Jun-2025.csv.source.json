@@ -1,0 +1,13 @@
+{
+  "dataset": "Discharge Ready Date monthly data",
+  "publisher": "NHS England",
+  "source_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/discharge-delays/discharge-ready-date/",
+  "source_url": "https://england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Discharge-Ready-Date-monthly-data-csv-June-2025-Revised.csv",
+  "reporting_month": "June 2025",
+  "fetched_at": "2026-12-19T20:22:45.485826Z",
+  "sha256": "471bf969b4edba7d20271bb2bbee679c40a3253635cfdb15cb08a22fd8a90d1a",
+  "source_file_size_bytes": 46891833,
+  "extracted_file": "drd-provider-average-Jun-2025.csv",
+  "extraction": "Rows with Data Type=Provider and Measure=\"Average days from Discharge Ready Date to date of discharge (inc 0 day delays)\" from the original revised monthly CSV.",
+  "rows": 126
+}
