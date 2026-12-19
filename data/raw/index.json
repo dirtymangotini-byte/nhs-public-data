@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:56:48Z",
+ "generated_at": "2026-12-19T10:08:56Z",
  "summary": {
   "raw_path": "data/raw",
   "raw_index_path": "data/raw/index.json",
@@ -15,7 +15,10 @@
    "sample_bytes": 32768,
    "sample_total_bytes": 12582912,
    "description": "Original files up to the full-file cap are committed unchanged. Larger files are committed as a prefix sample. Every raw file's source URL, fetch date and SHA-256 are in the manifest; the full copy stays in the run cache."
-  }
+  },
+  "stored_originals": 107,
+  "stored_original_bytes": 40598430426,
+  "storage_index_path": "data/bigfiles_storage.json"
  },
  "files": [
   {
@@ -87184,7 +87187,51 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "cfa3adf78c5bfea91dda431a5475f3047666b5ea03c4fb01bb413448b9b4d1d6",
-   "note": "size-capped sample of the first 32768 bytes; full original is 7489032449 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 7489032449 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0a672674f09b0f5bbf034bb0-part-000",
+    "parts": [
+     {
+      "name": "raw-0a672674f09b0f5bbf034bb0-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0a672674f09b0f5bbf034bb0-part-000",
+      "bytes": 1800000000,
+      "sha256": "4c5e7d32a290e9c08f5450d5e9d42fabe60f361ac2764575ad4eaa6d633eed4a"
+     },
+     {
+      "name": "raw-0a672674f09b0f5bbf034bb0-part-001",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0a672674f09b0f5bbf034bb0-part-001",
+      "bytes": 1800000000,
+      "sha256": "2d515ee43f77d3fdfb00d77360601c48f419f00625755c009365723172a23ccb"
+     },
+     {
+      "name": "raw-0a672674f09b0f5bbf034bb0-part-002",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0a672674f09b0f5bbf034bb0-part-002",
+      "bytes": 1800000000,
+      "sha256": "138c668606e27ecd925bf3a6129d1a5a2f02bbcf6651d772ba36d350384e92a1"
+     },
+     {
+      "name": "raw-0a672674f09b0f5bbf034bb0-part-003",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0a672674f09b0f5bbf034bb0-part-003",
+      "bytes": 1800000000,
+      "sha256": "79b7d73696f179a018423899ea29f475c1cfb4080345e5d1390450b172dcf373"
+     },
+     {
+      "name": "raw-0a672674f09b0f5bbf034bb0-part-004",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0a672674f09b0f5bbf034bb0-part-004",
+      "bytes": 289032449,
+      "sha256": "79a9e6d85c24d6d847f8409229a2128dbf3b03e5b874cc5a286019f1ccb387be"
+     }
+    ],
+    "sha256": "0a672674f09b0f5bbf034bb03346a6a95dfff31440491fa7a3fdabf3dfec7546",
+    "bytes": 7489032449
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2019-20/geo_patient_location_dental_clinical_treatment_ward_201920_202526.csv",
+   "full_original_available": true,
+   "dataset": "geo_patient_location_dental_clinical_treatment_ward_201920_202526",
+   "dataset_rows": 83052270
   },
   {
    "source": "fad-bigfiles",
@@ -87200,7 +87247,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "33aa665fdd37100285bb7aa2ef8d2be4147735d62d386feaaf634c5ea05b4db1",
-   "note": "size-capped sample of the first 32768 bytes; full original is 22290353 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 22290353 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4cc9ca1616c7dbb1f6418a60-part-000",
+    "parts": [
+     {
+      "name": "raw-4cc9ca1616c7dbb1f6418a60-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4cc9ca1616c7dbb1f6418a60-part-000",
+      "bytes": 22290353,
+      "sha256": "4cc9ca1616c7dbb1f6418a606c0d50ef0db71342699dfad8192f7be21f063b23"
+     }
+    ],
+    "sha256": "4cc9ca1616c7dbb1f6418a606c0d50ef0db71342699dfad8192f7be21f063b23",
+    "bytes": 22290353
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2002/Data_Tables_IndexofCancerSurvival_2002_2017_102..ods",
+   "full_original_available": true,
+   "dataset": "Data_Tables_IndexofCancerSurvival_2002_2017_102.",
+   "dataset_rows": 1640036
   },
   {
    "source": "fad-bigfiles",
@@ -87216,7 +87283,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "11b5b41525a8d7e4a15c30265a7bd1d0e78ea1e900a19ea5cf5bb17366f5c90b",
-   "note": "size-capped sample of the first 32768 bytes; full original is 67369237 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 67369237 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-3af9c835ac206f4a2e4a774a-part-000",
+    "parts": [
+     {
+      "name": "raw-3af9c835ac206f4a2e4a774a-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-3af9c835ac206f4a2e4a774a-part-000",
+      "bytes": 67369237,
+      "sha256": "3af9c835ac206f4a2e4a774a94c2e3f7c0216b595b5d72c5009689a8492f9ed7"
+     }
+    ],
+    "sha256": "3af9c835ac206f4a2e4a774a94c2e3f7c0216b595b5d72c5009689a8492f9ed7",
+    "bytes": 67369237
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2010/Housing-20Targets-2010-year-20migration.xlsx",
+   "full_original_available": true,
+   "dataset": "Housing%20Targets%2010-year%20migration",
+   "dataset_rows": 6369552
   },
   {
    "source": "fad-bigfiles",
@@ -87232,7 +87319,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "1f8bd5ff4ccf5a4788a459d1614e62984a1435c77fb9e8e4a295147f208fb6a9",
-   "note": "size-capped sample of the first 32768 bytes; full original is 359371775 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 359371775 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-84ffd8ac04b1eefae264b812-part-000",
+    "parts": [
+     {
+      "name": "raw-84ffd8ac04b1eefae264b812-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-84ffd8ac04b1eefae264b812-part-000",
+      "bytes": 359371775,
+      "sha256": "84ffd8ac04b1eefae264b8124d2d1cef6e6502c0a22b2178240116944ecef7f8"
+     }
+    ],
+    "sha256": "84ffd8ac04b1eefae264b8124d2d1cef6e6502c0a22b2178240116944ecef7f8",
+    "bytes": 359371775
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2016/pca_stp_snomed_2016.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2016",
+   "dataset_rows": 6858830
   },
   {
    "source": "fad-bigfiles",
@@ -87248,7 +87355,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "b8968a98a7275e270ab1408102f6e977494de591364bd420b7a111dfd3d666e7",
-   "note": "size-capped sample of the first 32768 bytes; full original is 337289879 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 337289879 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-597e2a42c0d75ad300f27c0f-part-000",
+    "parts": [
+     {
+      "name": "raw-597e2a42c0d75ad300f27c0f-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-597e2a42c0d75ad300f27c0f-part-000",
+      "bytes": 337289879,
+      "sha256": "597e2a42c0d75ad300f27c0f4e60db1d57a1fbb1beb333a93b4a5085235e4a5c"
+     }
+    ],
+    "sha256": "597e2a42c0d75ad300f27c0f4e60db1d57a1fbb1beb333a93b4a5085235e4a5c",
+    "bytes": 337289879
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2019/pca_stp_snomed_2019_2020.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2019_2020",
+   "dataset_rows": 6373304
   },
   {
    "source": "fad-bigfiles",
@@ -87264,7 +87391,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "4679adbb6c5240c59a7b6756e3ad26aa00e8e323179803738bbd9a6ce5fa8bd5",
-   "note": "size-capped sample of the first 32768 bytes; full original is 322955758 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 322955758 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5e14481f16ea0002c5e3788c-part-000",
+    "parts": [
+     {
+      "name": "raw-5e14481f16ea0002c5e3788c-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5e14481f16ea0002c5e3788c-part-000",
+      "bytes": 322955758,
+      "sha256": "5e14481f16ea0002c5e3788cc97beb73eadde56f161b1e2607064441c5a5b866"
+     }
+    ],
+    "sha256": "5e14481f16ea0002c5e3788cc97beb73eadde56f161b1e2607064441c5a5b866",
+    "bytes": 322955758
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2020/pca_stp_snomed_2020_2021.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2020_2021",
+   "dataset_rows": 6096664
   },
   {
    "source": "fad-bigfiles",
@@ -87280,7 +87427,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "79a43f444bcb316e04624b8dda838289c24dac6610ebcdb4cde856759fd0a9ff",
-   "note": "size-capped sample of the first 32768 bytes; full original is 34664339 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 34664339 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-769a76da61bd41f78059d129-part-000",
+    "parts": [
+     {
+      "name": "raw-769a76da61bd41f78059d129-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-769a76da61bd41f78059d129-part-000",
+      "bytes": 34664339,
+      "sha256": "769a76da61bd41f78059d129057ea6bf9d60471c8deb75f920ebcbd7e1a3cdd5"
+     }
+    ],
+    "sha256": "769a76da61bd41f78059d129057ea6bf9d60471c8deb75f920ebcbd7e1a3cdd5",
+    "bytes": 34664339
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2021-22/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2021-22.xlsx",
+   "full_original_available": true,
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2021-22",
+   "dataset_rows": 1768683
   },
   {
    "source": "fad-bigfiles",
@@ -87296,7 +87463,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "3998142e71fb6f678d3951e544615ff51f40035daece01e48038789be8fb025c",
-   "note": "size-capped sample of the first 32768 bytes; full original is 57425745 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 57425745 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-aa3b09538f4297f02814f58b-part-000",
+    "parts": [
+     {
+      "name": "raw-aa3b09538f4297f02814f58b-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-aa3b09538f4297f02814f58b-part-000",
+      "bytes": 57425745,
+      "sha256": "aa3b09538f4297f02814f58bb943d6b039a17f54ed2fbaff018d099b7080bffe"
+     }
+    ],
+    "sha256": "aa3b09538f4297f02814f58bb943d6b039a17f54ed2fbaff018d099b7080bffe",
+    "bytes": 57425745
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2022/2022_Identified_Capacity_10yr_central_fert_std.xlsx",
+   "full_original_available": true,
+   "dataset": "2022_Identified_Capacity_10yr_central_fert_std",
+   "dataset_rows": 6326832
   },
   {
    "source": "fad-bigfiles",
@@ -87312,7 +87499,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "7fe5ea0878403880065c56a8ca0250cd19da3657adf41a0bd35531fa0ce841b9",
-   "note": "size-capped sample of the first 32768 bytes; full original is 354483705 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 354483705 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d6ceb47f6f801ce97e597cef-part-000",
+    "parts": [
+     {
+      "name": "raw-d6ceb47f6f801ce97e597cef-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d6ceb47f6f801ce97e597cef-part-000",
+      "bytes": 354483705,
+      "sha256": "d6ceb47f6f801ce97e597cef05693355c75b30c0bb45306b67a9688a2d956b7d"
+     }
+    ],
+    "sha256": "d6ceb47f6f801ce97e597cef05693355c75b30c0bb45306b67a9688a2d956b7d",
+    "bytes": 354483705
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/pca_icb_snomed_2024_2025.csv",
+   "full_original_available": true,
+   "dataset": "PCA_ICB_SNOMED_2024_2025",
+   "dataset_rows": 6186384
   },
   {
    "source": "fad-bigfiles",
@@ -87328,7 +87535,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "284824439a4e4d597ab4f33b38c0cf7ceb1a6987dcdfaaa0548ef85b7dcde704",
-   "note": "size-capped sample of the first 32768 bytes; full original is 42387429 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 42387429 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c634d38511976c97132c74eb-part-000",
+    "parts": [
+     {
+      "name": "raw-c634d38511976c97132c74eb-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c634d38511976c97132c74eb-part-000",
+      "bytes": 42387429,
+      "sha256": "c634d38511976c97132c74eb7186ebcfc5ed8b1a7f11339f7a6bdba7784213bb"
+     }
+    ],
+    "sha256": "c634d38511976c97132c74eb7186ebcfc5ed8b1a7f11339f7a6bdba7784213bb",
+    "bytes": 42387429
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2025-26/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2025-26.xlsx",
+   "full_original_available": true,
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2025-26",
+   "dataset_rows": 1993199
   },
   {
    "source": "fad-bigfiles",
@@ -87344,7 +87571,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "b1af762c590c3828acddc4a926c8a34d1490a9cee5636d918eb805414c421030",
-   "note": "size-capped sample of the first 32768 bytes; full original is 73768392 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 73768392 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-eef958386c552465fcd26280-part-000",
+    "parts": [
+     {
+      "name": "raw-eef958386c552465fcd26280-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-eef958386c552465fcd26280-part-000",
+      "bytes": 73768392,
+      "sha256": "eef958386c552465fcd26280a4a44be7ea22895ac4390d89e086f2d2be7aaa3c"
+     }
+    ],
+    "sha256": "eef958386c552465fcd26280a4a44be7ea22895ac4390d89e086f2d2be7aaa3c",
+    "bytes": 73768392
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-18/BasicCompanyData-2026-12-18-part4_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-18-part4_7",
+   "dataset_rows": 7524246
   },
   {
    "source": "fad-bigfiles",
@@ -87360,7 +87607,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "f01e99aba967f66375363a21486dd8a41fa282894e0599021e3e849021d4c8e1",
-   "note": "size-capped sample of the first 32768 bytes; full original is 116125347 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 116125347 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c93a31f7c19c65ce1fdef7ca-part-000",
+    "parts": [
+     {
+      "name": "raw-c93a31f7c19c65ce1fdef7ca-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c93a31f7c19c65ce1fdef7ca-part-000",
+      "bytes": 116125347,
+      "sha256": "c93a31f7c19c65ce1fdef7caed636d534a37c1a50cd345f4d50aa6cd52454111"
+     }
+    ],
+    "sha256": "c93a31f7c19c65ce1fdef7caed636d534a37c1a50cd345f4d50aa6cd52454111",
+    "bytes": 116125347
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/dental_patients_seen_individual_contracts_201920_202627.zip",
+   "full_original_available": true,
+   "dataset": "dental_patients_seen_individual_contracts_201920_202627"
   },
   {
    "source": "fad-bigfiles",
@@ -87376,7 +87642,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "593744a9b569e99039cda9cf21dc6e3f38abe5894d3610154acdbe9bd181329d",
-   "note": "size-capped sample of the first 32768 bytes; full original is 30785986 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 30785986 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4e846df78b83baf6672426eb-part-000",
+    "parts": [
+     {
+      "name": "raw-4e846df78b83baf6672426eb-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4e846df78b83baf6672426eb-part-000",
+      "bytes": 30785986,
+      "sha256": "4e846df78b83baf6672426eb59455fe6256549fff4bda45a9e8d774cc469791a"
+     }
+    ],
+    "sha256": "4e846df78b83baf6672426eb59455fe6256549fff4bda45a9e8d774cc469791a",
+    "bytes": 30785986
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/jts0506.ods",
+   "full_original_available": true,
+   "dataset": "jts0506"
   },
   {
    "source": "fad-bigfiles",
@@ -87392,7 +87677,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "3c7db24d112f702b5eff53001288aaa02a065715291eabfa5fef55f2b0bcbba2",
-   "note": "size-capped sample of the first 32768 bytes; full original is 29144861 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 29144861 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b0dc4e2c3d58056e37ec071e-part-000",
+    "parts": [
+     {
+      "name": "raw-b0dc4e2c3d58056e37ec071e-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b0dc4e2c3d58056e37ec071e-part-000",
+      "bytes": 29144861,
+      "sha256": "b0dc4e2c3d58056e37ec071eca85a42767c7008fb818477fe3001ee53534a87d"
+     }
+    ],
+    "sha256": "b0dc4e2c3d58056e37ec071eca85a42767c7008fb818477fe3001ee53534a87d",
+    "bytes": 29144861
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/jts0507.ods",
+   "full_original_available": true,
+   "dataset": "jts0507"
   },
   {
    "source": "fad-bigfiles",
@@ -87408,7 +87712,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "ed299138ca2db16cb034ec91ab6cec0c68a907cdb6881b6be8ecd981ccdb241e",
-   "note": "size-capped sample of the first 32768 bytes; full original is 1732978348 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 1732978348 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b7d4fce1167c48fe4fc367fd-part-000",
+    "parts": [
+     {
+      "name": "raw-b7d4fce1167c48fe4fc367fd-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b7d4fce1167c48fe4fc367fd-part-000",
+      "bytes": 1732978348,
+      "sha256": "b7d4fce1167c48fe4fc367fdeda9f495849891cb3e8b89c7c70f166b2d1bcf1a"
+     }
+    ],
+    "sha256": "b7d4fce1167c48fe4fc367fdeda9f495849891cb3e8b89c7c70f166b2d1bcf1a",
+    "bytes": 1732978348
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/latest.zip",
+   "full_original_available": true,
+   "dataset": "latest",
+   "dataset_rows": 65587800
   },
   {
    "source": "fad-bigfiles",
@@ -87424,7 +87748,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "6814b93b320109a163ca9792181e2f4ab1b8008e4755c121507c30725631bb8f",
-   "note": "size-capped sample of the first 32768 bytes; full original is 350373382 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 350373382 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-9614e6f83ec69e9b1060a603-part-000",
+    "parts": [
+     {
+      "name": "raw-9614e6f83ec69e9b1060a603-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-9614e6f83ec69e9b1060a603-part-000",
+      "bytes": 350373382,
+      "sha256": "9614e6f83ec69e9b1060a6037915bf8b5d9cae0fdfd3d1d7a3b587f19e16f86d"
+     }
+    ],
+    "sha256": "9614e6f83ec69e9b1060a6037915bf8b5d9cae0fdfd3d1d7a3b587f19e16f86d",
+    "bytes": 350373382
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2015/pca_stp_snomed_2015.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2015",
+   "dataset_rows": 6685288
   },
   {
    "source": "fad-bigfiles",
@@ -87440,7 +87784,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "6eb459e53473b8331848160c1503df2f7daccff01bb46800a7dcd6977ac73382",
-   "note": "size-capped sample of the first 32768 bytes; full original is 357836621 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 357836621 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b40081199139a8d882e5859d-part-000",
+    "parts": [
+     {
+      "name": "raw-b40081199139a8d882e5859d-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b40081199139a8d882e5859d-part-000",
+      "bytes": 357836621,
+      "sha256": "b40081199139a8d882e5859db1c5e229648fa8c3e3f67a6860656238a5ba3ffb"
+     }
+    ],
+    "sha256": "b40081199139a8d882e5859db1c5e229648fa8c3e3f67a6860656238a5ba3ffb",
+    "bytes": 357836621
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2017/pca_stp_snomed_2017_2018.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2017_2018",
+   "dataset_rows": 6754023
   },
   {
    "source": "fad-bigfiles",
@@ -87456,7 +87820,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "b11160e17a4c27e69b6a39ecb362feacf3322eba1c532e3cdabe91e35cfc8a0d",
-   "note": "size-capped sample of the first 32768 bytes; full original is 502665580 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 502665580 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-1031df8826ece04c8dd5ca33-part-000",
+    "parts": [
+     {
+      "name": "raw-1031df8826ece04c8dd5ca33-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-1031df8826ece04c8dd5ca33-part-000",
+      "bytes": 502665580,
+      "sha256": "1031df8826ece04c8dd5ca331da564b8daf1b4486ea286fd77e67deb94afc964"
+     }
+    ],
+    "sha256": "1031df8826ece04c8dd5ca331da564b8daf1b4486ea286fd77e67deb94afc964",
+    "bytes": 502665580
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2019-20/geo_contract_location_dental_clinical_201920_202526.csv",
+   "full_original_available": true,
+   "dataset": "GEO_CONTRACT_LOCATION_DENTAL_CLINICAL_201920_202526",
+   "dataset_rows": 4978932
   },
   {
    "source": "fad-bigfiles",
@@ -87472,7 +87856,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "694a29741539ae707cd25fac431189ca07a02dd7f2224ea44fa761bfd5e63313",
-   "note": "size-capped sample of the first 32768 bytes; full original is 37799478 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 37799478 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-7a56668bad5b60a6c84e76b9-part-000",
+    "parts": [
+     {
+      "name": "raw-7a56668bad5b60a6c84e76b9-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-7a56668bad5b60a6c84e76b9-part-000",
+      "bytes": 37799478,
+      "sha256": "7a56668bad5b60a6c84e76b9a258789cdf80930855c6ac906334a68ba89de6b6"
+     }
+    ],
+    "sha256": "7a56668bad5b60a6c84e76b9a258789cdf80930855c6ac906334a68ba89de6b6",
+    "bytes": 37799478
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2022-23/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2022-23.xlsx",
+   "full_original_available": true,
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2022-23",
+   "dataset_rows": 1941385
   },
   {
    "source": "fad-bigfiles",
@@ -87488,7 +87892,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "f4d70f052daae3158cbd0955d3f1884672faed176ce22b5e67e2a877d6b9b062",
-   "note": "size-capped sample of the first 32768 bytes; full original is 334879495 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 334879495 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5b746c277f4373c45cf11996-part-000",
+    "parts": [
+     {
+      "name": "raw-5b746c277f4373c45cf11996-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5b746c277f4373c45cf11996-part-000",
+      "bytes": 334879495,
+      "sha256": "5b746c277f4373c45cf1199634e9db7a5c544a5d260ee2a86d89b8355d355b5c"
+     }
+    ],
+    "sha256": "5b746c277f4373c45cf1199634e9db7a5c544a5d260ee2a86d89b8355d355b5c",
+    "bytes": 334879495
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2023/pca_icb_snomed_2023.csv",
+   "full_original_available": true,
+   "dataset": "PCA_ICB_SNOMED_2023",
+   "dataset_rows": 6138480
   },
   {
    "source": "fad-bigfiles",
@@ -87504,7 +87928,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "c3b79baa19f2f298bcf776ddaae6ec3fe9a12833fc2a46b44531f6bc82c32066",
-   "note": "size-capped sample of the first 32768 bytes; full original is 1477676891 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 1477676891 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-a668d384f16e4a18baa4f015-part-000",
+    "parts": [
+     {
+      "name": "raw-a668d384f16e4a18baa4f015-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-a668d384f16e4a18baa4f015-part-000",
+      "bytes": 1477676891,
+      "sha256": "a668d384f16e4a18baa4f0150581bff9cdef14a0eddce93517357a9323d83ddd"
+     }
+    ],
+    "sha256": "a668d384f16e4a18baa4f0150581bff9cdef14a0eddce93517357a9323d83ddd",
+    "bytes": 1477676891
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_fertility_variants_msoa.zip",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_fertility_variants_msoa",
+   "dataset_rows": 724475742
   },
   {
    "source": "fad-bigfiles",
@@ -87520,7 +87964,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "baa440ac5e401365281175f07585a5c2074915c16b12d6e382d8c52ef92066ae",
-   "note": "size-capped sample of the first 32768 bytes; full original is 51225716 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 51225716 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-a1e5fd0cb6f4321712f65637-part-000",
+    "parts": [
+     {
+      "name": "raw-a1e5fd0cb6f4321712f65637-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-a1e5fd0cb6f4321712f65637-part-000",
+      "bytes": 51225716,
+      "sha256": "a1e5fd0cb6f4321712f656372600d43177de063fae2e99809824114a3ec788eb"
+     }
+    ],
+    "sha256": "a1e5fd0cb6f4321712f656372600d43177de063fae2e99809824114a3ec788eb",
+    "bytes": 51225716
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2025/2025_ICS_data_files_v1.zip",
+   "full_original_available": true,
+   "dataset": "2025_ICS_data_files_v1",
+   "dataset_rows": 6630298
   },
   {
    "source": "fad-bigfiles",
@@ -87536,7 +88000,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "6d0c104c878ba1bc20589a74df04a01d4a28e2a6ef94f8c48ddfc9dd763a3cb6",
-   "note": "size-capped sample of the first 32768 bytes; full original is 61275914 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 61275914 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b598a721c7b220e53bbe3ce9-part-000",
+    "parts": [
+     {
+      "name": "raw-b598a721c7b220e53bbe3ce9-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b598a721c7b220e53bbe3ce9-part-000",
+      "bytes": 61275914,
+      "sha256": "b598a721c7b220e53bbe3ce92b4a360176d3b2d10aff04802fc7bdbde485e18c"
+     }
+    ],
+    "sha256": "b598a721c7b220e53bbe3ce92b4a360176d3b2d10aff04802fc7bdbde485e18c",
+    "bytes": 61275914
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2025-26/Local-area-data-download-2025-26.xlsx",
+   "full_original_available": true,
+   "dataset": "Local-area-data-download-2025-26",
+   "dataset_rows": 1432272
   },
   {
    "source": "fad-bigfiles",
@@ -87552,7 +88036,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "89ca96325de23bd3dcb1924512e1cf00e25c5ee528ccdfd41d72a2adc1a33aea",
-   "note": "size-capped sample of the first 32768 bytes; full original is 73580232 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 73580232 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-3c082188deaf48e19c42e91e-part-000",
+    "parts": [
+     {
+      "name": "raw-3c082188deaf48e19c42e91e-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-3c082188deaf48e19c42e91e-part-000",
+      "bytes": 73580232,
+      "sha256": "3c082188deaf48e19c42e91eb4e2d53e0d5ec379e5bac4f85bf312f67727f560"
+     }
+    ],
+    "sha256": "3c082188deaf48e19c42e91eb4e2d53e0d5ec379e5bac4f85bf312f67727f560",
+    "bytes": 73580232
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-18/BasicCompanyData-2026-12-18-part6_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-18-part6_7",
+   "dataset_rows": 7504007
   },
   {
    "source": "fad-bigfiles",
@@ -87568,7 +88072,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "b1ce26ecaa0ffa741f64b8f7b4df3b85b6c00cc01b8bcf1a84eaa074b1a1658a",
-   "note": "size-capped sample of the first 32768 bytes; full original is 33825087 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 33825087 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c331b574b70db4fd6ec039d3-part-000",
+    "parts": [
+     {
+      "name": "raw-c331b574b70db4fd6ec039d3-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c331b574b70db4fd6ec039d3-part-000",
+      "bytes": 33825087,
+      "sha256": "c331b574b70db4fd6ec039d34d2a0aeb5433fa05edcd39f6e352b97c37c48f1f"
+     }
+    ],
+    "sha256": "c331b574b70db4fd6ec039d34d2a0aeb5433fa05edcd39f6e352b97c37c48f1f",
+    "bytes": 33825087
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/NCC_FY2025-26_Org_File1.zip",
+   "full_original_available": true,
+   "dataset": "NCC_FY2025-26_Org_File1"
   },
   {
    "source": "fad-bigfiles",
@@ -87584,7 +88107,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "c3886b374767399a9e60e1e341792044f465792b1bdf25e04039637b1097ba7b",
-   "note": "size-capped sample of the first 32768 bytes; full original is 21159481 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 21159481 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-80aba41f80fa211bd8acf3c3-part-000",
+    "parts": [
+     {
+      "name": "raw-80aba41f80fa211bd8acf3c3-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-80aba41f80fa211bd8acf3c3-part-000",
+      "bytes": 21159481,
+      "sha256": "80aba41f80fa211bd8acf3c3edb65c844221871ebca218f1c31eed2f455995e1"
+     }
+    ],
+    "sha256": "80aba41f80fa211bd8acf3c3edb65c844221871ebca218f1c31eed2f455995e1",
+    "bytes": 21159481
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/dental_activity_201920_202425.zip",
+   "full_original_available": true,
+   "dataset": "dental_activity_201920_202425",
+   "dataset_rows": 4350188
   },
   {
    "source": "fad-bigfiles",
@@ -87600,7 +88143,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "c486d8e2f61a509ac0b400abe83dc058a7c57df6a126a5af4766ee6f411c91bc",
-   "note": "size-capped sample of the first 32768 bytes; full original is 83546229 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 83546229 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-831e138889d67876dc0cdabf-part-000",
+    "parts": [
+     {
+      "name": "raw-831e138889d67876dc0cdabf-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-831e138889d67876dc0cdabf-part-000",
+      "bytes": 83546229,
+      "sha256": "831e138889d67876dc0cdabf77b25b1ccdfd08a4f9bdcb060e388224669bc881"
+     }
+    ],
+    "sha256": "831e138889d67876dc0cdabf77b25b1ccdfd08a4f9bdcb060e388224669bc881",
+    "bytes": 83546229
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/dental_patients_seen_201920_202425.zip",
+   "full_original_available": true,
+   "dataset": "dental_patients_seen_201920_202425"
   },
   {
    "source": "fad-bigfiles",
@@ -87616,7 +88178,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "c94876cea4ac5337de30046be1322229fffc71a45af1eeae8559c16405ac0f4b",
-   "note": "size-capped sample of the first 32768 bytes; full original is 24742095 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 24742095 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-66c79befb9c6deac7af74a6f-part-000",
+    "parts": [
+     {
+      "name": "raw-66c79befb9c6deac7af74a6f-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-66c79befb9c6deac7af74a6f-part-000",
+      "bytes": 24742095,
+      "sha256": "66c79befb9c6deac7af74a6f3bcc6920482d1a0ea6e5bb4729d72774b0a7ae16"
+     }
+    ],
+    "sha256": "66c79befb9c6deac7af74a6f3bcc6920482d1a0ea6e5bb4729d72774b0a7ae16",
+    "bytes": 24742095
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_dental_clinical_201920_202324.zip",
+   "full_original_available": true,
+   "dataset": "geo_dental_clinical_201920_202324",
+   "dataset_rows": 3133600
   },
   {
    "source": "fad-bigfiles",
@@ -87632,7 +88214,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "4e63b415812eeef76a4f5c57f8a2f939dc2450f67a4c8509a6efd81d9d4c593e",
-   "note": "size-capped sample of the first 32768 bytes; full original is 29592727 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 29592727 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-bd024b5e26181c916fc5cd16-part-000",
+    "parts": [
+     {
+      "name": "raw-bd024b5e26181c916fc5cd16-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-bd024b5e26181c916fc5cd16-part-000",
+      "bytes": 29592727,
+      "sha256": "bd024b5e26181c916fc5cd1653355bcc4d7d95ef8d56d7e6132a6d2c22f0fd75"
+     }
+    ],
+    "sha256": "bd024b5e26181c916fc5cd1653355bcc4d7d95ef8d56d7e6132a6d2c22f0fd75",
+    "bytes": 29592727
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_pat_dental_clinical_201920_202425.zip",
+   "full_original_available": true,
+   "dataset": "geo_pat_dental_clinical_201920_202425",
+   "dataset_rows": 4232130
   },
   {
    "source": "fad-bigfiles",
@@ -87648,7 +88250,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "56f5961fffb8cdd9eacf71246fab730093b62b257785e7c6be344173861d7fdf",
-   "note": "size-capped sample of the first 32768 bytes; full original is 156216587 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 156216587 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-f3ecbff7dcc1e436a855fff2-part-000",
+    "parts": [
+     {
+      "name": "raw-f3ecbff7dcc1e436a855fff2-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-f3ecbff7dcc1e436a855fff2-part-000",
+      "bytes": 156216587,
+      "sha256": "f3ecbff7dcc1e436a855fff2ae0f872c5f5d02c03b9a212d4943e39a1455a798"
+     }
+    ],
+    "sha256": "f3ecbff7dcc1e436a855fff2ae0f872c5f5d02c03b9a212d4943e39a1455a798",
+    "bytes": 156216587
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/timeliness_tool_Crown_Court.xlsx",
+   "full_original_available": true,
+   "dataset": "timeliness_tool_Crown_Court"
   },
   {
    "source": "fad-bigfiles",
@@ -87664,7 +88285,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "58a667aa9b61f3177df3a88396f0979bd6a8ab107e1cec967133ca18d05ddaaf",
-   "note": "size-capped sample of the first 32768 bytes; full original is 25821848 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 25821848 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-dd29bc5620c5da214f75356f-part-000",
+    "parts": [
+     {
+      "name": "raw-dd29bc5620c5da214f75356f-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-dd29bc5620c5da214f75356f-part-000",
+      "bytes": 25821848,
+      "sha256": "dd29bc5620c5da214f75356f6e34ff56257ce377864fa6f53b2e04c8104bc24d"
+     }
+    ],
+    "sha256": "dd29bc5620c5da214f75356f6e34ff56257ce377864fa6f53b2e04c8104bc24d",
+    "bytes": 25821848
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2009-2016/Detailed_local_authority_level_homelessness_figures_2009_to_2016.zip",
+   "full_original_available": true,
+   "dataset": "Detailed_local_authority_level_homelessness_figures_2009_to_2016",
+   "dataset_rows": 1262502
   },
   {
    "source": "fad-bigfiles",
@@ -87680,7 +88321,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "e7c84bd2cb2c09b32455b7ca5559845bf960dbfa44a86523f9fadfe3c434dc56",
-   "note": "size-capped sample of the first 32768 bytes; full original is 345696556 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 345696556 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-dd796a9012f5693166fbad1f-part-000",
+    "parts": [
+     {
+      "name": "raw-dd796a9012f5693166fbad1f-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-dd796a9012f5693166fbad1f-part-000",
+      "bytes": 345696556,
+      "sha256": "dd796a9012f5693166fbad1f6a106d5298f60c2eed7b3a45e5a16d9ca4b8430e"
+     }
+    ],
+    "sha256": "dd796a9012f5693166fbad1f6a106d5298f60c2eed7b3a45e5a16d9ca4b8430e",
+    "bytes": 345696556
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2014/pca_stp_snomed_2014_2015.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2014_2015",
+   "dataset_rows": 6510632
   },
   {
    "source": "fad-bigfiles",
@@ -87696,7 +88357,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "f6ec607d58214325cc3adcca803e9a5346c225c762ffd2fcd18456bb9b964be6",
-   "note": "size-capped sample of the first 32768 bytes; full original is 355860020 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 355860020 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-32969de5a421ce01e78a8cfd-part-000",
+    "parts": [
+     {
+      "name": "raw-32969de5a421ce01e78a8cfd-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-32969de5a421ce01e78a8cfd-part-000",
+      "bytes": 355860020,
+      "sha256": "32969de5a421ce01e78a8cfd3dd73d668c5d724c5b1bf8c061693688471c9d04"
+     }
+    ],
+    "sha256": "32969de5a421ce01e78a8cfd3dd73d668c5d724c5b1bf8c061693688471c9d04",
+    "bytes": 355860020
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2017/pca_stp_snomed_2017.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2017",
+   "dataset_rows": 6802038
   },
   {
    "source": "fad-bigfiles",
@@ -87712,7 +88393,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "f7b5539069e40377250dc6c52e281a738e503e698b7f47b025e543845d9bf434",
-   "note": "size-capped sample of the first 32768 bytes; full original is 511349430 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 511349430 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-edb623e1ffa6c19d5b16f8cc-part-000",
+    "parts": [
+     {
+      "name": "raw-edb623e1ffa6c19d5b16f8cc-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-edb623e1ffa6c19d5b16f8cc-part-000",
+      "bytes": 511349430,
+      "sha256": "edb623e1ffa6c19d5b16f8cc28c45e9b32040c72fa3bf21a70833e10454c4563"
+     }
+    ],
+    "sha256": "edb623e1ffa6c19d5b16f8cc28c45e9b32040c72fa3bf21a70833e10454c4563",
+    "bytes": 511349430
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2019-20/geo_patient_location_dental_clinical_201920_202526.csv",
+   "full_original_available": true,
+   "dataset": "GEO_PATIENT_LOCATION_DENTAL_CLINICAL_201920_202526",
+   "dataset_rows": 5074356
   },
   {
    "source": "fad-bigfiles",
@@ -87728,7 +88429,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "ba9efed611560fc2136667040a5bab125eb54ccfab77f96859c6306fc2e8ccca",
-   "note": "size-capped sample of the first 32768 bytes; full original is 57421789 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 57421789 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-01993928c342dcd0fa86390f-part-000",
+    "parts": [
+     {
+      "name": "raw-01993928c342dcd0fa86390f-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-01993928c342dcd0fa86390f-part-000",
+      "bytes": 57421789,
+      "sha256": "01993928c342dcd0fa86390f156fa8c8ff7483aef394eb09ed2efcf759c5a7ab"
+     }
+    ],
+    "sha256": "01993928c342dcd0fa86390f156fa8c8ff7483aef394eb09ed2efcf759c5a7ab",
+    "bytes": 57421789
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2022/2022_Identified_Capacity_5yr_low_fert_std.xlsx",
+   "full_original_available": true,
+   "dataset": "2022_Identified_Capacity_5yr_low_fert_std",
+   "dataset_rows": 6326832
   },
   {
    "source": "fad-bigfiles",
@@ -87744,7 +88465,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "6166438b0d05dbff244478e8057efd18a9655c76e00ceef91d7110df78dcf548",
-   "note": "size-capped sample of the first 32768 bytes; full original is 328738411 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 328738411 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e934b204c6333d071e2743b7-part-000",
+    "parts": [
+     {
+      "name": "raw-e934b204c6333d071e2743b7-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e934b204c6333d071e2743b7-part-000",
+      "bytes": 328738411,
+      "sha256": "e934b204c6333d071e2743b784d274db009647aa66d0381b82c30eb21f82d8ca"
+     }
+    ],
+    "sha256": "e934b204c6333d071e2743b784d274db009647aa66d0381b82c30eb21f82d8ca",
+    "bytes": 328738411
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2022/pca_icb_snomed_2022.csv",
+   "full_original_available": true,
+   "dataset": "PCA_ICB_SNOMED_2022",
+   "dataset_rows": 6046104
   },
   {
    "source": "fad-bigfiles",
@@ -87760,7 +88501,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "c71a31babb54c379ee22e12a67ed8c6eb46b9e34a2446acd68a101a95599aa17",
-   "note": "size-capped sample of the first 32768 bytes; full original is 1072550489 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 1072550489 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d05d70a8160cfdf7bf5b2c9e-part-000",
+    "parts": [
+     {
+      "name": "raw-d05d70a8160cfdf7bf5b2c9e-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d05d70a8160cfdf7bf5b2c9e-part-000",
+      "bytes": 1072550489,
+      "sha256": "d05d70a8160cfdf7bf5b2c9e9ffe99e34995967d308bceb58101246f9c16608c"
+     }
+    ],
+    "sha256": "d05d70a8160cfdf7bf5b2c9e9ffe99e34995967d308bceb58101246f9c16608c",
+    "bytes": 1072550489
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_development_variants_msoa.zip",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_development_variants_msoa",
+   "dataset_rows": 525104345
   },
   {
    "source": "fad-bigfiles",
@@ -87776,7 +88537,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "8b2a2b24ced0bfd6ca7372b159508f614510ebfd95c5999e35e7fb99266ee3a0",
-   "note": "size-capped sample of the first 32768 bytes; full original is 24111273 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 24111273 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-bcf61aeaebb4a7679aa4b15a-part-000",
+    "parts": [
+     {
+      "name": "raw-bcf61aeaebb4a7679aa4b15a-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-bcf61aeaebb4a7679aa4b15a-part-000",
+      "bytes": 24111273,
+      "sha256": "bcf61aeaebb4a7679aa4b15a35c5c042b605084c6fb23d8d45d368abdde1c743"
+     }
+    ],
+    "sha256": "bcf61aeaebb4a7679aa4b15a35c5c042b605084c6fb23d8d45d368abdde1c743",
+    "bytes": 24111273
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_high_msoa.xlsx",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_high_msoa",
+   "dataset_rows": 3858607
   },
   {
    "source": "fad-bigfiles",
@@ -87792,7 +88573,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "803c7b4bd13adf36aeb88ac632def7171af17d2a65ed6677be0a2a9ffe1015e9",
-   "note": "size-capped sample of the first 32768 bytes; full original is 72427162 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 72427162 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b794ab5453a5a76c54405f8b-part-000",
+    "parts": [
+     {
+      "name": "raw-b794ab5453a5a76c54405f8b-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b794ab5453a5a76c54405f8b-part-000",
+      "bytes": 72427162,
+      "sha256": "b794ab5453a5a76c54405f8bc8ca5be99223e8b4164b9405a4950beed176eabd"
+     }
+    ],
+    "sha256": "b794ab5453a5a76c54405f8bc8ca5be99223e8b4164b9405a4950beed176eabd",
+    "bytes": 72427162
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2025/2025_Local_breakdowns_1of2_v1.zip",
+   "full_original_available": true,
+   "dataset": "2025_Local_breakdowns_1of2_v1",
+   "dataset_rows": 11628602
   },
   {
    "source": "fad-bigfiles",
@@ -87808,7 +88609,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "e3b0620b347b4d9c770680afedf37773872c3029afbd02b3c20bcb7ff31f71e5",
-   "note": "size-capped sample of the first 32768 bytes; full original is 492893979 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 492893979 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-51fb5b9dd99c89a046c17704-part-000",
+    "parts": [
+     {
+      "name": "raw-51fb5b9dd99c89a046c17704-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-51fb5b9dd99c89a046c17704-part-000",
+      "bytes": 492893979,
+      "sha256": "51fb5b9dd99c89a046c177042a8218e6e3494fbb88b5ab2b001e8ef4d13e7e59"
+     }
+    ],
+    "sha256": "51fb5b9dd99c89a046c177042a8218e6e3494fbb88b5ab2b001e8ef4d13e7e59",
+    "bytes": 492893979
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-18/BasicCompanyDataAsOneFile-2026-12-18.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-18",
+   "dataset_rows": 50342064
   },
   {
    "source": "fad-bigfiles",
@@ -87824,7 +88645,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "28f678e9c08c94bffbabe60465c924d6718994e0ed3b2c6d1fb867ce7d5b6a67",
-   "note": "size-capped sample of the first 32768 bytes; full original is 32154917 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 32154917 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-34b0dbf1b0ac7214005b8fcd-part-000",
+    "parts": [
+     {
+      "name": "raw-34b0dbf1b0ac7214005b8fcd-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-34b0dbf1b0ac7214005b8fcd-part-000",
+      "bytes": 32154917,
+      "sha256": "34b0dbf1b0ac7214005b8fcda770ef8a12fc260d6c3a796b6d3a07ffbb5d48ea"
+     }
+    ],
+    "sha256": "34b0dbf1b0ac7214005b8fcda770ef8a12fc260d6c3a796b6d3a07ffbb5d48ea",
+    "bytes": 32154917
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/NCC_FY2025-26_Org_File2.zip",
+   "full_original_available": true,
+   "dataset": "NCC_FY2025-26_Org_File2"
   },
   {
    "source": "fad-bigfiles",
@@ -87840,7 +88680,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "03bc98752a67d2abf811fcc165be0b3c338b84f1f1b6439bd4f7ebb4868ba5b5",
-   "note": "size-capped sample of the first 32768 bytes; full original is 113536403 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 113536403 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-65be931c8f4bdf26387ac3c2-part-000",
+    "parts": [
+     {
+      "name": "raw-65be931c8f4bdf26387ac3c2-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-65be931c8f4bdf26387ac3c2-part-000",
+      "bytes": 113536403,
+      "sha256": "65be931c8f4bdf26387ac3c2e6276181c1691eabce651529d1d16a3e631a0121"
+     }
+    ],
+    "sha256": "65be931c8f4bdf26387ac3c2e6276181c1691eabce651529d1d16a3e631a0121",
+    "bytes": 113536403
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/dental_pat_seen_pat_201920_202526.zip",
+   "full_original_available": true,
+   "dataset": "dental_pat_seen_pat_201920_202526"
   },
   {
    "source": "fad-bigfiles",
@@ -87856,7 +88715,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "27a71f98b28848c5118e80c063122646b351420fc0eb574092b790dfd8b4fbc7",
-   "note": "size-capped sample of the first 32768 bytes; full original is 34668536 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 34668536 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-f0b75c8971118e9d5c44bd17-part-000",
+    "parts": [
+     {
+      "name": "raw-f0b75c8971118e9d5c44bd17-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-f0b75c8971118e9d5c44bd17-part-000",
+      "bytes": 34668536,
+      "sha256": "f0b75c8971118e9d5c44bd174f204a3fa02996f885b65cb7cad500b162d2ce1c"
+     }
+    ],
+    "sha256": "f0b75c8971118e9d5c44bd174f204a3fa02996f885b65cb7cad500b162d2ce1c",
+    "bytes": 34668536
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_contract_location_dental_clinical_treatment_201920_202526.zip",
+   "full_original_available": true,
+   "dataset": "geo_contract_location_dental_clinical_treatment_201920_202526",
+   "dataset_rows": 4978932
   },
   {
    "source": "fad-bigfiles",
@@ -87872,7 +88751,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "5e0ace3345503dad56cb837bb6bce2ac0edfe68d1731f9135cd744dc09fdd725",
-   "note": "size-capped sample of the first 32768 bytes; full original is 39239668 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 39239668 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5af78c07eb42602756fecd31-part-000",
+    "parts": [
+     {
+      "name": "raw-5af78c07eb42602756fecd31-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5af78c07eb42602756fecd31-part-000",
+      "bytes": 39239668,
+      "sha256": "5af78c07eb42602756fecd31b97a4114b6785e29961d518b204960771191b3f8"
+     }
+    ],
+    "sha256": "5af78c07eb42602756fecd31b97a4114b6785e29961d518b204960771191b3f8",
+    "bytes": 39239668
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/jts0508.ods",
+   "full_original_available": true,
+   "dataset": "jts0508"
   },
   {
    "source": "fad-bigfiles",
@@ -87888,7 +88786,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "11ae7518882ffc8be06a8267844e963e4bec66469e9b7e4e00787b04d71edbbf",
-   "note": "size-capped sample of the first 32768 bytes; full original is 74148362 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 74148362 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d46ab96c2d2db62259b561d9-part-000",
+    "parts": [
+     {
+      "name": "raw-d46ab96c2d2db62259b561d9-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d46ab96c2d2db62259b561d9-part-000",
+      "bytes": 74148362,
+      "sha256": "d46ab96c2d2db62259b561d91e45626db5094a42b4e39756af0dbecb866ab9ef"
+     }
+    ],
+    "sha256": "d46ab96c2d2db62259b561d91e45626db5094a42b4e39756af0dbecb866ab9ef",
+    "bytes": 74148362
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/transparency.zip",
+   "full_original_available": true,
+   "dataset": "transparency",
+   "dataset_rows": 24615068
   },
   {
    "source": "fad-bigfiles",
@@ -87904,7 +88822,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "9abb06b7164acb9d748ccb8351e11d9aee31ddfcfbafc2d6592662785038c9d5",
-   "note": "size-capped sample of the first 32768 bytes; full original is 67342162 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 67342162 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e3b9df91277702208e5146d5-part-000",
+    "parts": [
+     {
+      "name": "raw-e3b9df91277702208e5146d5-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e3b9df91277702208e5146d5-part-000",
+      "bytes": 67342162,
+      "sha256": "e3b9df91277702208e5146d53110ffef8bf869bb1f58418d708131abfa81cb3a"
+     }
+    ],
+    "sha256": "e3b9df91277702208e5146d53110ffef8bf869bb1f58418d708131abfa81cb3a",
+    "bytes": 67342162
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2010/Identified-20Capacity-2010-year-20migration.xlsx",
+   "full_original_available": true,
+   "dataset": "Identified%20Capacity%2010-year%20migration",
+   "dataset_rows": 6369552
   },
   {
    "source": "fad-bigfiles",
@@ -87920,7 +88858,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "d02085a6b1b0989031ea81f3cf18e22851ac8db4cfca22eb1cd09e8e042512c3",
-   "note": "size-capped sample of the first 32768 bytes; full original is 357195185 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 357195185 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-1ee81eaaca8cda3eb880fe29-part-000",
+    "parts": [
+     {
+      "name": "raw-1ee81eaaca8cda3eb880fe29-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-1ee81eaaca8cda3eb880fe29-part-000",
+      "bytes": 357195185,
+      "sha256": "1ee81eaaca8cda3eb880fe29d740772d2f02579b2ffae2c0dfe7910553261e3a"
+     }
+    ],
+    "sha256": "1ee81eaaca8cda3eb880fe29d740772d2f02579b2ffae2c0dfe7910553261e3a",
+    "bytes": 357195185
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2015/pca_stp_snomed_2015_2016.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2015_2016",
+   "dataset_rows": 6728224
   },
   {
    "source": "fad-bigfiles",
@@ -87936,7 +88894,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "fedc186c43a3a72226ba20b94194629c904905a4a8fded08d76916508d0d2088",
-   "note": "size-capped sample of the first 32768 bytes; full original is 333865214 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 333865214 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2c210e2cf20ffa7c25cb7d9b-part-000",
+    "parts": [
+     {
+      "name": "raw-2c210e2cf20ffa7c25cb7d9b-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2c210e2cf20ffa7c25cb7d9b-part-000",
+      "bytes": 333865214,
+      "sha256": "2c210e2cf20ffa7c25cb7d9bca3d328c5bcd9bf5833ad064b397fe73a64764c5"
+     }
+    ],
+    "sha256": "2c210e2cf20ffa7c25cb7d9bca3d328c5bcd9bf5833ad064b397fe73a64764c5",
+    "bytes": 333865214
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2022/pca_icb_snomed_2022_2023.csv",
+   "full_original_available": true,
+   "dataset": "PCA_ICB_SNOMED_2022_2023",
+   "dataset_rows": 6059176
   },
   {
    "source": "fad-bigfiles",
@@ -87952,7 +88930,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "cda1c29eb9da6f9649130ad3f7b9d7936be4aa8a1b9b1ff2cd48b57cdb058796",
-   "note": "size-capped sample of the first 32768 bytes; full original is 21279680 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 21279680 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-1d5c8e30e64e598a0ca83a55-part-000",
+    "parts": [
+     {
+      "name": "raw-1d5c8e30e64e598a0ca83a55-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-1d5c8e30e64e598a0ca83a55-part-000",
+      "bytes": 21279680,
+      "sha256": "1d5c8e30e64e598a0ca83a55c803aab19583ff812e803e663dd9407cdce751fd"
+     }
+    ],
+    "sha256": "1d5c8e30e64e598a0ca83a55c803aab19583ff812e803e663dd9407cdce751fd",
+    "bytes": 21279680
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2022-23/TAC-data-published-in-NHS-trusts-accounts-for-2022-23.xlsx",
+   "full_original_available": true,
+   "dataset": "TAC-data-published-in-NHS-trusts-accounts-for-2022-23",
+   "dataset_rows": 929711
   },
   {
    "source": "fad-bigfiles",
@@ -87968,7 +88966,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "86a500a6dd97e7c6ce63c4c0e98e43a5e1abbfa04dbcc6e500cc2812df9f2446",
-   "note": "size-capped sample of the first 32768 bytes; full original is 39342750 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 39342750 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-358657e90e3e216d3d3cc4cf-part-000",
+    "parts": [
+     {
+      "name": "raw-358657e90e3e216d3d3cc4cf-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-358657e90e3e216d3d3cc4cf-part-000",
+      "bytes": 39342750,
+      "sha256": "358657e90e3e216d3d3cc4cf634a351ce24228460ac6cf8aa19ab6731e8b159c"
+     }
+    ],
+    "sha256": "358657e90e3e216d3d3cc4cf634a351ce24228460ac6cf8aa19ab6731e8b159c",
+    "bytes": 39342750
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2023-24/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2023-24.xlsx",
+   "full_original_available": true,
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2023-24",
+   "dataset_rows": 2012301
   },
   {
    "source": "fad-bigfiles",
@@ -87984,7 +89002,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "cc0753c739e7cae0df210adafd2aa0ca64e0f1a8f1a57b238befcc446e013faa",
-   "note": "size-capped sample of the first 32768 bytes; full original is 1068090196 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 1068090196 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-fb736eeba7e52500c0579c88-part-000",
+    "parts": [
+     {
+      "name": "raw-fb736eeba7e52500c0579c88-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-fb736eeba7e52500c0579c88-part-000",
+      "bytes": 1068090196,
+      "sha256": "fb736eeba7e52500c0579c8820f49ea476496a5cf6ce6d2da715236965f2fea7"
+     }
+    ],
+    "sha256": "fb736eeba7e52500c0579c8820f49ea476496a5cf6ce6d2da715236965f2fea7",
+    "bytes": 1068090196
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_migration_variants_msoa.zip",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_migration_variants_msoa",
+   "dataset_rows": 524086141
   },
   {
    "source": "fad-bigfiles",
@@ -88000,7 +89038,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "96870f51de02eeeb77592940c736e8a0528b9eb30cffe815487afb05a12f2783",
-   "note": "size-capped sample of the first 32768 bytes; full original is 347774299 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 347774299 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5db715eb37ee95c69c9f11bb-part-000",
+    "parts": [
+     {
+      "name": "raw-5db715eb37ee95c69c9f11bb-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5db715eb37ee95c69c9f11bb-part-000",
+      "bytes": 347774299,
+      "sha256": "5db715eb37ee95c69c9f11bb01fa3c49b1b126959d07be775b57efb510914aec"
+     }
+    ],
+    "sha256": "5db715eb37ee95c69c9f11bb01fa3c49b1b126959d07be775b57efb510914aec",
+    "bytes": 347774299
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2025/pca_icb_snomed_2025.csv",
+   "full_original_available": true,
+   "dataset": "PCA_ICB_SNOMED_2025",
+   "dataset_rows": 6130152
   },
   {
    "source": "fad-bigfiles",
@@ -88016,7 +89074,51 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "bd51b00d6b1059d54e997023685bad64be4935ae8df9ecef10a55f26aee30899",
-   "note": "size-capped sample of the first 32768 bytes; full original is 7688694445 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 7688694445 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2ca3811ac676384b2793dcf2-part-000",
+    "parts": [
+     {
+      "name": "raw-2ca3811ac676384b2793dcf2-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2ca3811ac676384b2793dcf2-part-000",
+      "bytes": 1800000000,
+      "sha256": "6e43ad51fe85b823a5aaf160554204a246c940c87e8856cfc03a50851abcdf89"
+     },
+     {
+      "name": "raw-2ca3811ac676384b2793dcf2-part-001",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2ca3811ac676384b2793dcf2-part-001",
+      "bytes": 1800000000,
+      "sha256": "e2b2394ca39799011838e610b5f687a97b1688dea1a85a0ab2e55046d16a16f8"
+     },
+     {
+      "name": "raw-2ca3811ac676384b2793dcf2-part-002",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2ca3811ac676384b2793dcf2-part-002",
+      "bytes": 1800000000,
+      "sha256": "c7f31eebc8546f49e7114da03a94edcd253976f3fdc68a0e84d79f8787c653e2"
+     },
+     {
+      "name": "raw-2ca3811ac676384b2793dcf2-part-003",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2ca3811ac676384b2793dcf2-part-003",
+      "bytes": 1800000000,
+      "sha256": "20a868b4c8c5f3d85a2df88d6b329a208cfa318876f397cc170cb1bc4230c77b"
+     },
+     {
+      "name": "raw-2ca3811ac676384b2793dcf2-part-004",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2ca3811ac676384b2793dcf2-part-004",
+      "bytes": 488694445,
+      "sha256": "60d1db4168a5d0bfcb4067553ff3c3e5a79e725c35a2ac692c8617c117ecbae0"
+     }
+    ],
+    "sha256": "2ca3811ac676384b2793dcf2d9be1da12653cdae6e856314cd05975373173d4a",
+    "bytes": 7688694445
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-10/epd_snomed_202610.csv",
+   "full_original_available": true,
+   "dataset": "EPD_SNOMED_202610",
+   "dataset_rows": 110179602
   },
   {
    "source": "fad-bigfiles",
@@ -88032,7 +89134,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "1d9d0ad58fda3761e81fe4adb5321919bb65f5c29697d5fae7fe0a81b7174a39",
-   "note": "size-capped sample of the first 32768 bytes; full original is 73733344 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 73733344 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-f2f309d676b0cdf526ef2f96-part-000",
+    "parts": [
+     {
+      "name": "raw-f2f309d676b0cdf526ef2f96-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-f2f309d676b0cdf526ef2f96-part-000",
+      "bytes": 73733344,
+      "sha256": "f2f309d676b0cdf526ef2f9635a6ffe0a0450979b13cf6a8aa8e7bb19edd74a7"
+     }
+    ],
+    "sha256": "f2f309d676b0cdf526ef2f9635a6ffe0a0450979b13cf6a8aa8e7bb19edd74a7",
+    "bytes": 73733344
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-18/BasicCompanyData-2026-12-18-part2_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-18-part2_7",
+   "dataset_rows": 7510759
   },
   {
    "source": "fad-bigfiles",
@@ -88048,7 +89170,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "003448f09b222958a1dc7e217b940a80152241466fc4e319fb821356e355f62f",
-   "note": "size-capped sample of the first 32768 bytes; full original is 131476065 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 131476065 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4e095792ac59242f827b2e66-part-000",
+    "parts": [
+     {
+      "name": "raw-4e095792ac59242f827b2e66-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4e095792ac59242f827b2e66-part-000",
+      "bytes": 131476065,
+      "sha256": "4e095792ac59242f827b2e662f5faac2065ecc733f5a5276bb1ae77074fd8178"
+     }
+    ],
+    "sha256": "4e095792ac59242f827b2e662f5faac2065ecc733f5a5276bb1ae77074fd8178",
+    "bytes": 131476065
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/dental_patients_seen_patient_location_201920_202627.zip",
+   "full_original_available": true,
+   "dataset": "dental_patients_seen_patient_location_201920_202627"
   },
   {
    "source": "fad-bigfiles",
@@ -88064,7 +89205,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "89b785914180310d5ebd50d398da6027cee7a1875972ad150beb333ce9caa6e3",
-   "note": "size-capped sample of the first 32768 bytes; full original is 341633810 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 341633810 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-fc958b8aa3c812bb29134966-part-000",
+    "parts": [
+     {
+      "name": "raw-fc958b8aa3c812bb29134966-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-fc958b8aa3c812bb29134966-part-000",
+      "bytes": 341633810,
+      "sha256": "fc958b8aa3c812bb291349669e8367e07f1e1b3ebcd8ee17149fae511857d5c1"
+     }
+    ],
+    "sha256": "fc958b8aa3c812bb291349669e8367e07f1e1b3ebcd8ee17149fae511857d5c1",
+    "bytes": 341633810
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/ees-ab86a50f-6c96-46f2-853f-74dd2196fc1a.zip",
+   "full_original_available": true,
+   "dataset": "special-educational-needs-in-england"
   },
   {
    "source": "fad-bigfiles",
@@ -88080,7 +89240,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "77d5d65f7d8b467c6ec864661d3999950b7ee9752c65c5f7bbc112ae9a1e1981",
-   "note": "size-capped sample of the first 32768 bytes; full original is 28644150 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 28644150 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-31a3bca418b50abe0cd15cef-part-000",
+    "parts": [
+     {
+      "name": "raw-31a3bca418b50abe0cd15cef-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-31a3bca418b50abe0cd15cef-part-000",
+      "bytes": 28644150,
+      "sha256": "31a3bca418b50abe0cd15cefcdde9f55466cf630bd371ac418a1937ac2697bce"
+     }
+    ],
+    "sha256": "31a3bca418b50abe0cd15cefcdde9f55466cf630bd371ac418a1937ac2697bce",
+    "bytes": 28644150
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_cont_dental_clinical_201920_202425.zip",
+   "full_original_available": true,
+   "dataset": "geo_cont_dental_clinical_201920_202425",
+   "dataset_rows": 4122888
   },
   {
    "source": "fad-bigfiles",
@@ -88096,7 +89276,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "a29a2ba944afa99106297f4b36ede22e6b9fffc435ae729d5583cef0bf39b096",
-   "note": "size-capped sample of the first 32768 bytes; full original is 451786629 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 451786629 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-a53f980bd8e2fb7acb2e31b8-part-000",
+    "parts": [
+     {
+      "name": "raw-a53f980bd8e2fb7acb2e31b8-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-a53f980bd8e2fb7acb2e31b8-part-000",
+      "bytes": 451786629,
+      "sha256": "a53f980bd8e2fb7acb2e31b8da356988c3b40638b471a0f43f80372d34493130"
+     }
+    ],
+    "sha256": "a53f980bd8e2fb7acb2e31b8da356988c3b40638b471a0f43f80372d34493130",
+    "bytes": 451786629
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_pat_dental_clinical_ward_201920_202425.zip",
+   "full_original_available": true,
+   "dataset": "geo_pat_dental_clinical_ward_201920_202425",
+   "dataset_rows": 69932478
   },
   {
    "source": "fad-bigfiles",
@@ -88112,7 +89312,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "61f6d60ccbcc37061d0e129f50898bec7f02389987e213cce08be859470e1c94",
-   "note": "size-capped sample of the first 32768 bytes; full original is 35493285 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 35493285 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ae32507a9807af0910d54bc6-part-000",
+    "parts": [
+     {
+      "name": "raw-ae32507a9807af0910d54bc6-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ae32507a9807af0910d54bc6-part-000",
+      "bytes": 35493285,
+      "sha256": "ae32507a9807af0910d54bc6a7b458717881a46867b0b06bdcf202b433bfa135"
+     }
+    ],
+    "sha256": "ae32507a9807af0910d54bc6a7b458717881a46867b0b06bdcf202b433bfa135",
+    "bytes": 35493285
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_patient_location_dental_clinical_treatment_201920_202526.zip",
+   "full_original_available": true,
+   "dataset": "geo_patient_location_dental_clinical_treatment_201920_202526",
+   "dataset_rows": 5074356
   },
   {
    "source": "fad-bigfiles",
@@ -88128,7 +89348,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "ca5caf7c6831cbc06fbac79d2cef19b16dcb22deae6a6762c0d0ca1079b3762f",
-   "note": "size-capped sample of the first 32768 bytes; full original is 536940057 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 536940057 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-af91e2f485fba2bcda983718-part-000",
+    "parts": [
+     {
+      "name": "raw-af91e2f485fba2bcda983718-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-af91e2f485fba2bcda983718-part-000",
+      "bytes": 536940057,
+      "sha256": "af91e2f485fba2bcda983718c5478f4ca158f1b4dbd5b4b79267409c7cb8eae3"
+     }
+    ],
+    "sha256": "af91e2f485fba2bcda983718c5478f4ca158f1b4dbd5b4b79267409c7cb8eae3",
+    "bytes": 536940057
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_patient_location_dental_clinical_treatment_ward_201920_202526.zip",
+   "full_original_available": true,
+   "dataset": "geo_patient_location_dental_clinical_treatment_ward_201920_202526",
+   "dataset_rows": 83052270
   },
   {
    "source": "fad-bigfiles",
@@ -88144,7 +89384,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "9de1dfa370839fd255306fcb18561ba0bb66227c498a048ead7f465e1d92772d",
-   "note": "size-capped sample of the first 32768 bytes; full original is 32504326 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 32504326 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-939d1679804f7ba8becd816e-part-000",
+    "parts": [
+     {
+      "name": "raw-939d1679804f7ba8becd816e-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-939d1679804f7ba8becd816e-part-000",
+      "bytes": 32504326,
+      "sha256": "939d1679804f7ba8becd816e5c1fe6cf0da77190a06c3ac7990c885c15911b3a"
+     }
+    ],
+    "sha256": "939d1679804f7ba8becd816e5c1fe6cf0da77190a06c3ac7990c885c15911b3a",
+    "bytes": 32504326
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/jts0503.ods",
+   "full_original_available": true,
+   "dataset": "jts0503"
   },
   {
    "source": "fad-bigfiles",
@@ -88160,7 +89419,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "450bd4d6c5c35a927349c459a3e2b93ae626d192f4a9a9c52c10c1882094119a",
-   "note": "size-capped sample of the first 32768 bytes; full original is 54601077 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 54601077 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-cd8d6331989fe953d3ac24b0-part-000",
+    "parts": [
+     {
+      "name": "raw-cd8d6331989fe953d3ac24b0-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-cd8d6331989fe953d3ac24b0-part-000",
+      "bytes": 54601077,
+      "sha256": "cd8d6331989fe953d3ac24b0f108d23cfcc2e5f1832f4b2b3094fb348d8232ec"
+     }
+    ],
+    "sha256": "cd8d6331989fe953d3ac24b0f108d23cfcc2e5f1832f4b2b3094fb348d8232ec",
+    "bytes": 54601077
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/timeliness_tool.xlsx",
+   "full_original_available": true,
+   "dataset": "timeliness_tool"
   },
   {
    "source": "fad-bigfiles",
@@ -88176,7 +89454,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "b064ec7bfd5905bcb1d8f5433fa16125d95581b5a657344f9d12edcb3cc43bf7",
-   "note": "size-capped sample of the first 32768 bytes; full original is 358649590 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 358649590 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b4f89795ab9c5cad667f6ab2-part-000",
+    "parts": [
+     {
+      "name": "raw-b4f89795ab9c5cad667f6ab2-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b4f89795ab9c5cad667f6ab2-part-000",
+      "bytes": 358649590,
+      "sha256": "b4f89795ab9c5cad667f6ab22b8fa122fa36c07f6f9d07ebbda3e77aae2aacac"
+     }
+    ],
+    "sha256": "b4f89795ab9c5cad667f6ab22b8fa122fa36c07f6f9d07ebbda3e77aae2aacac",
+    "bytes": 358649590
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2018/pca_stp_snomed_2018_2019.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2018_2019",
+   "dataset_rows": 6771807
   },
   {
    "source": "fad-bigfiles",
@@ -88192,7 +89490,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "3d01766bebb66f1b1d4f8ac9143ee7da8909841a3fd874460bb0e94ac01a70b8",
-   "note": "size-capped sample of the first 32768 bytes; full original is 1030814431 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 1030814431 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e440736d27a075ed41a5d1dd-part-000",
+    "parts": [
+     {
+      "name": "raw-e440736d27a075ed41a5d1dd-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e440736d27a075ed41a5d1dd-part-000",
+      "bytes": 1030814431,
+      "sha256": "e440736d27a075ed41a5d1dd30dbddb126f2e323f2c7bf193d0f9cc8f33640ad"
+     }
+    ],
+    "sha256": "e440736d27a075ed41a5d1dd30dbddb126f2e323f2c7bf193d0f9cc8f33640ad",
+    "bytes": 1030814431
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2019-20/sdc_dental_patients_seen_individual_contracts_201920_202627.csv",
+   "full_original_available": true,
+   "dataset": "SDC_DENTAL_PATIENTS_SEEN_INDIVIDUAL_CONTRACTS_201920_202627",
+   "dataset_rows": 23213093
   },
   {
    "source": "fad-bigfiles",
@@ -88208,7 +89526,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "8845612445a61d926b84809d25f50c238c0dea15728bd0b6a1dbab66555c3dc7",
-   "note": "size-capped sample of the first 32768 bytes; full original is 321274015 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 321274015 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-77f5d276a13b340552b8ae50-part-000",
+    "parts": [
+     {
+      "name": "raw-77f5d276a13b340552b8ae50-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-77f5d276a13b340552b8ae50-part-000",
+      "bytes": 321274015,
+      "sha256": "77f5d276a13b340552b8ae50094ee28d4c72c148eb40669d73cb55b3351dfe34"
+     }
+    ],
+    "sha256": "77f5d276a13b340552b8ae50094ee28d4c72c148eb40669d73cb55b3351dfe34",
+    "bytes": 321274015
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2020/pca_stp_snomed_2020.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2020",
+   "dataset_rows": 6145848
   },
   {
    "source": "fad-bigfiles",
@@ -88224,7 +89562,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "5f608c0e05c3287f315ba31a6f3e608486a19366e9e58dc1010c781ddde2dc21",
-   "note": "size-capped sample of the first 32768 bytes; full original is 34839522 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 34839522 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-8351047b8b2249befa6f889e-part-000",
+    "parts": [
+     {
+      "name": "raw-8351047b8b2249befa6f889e-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-8351047b8b2249befa6f889e-part-000",
+      "bytes": 34839522,
+      "sha256": "8351047b8b2249befa6f889e0c606fd9c3232dbe8104b44f6d625e8ceec2ed25"
+     }
+    ],
+    "sha256": "8351047b8b2249befa6f889e0c606fd9c3232dbe8104b44f6d625e8ceec2ed25",
+    "bytes": 34839522
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2020-21/TAC-data-published-in-NHS-foundation-trust-accounts-for-2020-21.xlsx",
+   "full_original_available": true,
+   "dataset": "TAC-data-published-in-NHS-foundation-trust-accounts-for-2020-21",
+   "dataset_rows": 1782778
   },
   {
    "source": "fad-bigfiles",
@@ -88240,7 +89598,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "cf5e7544e4b3a84e38bf78638ad469439b0d145f3602adec9ae9d7b11b73e209",
-   "note": "size-capped sample of the first 32768 bytes; full original is 24148347 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 24148347 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d90c62ea8b88308f749f6332-part-000",
+    "parts": [
+     {
+      "name": "raw-d90c62ea8b88308f749f6332-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d90c62ea8b88308f749f6332-part-000",
+      "bytes": 24148347,
+      "sha256": "d90c62ea8b88308f749f63326d2cc1d36d970c28cbcc73587b1b3098e547a833"
+     }
+    ],
+    "sha256": "d90c62ea8b88308f749f63326d2cc1d36d970c28cbcc73587b1b3098e547a833",
+    "bytes": 24148347
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_central_msoa.xlsx",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_central_msoa",
+   "dataset_rows": 3858607
   },
   {
    "source": "fad-bigfiles",
@@ -88256,7 +89634,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "0c585dd04e2dd1bd5467716932153271d6af89395961fb80a32765d49d7b95c3",
-   "note": "size-capped sample of the first 32768 bytes; full original is 710227640 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 710227640 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c0481959528956a66063a618-part-000",
+    "parts": [
+     {
+      "name": "raw-c0481959528956a66063a618-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c0481959528956a66063a618-part-000",
+      "bytes": 710227640,
+      "sha256": "c0481959528956a66063a618f823dd012ac64746506c6f5d51e3f3ab1936f1f1"
+     }
+    ],
+    "sha256": "c0481959528956a66063a618f823dd012ac64746506c6f5d51e3f3ab1936f1f1",
+    "bytes": 710227640
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_core_variants_ward.zip",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_core_variants_ward",
+   "dataset_rows": 353894708
   },
   {
    "source": "fad-bigfiles",
@@ -88272,7 +89670,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "918b54826ea72b7c018b95f6877246ecb4ef9762ed8118e34cdcec447234df44",
-   "note": "size-capped sample of the first 32768 bytes; full original is 336801680 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 336801680 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ece87cc737ad2a046394b606-part-000",
+    "parts": [
+     {
+      "name": "raw-ece87cc737ad2a046394b606-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ece87cc737ad2a046394b606-part-000",
+      "bytes": 336801680,
+      "sha256": "ece87cc737ad2a046394b606bfbf25bb367dbf732428baf8b6aa9e9009bf6581"
+     }
+    ],
+    "sha256": "ece87cc737ad2a046394b606bfbf25bb367dbf732428baf8b6aa9e9009bf6581",
+    "bytes": 336801680
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/pca_icb_snomed_2024.csv",
+   "full_original_available": true,
+   "dataset": "PCA_ICB_SNOMED_2024",
+   "dataset_rows": 6175264
   },
   {
    "source": "fad-bigfiles",
@@ -88288,7 +89706,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "7f149e918ccf70cc5f1f03076a9e8ad6bd61cbc3ff887faacf1783947b371bd4",
-   "note": "size-capped sample of the first 32768 bytes; full original is 77036754 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 77036754 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-3ce50da5ff541977088857f8-part-000",
+    "parts": [
+     {
+      "name": "raw-3ce50da5ff541977088857f8-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-3ce50da5ff541977088857f8-part-000",
+      "bytes": 77036754,
+      "sha256": "3ce50da5ff541977088857f898ebd6ac7817e766b5cc7b41103c514d721a2c19"
+     }
+    ],
+    "sha256": "3ce50da5ff541977088857f898ebd6ac7817e766b5cc7b41103c514d721a2c19",
+    "bytes": 77036754
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024-Q3/cc_plea_counts_2024Q3.zip",
+   "full_original_available": true,
+   "dataset": "cc_plea_counts_2024Q3",
+   "dataset_rows": 22024076
   },
   {
    "source": "fad-bigfiles",
@@ -88304,7 +89742,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "3f39a06c8362200b165c3fb58c1bd14cede4e207f9e31de4a9d6e2089d6f8d72",
-   "note": "size-capped sample of the first 32768 bytes; full original is 352749211 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 352749211 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e2d8fd66e3bdaa220096d642-part-000",
+    "parts": [
+     {
+      "name": "raw-e2d8fd66e3bdaa220096d642-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e2d8fd66e3bdaa220096d642-part-000",
+      "bytes": 352749211,
+      "sha256": "e2d8fd66e3bdaa220096d64215502183087ab7faffd59461829dfac972afa640"
+     }
+    ],
+    "sha256": "e2d8fd66e3bdaa220096d64215502183087ab7faffd59461829dfac972afa640",
+    "bytes": 352749211
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2025/pca_icb_snomed_2025_2026.csv",
+   "full_original_available": true,
+   "dataset": "PCA_ICB_SNOMED_2025_2026",
+   "dataset_rows": 6095064
   },
   {
    "source": "fad-bigfiles",
@@ -88320,7 +89778,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "6d1c1d08431533cba64e7dd9a45c39fa5d47e804ee794bf4c5ba8d82499794f5",
-   "note": "size-capped sample of the first 32768 bytes; full original is 33477183 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 33477183 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e43c612005bca999558b8f0b-part-000",
+    "parts": [
+     {
+      "name": "raw-e43c612005bca999558b8f0b-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-e43c612005bca999558b8f0b-part-000",
+      "bytes": 33477183,
+      "sha256": "e43c612005bca999558b8f0b9eca069e7f9c316c77b50816b79171a81bd28004"
+     }
+    ],
+    "sha256": "e43c612005bca999558b8f0b9eca069e7f9c316c77b50816b79171a81bd28004",
+    "bytes": 33477183
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-09/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+   "full_original_available": true,
+   "dataset": "entry-clearance-visa-outcomes-datasets-sep-2026",
+   "dataset_rows": 670379
   },
   {
    "source": "fad-bigfiles",
@@ -88336,7 +89814,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "caf7170a9b0c17f77dfec2502c7a8023a7908b3a60b3e89629184c57e630316b",
-   "note": "size-capped sample of the first 32768 bytes; full original is 73507355 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 73507355 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-3a642a7ad70f5af9a547d5af-part-000",
+    "parts": [
+     {
+      "name": "raw-3a642a7ad70f5af9a547d5af-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-3a642a7ad70f5af9a547d5af-part-000",
+      "bytes": 73507355,
+      "sha256": "3a642a7ad70f5af9a547d5af989a45d108701e037de13ad96378aa24a8d86803"
+     }
+    ],
+    "sha256": "3a642a7ad70f5af9a547d5af989a45d108701e037de13ad96378aa24a8d86803",
+    "bytes": 73507355
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-18/BasicCompanyData-2026-12-18-part5_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-18-part5_7",
+   "dataset_rows": 7522121
   },
   {
    "source": "fad-bigfiles",
@@ -88352,7 +89850,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "42b51f170f92fc53345bcae9bb7247f2771b072a9abd8190fd6cb18ebf45f2e0",
-   "note": "size-capped sample of the first 32768 bytes; full original is 25552916 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 25552916 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b29120b3c422fa317db158bd-part-000",
+    "parts": [
+     {
+      "name": "raw-b29120b3c422fa317db158bd-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b29120b3c422fa317db158bd-part-000",
+      "bytes": 25552916,
+      "sha256": "b29120b3c422fa317db158bd86467baf66762e0de67efca98cc524cb422757aa"
+     }
+    ],
+    "sha256": "b29120b3c422fa317db158bd86467baf66762e0de67efca98cc524cb422757aa",
+    "bytes": 25552916
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/cc_open_tool.xlsx",
+   "full_original_available": true,
+   "dataset": "cc_open_tool",
+   "dataset_rows": 154
   },
   {
    "source": "fad-bigfiles",
@@ -88368,7 +89886,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "85c3f8ebb133b883be0e5e3f40ab4ba58c30038b4982b15d3e341737a43951f3",
-   "note": "size-capped sample of the first 32768 bytes; full original is 48592376 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 48592376 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c647774a067a08e3d7c251a6-part-000",
+    "parts": [
+     {
+      "name": "raw-c647774a067a08e3d7c251a6-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c647774a067a08e3d7c251a6-part-000",
+      "bytes": 48592376,
+      "sha256": "c647774a067a08e3d7c251a64b4a8585b90f6b5568daa06d6ad49f5313c41ff8"
+     }
+    ],
+    "sha256": "c647774a067a08e3d7c251a64b4a8585b90f6b5568daa06d6ad49f5313c41ff8",
+    "bytes": 48592376
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/cc_waiting_hearing_tool.xlsx",
+   "full_original_available": true,
+   "dataset": "cc_waiting_hearing_tool",
+   "dataset_rows": 99
   },
   {
    "source": "fad-bigfiles",
@@ -88384,7 +89922,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "1ac54cd444089ee522e2ec47be815915d13128c27422887ed1ef46ebb193ce8c",
-   "note": "size-capped sample of the first 32768 bytes; full original is 92686909 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 92686909 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-553f764f1b16aa0416ede94d-part-000",
+    "parts": [
+     {
+      "name": "raw-553f764f1b16aa0416ede94d-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-553f764f1b16aa0416ede94d-part-000",
+      "bytes": 92686909,
+      "sha256": "553f764f1b16aa0416ede94deebb11be5bd3fb0c375ef6608a48bddb2eeca01c"
+     }
+    ],
+    "sha256": "553f764f1b16aa0416ede94deebb11be5bd3fb0c375ef6608a48bddb2eeca01c",
+    "bytes": 92686909
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/jts0501.ods",
+   "full_original_available": true,
+   "dataset": "jts0501"
   },
   {
    "source": "fad-bigfiles",
@@ -88400,7 +89957,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "dd48f4bb5f61f41028c7d3a760044e0e0741fb7e7a604756a3ff15d2f44bd9e0",
-   "note": "size-capped sample of the first 32768 bytes; full original is 60084005 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 60084005 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2b1dc9819fbdadd4a2df5ca0-part-000",
+    "parts": [
+     {
+      "name": "raw-2b1dc9819fbdadd4a2df5ca0-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-2b1dc9819fbdadd4a2df5ca0-part-000",
+      "bytes": 60084005,
+      "sha256": "2b1dc9819fbdadd4a2df5ca02f109386ab39d25de449979a34b935603b4a72b3"
+     }
+    ],
+    "sha256": "2b1dc9819fbdadd4a2df5ca02f109386ab39d25de449979a34b935603b4a72b3",
+    "bytes": 60084005
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/management_info_dental_imd_patients_seen_population_201920_202627.zip",
+   "full_original_available": true,
+   "dataset": "management_info_dental_imd_patients_seen_population_201920_202627",
+   "dataset_rows": 22542951
   },
   {
    "source": "fad-bigfiles",
@@ -88416,7 +89993,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "a63120853bad9812996436149cb68bd044062a810757dbba1b4d35724765cfab",
-   "note": "size-capped sample of the first 32768 bytes; full original is 342445195 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 342445195 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-6f878bb6ba04bf3f45dab508-part-000",
+    "parts": [
+     {
+      "name": "raw-6f878bb6ba04bf3f45dab508-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-6f878bb6ba04bf3f45dab508-part-000",
+      "bytes": 342445195,
+      "sha256": "6f878bb6ba04bf3f45dab5083077bc6555e739941a29f005e381f2a1e4d945e5"
+     }
+    ],
+    "sha256": "6f878bb6ba04bf3f45dab5083077bc6555e739941a29f005e381f2a1e4d945e5",
+    "bytes": 342445195
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2014/pca_stp_snomed_2014.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2014",
+   "dataset_rows": 6531016
   },
   {
    "source": "fad-bigfiles",
@@ -88432,7 +90029,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "88a42a214f5cce76fdb02476b4fd7c5640c88c6ee0e57db67ef9970a6e87e99f",
-   "note": "size-capped sample of the first 32768 bytes; full original is 363699474 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 363699474 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4ca2c2631930ee140faa5978-part-000",
+    "parts": [
+     {
+      "name": "raw-4ca2c2631930ee140faa5978-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4ca2c2631930ee140faa5978-part-000",
+      "bytes": 363699474,
+      "sha256": "4ca2c2631930ee140faa5978d38d452b9af0c0e199f519420b9f852340c9471a"
+     }
+    ],
+    "sha256": "4ca2c2631930ee140faa5978d38d452b9af0c0e199f519420b9f852340c9471a",
+    "bytes": 363699474
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2016/pca_stp_snomed_2016_2017.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2016_2017",
+   "dataset_rows": 6858422
   },
   {
    "source": "fad-bigfiles",
@@ -88448,7 +90065,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "58b851042e2b1c44d241882d1c9cb2213f8f9ca2cf6e4fb4867b98b9a4404f0a",
-   "note": "size-capped sample of the first 32768 bytes; full original is 355398192 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 355398192 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-aa1d70c1730ab54902d10bba-part-000",
+    "parts": [
+     {
+      "name": "raw-aa1d70c1730ab54902d10bba-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-aa1d70c1730ab54902d10bba-part-000",
+      "bytes": 355398192,
+      "sha256": "aa1d70c1730ab54902d10bba583eaa7d008665d717c7724875ba53d1c2c0d56a"
+     }
+    ],
+    "sha256": "aa1d70c1730ab54902d10bba583eaa7d008665d717c7724875ba53d1c2c0d56a",
+    "bytes": 355398192
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2018/pca_stp_snomed_2018.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2018",
+   "dataset_rows": 6793775
   },
   {
    "source": "fad-bigfiles",
@@ -88464,7 +90101,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "fc9af74228433fc11aaae3775dc3a9ac2ac8d6dd18647e8c6879b7fce9bb7493",
-   "note": "size-capped sample of the first 32768 bytes; full original is 57440741 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 57440741 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c819ed0c4aa5dc70a598c8b4-part-000",
+    "parts": [
+     {
+      "name": "raw-c819ed0c4aa5dc70a598c8b4-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c819ed0c4aa5dc70a598c8b4-part-000",
+      "bytes": 57440741,
+      "sha256": "c819ed0c4aa5dc70a598c8b4b4622d4c1d0c836ff8cd0b73c4f9da1820e2dc2f"
+     }
+    ],
+    "sha256": "c819ed0c4aa5dc70a598c8b4b4622d4c1d0c836ff8cd0b73c4f9da1820e2dc2f",
+    "bytes": 57440741
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2022/2022_Identified_Capacity_15yr_high_fert_std.xlsx",
+   "full_original_available": true,
+   "dataset": "2022_Identified_Capacity_15yr_high_fert_std",
+   "dataset_rows": 6326832
   },
   {
    "source": "fad-bigfiles",
@@ -88480,7 +90137,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "49c8a32c51df2a5a01eacb357df00f78d739623909dad7cd89d7d4bcf672e324",
-   "note": "size-capped sample of the first 32768 bytes; full original is 971689438 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 971689438 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-eadafa8dbfdaee42af7047af-part-000",
+    "parts": [
+     {
+      "name": "raw-eadafa8dbfdaee42af7047af-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-eadafa8dbfdaee42af7047af-part-000",
+      "bytes": 971689438,
+      "sha256": "eadafa8dbfdaee42af7047af9636a714a9a5e56054a5455bfed90b89da69fe25"
+     }
+    ],
+    "sha256": "eadafa8dbfdaee42af7047af9636a714a9a5e56054a5455bfed90b89da69fe25",
+    "bytes": 971689438
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_alternative_hma_variants_msoa.zip",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_alternative_hma_variants_msoa",
+   "dataset_rows": 480941979
   },
   {
    "source": "fad-bigfiles",
@@ -88496,7 +90173,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "c6b5538af0491aeba118f585b002dd69164a415ba337f0008ba63cf669cef29c",
-   "note": "size-capped sample of the first 32768 bytes; full original is 748421178 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 748421178 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0b6e88f157fa68e53bf93351-part-000",
+    "parts": [
+     {
+      "name": "raw-0b6e88f157fa68e53bf93351-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0b6e88f157fa68e53bf93351-part-000",
+      "bytes": 748421178,
+      "sha256": "0b6e88f157fa68e53bf93351dc479cf768b868a05d94d791bc50b19f2da68b0a"
+     }
+    ],
+    "sha256": "0b6e88f157fa68e53bf93351dc479cf768b868a05d94d791bc50b19f2da68b0a",
+    "bytes": 748421178
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_core_variants_msoa.zip",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_core_variants_msoa",
+   "dataset_rows": 370125468
   },
   {
    "source": "fad-bigfiles",
@@ -88512,7 +90209,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "120d9e21698fd511bae8493e6d3ed952b6ab6d020edd70e2d2d20dfedaaaf22d",
-   "note": "size-capped sample of the first 32768 bytes; full original is 24152770 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 24152770 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4d6827db09768d9c9e7f3945-part-000",
+    "parts": [
+     {
+      "name": "raw-4d6827db09768d9c9e7f3945-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4d6827db09768d9c9e7f3945-part-000",
+      "bytes": 24152770,
+      "sha256": "4d6827db09768d9c9e7f3945674e0f18a1c7a3867dc882751bdc60c6bae896ba"
+     }
+    ],
+    "sha256": "4d6827db09768d9c9e7f3945674e0f18a1c7a3867dc882751bdc60c6bae896ba",
+    "bytes": 24152770
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_low_msoa.xlsx",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_low_msoa",
+   "dataset_rows": 3858607
   },
   {
    "source": "fad-bigfiles",
@@ -88528,7 +90245,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "56f0d43cec77b39293813e2854cf10fd8b626c702a6784ce44fa76355e68833c",
-   "note": "size-capped sample of the first 32768 bytes; full original is 73155049 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 73155049 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-43c9e8d4020ab2fdba936c9d-part-000",
+    "parts": [
+     {
+      "name": "raw-43c9e8d4020ab2fdba936c9d-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-43c9e8d4020ab2fdba936c9d-part-000",
+      "bytes": 73155049,
+      "sha256": "43c9e8d4020ab2fdba936c9d12a0b2204a8e5d1fec10d233bae01e49092e88d5"
+     }
+    ],
+    "sha256": "43c9e8d4020ab2fdba936c9d12a0b2204a8e5d1fec10d233bae01e49092e88d5",
+    "bytes": 73155049
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-18/BasicCompanyData-2026-12-18-part1_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-18-part1_7",
+   "dataset_rows": 7519084
   },
   {
    "source": "fad-bigfiles",
@@ -88544,7 +90281,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "40001e54636db98104e22d8b9f960869040526f3f348d6777c0f334f078cf718",
-   "note": "size-capped sample of the first 32768 bytes; full original is 75655365 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 75655365 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c80e53124e39d3b608e5e35a-part-000",
+    "parts": [
+     {
+      "name": "raw-c80e53124e39d3b608e5e35a-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-c80e53124e39d3b608e5e35a-part-000",
+      "bytes": 75655365,
+      "sha256": "c80e53124e39d3b608e5e35a4ce6d9a76ef7521624e0124c01c676d1b0924568"
+     }
+    ],
+    "sha256": "c80e53124e39d3b608e5e35a4ce6d9a76ef7521624e0124c01c676d1b0924568",
+    "bytes": 75655365
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/Transparency_file.zip",
+   "full_original_available": true,
+   "dataset": "Transparency_file",
+   "dataset_rows": 24143692
   },
   {
    "source": "fad-bigfiles",
@@ -88560,7 +90317,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "0d867c2c6eba8f9b954e2ae6e2485c5e10d809676ed981271f42b45602799de0",
-   "note": "size-capped sample of the first 32768 bytes; full original is 326654991 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 326654991 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d23df6cbf545da4eafff0ed5-part-000",
+    "parts": [
+     {
+      "name": "raw-d23df6cbf545da4eafff0ed5-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d23df6cbf545da4eafff0ed5-part-000",
+      "bytes": 326654991,
+      "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5"
+     }
+    ],
+    "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5",
+    "bytes": 326654991
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/Transparency_files.zip",
+   "full_original_available": true,
+   "dataset": "Transparency_files"
   },
   {
    "source": "fad-bigfiles",
@@ -88576,7 +90352,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "472edad15dca7def2b6a01b181a7b94b7f5b4e02c1673f2482f206c4f847acb5",
-   "note": "size-capped sample of the first 32768 bytes; full original is 44862207 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 44862207 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ec904b0449946f9b4973217b-part-000",
+    "parts": [
+     {
+      "name": "raw-ec904b0449946f9b4973217b-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ec904b0449946f9b4973217b-part-000",
+      "bytes": 44862207,
+      "sha256": "ec904b0449946f9b4973217bc97379981703238b4362873c3feaee93488cb48b"
+     }
+    ],
+    "sha256": "ec904b0449946f9b4973217bc97379981703238b4362873c3feaee93488cb48b",
+    "bytes": 44862207
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/dental_imd_patients_seen_patient_location_201920_202627.zip",
+   "full_original_available": true,
+   "dataset": "dental_imd_patients_seen_patient_location_201920_202627"
   },
   {
    "source": "fad-bigfiles",
@@ -88592,7 +90387,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "dc260b452293fc6da7181aeed628d5681dfe36958b183588222f45f84011e8f0",
-   "note": "size-capped sample of the first 32768 bytes; full original is 100149540 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 100149540 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-9042211557716844bef96f99-part-000",
+    "parts": [
+     {
+      "name": "raw-9042211557716844bef96f99-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-9042211557716844bef96f99-part-000",
+      "bytes": 100149540,
+      "sha256": "9042211557716844bef96f99422a3cd84b1884e7ee58e27f430076300be8140d"
+     }
+    ],
+    "sha256": "9042211557716844bef96f99422a3cd84b1884e7ee58e27f430076300be8140d",
+    "bytes": 100149540
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/dental_patients_seen_201920_202526.zip",
+   "full_original_available": true,
+   "dataset": "dental_patients_seen_201920_202526"
   },
   {
    "source": "fad-bigfiles",
@@ -88608,7 +90422,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "5684d6da2c83a183e39895c8b0ad523e831d3f69ae3ee54ca9d5b5b3b556b611",
-   "note": "size-capped sample of the first 32768 bytes; full original is 25352115 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 25352115 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-093ddda168f604c437bdc472-part-000",
+    "parts": [
+     {
+      "name": "raw-093ddda168f604c437bdc472-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-093ddda168f604c437bdc472-part-000",
+      "bytes": 25352115,
+      "sha256": "093ddda168f604c437bdc4724dc89d78d116712f17e5b9ed34e0d62538ca84b2"
+     }
+    ],
+    "sha256": "093ddda168f604c437bdc4724dc89d78d116712f17e5b9ed34e0d62538ca84b2",
+    "bytes": 25352115
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_patient_activity_201920_202425.zip",
+   "full_original_available": true,
+   "dataset": "geo_patient_activity_201920_202425",
+   "dataset_rows": 5199421
   },
   {
    "source": "fad-bigfiles",
@@ -88624,7 +90458,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "2a615866bf56bb3192687d7e41bede93479dad11b0643527fc22e834a48880ef",
-   "note": "size-capped sample of the first 32768 bytes; full original is 33662127 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 33662127 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-070fcd5fbc9b074ed0b7f248-part-000",
+    "parts": [
+     {
+      "name": "raw-070fcd5fbc9b074ed0b7f248-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-070fcd5fbc9b074ed0b7f248-part-000",
+      "bytes": 33662127,
+      "sha256": "070fcd5fbc9b074ed0b7f24845fbd9d18a72917e3e585b2d814a9d478bc3003c"
+     }
+    ],
+    "sha256": "070fcd5fbc9b074ed0b7f24845fbd9d18a72917e3e585b2d814a9d478bc3003c",
+    "bytes": 33662127
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/jts0505.ods",
+   "full_original_available": true,
+   "dataset": "jts0505"
   },
   {
    "source": "fad-bigfiles",
@@ -88640,7 +90493,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "7814b07e97394290e0e3a47617c02a37023c0366410e30406ef7afccc20789a8",
-   "note": "size-capped sample of the first 32768 bytes; full original is 37640389 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 37640389 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-bdadce66bda02d12db108020-part-000",
+    "parts": [
+     {
+      "name": "raw-bdadce66bda02d12db108020-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-bdadce66bda02d12db108020-part-000",
+      "bytes": 37640389,
+      "sha256": "bdadce66bda02d12db108020b476ebc2f7906c919e64a75cfaf6ea79cf4d696e"
+     }
+    ],
+    "sha256": "bdadce66bda02d12db108020b476ebc2f7906c919e64a75cfaf6ea79cf4d696e",
+    "bytes": 37640389
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/time_mags_tool.xlsx",
+   "full_original_available": true,
+   "dataset": "time_mags_tool"
   },
   {
    "source": "fad-bigfiles",
@@ -88656,7 +90528,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "dd47f8649420e3d51d36a63ac8d762d160e21cdfd357561ef645d40f276559b0",
-   "note": "size-capped sample of the first 32768 bytes; full original is 67304710 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 67304710 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5989029b82804cde77c95d33-part-000",
+    "parts": [
+     {
+      "name": "raw-5989029b82804cde77c95d33-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5989029b82804cde77c95d33-part-000",
+      "bytes": 67304710,
+      "sha256": "5989029b82804cde77c95d33c7e96f102da7732cb88268f916e303a3aa9345ac"
+     }
+    ],
+    "sha256": "5989029b82804cde77c95d33c7e96f102da7732cb88268f916e303a3aa9345ac",
+    "bytes": 67304710
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2010/Past-20Delivery-2010-year-20migration.xlsx",
+   "full_original_available": true,
+   "dataset": "Past%20Delivery%2010-year%20migration",
+   "dataset_rows": 6369552
   },
   {
    "source": "fad-bigfiles",
@@ -88672,7 +90564,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "d35aed607fb575ef64e04785d1c42765d55f3ac717e278adfcd539299c2dcaa8",
-   "note": "size-capped sample of the first 32768 bytes; full original is 335610272 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 335610272 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-311d12de2b5cc998ac9db6c3-part-000",
+    "parts": [
+     {
+      "name": "raw-311d12de2b5cc998ac9db6c3-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-311d12de2b5cc998ac9db6c3-part-000",
+      "bytes": 335610272,
+      "sha256": "311d12de2b5cc998ac9db6c3bb6d87e3817bc2d1ef1ba2f7ef2068fd86cb0710"
+     }
+    ],
+    "sha256": "311d12de2b5cc998ac9db6c3bb6d87e3817bc2d1ef1ba2f7ef2068fd86cb0710",
+    "bytes": 335610272
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2019/pca_stp_snomed_2019.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2019",
+   "dataset_rows": 6422840
   },
   {
    "source": "fad-bigfiles",
@@ -88688,7 +90600,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "8ccd90e72445a36ec2f3a63d21cc14a65096232d3a22075432a1c1a78c284f17",
-   "note": "size-capped sample of the first 32768 bytes; full original is 438009921 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 438009921 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5e7f57327d08efe1a5149eb1-part-000",
+    "parts": [
+     {
+      "name": "raw-5e7f57327d08efe1a5149eb1-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-5e7f57327d08efe1a5149eb1-part-000",
+      "bytes": 438009921,
+      "sha256": "5e7f57327d08efe1a5149eb184234ae5e2da3a9145f3ee7d82ea8cc47da996ef"
+     }
+    ],
+    "sha256": "5e7f57327d08efe1a5149eb184234ae5e2da3a9145f3ee7d82ea8cc47da996ef",
+    "bytes": 438009921
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2019-20/sdc_geo_dental_imd_patients_seen_patient_location_201920_202627.csv",
+   "full_original_available": true,
+   "dataset": "SDC_GEO_DENTAL_IMD_PATIENTS_SEEN_PATIENT_LOCATION_201920_202627",
+   "dataset_rows": 16963233
   },
   {
    "source": "fad-bigfiles",
@@ -88704,7 +90636,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "3ff65428285600e47082447a036724300b12fc6b0b9bd8725ad8d5fed68aec8d",
-   "note": "size-capped sample of the first 32768 bytes; full original is 844611860 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 844611860 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4a13315aade1730ba71a17e6-part-000",
+    "parts": [
+     {
+      "name": "raw-4a13315aade1730ba71a17e6-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4a13315aade1730ba71a17e6-part-000",
+      "bytes": 844611860,
+      "sha256": "4a13315aade1730ba71a17e641b7d1b31c378dcc756edfb09c85ecca3443d6c5"
+     }
+    ],
+    "sha256": "4a13315aade1730ba71a17e641b7d1b31c378dcc756edfb09c85ecca3443d6c5",
+    "bytes": 844611860
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2019-20/sdc_geo_dental_patients_seen_patient_location_201920_202627.csv",
+   "full_original_available": true,
+   "dataset": "SDC_GEO_DENTAL_PATIENTS_SEEN_PATIENT_LOCATION_201920_202627",
+   "dataset_rows": 37014709
   },
   {
    "source": "fad-bigfiles",
@@ -88720,7 +90672,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "9442689ffd9daac0af22eb2d34aa17c3dcb5e4e00c35941184e1f4d804a1cb19",
-   "note": "size-capped sample of the first 32768 bytes; full original is 319563875 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 319563875 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-25885fa65d6d4ebc50786737-part-000",
+    "parts": [
+     {
+      "name": "raw-25885fa65d6d4ebc50786737-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-25885fa65d6d4ebc50786737-part-000",
+      "bytes": 319563875,
+      "sha256": "25885fa65d6d4ebc5078673779ec8aa0716026fe387f16166e5646f2b4c0c9d1"
+     }
+    ],
+    "sha256": "25885fa65d6d4ebc5078673779ec8aa0716026fe387f16166e5646f2b4c0c9d1",
+    "bytes": 319563875
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2021/pca_stp_snomed_2021_2022.csv",
+   "full_original_available": true,
+   "dataset": "PCA_STP_SNOMED_2021_2022B",
+   "dataset_rows": 6080088
   },
   {
    "source": "fad-bigfiles",
@@ -88736,7 +90708,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "f6cce6918a18b74a0d0d8191dbfa065ec4add8d8e6a6344117c8bff375eab89a",
-   "note": "size-capped sample of the first 32768 bytes; full original is 350532008 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 350532008 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4f0c4754cc7d0bce91744e95-part-000",
+    "parts": [
+     {
+      "name": "raw-4f0c4754cc7d0bce91744e95-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4f0c4754cc7d0bce91744e95-part-000",
+      "bytes": 350532008,
+      "sha256": "4f0c4754cc7d0bce91744e95345d9377250bfd4c47a91c37ceb9a5ae423f3c1e"
+     }
+    ],
+    "sha256": "4f0c4754cc7d0bce91744e95345d9377250bfd4c47a91c37ceb9a5ae423f3c1e",
+    "bytes": 350532008
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2023/pca_icb_snomed_2023_2024.csv",
+   "full_original_available": true,
+   "dataset": "PCA_ICB_SNOMED_2023_2024",
+   "dataset_rows": 6119944
   },
   {
    "source": "fad-bigfiles",
@@ -88752,7 +90744,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "e5ed9bf131f33c83a35516fa2ca687302222090b791fadae5dcf8f896aa2f20e",
-   "note": "size-capped sample of the first 32768 bytes; full original is 862723322 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 862723322 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4f902cf7ca74fac5c9e6769e-part-000",
+    "parts": [
+     {
+      "name": "raw-4f902cf7ca74fac5c9e6769e-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-4f902cf7ca74fac5c9e6769e-part-000",
+      "bytes": 862723322,
+      "sha256": "4f902cf7ca74fac5c9e6769e38ca1e585e172dd89ce07350c18b9d3db38d300d"
+     }
+    ],
+    "sha256": "4f902cf7ca74fac5c9e6769e38ca1e585e172dd89ce07350c18b9d3db38d300d",
+    "bytes": 862723322
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024/gla_2024_housing_led_mortality_variants_msoa.zip",
+   "full_original_available": true,
+   "dataset": "gla_2024_housing_led_mortality_variants_msoa",
+   "dataset_rows": 423907621
   },
   {
    "source": "fad-bigfiles",
@@ -88768,7 +90780,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "1c3e7b451149ececd4ac72fd0e16c193c1fe02ad6ddcc0a46208cea6bfe614a0",
-   "note": "size-capped sample of the first 32768 bytes; full original is 22805151 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 22805151 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-de603935ac85992fd2f59610-part-000",
+    "parts": [
+     {
+      "name": "raw-de603935ac85992fd2f59610-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-de603935ac85992fd2f59610-part-000",
+      "bytes": 22805151,
+      "sha256": "de603935ac85992fd2f596106a471a095e04422afb6d1496e7df01b05c10b479"
+     }
+    ],
+    "sha256": "de603935ac85992fd2f596106a471a095e04422afb6d1496e7df01b05c10b479",
+    "bytes": 22805151
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024-12/Over-25k-Payments-December-24.xlsx",
+   "full_original_available": true,
+   "dataset": "Over-25k-Payments-December-24",
+   "dataset_rows": 189
   },
   {
    "source": "fad-bigfiles",
@@ -88784,7 +90816,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "6050ea347ffd5c8dd6c78a308b51139cfe76fdecc799947b57ffa8848ecdb19a",
-   "note": "size-capped sample of the first 32768 bytes; full original is 38977462 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 38977462 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b733c8444203b75954adb563-part-000",
+    "parts": [
+     {
+      "name": "raw-b733c8444203b75954adb563-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-b733c8444203b75954adb563-part-000",
+      "bytes": 38977462,
+      "sha256": "b733c8444203b75954adb5635245cf2ee844ea3d63564811d6870586cf88962b"
+     }
+    ],
+    "sha256": "b733c8444203b75954adb5635245cf2ee844ea3d63564811d6870586cf88962b",
+    "bytes": 38977462
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2024-25/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2024-25.xlsx",
+   "full_original_available": true,
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2024-25",
+   "dataset_rows": 1991703
   },
   {
    "source": "fad-bigfiles",
@@ -88800,7 +90852,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "a6da43eb8a9d329f1044079001aaa6ba3ceed731fd76e4eb4a83834f9416ab34",
-   "note": "size-capped sample of the first 32768 bytes; full original is 86071686 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 86071686 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ec452743ddac3d0f19e0b2a0-part-000",
+    "parts": [
+     {
+      "name": "raw-ec452743ddac3d0f19e0b2a0-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ec452743ddac3d0f19e0b2a0-part-000",
+      "bytes": 86071686,
+      "sha256": "ec452743ddac3d0f19e0b2a0ad9f22bab4cea477112f199016985f942a7c429e"
+     }
+    ],
+    "sha256": "ec452743ddac3d0f19e0b2a0ad9f22bab4cea477112f199016985f942a7c429e",
+    "bytes": 86071686
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2025/2025_Local_breakdowns_2of2_v1.zip",
+   "full_original_available": true,
+   "dataset": "2025_Local_breakdowns_2of2_v1",
+   "dataset_rows": 14530714
   },
   {
    "source": "fad-bigfiles",
@@ -88816,7 +90888,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "513fba5156e968a570e2962b1a8823cf95768d0b752a1d4b33557e1dcba43d24",
-   "note": "size-capped sample of the first 32768 bytes; full original is 73604557 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 73604557 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0c493872def40ebcf4ea70e3-part-000",
+    "parts": [
+     {
+      "name": "raw-0c493872def40ebcf4ea70e3-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-0c493872def40ebcf4ea70e3-part-000",
+      "bytes": 73604557,
+      "sha256": "0c493872def40ebcf4ea70e316ab2166714f81e41a49ab224aee81f4337b70fd"
+     }
+    ],
+    "sha256": "0c493872def40ebcf4ea70e316ab2166714f81e41a49ab224aee81f4337b70fd",
+    "bytes": 73604557
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-18/BasicCompanyData-2026-12-18-part3_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-18-part3_7",
+   "dataset_rows": 7511099
   },
   {
    "source": "fad-bigfiles",
@@ -88832,7 +90924,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "2ea45f3940a47367d440ceb276b431a3d9a909f16c113b7173a32b8c278b38b4",
-   "note": "size-capped sample of the first 32768 bytes; full original is 51556201 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 51556201 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-04553d5856c71aa7028a47f5-part-000",
+    "parts": [
+     {
+      "name": "raw-04553d5856c71aa7028a47f5-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-04553d5856c71aa7028a47f5-part-000",
+      "bytes": 51556201,
+      "sha256": "04553d5856c71aa7028a47f51ee48b10e4b36cc3dd5d79eba94621dfabb1f1a1"
+     }
+    ],
+    "sha256": "04553d5856c71aa7028a47f51ee48b10e4b36cc3dd5d79eba94621dfabb1f1a1",
+    "bytes": 51556201
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-18/BasicCompanyData-2026-12-18-part7_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-18-part7_7",
+   "dataset_rows": 5250748
   },
   {
    "source": "fad-bigfiles",
@@ -88848,7 +90960,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "f6682074fce75e5dc0207128b161fe91fad2f1b69ff409ecf3c2184767983099",
-   "note": "size-capped sample of the first 32768 bytes; full original is 24899312 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 24899312 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ad2c81e2ec6c3d3643889d9c-part-000",
+    "parts": [
+     {
+      "name": "raw-ad2c81e2ec6c3d3643889d9c-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-ad2c81e2ec6c3d3643889d9c-part-000",
+      "bytes": 24899312,
+      "sha256": "ad2c81e2ec6c3d3643889d9c0b02cf3602a3348106cd47fe1550450aa0132534"
+     }
+    ],
+    "sha256": "ad2c81e2ec6c3d3643889d9c0b02cf3602a3348106cd47fe1550450aa0132534",
+    "bytes": 24899312
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/dental_individual_contract_activity_201920_202526.zip",
+   "full_original_available": true,
+   "dataset": "dental_individual_contract_activity_201920_202526",
+   "dataset_rows": 5185352
   },
   {
    "source": "fad-bigfiles",
@@ -88864,7 +90996,27 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "24383de34dea9bccb3ac23ce3462c1ed2f0044dfc1a6a0956c9d477275efa517",
-   "note": "size-capped sample of the first 32768 bytes; full original is 29900928 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 29900928 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-470b30f5098e9c17c8a45e45-part-000",
+    "parts": [
+     {
+      "name": "raw-470b30f5098e9c17c8a45e45-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-470b30f5098e9c17c8a45e45-part-000",
+      "bytes": 29900928,
+      "sha256": "470b30f5098e9c17c8a45e45d2e87f5a0fe068da3fe4abf6d8b982412d307ddc"
+     }
+    ],
+    "sha256": "470b30f5098e9c17c8a45e45d2e87f5a0fe068da3fe4abf6d8b982412d307ddc",
+    "bytes": 29900928
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/geo_patient_location_dental_activity_201920_202526.zip",
+   "full_original_available": true,
+   "dataset": "geo_patient_location_dental_activity_201920_202526",
+   "dataset_rows": 6181324
   },
   {
    "source": "fad-bigfiles",
@@ -88880,7 +91032,26 @@
    "kind": "sample",
    "published_bytes": 32768,
    "published_sha256": "1e997b85d0f44c759c5c1b553c6c0f505987c0fb3aa9d18b9f0938fd74a55b3c",
-   "note": "size-capped sample of the first 32768 bytes; full original is 33953821 bytes and stays in the run cache"
+   "note": "size-capped sample of the first 32768 bytes; full original is 33953821 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-9f82d89c3b9bf8b9291533f2-part-000",
+    "parts": [
+     {
+      "name": "raw-9f82d89c3b9bf8b9291533f2-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-9f82d89c3b9bf8b9291533f2-part-000",
+      "bytes": 33953821,
+      "sha256": "9f82d89c3b9bf8b9291533f21fc9cd9f0ec4d91e5c17325fe78d40950a70d812"
+     }
+    ],
+    "sha256": "9f82d89c3b9bf8b9291533f21fc9cd9f0ec4d91e5c17325fe78d40950a70d812",
+    "bytes": 33953821
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/jts0504.ods",
+   "full_original_available": true,
+   "dataset": "jts0504"
   }
  ]
 }
