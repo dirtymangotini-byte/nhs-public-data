@@ -1195,6 +1195,28 @@ def _file_format(item: dict[str, Any]) -> str:
     return Path(uri).suffix.lower().lstrip(".")
 
 
+def _select_page_definitions(definitions: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Apply adapter filters and optional deterministic page sharding."""
+    include = {item.strip() for item in os.environ.get("FAD_PAGE_ADAPTERS", "").split(",") if item.strip()}
+    exclude = {item.strip() for item in os.environ.get("FAD_PAGE_EXCLUDE", "").split(",") if item.strip()}
+    if include:
+        definitions = [item for item in definitions if str(item.get("adapter") or "html") in include]
+    if exclude:
+        definitions = [item for item in definitions if str(item.get("adapter") or "html") not in exclude]
+    total_raw = os.environ.get("FAD_PAGE_SHARD_TOTAL", "").strip()
+    index_raw = os.environ.get("FAD_PAGE_SHARD_INDEX", "").strip()
+    if not total_raw and not index_raw:
+        return definitions
+    try:
+        total = int(total_raw)
+        index = int(index_raw)
+    except ValueError as error:
+        raise ValueError("FAD_PAGE_SHARD_TOTAL and FAD_PAGE_SHARD_INDEX must be integers") from error
+    if total < 1 or index < 0 or index >= total:
+        raise ValueError(f"invalid page shard index {index} of {total}")
+    return [item for position, item in enumerate(definitions) if position % total == index]
+
+
 def collect(
     collector: Collector,
     *,
@@ -1203,13 +1225,7 @@ def collect(
 ) -> dict[str, object]:
     path = pages_path or PAGES_PATH
     payload = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"pages": []}
-    definitions = list(payload.get("pages") or [])
-    include = {item.strip() for item in os.environ.get("FAD_PAGE_ADAPTERS", "").split(",") if item.strip()}
-    exclude = {item.strip() for item in os.environ.get("FAD_PAGE_EXCLUDE", "").split(",") if item.strip()}
-    if include:
-        definitions = [item for item in definitions if str(item.get("adapter") or "html") in include]
-    if exclude:
-        definitions = [item for item in definitions if str(item.get("adapter") or "html") not in exclude]
+    definitions = _select_page_definitions(list(payload.get("pages") or []))
     report: dict[str, object] = {
         "source": source_name,
         "status": "failed",
