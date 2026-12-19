@@ -1,0 +1,370 @@
+import hashlib
+import json
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+import pytest
+
+from nhs_public_data import publish, storage, storage_cli
+from nhs_public_data.http import sha256_file
+
+
+def _serve(directory: Path):
+    handler = partial(SimpleHTTPRequestHandler, directory=str(directory))
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    return server
+
+
+def test_tidy_archive_specs_split_by_area_and_size():
+    entries = [
+        {"path": "data/tidy/source=fad-bigfiles/area=b/part-001.parquet", "source": "fad-bigfiles", "area": "b", "bytes": 60, "rows": 2},
+        {"path": "data/tidy/source=fad-bigfiles/area=a/part-001.parquet", "source": "fad-bigfiles", "area": "a", "bytes": 40, "rows": 1},
+        {"path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet", "source": "fad-bigfiles", "area": "a", "bytes": 40, "rows": 3},
+    ]
+    specs = storage.tidy_archive_specs(entries, max_bytes=50)
+    names = [item["name"] for item in specs]
+    assert names == [
+        "tidy-fad-bigfiles--a-000.tar",
+        "tidy-fad-bigfiles--a-001.tar",
+        "tidy-fad-bigfiles--b-000.tar",
+    ]
+    assert [item["members_count"] for item in specs] == [1, 1, 1]
+    assert specs[0]["members"][0]["path"].endswith("part-000.parquet")
+    assert specs[1]["rows"] == 1
+
+
+def test_write_and_read_tidy_tar_local(tmp_path):
+    out_dir = tmp_path / "data"
+    part = out_dir / "tidy" / "source=fad-bigfiles" / "area=a" / "part-000.parquet"
+    part.parent.mkdir(parents=True)
+    part.write_bytes(b"hello parquet")
+    digest = sha256_file(part)
+    entry = {
+        "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+        "source": "fad-bigfiles",
+        "area": "a",
+        "rows": 10,
+        "bytes": 13,
+        "sha256": digest,
+    }
+    archive = tmp_path / "archive.tar"
+    archive_sha, archive_bytes = storage.write_tidy_tar_local([entry], out_dir, archive)
+    assert archive.exists() and archive_bytes > 0
+    assert archive_sha == sha256_file(archive)
+    import tarfile
+
+    with tarfile.open(archive, "r") as tar:
+        member = tar.getmember("tidy/source=fad-bigfiles/area=a/part-000.parquet")
+        assert tar.extractfile(member).read() == b"hello parquet"
+
+
+def test_merge_storage_index_and_apply_metadata(tmp_path):
+    archive = tmp_path / "archive.tar"
+    archive.write_bytes(b"archive")
+    archive_sha = sha256_file(archive)
+    partial = {
+        "assets": [
+            {
+                "name": "tidy-fad-bigfiles--a-000.tar",
+                "kind": "tidy_archive",
+                "release_tag": "bigfiles-test",
+                "url": "https://example.test/tidy.tar",
+                "size": 7,
+                "sha256": archive_sha,
+                "members_count": 1,
+                "bytes": 13,
+                "rows": 10,
+                "source": "fad-bigfiles",
+                "area": "a",
+            }
+        ],
+        "dataset_files": [
+            {
+                "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                "source": "fad-bigfiles",
+                "area": "a",
+                "rows": 10,
+                "bytes": 13,
+                "sha256": "abc",
+                "storage": {
+                    "release_tag": "bigfiles-test",
+                    "asset": "tidy-fad-bigfiles--a-000.tar",
+                    "member": "tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                    "url": "https://example.test/tidy.tar",
+                    "archive_sha256": archive_sha,
+                },
+            }
+        ],
+        "raw_originals": [
+            {
+                "source": "fad-bigfiles",
+                "area": "a",
+                "period": "2026",
+                "dataset": "raw-data",
+                "rows": 5,
+                "url": "https://publisher.test/file.csv",
+                "filename": "file.csv",
+                "sha256": "rawsha",
+                "bytes": 100,
+                "path": "data/raw/fad-bigfiles/full/2026/file.csv",
+                "storage": {
+                    "release_tag": "bigfiles-test",
+                    "url": "https://example.test/raw.bin",
+                    "parts": [
+                        {
+                            "name": "raw-part-000",
+                            "url": "https://example.test/raw.bin",
+                            "bytes": 100,
+                            "sha256": "partsha",
+                        }
+                    ],
+                },
+            }
+        ],
+    }
+    index = storage.merge_storage_index(storage.default_storage_index("owner/repo"), partial, repository="owner/repo")
+    assert index["repository"] == "owner/repo"
+    assert len(index["assets"]) == 1 and len(index["dataset_files"]) == 1 and len(index["raw_originals"]) == 1
+    path = tmp_path / "bigfiles_storage.json"
+    storage.save_storage_index(path, index)
+    loaded = storage.load_storage_index(path)
+    manifest = {
+        "dataset_files": [
+            {
+                "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                "source": "fad-bigfiles",
+                "area": "a",
+                "rows": 10,
+                "bytes": 13,
+                "sha256": "abc",
+            }
+        ],
+        "raw_files": [
+            {
+                "source": "fad-bigfiles",
+                "url": "https://publisher.test/file.csv",
+                "filename": "file.csv",
+                "sha256": "rawsha",
+                "bytes": 100,
+                "kind": "sample",
+                "note": "size-capped sample",
+            }
+        ],
+        "raw_summary": {},
+    }
+    report = {"dataset_files": manifest["dataset_files"], "raw_files": manifest["raw_files"], "raw": manifest["raw_summary"]}
+    storage.apply_storage_metadata(report, manifest, loaded)
+    assert manifest["dataset_files"][0]["storage"]["url"] == "https://example.test/tidy.tar"
+    assert manifest["raw_files"][0]["storage"]["parts"][0]["bytes"] == 100
+    assert manifest["raw_files"][0]["full_original_path"] == "data/raw/fad-bigfiles/full/2026/file.csv"
+    assert manifest["raw_files"][0]["dataset"] == "raw-data"
+    assert manifest["bigfile_storage"]["asset_count"] == 1
+    assert report["raw"]["stored_originals"] == 1
+
+
+def test_fetch_bigfiles_downloads_verifies_and_rebuilds_layout(tmp_path):
+    server_root = tmp_path / "server"
+    server_root.mkdir()
+    data_dir = tmp_path / "data"
+    tidy_file = data_dir / "tidy" / "source=fad-bigfiles" / "area=a" / "part-000.parquet"
+    tidy_file.parent.mkdir(parents=True)
+    tidy_file.write_bytes(b"parquet-payload")
+    tidy_entry = {
+        "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+        "source": "fad-bigfiles",
+        "area": "a",
+        "rows": 3,
+        "bytes": tidy_file.stat().st_size,
+        "sha256": sha256_file(tidy_file),
+    }
+    archive = server_root / "tidy.tar"
+    archive_sha, archive_size = storage.write_tidy_tar_local([tidy_entry], data_dir, archive)
+    raw_payload = b"raw-original-bytes"
+    raw_sha = hashlib.sha256(raw_payload).hexdigest()
+    part_one = raw_payload[:7]
+    part_two = raw_payload[7:]
+    (server_root / "raw-part-000").write_bytes(part_one)
+    (server_root / "raw-part-001").write_bytes(part_two)
+    server = _serve(server_root)
+    try:
+        base = f"http://127.0.0.1:{server.server_address[1]}"
+        index = storage.default_storage_index("owner/repo")
+        index["assets"] = [
+            {
+                "name": "tidy.tar",
+                "kind": "tidy_archive",
+                "release_tag": "bigfiles-test",
+                "url": f"{base}/tidy.tar",
+                "size": archive_size,
+                "sha256": archive_sha,
+            }
+        ]
+        index["dataset_files"] = [
+            {
+                **tidy_entry,
+                "storage": {
+                    "release_tag": "bigfiles-test",
+                    "asset": "tidy.tar",
+                    "member": "tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                    "url": f"{base}/tidy.tar",
+                    "archive_sha256": archive_sha,
+                    "archive_bytes": archive_size,
+                },
+            }
+        ]
+        index["raw_originals"] = [
+            {
+                "source": "fad-bigfiles",
+                "area": "a",
+                "period": "2026",
+                "dataset": "raw-data",
+                "rows": 5,
+                "url": "https://publisher.test/file.csv",
+                "filename": "file.csv",
+                "sha256": raw_sha,
+                "bytes": len(raw_payload),
+                "fetched_at": "2026-12-19T00:00:00Z",
+                "path": "data/raw/fad-bigfiles/full/2026/file.csv",
+                "storage": {
+                    "release_tag": "bigfiles-test",
+                    "parts": [
+                        {
+                            "name": "raw-part-000",
+                            "url": f"{base}/raw-part-000",
+                            "bytes": len(part_one),
+                            "sha256": hashlib.sha256(part_one).hexdigest(),
+                        },
+                        {
+                            "name": "raw-part-001",
+                            "url": f"{base}/raw-part-001",
+                            "bytes": len(part_two),
+                            "sha256": hashlib.sha256(part_two).hexdigest(),
+                        },
+                    ],
+                },
+            }
+        ]
+        index_path = tmp_path / "bigfiles_storage.json"
+        storage.save_storage_index(index_path, index)
+        out_dir = tmp_path / "restore"
+        summary = storage.fetch_bigfiles(index_path, out_dir, log=lambda message: None)
+        assert summary["tidy_files"] == 1
+        assert summary["raw_originals"] == 1
+        restored_tidy = out_dir / "tidy" / "source=fad-bigfiles" / "area=a" / "part-000.parquet"
+        restored_raw = out_dir / "raw" / "fad-bigfiles" / "full" / "2026" / "file.csv"
+        assert restored_tidy.read_bytes() == b"parquet-payload"
+        assert restored_raw.read_bytes() == raw_payload
+        assert restored_raw.with_name("file.csv.source.json").exists()
+        again = storage.fetch_bigfiles(index_path, out_dir, log=lambda message: None)
+        assert again["tidy_files"] == 0 and again["tidy_skipped"] == 1
+        assert again["raw_originals"] == 0 and again["raw_skipped"] == 1
+
+        # Corrupt the published raw part and check the checksum failure.
+        (server_root / "raw-part-001").write_bytes(b"tampered")
+        restored_raw.unlink()
+        with pytest.raises(storage.StorageError):
+            storage.fetch_bigfiles(index_path, out_dir, tidy=False, raw=True, log=lambda message: None)
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def test_rebuild_outputs_applies_storage_metadata(tmp_path):
+    out_dir = tmp_path / "data"
+    base_dir = out_dir / "base"
+    base_dir.mkdir(parents=True)
+    base_report = {
+        "rows": 0,
+        "sources": [{"source": "fad-bigfiles", "status": "ok", "rows": 0}],
+        "files": [],
+        "gaps": [],
+        "raw_files": [],
+        "raw": {},
+        "changes": {},
+        "summary": {},
+        "dataset_files": [],
+    }
+    base_manifest = {
+        "run_date": "2026-12-19",
+        "datasets": [],
+        "dataset_files": [],
+        "raw_files": [],
+        "rows": 0,
+    }
+    base_state = {"updated_at": "2026-12-19T00:00:00Z", "datasets": {}, "sources": {}}
+    for name, payload in (("report.json", base_report), ("manifest.json", base_manifest), ("state.json", base_state)):
+        (base_dir / name).write_text(json.dumps(payload), encoding="utf-8")
+    bundle = {
+        "report": {"source_reports": [], "files": [], "gaps": []},
+        "datasets": [],
+        "state": {"datasets": {}, "sources": {}},
+        "dataset_files": [
+            {
+                "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                "source": "fad-bigfiles",
+                "area": "a",
+                "rows": 10,
+                "bytes": 100,
+                "sha256": "abc",
+            }
+        ],
+        "raw_files": [
+            {
+                "source": "fad-bigfiles",
+                "url": "https://publisher.test/file.csv",
+                "filename": "file.csv",
+                "sha256": "rawsha",
+                "bytes": 100,
+                "kind": "sample",
+                "raw_path": "data/raw/fad-bigfiles/chunk-0/2026/file.csv.sample",
+                "metadata_path": "data/raw/fad-bigfiles/chunk-0/2026/file.csv.sample.source.json",
+            }
+        ],
+        "rows": 10,
+    }
+    (out_dir / "bigfiles_bundle.json").write_text(json.dumps(bundle), encoding="utf-8")
+    index = {
+        "version": 1,
+        "provider": "github_releases",
+        "repository": "owner/repo",
+        "download_command": storage.DOWNLOAD_COMMAND,
+        "assets": [
+            {"name": "tidy.tar", "url": "https://example.test/tidy.tar", "size": 100, "sha256": "archivesha"}
+        ],
+        "dataset_files": [
+            {
+                "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                "storage": {
+                    "asset": "tidy.tar",
+                    "member": "tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                    "url": "https://example.test/tidy.tar",
+                },
+            }
+        ],
+        "raw_originals": [
+            {
+                "source": "fad-bigfiles",
+                "filename": "file.csv",
+                "sha256": "rawsha",
+                "bytes": 100,
+                "path": "data/raw/fad-bigfiles/full/2026/file.csv",
+                "dataset": "raw-data",
+                "rows": 10,
+                "storage": {"url": "https://example.test/raw", "parts": []},
+            }
+        ],
+    }
+    storage.save_storage_index(out_dir / "bigfiles_storage.json", index)
+    publish.rebuild_combined(out_dir)
+    storage_cli.apply_storage_to_outputs(out_dir)
+    manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
+    report = json.loads((out_dir / "report.json").read_text(encoding="utf-8"))
+    assert manifest["dataset_files"][0]["storage"]["url"] == "https://example.test/tidy.tar"
+    assert manifest["raw_files"][0]["storage"]["url"] == "https://example.test/raw"
+    assert manifest["bigfile_storage"]["tidy_files"] == 1
+    assert report["raw"]["stored_originals"] == 1
+    assert manifest["rows"] == 10
