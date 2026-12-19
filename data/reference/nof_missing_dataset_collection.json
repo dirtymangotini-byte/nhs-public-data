@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:58:49Z",
+  "generated_at": "2026-12-19T22:18:23Z",
   "scope": "NOF inputs that the pipeline did not hold before this pass. NOF derivation stays manual-only.",
   "datasets": [
     {
@@ -57,8 +57,15 @@
       "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
       "source_url": "",
       "reporting_period": "2026/27",
-      "status": "not_public",
-      "note": "The technical metric specification states these are 'not currently published' and are based on annual financial plan returns / monthly financial returns, so there is no public original file to collect."
+      "status": "partly_public_2026_27_workbooks_only",
+      "note": "2026/27 Q1 and Q2 financial performance workbooks are public and wired for OF0081 (403/403 published rows exact). 2025/26 reports are HTML-only with one-decimal variance percentages and no downloadable workbook, so 2025/26 OF0081 rows are not built. OF0079 remains not built: the technical specification says planned surplus/deficit is based on annual financial plan returns, and no public annual planned turnover/DSF denominator is published; annualising YTD turnover would be a proxy.",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://www.england.nhs.uk/publication/financial-performance-reports/",
+        "https://www.england.nhs.uk/long-read/financial-performance-report-2025-26-quarter-4/"
+      ],
+      "date_checked": "2026-12-19",
+      "missing": "OF0079: public annual planned turnover/DSF denominator; OF0081 2025/26: downloadable quarterly workbook with 2dp variance."
     },
     {
       "id": "nhs-sickness-absence-rates-march-2026",
@@ -177,7 +184,15 @@
           "rows": 36284
         }
       ],
-      "note": "Fetched through a real browser navigation to the CSV URLs with a download listener, because plain HTTP gets Cloudflare 403. Files are held in nof-inputs with URLs and SHA-256. OF0096 provider DQMI is derived from standard data item scores times the provider coverage factor: mean data item score is the dataset score weighted by Standard Item=1 row count, and coverage is the row-weighted mean of Coverage per dataset. All 193 Q1 and 186 Q2 2026/27 published rows are compared; 192 of 193 Q1 rows and 186 of 186 Q2 rows match within tolerance (321 exact, 57 within rounding, 1 mismatch). Q1 RMY published 96.5 vs derived 59.6 (OP dataset coverage 0) is kept as a real coverage/source finding."
+      "note": "Fetched through a real browser navigation to the CSV URLs with a download listener, because plain HTTP gets Cloudflare 403. Files are held in nof-inputs with URLs and SHA-256. OF0096 provider DQMI is derived from standard data item scores times the provider coverage factor: mean data item score is the dataset score weighted by Standard Item=1 row count, and coverage is the row-weighted mean of Coverage per dataset. All 193 Q1 and 186 Q2 2026/27 published rows are compared; 192 of 193 Q1 rows and 186 of 186 Q2 rows match within tolerance (321 exact, 57 within rounding, 1 mismatch). Q1 RMY published 96.5 vs derived 59.6 (OP dataset coverage 0) is kept as a real coverage/source finding. Finding: Q1 2026/27 RMY is published 96.5 but official DQMI methodology (mean data item scores * coverage, keeping zero-coverage providers) gives 59.6; published NOF 96.5 equals the weighted mean of covered IAPT/MHSDS items only, omitting RMY's zero-coverage OP dataset. Kept as a real coverage/methodology finding, not tuned.",
+      "rmy_finding": {
+        "metric": "OF0096",
+        "quarter": "2026-27 Q1",
+        "provider": "RMY",
+        "published_nof": 96.5,
+        "official_dqmi": 59.6,
+        "reason": "Published NOF omits the zero-coverage OP dataset; official DQMI keeps zero-coverage providers and multiplies the mean data item score by coverage."
+      }
     },
     {
       "id": "national-education-and-training-survey-2025",
@@ -188,8 +203,15 @@
       "source_page": "https://www.hee.nhs.uk/our-work/quality/national-education-training-survey-nets/nets-2025-reporting",
       "source_url": "",
       "reporting_period": "2025",
-      "status": "public_dashboard_only_no_file_found",
-      "note": "NETS 2025 reporting page links only to a Power BI reporting tool and PPTX guidance; no CSV/XLSX data download was found on the page."
+      "status": "not_public",
+      "note": "NETS 2025 reporting page links only to a Power BI reporting tool and PPTX guidance; no CSV/XLSX data download was found on the page.",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.hee.nhs.uk/our-work/quality/national-education-training-survey-nets/nets-2025-reporting",
+        "https://www.hee.nhs.uk/sites/default/files/2026-03/NETS%202025%20Reporting%20Tool%20Guidance%20_0.pptx",
+        "https://app.powerbi.com/view?r=eyJrIjoiMWZmYjNiYTQtNTQ2OS00YzlhLWIxYWEtOWVkYmY4ZTM3MTM2IiwidCI6IjM3YzM1NGIyLTg1YjAtNDdmNS1iMjIyLTA3YjQ4ZDc3NGVlMyJ9"
+      ],
+      "missing": "NETS 2025 is published only as an interactive Power BI reporting tool plus guidance PPTX; no static CSV/XLSX download URL and no anonymous Power BI data-file endpoint. No static publisher trust-level file found."
     },
     {
       "id": "clinical-trials-set-up-within-90-days",
@@ -217,8 +239,16 @@
       "source_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/",
       "source_url": "",
       "reporting_period": "Q4 2025/26 and Q1 2026/27",
-      "status": "public_source_not_found",
-      "note": "No public NHS England statistical data file for in-house inpatient tobacco treatment referrals/seen was located; the local stop smoking services publication is a different service and was not substituted."
+      "status": "not_public",
+      "note": "No public NHS England statistical data file for in-house inpatient tobacco treatment referrals/seen was located; the local stop smoking services publication is a different service and was not substituted.",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/tobacco-dependence",
+        "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/tobacco-dependence/guidance/cohorts-and-reporting-periods",
+        "https://digital.nhs.uk/services/data-services-for-commissioners/datasets/tobacco-dependence",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "No public trust-level aggregate numerator/denominator file. NHS England collects the Tobacco Dependence Programme data through SDCS; public pages describe the collection only. Local Stop Smoking Services statistics are a different service and are not substituted."
     },
     {
       "id": "nhs-sickness-absence-rates-january-2026",
@@ -309,11 +339,1697 @@
       "fetched_sha256": "1e06827805d3811ed617729d566b4fef2a857467dc3810448f60580d7a5fb28f",
       "bytes": 2872842,
       "note": "Trust-level National Cost Collection Index (NCCI) file from the NCC publication. The ZIP contains the MFF-adjusted and unadjusted NCCI by Mapping Pot workbook (provider overall NCCI Total) and NCCI by Department and Service CSVs. OF0086 uses the provider overall NCCI Total from the MFF-adjusted workbook; all 612 built published rows match exactly (70 each for 2025/26 Q2-Q4 and 201 for 2026/27 Q1 and Q2). G6V2S is absent from the 2024/25 workbook. The 2025/26 Organisation level files 1-3 were also checked; the NCCI ZIP is the direct trust-level cost and NCCI source."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-january-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/january-2025",
+      "source_url": "https://files.digital.nhs.uk/1D/A53C43/NHS%20Sickness%20Absence%20rates%20CSV%2C%20January%202025.csv",
+      "reporting_period": "2025-01",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "f7fa87ac2f6c050126c9af5bd3d4f9ed99827575fab13e032d080129e63b2576",
+      "bytes": 41142,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-January-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for January 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-february-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/february-2025",
+      "source_url": "https://files.digital.nhs.uk/29/DECFCE/NHS%20Sickness%20Absence%20rates%20CSV%2C%20February%202025.csv",
+      "reporting_period": "2025-02",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "528f831596ca82bd4c8c90c027fe77777e6233d52a5f45722fa4e34d92aa70b5",
+      "bytes": 41125,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-February-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for February 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-march-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/march-2025",
+      "source_url": "https://files.digital.nhs.uk/77/67AF66/NHS%20Sickness%20Absence%20rates%20CSV%2C%20March%202025.csv",
+      "reporting_period": "2025-03",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "6de2d4f5fdb9cbe69c2141975eb0d3a805ff213e90010ee0b473151b17dd1913",
+      "bytes": 41066,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-March-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for March 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-april-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/april-2025",
+      "source_url": "https://files.digital.nhs.uk/01/5A3555/NHS%20Sickness%20Absence%20rates%20CSV%2C%20April%202025.csv",
+      "reporting_period": "2025-04",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "27e9cb39ab26d0b511cbd723d24c45b4fe333a0f1e13e616341df7777407abf5",
+      "bytes": 40904,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-April-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for April 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-may-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/may-2025",
+      "source_url": "https://files.digital.nhs.uk/06/ED35F9/NHS%20Sickness%20Absence%20rates%20CSV%2C%20May%202025.csv",
+      "reporting_period": "2025-05",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "e2cb2d9fc8b82e0d240a75bf11b14b4da4b89a902cb5f0cac441710c185a31e3",
+      "bytes": 40935,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-May-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for May 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-june-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/june-2025",
+      "source_url": "https://files.digital.nhs.uk/93/EBC202/NHS%20Sickness%20Absence%20rates%20CSV%2C%20June%202025.csv",
+      "reporting_period": "2025-06",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "33f66e72921eb94a900bb857a14391d785447740e7ef160ba173fe9c4917884d",
+      "bytes": 40850,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-June-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for June 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-july-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/july-2025",
+      "source_url": "https://files.digital.nhs.uk/0F/F6470F/NHS%20Sickness%20Absence%20rates%20CSV%2C%20July%202025.csv",
+      "reporting_period": "2025-07",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "d53563891a3df371ba0b42682bc19a09e24bddc60369a602c66781cd2526d47b",
+      "bytes": 40879,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-July-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for July 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-august-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/august-2025",
+      "source_url": "https://files.digital.nhs.uk/00/1A4A1F/NHS%20Sickness%20Absence%20rates%20CSV%2C%20August%202025.csv",
+      "reporting_period": "2025-08",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "e993c5074547000260d55cf7cde150af36eb10d999a8ab9e0ed92a74006053f4",
+      "bytes": 40935,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-August-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for August 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-september-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/september-2025",
+      "source_url": "https://files.digital.nhs.uk/F8/1BB833/NHS%20Sickness%20Absence%20rates%20CSV%2C%20September%202025.csv",
+      "reporting_period": "2025-09",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "80e4cc1d7aba3df3890f19d4a4ba2c9f2c242aad9b79bcadec1b64d4b240e095",
+      "bytes": 40901,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-September-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for September 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-october-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/october-2025",
+      "source_url": "https://files.digital.nhs.uk/34/43BD21/NHS%20Sickness%20Absence%20rates%20CSV%2C%20October%202025.csv",
+      "reporting_period": "2025-10",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "07848af70b63cb12759655f5813b1ca79dd28073f914f4b493cf67888e39c8a8",
+      "bytes": 40916,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-October-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for October 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-november-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/november-2025",
+      "source_url": "https://files.digital.nhs.uk/70/89F714/NHS%20Sickness%20Absence%20rates%20CSV%2C%20November%202025.csv",
+      "reporting_period": "2025-11",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "2a0e8a630d33a4c0886355620518cea0510af4f40892412a6ad2fd63562e5513",
+      "bytes": 41053,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-November-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for November 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-december-2025",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/december-2025",
+      "source_url": "https://files.digital.nhs.uk/0F/AF7771/NHS%20Sickness%20Absence%20rates%20CSV%2C%20December%202025.csv",
+      "reporting_period": "2025-12",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:21:37Z",
+      "fetched_sha256": "35e9392839e332c5add8be1ca24e5331e83487b09a6cff0200a3bc5bc9492014",
+      "bytes": 41043,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/sickness-2025/NHS-Sickness-Absence-rates-CSV-December-2025.csv",
+      "note": "Trust/organisation monthly sickness absence rate CSV for December 2025, held under batch-gaps/sickness-2025. Completes the 2025 monthly series for OF0082 2025/26 Q1-Q4; all 12 2025 months are wired."
+    },
+    {
+      "id": "national-cost-collection-2023-24-organisation-source-data-2",
+      "nof_metrics": [
+        "OF0086"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/publication/2023-24-national-cost-collection-data-publication/",
+      "source_url": "https://www.england.nhs.uk/wp-content/uploads/2023/04/Organisation_level_source_data_2_2324-v2.zip",
+      "reporting_period": "2023-24",
+      "status": "collected_and_wired",
+      "fetched_at": "2026-12-19T20:26:51Z",
+      "fetched_sha256": "a8a6a796bdc1f2c5922bc3cd5114025f284a330be48f3479983e4f5dc1cbdb99",
+      "bytes": 30999556,
+      "raw_path": "data/raw/nof-inputs/batch-gaps/ncc-2023-24/Organisation_level_source_data_2_2324-v2.zip",
+      "note": "No 2023/24 trust-level NCCI ZIP was published (that publication is Power BI only). This is the 2023/24 MFF-adjusted organisation-level source data part 2 CSV published in the 2023/24 National Cost Collection. OF0086 sums MFFd Actual Cost / MFFd Expected Cost * 100 by provider over numeric cost rows only (rows with both cost fields non-numeric are skipped). G6V2S (North London NHS Foundation Trust) maps to predecessor RRP for 2023/24; 2024/25 uses TAF and 2025/26 uses direct G6V2S. 2026/27 Q1 G6V2S published 88.0 vs TAF-derived 87.5182 is kept as a real source/mapping finding."
+    },
+    {
+      "id": "mhsds-annual-quarterly-2025-26",
+      "nof_metrics": [
+        "OF0041",
+        "OF0063"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-december-2025",
+      "source_url": "",
+      "reporting_period": "2025/26",
+      "status": "collected_and_wired",
+      "note": "MHSDS monthly performance and annual time-series ZIP files used to derive OF0041 and OF0063 from published provider data. Differences from published NOF values (especially OF0041 MHSDS rounding/source-vintage differences) are kept as findings.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-mh-annual/MHSDS_Data_DecPerf_2025.zip",
+          "url": "https://files.digital.nhs.uk/76/581285/MHSDS%20Data_DecPerf_2025.zip",
+          "sha256": "a09a7187b5c7112ee4507ea73ea65b0d9495a9a3908e7bdd36f0c1ef19dd0da1",
+          "fetched_at": "2026-12-19T21:40:00Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh-annual/MHSDS_Data_JunPerf_2025.zip",
+          "url": "https://files.digital.nhs.uk/ED/16C14C/MHSDS%20Data_JunPerf_2025.zip",
+          "sha256": "74a485e62406e0883b30f6453b19753b78ffd8843a84328bc1be5af72968bf94",
+          "fetched_at": "2026-12-19T21:40:00Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh-annual/MHSDS_Data_MarPerf_2026_v2.zip",
+          "url": "https://files.digital.nhs.uk/6B/9434E9/MHSDS%20Data_MarPerf_2026_v2.zip",
+          "sha256": "a75ef083147a747d0d18902ca8c153c1c34211b14c52e6ab0a42331363fbab78",
+          "fetched_at": "2026-12-19T21:40:00Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh-annual/MHSDS_Data_SepPerf_2025.zip",
+          "url": "https://files.digital.nhs.uk/37/F09D35/MHSDS%20Data_SepPerf_2025.zip",
+          "sha256": "5f4bfc20fc2fd3243d206808ebefeff017363e91b09831abd190aa1139b34dab",
+          "fetched_at": "2026-12-19T21:40:00Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh-annual/MHSDS_Time_Series_data_April_2016_Mar_Final_2026.zip",
+          "url": "https://files.digital.nhs.uk/1F/62D27D/MHSDS%20Time_Series_data_April_2016_Mar_Final_2026.zip",
+          "sha256": "fc2067ebe1af10f499798662d52c24b86a3d23990ec1e4c4ac1c399c8296c0e4",
+          "fetched_at": "2026-12-19T21:30:00Z"
+        }
+      ],
+      "source_pages": [
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-december-2025",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-june-2025",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-march-2026",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2025"
+      ],
+      "fetched_at": "2026-12-19T21:30:00Z"
+    },
+    {
+      "id": "shmi-and-uk-hcai-thresholds-2026-27",
+      "nof_metrics": [
+        "OF2046",
+        "OF2048",
+        "OF2088"
+      ],
+      "publisher": "NHS England Digital / UKHSA / NHS England",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/shmi/2026-08/shmi-data",
+      "source_url": "",
+      "reporting_period": "2026/27 Q1-Q2",
+      "status": "collected_and_wired",
+      "note": "SHMI trust-level band file, UKHSA E. coli and C. difficile monthly ODS tables, and the NHS Standard Contract 2026/27 HCAI threshold PDF (with extracted thresholds-2026-27.csv). OF2046 uses the documented 2025/26 SHMI band-to-score rule; OF0048/OF0088 raw inputs feed OF2048/OF2088. Because the 2026/27 per-metric scoring rule is not published, OF2046/OF2048/OF2088 remain rule-not-published/unverified legacy-rule values.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-shmi-hcai/hcai/CDI-monthly-table-2026-june.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6a719c1c331a9965a2ed468e/CDI-monthly-table-2026-june.ods",
+          "sha256": "83e7882eedddcc692e87ce083adad09d951a169cdd5ec205dcf49eb0f5ae5d1c",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-shmi-hcai/hcai/CDI-monthly-table-2026-september.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6ae1fa80bdb574cf1c9b3f2b/CDI-monthly-table-2026-september.ods",
+          "sha256": "44882eab3f60ea36fb4e333a42827d0f9d32477762dec4cbcf2b05c475100123",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-shmi-hcai/hcai/E-coli-monthly-table-2026-june.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6a719dc8aec8358a34958bfc/E-coli-monthly-table-2026-june.ods",
+          "sha256": "1496296909ad67bb36e1d990b7695b48cb17198460a8519c3a12024f723ec32e",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-shmi-hcai/hcai/E-coli-monthly-table-2026-september.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6ae1f8df460c1346f7be782d/E-coli-monthly-table-2026-september.ods",
+          "sha256": "3af3d7b051269565ea918966d1083178bfc4627eed20ff2df5ee92c7a2725e98",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-shmi-hcai/hcai/nhs-standard-contract-202627-hcai-thresholds.pdf",
+          "url": "https://www.england.nhs.uk/wp-content/uploads/2021/08/PRN00150-nhs-standard-contract-202627-minimising-clostridioides-difficile-and-gram-negative-bloodstream-infections-v4.pdf",
+          "sha256": "c4bf35dde08f3ddbbc17d239e7f274dfd7e0239e5fe162bb54c8e452f155704f",
+          "fetched_at": "2026-12-19T21:31:59Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-shmi-hcai/hcai/thresholds-2026-27.csv",
+          "url": "https://www.england.nhs.uk/wp-content/uploads/2021/08/PRN00150-nhs-standard-contract-202627-minimising-clostridioides-difficile-and-gram-negative-bloodstream-infections-v4.pdf",
+          "sha256": "c4bf35dde08f3ddbbc17d239e7f274dfd7e0239e5fe162bb54c8e452f155704f",
+          "fetched_at": "2026-12-19T21:31:59Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-shmi-hcai/shmi/SHMI_Apr25-Mar26.csv",
+          "url": "https://files.digital.nhs.uk/8A/CBC434/SHMI_data_at_trust_level_Apr25-Mar26_csv.csv",
+          "sha256": "3f10d7715e4e93906cb86707879b535fbcf4814fdfc1903c92574f4f7c8f8ba0",
+          "fetched_at": "2026-12-19T21:31:59Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-shmi-hcai/shmi/SHMI_Jul25-Jun26.csv",
+          "url": "https://files.digital.nhs.uk/D7/1CCF0A/SHMI_data_at_trust_level_Jul25-Jun26_csv.csv",
+          "sha256": "f08ac8cd8b3e71c742c12c4e645fe241f7a97de4e6c1a5bcd1f6044dbd01ef51",
+          "fetched_at": "2026-12-19T21:31:59Z"
+        }
+      ],
+      "source_pages": [
+        "https://digital.nhs.uk/data-and-information/publications/statistical/shmi/2026-08/shmi-data",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/shmi/2026-11/shmi-data",
+        "https://www.england.nhs.uk/publication/minimising-clostridioides-difficile-and-gram-negative-bloodstream-infections/",
+        "https://www.gov.uk/government/statistics/c-difficile-infection-monthly-data-by-prior-trust-exposure",
+        "https://www.gov.uk/government/statistics/e-coli-bacteraemia-monthly-data-by-location-of-onset"
+      ],
+      "fetched_at": "2026-12-19T21:03:33Z"
+    },
+    {
+      "id": "nof-summary-public-formulas-2025-26",
+      "nof_metrics": [
+        "OF4000",
+        "OF4002",
+        "OF4003",
+        "OF4004",
+        "OF4005",
+        "OF4100",
+        "OF4102",
+        "OF4103",
+        "OF4104",
+        "OF4105",
+        "OF5002",
+        "OF5003",
+        "OF4200",
+        "OF4202",
+        "OF4203",
+        "OF4204",
+        "OF4205",
+        "OF4209",
+        "OF4300",
+        "OF4302",
+        "OF4303",
+        "OF4304",
+        "OF4305",
+        "OF4309",
+        "OF5202",
+        "OF5203"
+      ],
+      "publisher": "NHS England",
+      "source_page": "",
+      "source_url": "",
+      "reporting_period": "2025/26 and 2026/27",
+      "status": "collected_and_wired",
+      "note": "Public NHS England Oversight Framework scoring-code snapshot (commit d0d6612, 2025/26) and the 2026/27 methodology manual. Summary metrics use only published individual NOF metric scores as inputs, never the published summary value. 2026/27 component membership/exclusions were validated against published component rows because the 2026/27 technical annex is unpublished. 26 of 32 summaries are built; OF5000/OF5004/OF5005/OF5007/OF5200/OF5204 need pre-supplied financial-override/RSP flags that are not public.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-summary/nhsengland-oversight-framework-parameters.py",
+          "url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py",
+          "sha256": "9e222d5e9ec80011bad2af0e3cff16a61318aff56339940ca54693aa60b8c60a",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-summary/nhsengland-oversight-framework-scoring_rules.py",
+          "url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+          "sha256": "e07f63b001ca957223d1ab691640f96e28889a6af3dc686ca7c167202f22c0c6",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        }
+      ],
+      "fetched_at": "2026-12-19T21:42:29Z"
+    },
+    {
+      "id": "intermediate-care-monthly-2026-27",
+      "nof_metrics": [
+        "OF0077"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/intermediate-care/",
+      "source_url": "",
+      "reporting_period": "2026-04 to 2026-09",
+      "status": "collected_and_wired",
+      "note": "Monthly Intermediate Care Data Collection workbooks (original and revised versions held) with Table 10 provider rows. OF0077 sums daily patients without criteria to reside over daily occupied intermediate care beds, times 100, across the three months of each quarter. Residual mismatches are kept as real revision/source findings.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-April-2026-Revised.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Intermediate-care-monthly-data-April-2026-Revised.xlsx",
+          "sha256": "8263a28b13236a2add63bb5a8efa3cff59ad7627b6f84d892f30ed48528f0651",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-April-2026.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Intermediate-care-monthly-data-April-2026.xlsx",
+          "sha256": "b1d7c437f0cb397965f449f49c52e62e10180987b62c97e0a5ed625f0911cf05",
+          "fetched_at": "2026-12-19T21:50:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-August-2026-Revised-v2.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Intermediate-care-monthly-data-August-2026-Revised-v2.xlsx",
+          "sha256": "92c5bdef2044ad7809f80f0cb992beba8964f2ffcbf938b23236173e5cb9ca31",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-August-2026.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Intermediate-care-monthly-data-August-2026.xlsx",
+          "sha256": "8b899cc62dd9e80842953fc68e5678c2529c9d9cdc560b31da646322a32f8251",
+          "fetched_at": "2026-12-19T21:50:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-July-2026-Revised.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Intermediate-care-monthly-data-July-2026-Revised.xlsx",
+          "sha256": "6c68bbae96754ad2af3482e3bba46d73ee6a3de4e629834bbe5b800b860a02c6",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-July-2026.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Intermediate-care-monthly-data-July-2026.xlsx",
+          "sha256": "4222ee923eb3e1bec7c6df6c664df6ebace7ca5efb2fe2e5eda5b676e715ff2b",
+          "fetched_at": "2026-12-19T21:50:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-June-2026-Revised.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Intermediate-care-monthly-data-June-2026-Revised.xlsx",
+          "sha256": "3ad17aeccdde876a384abc7bc27aaec75c11ca9cf8c51c0ae7f07cf30eaef8a5",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-June-2026.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Intermediate-care-monthly-data-June-2026.xlsx",
+          "sha256": "fa32c8ec302bf1df5489940ca3fc62c198b2955fd5d4c0c38a2682e5bd27bc8c",
+          "fetched_at": "2026-12-19T21:50:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-May-2026-Revised.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Intermediate-care-monthly-data-May-2026-Revised.xlsx",
+          "sha256": "e1129c37c1e0a11bcb85097e06ed2cdccd4fbcb4ee8761ff3613ecd24a614d99",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-May-2026.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Intermediate-care-monthly-data-May-2026.xlsx",
+          "sha256": "03dc94662380cf78a6ce0272cb7665a7c9137e585cd10a5045e867cc8cb6506a",
+          "fetched_at": "2026-12-19T21:50:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-September-2026-Revised.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Intermediate-care-monthly-data-September-2026-Revised.xlsx",
+          "sha256": "540571d6f5e57fbdce1bc482070956c294f196a78ece1688000feb1268bb287c",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/intermediate-care/Intermediate-care-monthly-data-September-2026.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Intermediate-care-monthly-data-September-2026.xlsx",
+          "sha256": "43e58d9b20dbba05d5a41001594c909a32ea7b98e0ab8c9e00152d5613d7b14e",
+          "fetched_at": "2026-12-19T21:50:34Z"
+        }
+      ],
+      "fetched_at": "2026-12-19T21:42:29Z"
+    },
+    {
+      "id": "financial-performance-reports-2026-27",
+      "nof_metrics": [
+        "OF0079",
+        "OF0081"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/publication/financial-performance-reports/",
+      "source_url": "",
+      "reporting_period": "2026/27 Q1-Q2",
+      "status": "collected_and_wired",
+      "note": "Quarterly NHS England Financial performance report workbooks (Q1 2026/27 and Q2 2026/27). OF0081 uses provider YTD variance to plan as % of turnover. 2025/26 quarterly reports are HTML-only long-read pages with one-decimal variance and no downloadable workbook, so 2025/26 OF0081 rows are not built. OF0079 is not built because annual planned turnover/DSF denominators are not published (annualising YTD turnover would be a proxy).",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-finance/financial-performance/financial-quarterly-report-q1-26-27-v1.1.xlsx",
+          "url": "https://www.england.nhs.uk/wp-content/uploads/2017/06/financial-quarterly-report-q1-26-27-v1.1.xlsx",
+          "sha256": "6264601ba6b257327812f2c13fb31080de598aa001a783f270c34601444d9cb1",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-finance/financial-performance/nhs-quarterly-report-q2-26-27.xlsx",
+          "url": "https://www.england.nhs.uk/wp-content/uploads/2017/06/nhs-quarterly-report-q2-26-27.xlsx",
+          "sha256": "78758c4326e25c36e64524e4dab616dd96bf7bb53500d81a73edb69ec4cab4b6",
+          "fetched_at": "2026-12-19T21:42:29Z"
+        }
+      ],
+      "fetched_at": "2026-12-19T21:42:29Z"
+    },
+    {
+      "id": "cqc-care-directory-ratings-2025",
+      "nof_metrics": [
+        "OF1067"
+      ],
+      "publisher": "Care Quality Commission",
+      "source_page": "https://www.cqc.org.uk/about-us/transparency/using-cqc-data",
+      "source_url": "",
+      "reporting_period": "2025/26 Q1-Q4",
+      "status": "collected_and_wired",
+      "note": "CQC monthly Care directory with ratings ODS snapshots (01 July 2025 and 01 December 2025). OF1067 maps provider Safe domain ratings to 1-4 using the published reporting-date windows. 54 published rows match exactly; one extra selected provider RV3 in Q3 is not in published NOF and is not tuned.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-remaining/cqc-ratings/01_December_2025_Latest_ratings.ods",
+          "url": "https://www.cqc.org.uk/sites/default/files/2025-12/01_December_2025_Latest_ratings.ods",
+          "sha256": "d07e69b401637b72eda57cdd9f5e7caf56b34559d20b7efc2445cd2b25b97e96",
+          "fetched_at": "2026-12-19T22:00:08Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-remaining/cqc-ratings/01_July_2025_Latest_ratings.ods",
+          "url": "https://www.cqc.org.uk/sites/default/files/2025-07/01_July_2025_Latest_ratings.ods",
+          "sha256": "687c62c90e992ebc76421d8b1a93f70a36d8125c029d4de71e750e8877b854f7",
+          "fetched_at": "2026-12-19T22:00:08Z"
+        }
+      ],
+      "fetched_at": "2026-12-19T22:00:08Z"
+    },
+    {
+      "id": "nof-batch-urgent-inputs",
+      "nof_metrics": [],
+      "publisher": "NHS England / NHS Digital / UKHSA / other public publishers",
+      "source_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/2-hour-urgent-community-response/",
+      "source_url": "",
+      "reporting_period": "2025/26 and 2026/27",
+      "status": "collected_and_wired",
+      "note": "First-wave batch inputs for urgent/emergency raw and score metrics, held with URL/SHA-256 sidecars. 31 original publisher files with sidecars.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-2025-26-Q1.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/Quarter-1-2025-26-AE-by-provider-Msqra-revised.xls",
+          "sha256": "7a12e626f67f0313e90f3f4841a361ca72bda6d4dc2a29402eff757d91d2a56e",
+          "fetched_at": "2026-12-19T20:25:06Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-2025-26-Q2.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/Quarter-2-2025-2026-AE-by-provider-fa97L-revised-v2-1.xls",
+          "sha256": "c3e83628fd0ac39f751ac03a18d362541bace2fc2e5303ab5b73bd960737163e",
+          "fetched_at": "2026-12-19T20:25:06Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-2025-26-Q3.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Quarter-3-2025-26-AE-by-provider-revised-qe43dg.xls",
+          "sha256": "59dec300faf57d290d9a3b4d785086719c1d6898adc2e917c3dd7a81aee57d9e",
+          "fetched_at": "2026-12-19T20:25:06Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-2025-26-Q4.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Quarter-4-2025-26-AE-by-provider-7QC8I.xls",
+          "sha256": "f14c909b6f488b65645dbf5b797848e93736101c498d6462ea7ae6a06322974c",
+          "fetched_at": "2026-12-19T20:25:07Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-2026-27-Q1.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Quarter-1-2026-27-Revised-12.11.26-XLS-425KB-AE-by-provider-G4Z9g.xls",
+          "sha256": "f3b1df849dfd56573ff5aefa431d58b1276ae5a08e4fe4bcfc356521fe7f5c85",
+          "fetched_at": "2026-12-19T20:25:07Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-2026-27-Q2.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Quarter-2-2026-27-Revised-12.11.26-XLS-421KB-AE-by-provider-1zCMg.xls",
+          "sha256": "2d39a8ffafd7d3a7fdfe50c3b92808a37fc0f0d5f6c37e33f0ccfadce58f813c",
+          "fetched_at": "2026-12-19T20:25:07Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-month-2025-04.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/April-2025-AE-by-provider-sfo2q-revised.xls",
+          "sha256": "58d7a5a454c492c9e51a3adc161cbfd0265bfea20ad2bbbcac3aa47b208843d1",
+          "fetched_at": "2026-12-19T20:27:28Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-month-2025-05.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/May-2025-AE-by-provider-RIgsW-revised.xls",
+          "sha256": "c82884916ec4685ee4f7682a7cb34483199a4d807374a9d3fa7dbea149d99a21",
+          "fetched_at": "2026-12-19T20:27:28Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/AE-month-2025-06.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/June-2025-AE-by-provider-CkkTE-revised.xls",
+          "sha256": "f86822734b53d163d3b7ed5fc1271722d168aad555bcc6a6eac6bf5978bbef0b",
+          "fetched_at": "2026-12-19T20:27:28Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-04.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/06/Supplementary-ECDS-Analysis-April-2025-Final.xlsx",
+          "sha256": "86f8dece1d029587f8992d7d29bbbf626420bf61d6030a0958f9ea31a33aaffb",
+          "fetched_at": "2026-12-19T20:25:07Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-05.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/07/Supplementary-ECDS-Analysis-May-2025-Final-1.xlsx",
+          "sha256": "61ba22ae5cba06e027b324da7b23fa6c2fce7812e2ceb3403d8f5183e590eb85",
+          "fetched_at": "2026-12-19T20:25:07Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-06.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/08/Supplementary-ECDS-Analysis-June-2025-Final.xlsx",
+          "sha256": "daa6e08a616d9fc6cf162b26278a76d5d4b5ea13a48f4b2a88a3e94a930ce490",
+          "fetched_at": "2026-12-19T20:25:07Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-07.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/09/Supplementary-ECDS-Analysis-July-2025-Final.xlsx",
+          "sha256": "f04985444883b57701bad261e85f46a171f0a26824ea9f1b3ba8acebb258e946",
+          "fetched_at": "2026-12-19T20:25:08Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-08.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Supplementary-ECDS-Analysis-August-2025-Final.xlsx",
+          "sha256": "197860936b201d2db2859c40f54ee23fd7cec30a3231276dfe9aa9f7383daf66",
+          "fetched_at": "2026-12-19T20:25:08Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-09.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/Supplementary-ECDS-Analysis-September-2025-Final.xlsx",
+          "sha256": "9d9e34dc4652a09739d252192817dfce74f8f326885781ba2eb4b7fbe6267b26",
+          "fetched_at": "2026-12-19T20:25:08Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-10.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/ECDS_Performance_Finalised_October_2025-91gTD2.xlsx",
+          "sha256": "abcaf636f8131153d5248409cefa030b15021f078c536c4ae0c0641aaf9436ac",
+          "fetched_at": "2026-12-19T20:25:08Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-11.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/ECDS_Performance_Finalised_November_2025_B0DylQ-1.xlsx",
+          "sha256": "4dd114ef99905d332afed19376ef3d5a21eac2a9d56ffb1dda634fd98714c83e",
+          "fetched_at": "2026-12-19T20:25:08Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2025-12.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/ECDS_Performance_Finalised_2026-02-05_101332_7PCF6T.xlsx",
+          "sha256": "49008610dcb064592186afb48413d3763195f20430edbbd5b76953d1046ecf94",
+          "fetched_at": "2026-12-19T20:25:08Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-01.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/ECDS_Performance_Finalised_2026-03-05_Jan-26_HM9SWJ.xlsx",
+          "sha256": "acc2b64c97f8589508e77c6fce623840d7cf04386d9a807f7ddf88c4554f45d8",
+          "fetched_at": "2026-12-19T20:25:09Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-02.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/ECDS_Performance_Finalised_2026-04-08_Feb_26_085132_0N5UZF.xlsx",
+          "sha256": "844fa9db0ac75be92e58cff43a8a0b030046e75165abfe6c4f4feb73fbc99f51",
+          "fetched_at": "2026-12-19T20:25:09Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-03.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/ECDS_Performance_Finalised_2026-05-07_March_26_150246_IU0U7H.xlsx",
+          "sha256": "198d84028762698be42c5c44c8f59c7127aa35ea411ba9a205840ecd5bd69303",
+          "fetched_at": "2026-12-19T20:25:10Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-04.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/ECDS_Performance_Finalised_Apr_26_2026-06-05_130553_AKGNAI.xlsx",
+          "sha256": "dc9dd8fe7812c5b812f67134035cb7a5d698d5c3392762a5faecc2eb95cfaa95",
+          "fetched_at": "2026-12-19T20:25:10Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-05.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/ECDS_Performance_Finalised_May_26_2026-07-03_091940_FI6UBS.xlsx",
+          "sha256": "e656db10bec8e650a3ece97e7aba15111779c401d529b68e7698eb05b1785eee",
+          "fetched_at": "2026-12-19T20:25:10Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-06.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/ECDS_Performance_Finalised_Jun_2026-08-06_092344_KT6G9A.xlsx",
+          "sha256": "a3db0d438a00b5dd2ca6098391f5299b41c926c27540fca8253d3fafc0d48b15",
+          "fetched_at": "2026-12-19T20:25:10Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-07.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/ECDS_Performance_Finalised_Jul_2026-09-04_090948_YYZFTH.xlsx",
+          "sha256": "fa3b5250b0f28cfa2b63def22a7067cb8f69d0779da3d69403e5e5b654cfd116",
+          "fetched_at": "2026-12-19T20:25:10Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-08.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/ECDS_Performance_Finalised_Aug_2026_Revised_155924_AG0HBV.xlsx",
+          "sha256": "5957252b0c63ec1b02133135d0a1ea42b4667711d2e496632e97d4405c51d60f",
+          "fetched_at": "2026-12-19T20:25:10Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ae/ECDS-2026-09.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/ECDS_Performance_Finalised_Sept_2026-11-05_053925_GZE0Q8.xlsx",
+          "sha256": "1bf36ca25c10d7c5aee3746862d79a7c06306e56fd435db08d39baffe1c37c35",
+          "fetched_at": "2026-12-19T20:25:10Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ambulance/AmbSYS-Time-Series-to-20261130.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/AmbSYS-Time-Series-to-20261130-akrj6.xlsx",
+          "sha256": "197ab2a3d663ba8ef6e3cff3301fa396d2887402982d6167a26616c025af5428",
+          "fetched_at": "2026-12-19T20:38:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/diagnostics/Diagnostics-Provider-2026-06.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Monthly-Diagnostics-Provider-June-2026_P1BDL.xls",
+          "sha256": "80dfbbe46ef3c2acfd3d766e8ee367ac207c5e2e1be80fb7b1a128c243caa62e",
+          "fetched_at": "2026-12-19T20:30:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/diagnostics/Diagnostics-Provider-2026-09.xls",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Monthly-Diagnostics-Provider-September-2026_BT5O0T.xls",
+          "sha256": "590fabd42e6f3408a41d204468adff5a1b2a9311f2d8e2c5347ab8c02465bd6d",
+          "fetched_at": "2026-12-19T20:30:29Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-urgent/ucr/UCR-2025-26.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/2-hour-Urgent-Community-Response-Performance-Metrics_2025-26.xlsx",
+          "sha256": "bf38a5743ecc53736ebfd9bc16bb560e062b0d0cdcb8bf4557575d947dd2aeb4",
+          "fetched_at": "2026-12-19T20:31:33Z"
+        }
+      ],
+      "source_pages": [
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/2-hour-urgent-community-response/",
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2025-26/",
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/",
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostics-waiting-times-and-activity/monthly-diagnostics-waiting-times-and-activity/monthly-diagnostics-data-2026-27/"
+      ],
+      "fetched_at": "2026-12-19T20:25:06Z"
+    },
+    {
+      "id": "nof-batch-mh-inputs",
+      "nof_metrics": [],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-august-2026",
+      "source_url": "",
+      "reporting_period": "2025/26 and 2026/27",
+      "status": "collected_and_wired",
+      "note": "MHSDS monthly ZIP inputs for mental-health raw/score metrics, held with URL/SHA-256 sidecars. 7 original publisher files with sidecars.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-mh/MHSDS_Data_4WW_JunPerf_2026.zip",
+          "url": "https://files.digital.nhs.uk/E4/047097/MHSDS%20Data_4WW_JunPerf_2026.zip",
+          "sha256": "8eba12939a3838d4ad05b2bf9803d4a0f837f3512986ab2c92b04f2d482c8e1f",
+          "fetched_at": "2026-12-19T20:49:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh/MHSDS_Data_4WW_SepPerf_2026.zip",
+          "url": "https://files.digital.nhs.uk/87/1DAA20/MHSDS%20Data_4WW_SepPerf_2026.zip",
+          "sha256": "0b10391159f5c48c14672964ac2233397b22590fef267408186b0ce99a06b01b",
+          "fetched_at": "2026-12-19T20:49:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh/MHSDS_Data_AugPerf_2026.zip",
+          "url": "https://files.digital.nhs.uk/23/69941D/MHSDS%20Data_AugPerf_2026.zip",
+          "sha256": "37db297e500b51f554ccfe4dfa28a07f1e6382cc49e7fa816069f408ba7fd79b",
+          "fetched_at": "2026-12-19T20:49:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh/MHSDS_Data_JulPerf_2026.zip",
+          "url": "https://files.digital.nhs.uk/75/93C68D/MHSDS%20Data_JulPerf_2026.zip",
+          "sha256": "26b27c4cffd22e83aea558a62d83c2d49b599bdf71574760295e97ef589c2c12",
+          "fetched_at": "2026-12-19T20:49:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh/MHSDS_Data_JunPerf_2026.zip",
+          "url": "https://files.digital.nhs.uk/33/4A920C/MHSDS%20Data_JunPerf_2026.zip",
+          "sha256": "987d5491d7390dcf03a2846b59c505c8f9ff88c26b5fc0254be99cc212abb02c",
+          "fetched_at": "2026-12-19T20:49:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh/MHSDS_Data_SepPerf_2026.zip",
+          "url": "https://files.digital.nhs.uk/6B/328D2A/MHSDS%20Data_SepPerf_2026.zip",
+          "sha256": "c474e302f6d6d7c0b041b2f30bc7254e6e31bcad2b1cc1c48c9562d18e0e130b",
+          "fetched_at": "2026-12-19T20:49:34Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-mh/MHSDS_Time_Series_data_Apr_2016_Jun_2026_Perf.zip",
+          "url": "https://files.digital.nhs.uk/B5/7FC70F/MHSDS%20Time_Series_data_Apr_2016_Jun_2026_Perf.zip",
+          "sha256": "ea6970684e1662e4a73ac5cd3a34a53c2a426fbfbaf7547a1db3b89dde2ef4c4",
+          "fetched_at": "2026-12-19T20:49:34Z"
+        }
+      ],
+      "source_pages": [
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-august-2026",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-july-2026",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-june-2026",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026"
+      ],
+      "fetched_at": "2026-12-19T20:49:34Z"
+    },
+    {
+      "id": "nof-batch-other-inputs",
+      "nof_metrics": [],
+      "publisher": "UKHSA / NHS England / other public publishers",
+      "source_page": "https://www.england.nhs.uk/publication/minimising-clostridioides-difficile-and-gram-negative-bloodstream-infections",
+      "source_url": "",
+      "reporting_period": "2024/25-2026/27",
+      "status": "collected_and_wired",
+      "note": "First-wave batch inputs for HCAI, A&E, ambulance, diagnostics and other raw metrics, held with URL/SHA-256 sidecars. 26 original publisher files with sidecars.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-other/CDI-monthly-table-2024-december.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6797b69dcfd3deafa04fdec1/CDI-monthly-table-2024-december.ods",
+          "sha256": "6d06241149b21e2bc48d5f1e0fc57b85cf9b587f1e3066aa145ec31259118a67",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/CDI-monthly-table-2025-december.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/697758ddd345446f8ce71f14/CDI-monthly-table-2025-december.ods",
+          "sha256": "91a852f65f8ed48e2f650cdd809066043e5bec49e2da85abb4026229738447e1",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/CDI-monthly-table-2025-june.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/688b335d17af69a639ebe67b/CDI-monthly-table-2025-june.ods",
+          "sha256": "7fe96a5272f4c79060c9387cb54166bd6ab36aad06111df0c54ee2be5dd174cb",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/CDI-monthly-table-2025-september.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6900951d84b816d72cb9aa3d/CDI-monthly-table-2025-september.ods",
+          "sha256": "cef8c9949a0b10428565835423da39f58e2b0f6b4fd1c6ce71ce58de894073b3",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/CDI-monthly-table-2026-june.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6a719c1c331a9965a2ed468e/CDI-monthly-table-2026-june.ods",
+          "sha256": "83e7882eedddcc692e87ce083adad09d951a169cdd5ec205dcf49eb0f5ae5d1c",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/CDI-monthly-table-2026-march.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/69f21b670bb62e692c5d6e54/CDI-monthly-table-2026-march.ods",
+          "sha256": "fba4f948b78d358efdecf3ed02ea3e73db3bf668c3db9fcd1a5ac6c7fc65ce50",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/CDI-monthly-table-2026-september.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6ae1fa80bdb574cf1c9b3f2b/CDI-monthly-table-2026-september.ods",
+          "sha256": "44882eab3f60ea36fb4e333a42827d0f9d32477762dec4cbcf2b05c475100123",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/E-coli-monthly-table-2025-december.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/697758fef909df76c5e71efe/E-coli-monthly-table-2025-december.ods",
+          "sha256": "2ace9b563d0fe113142bfe6beaa64eca920d1f72c70d537c5aae60f0059893df",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/E-coli-monthly-table-2025-june.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/688b32c87b28774ca0437eef/E-coli-monthly-table-2025-june.ods",
+          "sha256": "376d6b20e17ed7f1a3495a50126718ca06e6961498d10e6e649d7e42f12348b6",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/E-coli-monthly-table-2025-september.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/69009578a6048928d3fc2ae2/E-coli-monthly-table-2025-september.ods",
+          "sha256": "23508790214108ae196b25f11ea07d6dbeca185a45e1c70acadeadf0fe661af8",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/E-coli-monthly-table-2026-june.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6a719dc8aec8358a34958bfc/E-coli-monthly-table-2026-june.ods",
+          "sha256": "1496296909ad67bb36e1d990b7695b48cb17198460a8519c3a12024f723ec32e",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/E-coli-monthly-table-2026-march.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/69f21b78c42061e837e3ac85/E-coli-monthly-table-2026-march.ods",
+          "sha256": "a4aaf05a7dccda34ddb90a2643246e2e9cbfc4aeafd62e945f879ef8d7dea491",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/E-coli-monthly-table-2026-september.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6ae1f8df460c1346f7be782d/E-coli-monthly-table-2026-september.ods",
+          "sha256": "3af3d7b051269565ea918966d1083178bfc4627eed20ff2df5ee92c7a2725e98",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/Ecoli-monthly-table-2024-december.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/67977239cbd1e3a508a22c83/Ecoli-monthly-table-2024-december.ods",
+          "sha256": "e029e7b825dcf533f9560e929b2a2ae4f4bbfe2ad84a23bc2099ab104f102c9d",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/MRSA-monthly-table-2025-december.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/69775940276692606c013813/MRSA-monthly-table-2025-december.ods",
+          "sha256": "35e517c7db04071622b9d262f313731ff638e4322b964e210c0f479949d92d4b",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/MRSA-monthly-table-2025-june.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/688b37667b28774ca0437ef2/MRSA-monthly-table-2025-june.ods",
+          "sha256": "d95ee76668ecf4d55f654192b10a56bceb071fe330255d3f0a93ade48a186c6d",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/MRSA-monthly-table-2025-september.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/690095fdb5b9ff4331fc2ae6/MRSA-monthly-table-2025-september.ods",
+          "sha256": "a9e0d788b1f2698f64fc7cf261b50ac58efd2f1b0b5f2b76e74fd81d95834fe2",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/MRSA-monthly-table-2026-june.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6a719ed91f66ec7b77ed46a7/MRSA-monthly-table-2026-june.ods",
+          "sha256": "fb2985b9ae5c1a2f046bf7684239d43081fcc61a3b76e0c8fa273a988b46e6d6",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/MRSA-monthly-table-2026-march.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/69f21bae0bb62e692c5d6e55/MRSA-monthly-table-2026-march.ods",
+          "sha256": "e420eb5a937be224f367c88c732a621354924cd96b791ea8239254467c47e45e",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/MRSA-monthly-table-2026-september.ods",
+          "url": "https://assets.publishing.service.gov.uk/media/6ae1f977bdb574cf1c9b3f29/MRSA-monthly-table-2026-september.ods",
+          "sha256": "fb46c81bdf8ba306d94adeb5ea5ecc5247dd32243f9d71d790954ba67c8089ec",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/delayed-induction-metadata.xlsx",
+          "url": "https://www.england.nhs.uk/wp-content/uploads/2026/06/delayed-induction-rate-metadata.xlsx",
+          "sha256": "ffd0e133fb3b3dfada614ac1df50372ab2a8a98a754b328195f214f6a0364ec0",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/delayed-induction-q1-2026-27.csv",
+          "url": "https://www.england.nhs.uk/wp-content/uploads/2026/06/rate-of-delays-to-induction-of-labour-quarter-1-2026.csv",
+          "sha256": "7644389f8269b1453a7d3aa124c499a1e72fa9dbd123b94ff9762e18f473eeb0",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/delayed-induction-q2-2026-27.csv",
+          "url": "https://www.england.nhs.uk/wp-content/uploads/2026/06/rate-of-delays-to-induction-of-labour-quarter-2-2026-27.csv",
+          "sha256": "7a65209fb33d16c0c781d304fe0c5de8bea81142893b993dd0d3ab731a91e5fd",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/flu-fhcw-2025-09-to-2026-02-01.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Flu-vaccinations-for-frontline-healthcare-workers-5-February-2026.xlsx",
+          "sha256": "df5fbe6083bc76a5401b50130d73b694e89bc52bb0b6825f793456530e531ef4",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/flu-fhcw-2026-27-to-2026-11-08.xlsx",
+          "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Flu-vaccinations-for-frontline-healthcare-workers-12-November-2026.xlsx",
+          "sha256": "50e28945a2b46897e4eac5440086dcf577236a0d43e4cbead5837c87b5dd812a",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-other/thresholds-2024-25.csv",
+          "url": "https://www.england.nhs.uk/wp-content/uploads/2024/08/PRN00150-nhs-standard-contract-24-25-minimising-clostridioides-gram-negative-bloodstream-infections-v2.pdf",
+          "sha256": "1362b0cf13646c46f93b5bdad6db820798470f389db3f5fcdd2b854797923b0d",
+          "fetched_at": "2026-12-19T21:03:33Z"
+        }
+      ],
+      "source_pages": [
+        "https://www.england.nhs.uk/publication/minimising-clostridioides-difficile-and-gram-negative-bloodstream-infections",
+        "https://www.england.nhs.uk/publication/rate-of-delays-to-induction-of-labour",
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/flu-vaccinations/",
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/flu-vaccinations/flu-vaccinations-archive-weekly-and-monthly-publications",
+        "https://www.gov.uk/government/statistics/c-difficile-infection-monthly-data-by-prior-trust-exposure",
+        "https://www.gov.uk/government/statistics/e-coli-bacteraemia-monthly-data-by-location-of-onset",
+        "https://www.gov.uk/government/statistics/mrsa-mssa-gram-negative-bacteraemia-and-cdi-monthly-data-2024-to-2025",
+        "https://www.gov.uk/government/statistics/mrsa-mssa-gram-negative-bacteraemia-and-cdi-monthly-data-2025-to-2026"
+      ],
+      "fetched_at": "2026-12-19T21:03:33Z"
+    },
+    {
+      "id": "nof-batch-hist-inputs",
+      "nof_metrics": [],
+      "publisher": "NHS England / NHS Digital / CQC and other public publishers",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/mi-nhs-productivity-growth-estimates/december-2025",
+      "source_url": "",
+      "reporting_period": "2025/26 and 2026/27",
+      "status": "collected_and_wired",
+      "note": "First-wave batch inputs for historic/withdrawn raw metrics, held with URL/SHA-256 sidecars. 10 original publisher files with sidecars.",
+      "files": [
+        {
+          "path": "data/raw/nof-inputs/batch-hist/aqi_2025_26_provider_incidents.csv",
+          "url": "https://england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/AmbSYS-Time-Series-to-20261130-akrj6.xlsx",
+          "sha256": "197ab2a3d663ba8ef6e3cff3301fa396d2887402982d6167a26616c025af5428",
+          "fetched_at": "2026-12-19T20:37:21.983950Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/drd-provider-average-Dec-2025.csv",
+          "url": "https://england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Discharge-Ready-Date-monthly-data-csv-December-2025-Revised.csv",
+          "sha256": "edaad9793833c18626118583820c135dd2cff0d9389ddc8a3aea0894215be45b",
+          "fetched_at": "2026-12-19T20:22:46.366958Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/drd-provider-average-Jun-2025.csv",
+          "url": "https://england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Discharge-Ready-Date-monthly-data-csv-June-2025-Revised.csv",
+          "sha256": "471bf969b4edba7d20271bb2bbee679c40a3253635cfdb15cb08a22fd8a90d1a",
+          "fetched_at": "2026-12-19T20:22:45.485826Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/drd-provider-average-Mar-2026.csv",
+          "url": "https://england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Discharge-Ready-Date-monthly-data-csv-March-2026-Revised.csv",
+          "sha256": "d69e708a9b510a561b5a9616f72f285adf2bfa5bb3c9b201d71e65959330c1e7",
+          "fetched_at": "2026-12-19T20:22:46.760661Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/drd-provider-average-Sep-2025.csv",
+          "url": "https://england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Discharge-Ready-Date-monthly-data-csv-September-2025-Revised.csv",
+          "sha256": "0836ed99c62421995fddccb10eebe2f12e27a2c428df417537f2c3015a74ceb1",
+          "fetched_at": "2026-12-19T20:22:45.930596Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/productivity/M9_2025_26.xlsx",
+          "url": "https://files.digital.nhs.uk/63/8DD2E5/NHS%20Productivity%20Growth%20Estimates%20from%20April%202025%20to%20December%202025%20for%20NHS%20Trusts.xlsx",
+          "sha256": "6c6d42f58cf1f868bdd44da87f2256b8b65d18bc44e84090ab04b87c319e8b82",
+          "fetched_at": "2026-12-19T20:37:21.985071Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/shmi/SHMI_Apr24-Mar25.csv",
+          "url": "https://files.digital.nhs.uk/AD/A6A172/SHMI%20data%2C%20Apr24-Mar25.zip",
+          "sha256": "86d563930ca5822934487e6f3aa579ec137927a6298e738c32816d9649dcbaea",
+          "fetched_at": "2026-12-19T20:28:42.507859Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/shmi/SHMI_Jan25-Dec25.csv",
+          "url": "https://files.digital.nhs.uk/0D/5371ED/SHMI_data_at_trust_level_Jan25-Dec25_csv.csv",
+          "sha256": "740ddd47498b3f5aa63b817fd1e75a1a3a9cfc2736ffeb7df458a05795455bea",
+          "fetched_at": "2026-12-19T20:37:21.985788Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/shmi/SHMI_Jul24-Jun25.csv",
+          "url": "https://files.digital.nhs.uk/23/09F01E/SHMI_data_at_trust_level_Jul24-Jun25_csv.csv",
+          "sha256": "12fc154d017ec6a86d20ce8a943bfdf5b09dfae7adf186cac216141e9a2a9002",
+          "fetched_at": "2026-12-19T20:37:21.985316Z"
+        },
+        {
+          "path": "data/raw/nof-inputs/batch-hist/shmi/SHMI_Oct24-Sep25.csv",
+          "url": "https://files.digital.nhs.uk/AC/56E103/SHMI_data_at_trust_level_Oct24-Sep25_csv.csv",
+          "sha256": "ba478f9ae18158634f839e02df1b4e2650b5796f8d12ae4532dc0251ede104ec",
+          "fetched_at": "2026-12-19T20:37:21.985555Z"
+        }
+      ],
+      "source_pages": [
+        "https://digital.nhs.uk/data-and-information/publications/statistical/mi-nhs-productivity-growth-estimates/december-2025",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/shmi/2025-08/shmi-data",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/shmi/2025-11/shmi-data",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/shmi/2026-02/shmi-data",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/shmi/2026-05/shmi-data",
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/",
+        "https://www.england.nhs.uk/statistics/statistical-work-areas/discharge-delays/discharge-ready-date/"
+      ],
+      "fetched_at": "2026-12-19T20:22:45.485826Z"
+    },
+    {
+      "id": "unbuilt-of2045",
+      "nof_metrics": [
+        "OF2045"
+      ],
+      "publisher": "NHS Digital / NHS England",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/compendium-emergency-readmissions/current",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://digital.nhs.uk/data-and-information/publications/statistical/compendium-emergency-readmissions/current",
+        "https://digital.nhs.uk/data-and-information/publications/statistical/compendium-emergency-readmissions/current/emergency-readmissions-to-hospital-within-30-days-of-discharge",
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "Emergency readmissions provider file is public with a funnel-plot Banding column (A1/A5/B1/B5/W), but NOF OF2045 publishes only a 1-4 comparative band score and the mapping to 1-4 is not published; a guessed mapping disagrees with 11 of 156 trusts in 2024/25 and the 2026/27 technical specification is withheld.",
+      "note": "Emergency readmissions provider file is public with a funnel-plot Banding column (A1/A5/B1/B5/W), but NOF OF2045 publishes only a 1-4 comparative band score and the mapping to 1-4 is not published; a guessed mapping disagrees with 11 of 156 trusts in 2024/25 and the 2026/27 technical specification is withheld."
+    },
+    {
+      "id": "unbuilt-of2097",
+      "nof_metrics": [
+        "OF2097"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "November 2026 Integrated Performance Report states for clinical audit outliers: \"No published data currently available.\" No public trust-level clinical audit outlier dataset or 2026/27 band thresholds found.",
+      "note": "November 2026 Integrated Performance Report states for clinical audit outliers: \"No published data currently available.\" No public trust-level clinical audit outlier dataset or 2026/27 band thresholds found."
+    },
+    {
+      "id": "unbuilt-of2108",
+      "nof_metrics": [
+        "OF2108"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+        "https://standards.nhs.uk/published-standards/temporary-staffing-data-collection",
+        "https://www.england.nhs.uk/long-read/agency-rules/"
+      ],
+      "missing": "Temporary Staffing Data Collection is an internal monthly collection; no public trust-level bank/agency spend dataset found. November 2026 board report says no published data currently available.",
+      "note": "Temporary Staffing Data Collection is an internal monthly collection; no public trust-level bank/agency spend dataset found. November 2026 board report says no published data currently available."
+    },
+    {
+      "id": "unbuilt-of2207",
+      "nof_metrics": [
+        "OF2207"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf"
+      ],
+      "missing": "Temporary staffing bank score uses the same unpublished collection; no public trust-level bank spend dataset or 2026/27 scoring bands found.",
+      "note": "Temporary staffing bank score uses the same unpublished collection; no public trust-level bank spend dataset or 2026/27 scoring bands found."
+    },
+    {
+      "id": "unbuilt-of2208",
+      "nof_metrics": [
+        "OF2208"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-collections/temporary-staffing-data-collection",
+        "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf"
+      ],
+      "missing": "Temporary staffing agency score uses the same unpublished collection; no public trust-level agency spend dataset or 2026/27 scoring bands found.",
+      "note": "Temporary staffing agency score uses the same unpublished collection; no public trust-level agency spend dataset or 2026/27 scoring bands found."
+    },
+    {
+      "id": "unbuilt-of5004",
+      "nof_metrics": [
+        "OF5004"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/data_ingestion/pre_processing.py",
+      "source_url": "",
+      "reporting_period": "2025/26",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/data_ingestion/pre_processing.py",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "Financial override flag (1 when trust in financial deficit) is a pre-supplied NOF input in public scoring code; technical annex states finance plan/variance returns are not currently published. No public trust-level flag or underlying deficit determination found.",
+      "note": "Financial override flag (1 when trust in financial deficit) is a pre-supplied NOF input in public scoring code; technical annex states finance plan/variance returns are not currently published. No public trust-level flag or underlying deficit determination found."
+    },
+    {
+      "id": "unbuilt-of5007",
+      "nof_metrics": [
+        "OF5007"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py",
+      "source_url": "",
+      "reporting_period": "2025/26",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "Recovery Support Programme flag is a pre-supplied input in public scoring code (RSP override step commented out); no public dated trust-level RSP flag file found.",
+      "note": "Recovery Support Programme flag is a pre-supplied input in public scoring code (RSP override step commented out); no public dated trust-level RSP flag file found."
+    },
+    {
+      "id": "unbuilt-of5005",
+      "nof_metrics": [
+        "OF5005"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+      "source_url": "",
+      "reporting_period": "2025/26",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "Needs adjusted segment OF5000 (needs pre-supplied financial override flag OF5004) and RSP flag OF5007; neither public flag input found.",
+      "note": "Needs adjusted segment OF5000 (needs pre-supplied financial override flag OF5004) and RSP flag OF5007; neither public flag input found."
+    },
+    {
+      "id": "unbuilt-of5000",
+      "nof_metrics": [
+        "OF5000"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+      "source_url": "",
+      "reporting_period": "2025/26",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "Adjusted segment needs pre-supplied financial override flag OF5004; flag is not derivable from published component scores and underlying finance returns are not published.",
+      "note": "Adjusted segment needs pre-supplied financial override flag OF5004; flag is not derivable from published component scores and underlying finance returns are not published."
+    },
+    {
+      "id": "unbuilt-of5204",
+      "nof_metrics": [
+        "OF5204"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/parameters.py"
+      ],
+      "missing": "No public source for 2026/27 pre-supplied financial override flag; 2026/27 technical annex is unpublished and finance plan/variance returns are not currently published.",
+      "note": "No public source for 2026/27 pre-supplied financial override flag; 2026/27 technical annex is unpublished and finance plan/variance returns are not currently published."
+    },
+    {
+      "id": "unbuilt-of5200",
+      "nof_metrics": [
+        "OF5200"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "Needs pre-supplied 2026/27 financial override flag OF5204; no public source for flag or underlying finance returns found.",
+      "note": "Needs pre-supplied 2026/27 financial override flag OF5204; no public source for flag or underlying finance returns found."
+    },
+    {
+      "id": "unbuilt-of1035",
+      "nof_metrics": [
+        "OF1035"
+      ],
+      "publisher": "CQC / NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_url": "",
+      "reporting_period": "2025/26",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "CQC community mental health survey trust-level benchmark ODS is public, but technical specification says the section 12 overall-experience band uses proprietary CQC methodology; band mapping is not public.",
+      "note": "CQC community mental health survey trust-level benchmark ODS is public, but technical specification says the section 12 overall-experience band uses proprietary CQC methodology; band mapping is not public."
+    },
+    {
+      "id": "unbuilt-of1069",
+      "nof_metrics": [
+        "OF1069"
+      ],
+      "publisher": "CQC / NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_url": "",
+      "reporting_period": "2025/26",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "CQC adult inpatient survey trust-level benchmark ODS is public, but technical specification says the section 11 band uses proprietary CQC methodology; band mapping is not public.",
+      "note": "CQC adult inpatient survey trust-level benchmark ODS is public, but technical specification says the section 11 band uses proprietary CQC methodology; band mapping is not public."
+    },
+    {
+      "id": "unbuilt-of1080",
+      "nof_metrics": [
+        "OF1080"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_url": "",
+      "reporting_period": "2025/26",
+      "status": "not_public",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/"
+      ],
+      "missing": "Combines planned surplus/deficit score and variance-to-plan score; OF0079 planned surplus/deficit denominator is not published, so the combined score is not built.",
+      "note": "Combines planned surplus/deficit score and variance-to-plan score; OF0079 planned surplus/deficit denominator is not published, so the combined score is not built."
+    },
+    {
+      "id": "unbuilt-of2001",
+      "nof_metrics": [
+        "OF2001"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2004",
+      "nof_metrics": [
+        "OF2004"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2008",
+      "nof_metrics": [
+        "OF2008"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2015",
+      "nof_metrics": [
+        "OF2015"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2029",
+      "nof_metrics": [
+        "OF2029"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2035",
+      "nof_metrics": [
+        "OF2035"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2036",
+      "nof_metrics": [
+        "OF2036"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2043",
+      "nof_metrics": [
+        "OF2043"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2060",
+      "nof_metrics": [
+        "OF2060"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2069",
+      "nof_metrics": [
+        "OF2069"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2077",
+      "nof_metrics": [
+        "OF2077"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2080",
+      "nof_metrics": [
+        "OF2080"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2093",
+      "nof_metrics": [
+        "OF2093"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2094",
+      "nof_metrics": [
+        "OF2094"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2095",
+      "nof_metrics": [
+        "OF2095"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2096",
+      "nof_metrics": [
+        "OF2096"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2101",
+      "nof_metrics": [
+        "OF2101"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2102",
+      "nof_metrics": [
+        "OF2102"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2113",
+      "nof_metrics": [
+        "OF2113"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2116",
+      "nof_metrics": [
+        "OF2116"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
+    },
+    {
+      "id": "unbuilt-of2120",
+      "nof_metrics": [
+        "OF2120"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public_scoring_rule",
+      "date_checked": "2026-12-19",
+      "publisher_pages_checked": [
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+        "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+        "https://github.com/nhsengland/Oversight-Framework"
+      ],
+      "missing": "2026/27 per-metric scoring rule/model/threshold is not published; the public Oversight-Framework repository is a 2025/26 snapshot and the linked technical annex is 2025/26. No verified derivation possible without guessing the rule."
     }
   ],
   "scoring_rules_2026_27": {
     "status": "not_public_found",
-    "finding": "All official pages checked point to the 2025/26 technical metric specification annex as the latest published annex. The annex page states that 2026/27 metric details are pending accessibility and gives the interim contact england.nhs.oversightandassessment@nhs.net. No per-metric 2026/27 scoring models/thresholds were found public.",
+    "finding": "Rechecked 2026-12-19: no 2026/27 per-metric scoring rule/model/threshold found public. The public nhsengland/Oversight-Framework repository is a 2025/26 snapshot (commit d0d6612dd000b9db9fb4263cc9f0e79f1f8840da); the linked technical metric specification annex is 2025/26 and says 2026/27 metric details are pending accessibility. 20 OF2xxx metrics (17 legacy plus OF2046/OF2048/OF2088) keep legacy-rule values labelled rule-not-published/unverified; 21 further OF2xxx score metrics remain unbuilt.",
     "urls_checked": [
       "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
       "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
@@ -322,6 +2038,8 @@
       "https://data.england.nhs.uk/nhs-oversight-framework/reference",
       "https://www.england.nhs.uk/wp-json/wp/v2/long-read?slug=nhs-oversight-framework-technical-metric-specification-document-2026-27"
     ],
-    "handling": "2026/27 OF2xxx comparison rows (17 score metrics, 4,924 rows) are marked status \"rule not published\" with matched/exact_match blank and are excluded from compared/mismatch totals. Their derived legacy-rule values are labelled UNVERIFIED in dimensions and listed under rule_not_published_metrics in unverified_metrics.json; registry entries list 19 verified, 19 mismatch and 17 rule-not-published derived metrics. All 2025/26 OF1xxx comparisons are unchanged."
+    "handling": "2026/27 OF2xxx comparison rows (17 score metrics, 4,924 rows) are marked status \"rule not published\" with matched/exact_match blank and are excluded from compared/mismatch totals. Their derived legacy-rule values are labelled UNVERIFIED in dimensions and listed under rule_not_published_metrics in unverified_metrics.json; registry entries list 19 verified, 19 mismatch and 17 rule-not-published derived metrics. All 2025/26 OF1xxx comparisons are unchanged.",
+    "checked_on": "2026-12-19",
+    "repo_commit": "d0d6612dd000b9db9fb4263cc9f0e79f1f8840da"
   }
 }

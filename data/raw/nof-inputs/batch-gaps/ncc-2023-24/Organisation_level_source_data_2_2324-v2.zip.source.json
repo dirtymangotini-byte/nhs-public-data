@@ -1,0 +1,8 @@
+{
+  "page_url": "https://www.england.nhs.uk/publication/2023-24-national-cost-collection-data-publication/",
+  "direct_url": "https://www.england.nhs.uk/wp-content/uploads/2023/04/Organisation_level_source_data_2_2324-v2.zip",
+  "sha256": "a8a6a796bdc1f2c5922bc3cd5114025f284a330be48f3479983e4f5dc1cbdb99",
+  "fetched_at": "2026-12-19T20:26:51Z",
+  "bytes": 30999556,
+  "note": "MFF-adjusted organisation level source data for 2023/24; official trust-level Actual Cost and Expected Cost by provider, department, currency and service. Used to derive OF0086 2025/26 Q1 because NHS England published 2023/24 NCC only as Power BI dashboards (no Excel/NCCI ZIP)."
+}

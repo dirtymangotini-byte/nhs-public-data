@@ -14,6 +14,21 @@ from ..periods import parse_period
 SOURCE = "nof-inputs"
 AREA = "nof-inputs"
 
+_SICKNESS_2025_MONTHS: tuple[tuple[str, str, str], ...] = (
+    ("01", "January", "https://files.digital.nhs.uk/1D/A53C43/NHS%20Sickness%20Absence%20rates%20CSV%2C%20January%202025.csv"),
+    ("02", "February", "https://files.digital.nhs.uk/29/DECFCE/NHS%20Sickness%20Absence%20rates%20CSV%2C%20February%202025.csv"),
+    ("03", "March", "https://files.digital.nhs.uk/77/67AF66/NHS%20Sickness%20Absence%20rates%20CSV%2C%20March%202025.csv"),
+    ("04", "April", "https://files.digital.nhs.uk/01/5A3555/NHS%20Sickness%20Absence%20rates%20CSV%2C%20April%202025.csv"),
+    ("05", "May", "https://files.digital.nhs.uk/06/ED35F9/NHS%20Sickness%20Absence%20rates%20CSV%2C%20May%202025.csv"),
+    ("06", "June", "https://files.digital.nhs.uk/93/EBC202/NHS%20Sickness%20Absence%20rates%20CSV%2C%20June%202025.csv"),
+    ("07", "July", "https://files.digital.nhs.uk/0F/F6470F/NHS%20Sickness%20Absence%20rates%20CSV%2C%20July%202025.csv"),
+    ("08", "August", "https://files.digital.nhs.uk/00/1A4A1F/NHS%20Sickness%20Absence%20rates%20CSV%2C%20August%202025.csv"),
+    ("09", "September", "https://files.digital.nhs.uk/F8/1BB833/NHS%20Sickness%20Absence%20rates%20CSV%2C%20September%202025.csv"),
+    ("10", "October", "https://files.digital.nhs.uk/34/43BD21/NHS%20Sickness%20Absence%20rates%20CSV%2C%20October%202025.csv"),
+    ("11", "November", "https://files.digital.nhs.uk/70/89F714/NHS%20Sickness%20Absence%20rates%20CSV%2C%20November%202025.csv"),
+    ("12", "December", "https://files.digital.nhs.uk/0F/AF7771/NHS%20Sickness%20Absence%20rates%20CSV%2C%20December%202025.csv"),
+)
+
 CURATED_FILES: tuple[dict[str, str], ...] = (
     {
         "dataset": "nhs-staff-survey-benchmark-2021-2025",
@@ -143,15 +158,30 @@ CURATED_FILES: tuple[dict[str, str], ...] = (
         "period": "2024-25",
         "nof_metrics": "OF0086",
     },
-    {
+        {
         "dataset": "national-cost-collection-ncci-2025-26",
         "title": "2025/26 National Cost Collection Index (NCCI) trust-level file",
         "url": "https://www.england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_NCCI.zip",
         "period": "2025-26",
         "nof_metrics": "OF0086",
     },
+    {
+        "dataset": "national-cost-collection-2023-24-organisation-source-data-2",
+        "title": "2023/24 National Cost Collection organisation level source data 2 (MFF adjusted)",
+        "url": "https://www.england.nhs.uk/wp-content/uploads/2023/04/Organisation_level_source_data_2_2324-v2.zip",
+        "period": "2023-24",
+        "nof_metrics": "OF0086",
+    },
+) + tuple(
+    {
+        "dataset": f"nhs-sickness-absence-rates-{name.lower()}-2025",
+        "title": f"NHS Sickness Absence Rates, {name} 2025",
+        "url": url,
+        "period": f"2025-{month}",
+        "nof_metrics": "OF0082",
+    }
+    for month, name, url in _SICKNESS_2025_MONTHS
 )
-
 
 def collect(collector: Collector) -> dict[str, object]:
     report: dict[str, object] = {
