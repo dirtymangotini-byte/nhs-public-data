@@ -1,0 +1,120 @@
+name: Finalize big-file storage migration
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: nhs-public-data-finalize-storage
+  cancel-in-progress: false
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout metadata, code and base snapshot
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /.github/
+            /nhs_public_data/
+            /tests/
+            /requirements.txt
+            /pyproject.toml
+            /data/manifest.json
+            /data/bigfiles_bundle.json
+            /data/bigfiles_queue.json
+            /data/report.json
+            /data/report.md
+            /data/state.json
+            /data/raw/index.json
+            /data/reference/
+            /data/base/
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -q -r requirements.txt
+
+      - name: Download tidy storage index
+        uses: actions/download-artifact@v4
+        with:
+          name: tidy-storage-index
+          path: idx/tidy
+          run-id: 50471139730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Download raw storage indexes
+        uses: actions/download-artifact@v4
+        with:
+          pattern: raw-storage-index-*
+          path: idx/raw
+          merge-multiple: true
+          run-id: 50471139730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Merge storage index and rebuild combined outputs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli finalize \
+            --out-dir data \
+            --repository "${{ github.repository }}" \
+            --release-tag "bigfiles-2026-12-19" \
+            --tidy idx/tidy/tidy-storage.json \
+            --raw-dir idx/raw
+
+      - name: Run tests
+        run: python -m pytest -q
+
+      - name: Commit storage index and remove big tidy files from git tree
+        run: |
+          set -x
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git ls-files -z data/tidy/source=fad-bigfiles | git update-index --force-remove -z --stdin
+          echo "tracked big tidy remaining: $(git ls-files data/tidy/source=fad-bigfiles | wc -l)"
+          git add data/manifest.json data/report.json data/report.md data/state.json data/raw/index.json data/bigfiles_storage.json data/reference
+          git status --short | head -30
+          git diff --cached --stat | tail -5
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+            exit 0
+          fi
+          git commit -m "Move big tidy files to GitHub Releases storage (2026-12-19)"
+          git log -1 --oneline
+          git fetch origin main
+          echo "origin/main=$(git rev-parse origin/main) head=$(git rev-parse HEAD)"
+          if ! git merge-base --is-ancestor origin/main HEAD; then
+            git rebase -X theirs origin/main
+          fi
+          git push origin HEAD:main
+
+      - name: Upload commit log and report on failure
+        if: failure()
+        run: |
+          git status --short | head -50 > /tmp/finalize-status.txt || true
+          git diff --cached --stat | tail -20 >> /tmp/finalize-status.txt || true
+          echo "head=$(git rev-parse HEAD 2>/dev/null || true)" >> /tmp/finalize-status.txt
+
+      - name: Upload storage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: finalize-storage-report-${{ github.run_id }}
+          path: |
+            data/report.md
+            data/bigfiles_storage.json
+            /tmp/finalize-status.txt
+          if-no-files-found: ignore
+          retention-days: 3
