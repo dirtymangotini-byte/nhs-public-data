@@ -326,3 +326,41 @@ jobs:
             data/reference/facts_and_dimensions_coverage.md
           if-no-files-found: ignore
           retention-days: 14
+
+  month:
+    needs: publish
+    if: >-
+      github.event_name == 'schedule' ||
+      (inputs.sources == '' && inputs.dry_run != true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout snapshot data
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /nhs_public_data/
+            /requirements.txt
+            /pyproject.toml
+            /data/
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build monthly snapshot release if missing
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli build-month \
+            --out-dir data \
+            --month "$(date -u +%Y-%m)" \
+            --repository "${{ github.repository }}" \
+            --if-missing
