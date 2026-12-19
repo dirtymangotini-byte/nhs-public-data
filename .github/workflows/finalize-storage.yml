@@ -78,15 +78,29 @@ jobs:
       - name: Run tests
         run: python -m pytest -q
 
-      - name: Commit storage metadata via GitHub API
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit storage metadata and remove big tidy files
         run: |
-          python -m nhs_public_data.storage_commit \
-            --repository "${{ github.repository }}" \
-            --out-dir data \
-            --remove-prefix data/tidy/source=fad-bigfiles \
-            --message "Move big tidy files to GitHub Releases storage (2026-12-19)"
+          set -x
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config maintenance.auto false
+          git config gc.auto 0
+          git ls-files -z data/tidy/source=fad-bigfiles | git update-index --force-remove -z --stdin
+          echo "tracked big tidy remaining: $(git ls-files data/tidy/source=fad-bigfiles | wc -l)"
+          git add --sparse data/manifest.json data/report.json data/report.md data/state.json data/raw/index.json data/bigfiles_storage.json data/reference
+          git ls-files --error-unmatch data/bigfiles_storage.json data/raw/index.json data/report.md
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+            exit 0
+          fi
+          git commit -m "Move big tidy files to GitHub Releases storage (2026-12-19)"
+          git log -1 --oneline
+          git fetch origin main
+          echo "origin/main=$(git rev-parse origin/main) head=$(git rev-parse HEAD)"
+          if ! git merge-base --is-ancestor origin/main HEAD; then
+            git rebase -X theirs origin/main
+          fi
+          git push origin HEAD:main
 
       - name: Upload commit log and report on failure
         if: failure()
