@@ -86,8 +86,8 @@ jobs:
           git ls-files -z data/tidy/source=fad-bigfiles | git update-index --force-remove -z --stdin
           echo "tracked big tidy remaining: $(git ls-files data/tidy/source=fad-bigfiles | wc -l)"
           git add --sparse data/manifest.json data/report.json data/report.md data/state.json data/raw/index.json data/bigfiles_storage.json data/reference
-          git diff --cached --name-status | grep -v '^D[[:space:]]data/tidy/source=fad-bigfiles/' | head -30
-          echo "staged paths: $(git diff --cached --name-only | wc -l)"
+          git ls-files --error-unmatch data/bigfiles_storage.json data/raw/index.json data/report.md
+          echo "staged paths: $(git diff-index --cached --no-renames --name-only HEAD | wc -l)"
           if git diff --cached --quiet; then
             echo "No output changes to commit."
             exit 0
@@ -108,7 +108,7 @@ jobs:
       - name: Upload commit log and report on failure
         if: failure()
         run: |
-          git diff --cached --name-status | head -50 > /tmp/finalize-status.txt || true
+          git diff-index --cached --no-renames --name-status HEAD | head -50 > /tmp/finalize-status.txt || true
           echo "head=$(git rev-parse HEAD 2>/dev/null || true)" >> /tmp/finalize-status.txt
 
       - name: Upload storage report
