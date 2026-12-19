@@ -2,12 +2,14 @@ import json
 import zipfile
 from pathlib import Path
 
+import pytest
+
 from nhs_public_data.core import DatasetWriter
 from nhs_public_data.http import Fetcher, FileCache
 from nhs_public_data.normalize import RowContext
 from nhs_public_data.periods import parse_period
 from nhs_public_data.report import build_state, compare_state
-from nhs_public_data.sources import cqc, nhs_digital, nhsbsa, nhse, ohid, ons, ukhsa
+from nhs_public_data.sources import cqc, fad_england, nhs_digital, nhsbsa, nhse, ohid, ons, ukhsa
 from nhs_public_data.core import DatasetStat
 from nhs_public_data.cli import _count_skipped_oversize
 
@@ -1034,3 +1036,25 @@ def test_file_cache_checksum_and_conditional_reuse(tmp_path):
     assert third.changed is True
     assert third.sha256 != first.sha256
     assert cache.path_for("test", url).read_bytes() == b"a,b\n1,3\n"
+
+
+def test_fad_page_sharding_covers_every_page_once(monkeypatch):
+    pages = [
+        {"url": f"https://example.test/page-{index}", "adapter": "govuk" if index % 4 == 0 else "html"}
+        for index in range(12)
+    ]
+    monkeypatch.setenv("FAD_PAGE_EXCLUDE", "govuk")
+    monkeypatch.setenv("FAD_PAGE_SHARD_TOTAL", "3")
+    expected = [item for item in pages if item["adapter"] != "govuk"]
+    selected = []
+    for shard_index in range(3):
+        monkeypatch.setenv("FAD_PAGE_SHARD_INDEX", str(shard_index))
+        part = fad_england._select_page_definitions(pages)
+        assert part == [item for position, item in enumerate(expected) if position % 3 == shard_index]
+        selected.extend(item["url"] for item in part)
+    assert sorted(selected) == sorted(item["url"] for item in expected)
+    assert len(selected) == len(set(selected))
+
+    monkeypatch.setenv("FAD_PAGE_SHARD_INDEX", "3")
+    with pytest.raises(ValueError):
+        fad_england._select_page_definitions(pages)
