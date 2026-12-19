@@ -66,6 +66,19 @@ jobs:
             --extra runs/run-govuk \
             --existing data
 
+      - name: Store large tidy parts in GitHub Releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli store-large \
+            --out-dir data \
+            --release-tag "bigfiles-${{ github.run_id }}" \
+            --threshold-mb 50
+
+      - name: Attach storage index to manifest and report
+        run: |
+          python -m nhs_public_data.storage_cli apply --out-dir data
+
       - name: Run tests
         run: python -m pytest -q
 
