@@ -17,7 +17,7 @@ jobs:
       - name: Rebuild README and sources docs from compressed chunks
         run: |
           python - <<'PY'
-          import base64, gzip, pathlib
+          import base64, bz2, pathlib
           root = pathlib.Path('.')
           mapping = {
               'README.md': sorted(root.glob('tmp-docs/readme.b64.*')),
@@ -25,7 +25,7 @@ jobs:
           }
           for target, chunks in mapping.items():
               data = ''.join(chunk.read_text().strip() for chunk in chunks)
-              pathlib.Path(target).write_bytes(gzip.decompress(base64.b64decode(data)))
+              pathlib.Path(target).write_bytes(bz2.decompress(base64.b64decode(data)))
           for chunk in root.glob('tmp-docs/*'):
               chunk.unlink()
           PY
