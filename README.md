@@ -168,6 +168,49 @@ It is safe to run again: files that are already present and match their SHA-256 
 
 Earlier big-file runs (commits `8555cd7`..`29aa37b`) committed about 13.2 GB of big Parquet to git history. Moving the files out of the current tree stops the repository from growing further, but old git objects stay in history because this change does **not** rewrite history. GitHub reported the repository at about **13.8 GB** before this migration (GitHub recommends repositories stay under 5 GB; the hard limit is 100 GB). A shallow clone (`git clone --depth 1`) downloads only the current tree and stays small; a full clone still downloads the old history. Getting the full repository under 5 GB would need a history rewrite (`git filter-repo` to remove `data/tidy/source=fad-bigfiles` from all commits), a force push, and coordination with any clones or pins. That was not done here.
 
+## Monthly download snapshots (GitHub Releases)
+
+Each month has one self-contained snapshot release tagged `month-YYYY-MM` (for example `month-2026-12`), holding all tidy datasets, all raw originals (big and small), the manifest, the storage index, the report and the other small files needed to rebuild `data/`. Full guide: [docs/monthly_snapshots.md](docs/monthly_snapshots.md).
+
+### Download a whole month
+
+```bash
+pip install -r requirements.txt
+python -m nhs_public_data.fetch_month --month 2026-12 --out-dir data
+```
+
+This finds the release through the public GitHub API, downloads `monthly_index.json` and every listed asset, verifies SHA-256 checksums, and rebuilds the repository `data/` layout plus big files. It needs no token for public downloads and skips files already matching their checksum. `python -m nhs_public_data.fetch_bigfiles --out-dir data` remains the lower-level big-file command (`--tidy-only`, `--raw-only`).
+
+### Naming, contents, limits and retention
+
+- **Naming:** `month-YYYY-MM` is primary; if a month exceeds 1,000 assets, numbered releases `month-YYYY-MM-part-2`, `-part-3`, ... hold the overflow. `monthly_index.json` stays in the primary release and gives the release tag for every asset, so `fetch_month` follows all parts. The current snapshot has 136 big assets, so one release fits.
+- **Contents:** `monthly_index.json`; metadata assets `manifest.json`, `bigfiles_storage.json`, `report.json`, `report.md`, `state.json`; deterministic snapshot tars `snapshot-YYYY-MM-NNN.tar` of small tidy/raw files, references, NOF files, base snapshot, bundle and queue; and copies of every big tidy archive and raw original part with the same names and checksums. Storage URLs in the index, manifest and report point at the month release.
+- **Limits:** each asset must be under 2 GiB and each release holds at most 1,000 assets. Snapshot tars split below 1.5 GB; big tidy archives are below 1.5 GB and raw parts below 1.8 GB; the build rejects any asset at or above 2 GiB. A single small file too large to fit one tar stops the build; externalize it as a big asset first. Overflow beyond 1,000 assets uses the numbered `-part-N` releases above.
+- **Retention and cost:** all month releases are kept; nothing is pruned automatically. Each month copies the big assets and costs roughly **54-55 GB** (53.82 GB big assets plus small data and metadata), so 12 months cost roughly **650 GB**. If pruning is ever needed, delete the oldest `month-YYYY-MM` release manually and keep `bigfiles-*`; deleting a month removes `fetch_month` access for it. Keep `bigfiles-2026-12-19` unless every month release that copied its assets is also retired.
+- **Automatic build:** after a successful scheduled collect and publish in each UTC month, the `month` job in `.github/workflows/collect.yml` runs `storage_cli build-month --if-missing` for the current UTC month. The first successful run creates the release; later daily runs in that month skip it. Schedules and sources are unchanged (daily collect 05:17 UTC, big-file collect 13:43 UTC). Manual build/rebuild (needs `contents: write`): `python -m nhs_public_data.storage_cli build-month --out-dir data --month 2026-12 [--replace]`. The build copies about 54 GB one asset at a time and allows up to 360 minutes.
+- **Real `month-2026-12` not built now:** it would re-upload about 54 GB of already published assets, so code and fixture tests prove the end-to-end build and restore; the next scheduled collect after merge creates that month's release if missing.
+
+### Source update rhythms and the monthly run
+
+Collection stays daily at **05:17 UTC** (big files at **13:43 UTC**); sources and schedules are unchanged. The month release packages the latest collected state at the first successful publish in that UTC month, not a separate collection:
+
+| Source | Update rhythm | Mapping to the monthly run |
+| --- | --- | --- |
+| NHS England work areas | Mostly monthly; some weekly/daily | Daily collect; included in that month's snapshot at first publish. |
+| CQC | Monthly | Daily collect; included in that month's snapshot. |
+| NHSBSA open data | Monthly plus annual | Daily collect; included in that month's snapshot. |
+| ONS | Weekly, quarterly or annual | Daily collect catches each release; packaged that month. |
+| UKHSA on GOV.UK | Monthly for HCAI, breastfeeding, child development, health visitors; annual/quarterly for vaccines, screening, surveys | Daily collect; newest collected edition per topic is in the month snapshot. |
+| OHID Fingertips | Varies by indicator; refreshed as published | Daily collect fetches the latest values; month snapshot freezes them. |
+| NHS Oversight Framework | Quarterly | Daily collect checks new quarters; month snapshot takes the latest. |
+| NHS Digital | Varies: monthly for MHSDS, Talking Therapies and some series; annual for others | Daily collect; latest edition per series in the month snapshot. |
+| F&D England pages (`fad-england`) | Monthly, aligned with daily collection; some pages vary | Daily collect keeps newest editions; packaged in the month snapshot. |
+| F&D open/no-data pages (`fad-open`) | Varies by publisher; retried daily | Daily collect retries; whatever is collected goes in the month snapshot. |
+| NOF inputs (`nof-inputs`) | Quarterly, refreshed from original publishers during daily collection | Daily collect updates inputs; month snapshot takes the latest. |
+| `fad-bigfiles` big files | Monthly and annual original-source files, plus daily big-file additions | Daily big-file collect streams to Releases; month snapshot copies current `bigfiles_storage.json` assets. |
+
+Because the release is frozen at its first build, later same-month source updates appear in the next day's git snapshot and next month's release; use `build-month --replace` to refresh the current month manually.
+
 ## Tests
 
 ```bash
