@@ -1,0 +1,12 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "",
+  "url": "https://assets.publishing.service.gov.uk/media/6a719c1c331a9965a2ed468e/CDI-monthly-table-2026-june.ods",
+  "fetched_at": "2026-12-19T21:03:33Z",
+  "sha256": "83e7882eedddcc692e87ce083adad09d951a169cdd5ec205dcf49eb0f5ae5d1c",
+  "bytes": 891302,
+  "kind": "original",
+  "note": "UKHSA HCAI monthly table extracted from GOV.UK publication asset",
+  "source_page": "https://www.gov.uk/government/statistics/c-difficile-infection-monthly-data-by-prior-trust-exposure"
+}

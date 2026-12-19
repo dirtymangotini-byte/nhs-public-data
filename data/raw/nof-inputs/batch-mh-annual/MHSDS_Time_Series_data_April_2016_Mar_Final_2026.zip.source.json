@@ -1,0 +1,12 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "2023-2026",
+  "url": "https://files.digital.nhs.uk/1F/62D27D/MHSDS%20Time_Series_data_April_2016_Mar_Final_2026.zip",
+  "fetched_at": "2026-12-19T21:30:00Z",
+  "sha256": "fc2067ebe1af10f499798662d52c24b86a3d23990ec1e4c4ac1c399c8296c0e4",
+  "bytes": 28238906,
+  "kind": "original",
+  "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2025",
+  "note": "Original MHSDS End of Year Final Time Series for Selected Measures April 2016 to March 2026; used for prior-year MHS95 rolling 12-month provider counts."
+}

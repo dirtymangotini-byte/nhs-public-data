@@ -1,0 +1,14 @@
+{
+  "dataset": "NHS Standard Contract 2026/27 HCAI thresholds (Table 3)",
+  "publisher": "NHS England",
+  "source_page": "https://www.england.nhs.uk/publication/minimising-clostridioides-difficile-and-gram-negative-bloodstream-infections/",
+  "source_url": "https://www.england.nhs.uk/wp-content/uploads/2021/08/PRN00150-nhs-standard-contract-202627-minimising-clostridioides-difficile-and-gram-negative-bloodstream-infections-v4.pdf",
+  "fetched_at": "2026-12-19T21:31:59Z",
+  "sha256": "c4bf35dde08f3ddbbc17d239e7f274dfd7e0239e5fe162bb54c8e452f155704f",
+  "extracted_file": "thresholds-2026-27.csv",
+  "extraction": "Table 3 trust threshold rows extracted from PDF pages 8-27 (CDI, E. coli, Klebsiella spp., P. aeruginosa thresholds by NHS acute trust code).",
+  "rows": 134,
+  "note": "The publication page states the Excel tables are available on request; the PDF includes the trust threshold table and is the original public source.",
+  "source_file": "nhs-standard-contract-202627-hcai-thresholds.pdf",
+  "source_file_sha256": "c4bf35dde08f3ddbbc17d239e7f274dfd7e0239e5fe162bb54c8e452f155704f"
+}
