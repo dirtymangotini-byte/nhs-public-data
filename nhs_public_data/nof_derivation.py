@@ -441,21 +441,26 @@ DERIVED_DEFINITIONS = {
     },
     "OF0086": {
         "formula": (
-            "Provider overall National Cost Collection Index (NCCI) Total from the "
-            "MFF-adjusted NCCI by Mapping Pot workbook (NCCI = actual cost / "
-            "expected cost * 100 across the provider's cost lines)"
+            "Provider overall National Cost Collection Index (NCCI): MFF-adjusted "
+            "Actual Cost / MFF-adjusted Expected Cost * 100 across the provider's cost "
+            "lines. For 2024/25 and 2025/26 this is the provider NCCI Total from the "
+            "MFF-adjusted NCCI by Mapping Pot workbook; for 2023/24 it is summed from "
+            "the published MFF-adjusted organisation-level source data (no 2023/24 "
+            "NCCI workbook was published)."
         ),
-        "numerator": "NCCI provider Total from the MFF-adjusted NCCI by Mapping Pot workbook",
-        "denominator": "NCCI index is an actual-cost / expected-cost ratio * 100 (not a count denominator)",
+        "numerator": "MFF-adjusted actual cost for the provider (workbook Total or source data sum)",
+        "denominator": "MFF-adjusted expected cost for the provider (workbook Total or source data sum)",
         "unit": "percent",
         "source_dataset": "nof-inputs/national-cost-collection-ncci",
-        "source_dataset_name": "National Cost Collection Index (NCCI) trust-level files",
+        "source_dataset_name": "National Cost Collection trust-level NCCI and organisation-level source files",
         "tolerance": 0.01,
         "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
         "period_mapping": (
-            "Published reporting date 2024/25 -> 2024/25 NCCI ZIP; 2025/26 -> 2025/26 "
-            "NCCI ZIP; reporting date 2025 (2026/27 Q1) -> 2024/25 NCCI ZIP (checked "
-            "against published rows); reporting date 2023/24 -> no 2023/24 NCCI ZIP held"
+            "Reporting date 2023/24 -> 2023/24 organisation-level source data part 2 "
+            "(MFF-adjusted; the 2023/24 NCCI was published as Power BI only); "
+            "2024/25 and 2025 -> 2024/25 NCCI ZIP; 2025/26 -> 2025/26 NCCI ZIP. "
+            "G6V2S (North London NHS Foundation Trust) maps to official predecessor "
+            "RRP in 2023/24 and TAF in 2024/25; it is present directly in 2025/26."
         ),
     },
     "OF0096": {
@@ -2233,8 +2238,28 @@ def _parse_ncci_cost(value: object) -> float:
         return 0.0
 
 
+NCCI_CODE_ALIASES = {
+    "2023-24": {
+        "G6V2S": (
+            "RRP",
+            "G6V2S North London NHS Foundation Trust; 2023/24 source data uses predecessor "
+            "RRP (Barnet, Enfield and Haringey Mental Health NHS Trust)",
+        )
+    },
+    "2024-25": {
+        "G6V2S": (
+            "TAF",
+            "G6V2S North London NHS Foundation Trust; 2024/25 NCCI workbook uses predecessor "
+            "TAF (Camden and Islington NHS Foundation Trust)",
+        )
+    },
+}
+
+
 def _ncci_reporting_period(reporting_date: str) -> str | None:
     text = str(reporting_date or "").strip()
+    if text in ("2023/24", "2023/2024"):
+        return "2023-24"
     if text in ("2024/25", "2025"):
         return "2024-25"
     if text in ("2025/26", "2025/2026"):
@@ -2301,18 +2326,40 @@ def _load_ncci_totals(path: Path) -> dict[str, dict[str, object]]:
             return {}
         member = names[0]
         totals = {}
+
+        def _is_numeric_cost(value: object) -> bool:
+            text = str(value if value is not None else "").strip()
+            if text in ("", "*", "-", "N/A", "n/a", "None"):
+                return False
+            cleaned = re.sub(r"[^0-9.\-]", "", text)
+            if cleaned in ("", "-", ".", "-."):
+                return False
+            try:
+                float(cleaned)
+                return True
+            except ValueError:
+                return False
+
         with archive.open(member) as handle:
             reader = csv.DictReader(io.TextIOWrapper(handle, encoding="utf-8-sig", errors="replace"))
+            fields = set(reader.fieldnames or [])
+            provider_key = "Provider" if "Provider" in fields else "Provider Code"
+            actual_key = "Actual Cost" if "Actual Cost" in fields else "MFFd Actual Cost"
+            expected_key = "Expected Cost" if "Expected Cost" in fields else "MFFd Expected Cost"
             for row in reader:
-                provider = str(row.get("Provider") or "").strip()
+                provider = str(row.get(provider_key) or "").strip()
                 if not provider:
                     continue
                 code = provider.split(" - ", 1)[0].strip()
                 if not code:
                     continue
+                actual_raw = row.get(actual_key)
+                expected_raw = row.get(expected_key)
+                if not (_is_numeric_cost(actual_raw) or _is_numeric_cost(expected_raw)):
+                    continue
                 bucket = totals.setdefault(code, {"actual": 0.0, "expected": 0.0, "rows": 0, "source": member})
-                bucket["actual"] = float(bucket["actual"]) + _parse_ncci_cost(row.get("Actual Cost"))
-                bucket["expected"] = float(bucket["expected"]) + _parse_ncci_cost(row.get("Expected Cost"))
+                bucket["actual"] = float(bucket["actual"]) + _parse_ncci_cost(actual_raw)
+                bucket["expected"] = float(bucket["expected"]) + _parse_ncci_cost(expected_raw)
                 bucket["rows"] = int(bucket["rows"]) + 1
         for bucket in totals.values():
             expected = float(bucket["expected"])
@@ -2346,7 +2393,10 @@ def _derive_ncc(
         str(item.get("period") or ""): item
         for item in CURATED_FILES
         if "OF0086" in str(item.get("nof_metrics") or "")
-        and "ncci" in str(item.get("url") or "").lower()
+        and (
+            "ncci" in str(item.get("url") or "").lower()
+            or "organisation_level_source_data_2" in str(item.get("url") or "").lower()
+        )
     }
     loaded: dict[str, tuple[dict[str, dict[str, float | int]], dict[str, object]]] = {}
     definition = DERIVED_DEFINITIONS["OF0086"]
@@ -2399,7 +2449,12 @@ def _derive_ncc(
         for pub in pub_group:
             code = str(pub.get("org_code") or "")
             pub_value = pub.get("value")
-            bucket = totals.get(code)
+            lookup_code = code
+            alias_note = ""
+            alias = NCCI_CODE_ALIASES.get(ncci_period or "", {}).get(code)
+            if alias:
+                lookup_code, alias_note = alias
+            bucket = totals.get(lookup_code)
             if not bucket or "ncci" not in bucket or pub_value is None:
                 missing.append(code)
                 continue
@@ -2410,9 +2465,12 @@ def _derive_ncc(
                 "ncci_reporting_date": reporting_date,
                 "ncci_total": round(value, 6),
                 "ncci_source_sheet": str(bucket.get("source") or ""),
+                "ncci_code_used": lookup_code,
                 "source_urls": [url],
                 "source_file_sha256s": [meta["sha256"]],
             }
+            if alias_note:
+                dims["ncci_code_mapping_note"] = alias_note
             derived_rows.append(_nof_derived_row(
                 metric_id="OF0086", definition={**definition, "Description": description},
                 quarter={"period": quarter_label, "reporting_date": reporting_date},
@@ -2857,6 +2915,17 @@ def _derive_unverified_summaries(
 
 def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, object]:
     """Run the manual-only NOF derivation/comparison and write nof/ outputs."""
+    from . import (
+        nof_batch_finance,
+        nof_batch_hist,
+        nof_batch_mh,
+        nof_batch_mh_annual,
+        nof_batch_other,
+        nof_batch_remaining,
+        nof_batch_shmi_hcai,
+        nof_batch_summary,
+        nof_batch_urgent,
+    )
     from .nof_extended import (
         SCORE_RULES,
         derive_cancer,
@@ -2870,24 +2939,76 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
     nof_dir = out_dir / "nof"
     nof_dir.mkdir(parents=True, exist_ok=True)
     definitions = _load_definitions(out_dir, tidy_dir)
+    batch_defs: dict[str, dict[str, object]] = {}
+    for batch_module in (
+        nof_batch_urgent,
+        nof_batch_mh,
+        nof_batch_other,
+        nof_batch_hist,
+        nof_batch_mh_annual,
+        nof_batch_shmi_hcai,
+        nof_batch_summary,
+        nof_batch_finance,
+        nof_batch_remaining,
+    ):
+        batch_defs.update(batch_module.BATCH_DEFINITIONS)
     all_defs: dict[str, dict[str, object]] = {
         **DERIVED_DEFINITIONS,
+        **batch_defs,
         **{mid: score_definition(rule) for mid, rule in SCORE_RULES.items()},
     }
     derived_ids = list(all_defs)
-    published_rows = _load_published_nof(tidy_dir, list(DERIVED_DEFINITIONS))
+    published_rows = _load_published_nof(tidy_dir, list(definitions))
 
     all_derived: list[dict[str, object]] = []
     all_comparisons: list[dict[str, object]] = []
     metric_periods: dict[str, dict[str, object]] = {}
     derivation_gaps: list[dict[str, object]] = []
-    for fn, ids in (
+    def _safe_batch(module: object, raw_name: str):
+        if not (out_dir / "raw" / "nof-inputs" / raw_name).exists():
+            return [], [], {}, []
+        return module.derive_batch(  # type: ignore[attr-defined]
+            out_dir, tidy_dir, definitions, published_rows, cache_dir
+        )
+
+    derive_calls = [
         (lambda: _derive_community(out_dir, tidy_dir, definitions, published_rows), ["OF0001", "OF0005"]),
         (
             lambda: derive_rtt_from_originals(out_dir, tidy_dir, definitions, published_rows, cache_dir),
             ["OF0003", "OF0023"],
         ),
-        (lambda: _derive_mrsa(out_dir, definitions, published_rows, cache_dir), ["OF0020"]),
+        (
+            lambda: _safe_batch(nof_batch_urgent, "batch-urgent"),
+            sorted(nof_batch_urgent.BATCH_DEFINITIONS),
+        ),
+        (
+            lambda: _safe_batch(nof_batch_mh, "batch-mh"),
+            sorted(nof_batch_mh.BATCH_DEFINITIONS),
+        ),
+        (
+            lambda: _safe_batch(nof_batch_other, "batch-other"),
+            sorted(nof_batch_other.BATCH_DEFINITIONS),
+        ),
+        (
+            lambda: _safe_batch(nof_batch_hist, "batch-hist"),
+            sorted(nof_batch_hist.BATCH_DEFINITIONS),
+        ),
+        (
+            lambda: _safe_batch(nof_batch_mh_annual, "batch-mh-annual"),
+            sorted(nof_batch_mh_annual.BATCH_DEFINITIONS),
+        ),
+        (
+            lambda: _safe_batch(nof_batch_remaining, "batch-remaining"),
+            sorted(nof_batch_remaining.BATCH_DEFINITIONS),
+        ),
+        (
+            lambda: _safe_batch(nof_batch_finance, "batch-finance"),
+            sorted(nof_batch_finance.BATCH_DEFINITIONS),
+        ),
+        (
+            lambda: _safe_batch(nof_batch_shmi_hcai, "batch-shmi-hcai"),
+            sorted(nof_batch_shmi_hcai.BATCH_DEFINITIONS),
+        ),
         (
             lambda: derive_cancer(out_dir, tidy_dir, definitions, published_rows, cache_dir),
             ["OF0010", "OF0011"],
@@ -2916,13 +3037,44 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             lambda: derive_scores(out_dir, tidy_dir, definitions, all_derived),
             list(SCORE_RULES),
         ),
-    ):
+        (
+            lambda: _safe_batch(nof_batch_summary, "batch-summary"),
+            sorted(nof_batch_summary.BATCH_DEFINITIONS),
+        ),
+    ]
+    if not (out_dir / "raw" / "nof-inputs" / "batch-other").exists():
+        derive_calls.insert(1, (lambda: _derive_mrsa(out_dir, definitions, published_rows, cache_dir), ["OF0020"]))
+    for fn, ids in derive_calls:
         rows, comps, periods, gaps = fn()
         all_derived.extend(rows)
         all_comparisons.extend(comps)
         for mid, stats in periods.items():
             metric_periods.setdefault(mid, {}).update(stats)
         derivation_gaps.extend(gaps)
+
+    # Unresolved metrics from the remaining/finance batches are not in
+    # BATCH_DEFINITIONS; keep their checked pages and missing item in the
+    # registry/unverified JSON.
+    for mid, item in getattr(nof_batch_remaining, "UNRESOLVED_METRICS", {}).items():
+        derivation_gaps.append(
+            {
+                "metric_id": mid,
+                "reason": str(item.get("missing") or ""),
+                "missing": str(item.get("missing") or ""),
+                "publisher_pages_checked": list(item.get("publisher_pages_checked") or []),
+                "date_checked": str(item.get("date_checked") or ""),
+            }
+        )
+    for mid, item in getattr(nof_batch_finance, "BATCH_UNRESOLVED", {}).items():
+        derivation_gaps.append(
+            {
+                "metric_id": mid,
+                "reason": str(item.get("missing") or ""),
+                "missing": str(item.get("missing") or ""),
+                "publisher_pages_checked": list(item.get("publisher_pages") or []),
+                "date_checked": str(item.get("date_checked") or ""),
+            }
+        )
 
     derived_ids_success = sorted(
         mid for mid in derived_ids if any(
@@ -3043,32 +3195,58 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
                 "plain HTTP gets HTTP 403 from Cloudflare. Provider DQMI = mean of "
                 "standard data item scores (dataset score weighted by Standard Item=1 "
                 "row count) * row-weighted coverage factor. Q1/Q2 2026/27 published rows "
-                "all match except Q1 RMY (published 96.5 vs derived 59.6 because RMY's OP "
-                "dataset has coverage 0); RMY is kept as a real coverage/source finding."
+                "match except Q1 RMY: published 96.5 vs derived 59.6. The official DQMI "
+                "methodology keeps zero-coverage providers (score = mean data item scores "
+                "* coverage; DQMI-103 gives RMY 59.6), while published NOF 96.5 equals the "
+                "weighted mean of covered IAPT/MHSDS items only, omitting RMY's "
+                "zero-coverage OP dataset. Kept as a real coverage/methodology finding."
             )
         elif mid == "OF0086" and mid in derived_ids_success:
-            ncci_missing = sum(
-                len(list(s.get("missing_input_codes") or []))
-                for s in periods.values()
-            )
             notes.append(
-                "Trust-level NCCI ZIPs from the 2024/25 and 2025/26 National Cost "
-                "Collection publications are held in nof-inputs. OF0086 uses the "
-                "provider overall NCCI Total from the MFF-adjusted NCCI by Mapping Pot "
-                "workbook (NCCI = actual cost / expected cost * 100). All 612 built "
-                "rows match published values exactly: 70 each for 2025/26 Q2-Q4 and "
-                "201 for 2026/27 Q1 and Q2. G6V2S is absent from the 2024/25 NCCI "
-                "workbook (" + str(ncci_missing) + " missing trust rows); the 2023/24 "
-                "NCCI ZIP was not published, so 2025/26 Q1 is not built."
+                "OF0086 uses the provider overall NCCI Total from the MFF-adjusted NCCI "
+                "by Mapping Pot workbooks (2024/25, 2025/26) and, because no 2023/24 NCCI "
+                "ZIP was published, the 2023/24 MFF-adjusted organisation-level source "
+                "data part 2 CSV summed by provider. G6V2S maps to predecessor RRP in "
+                "2023/24, TAF in 2024/25 and direct G6V2S in 2025/26. All six quarters "
+                "are built; remaining mismatches are kept as findings, including "
+                "2026/27 Q1 G6V2S (published 88.0 vs TAF-derived 87.5182) and the "
+                "2026/27 Q1 source-vintage differences."
             )
         if mid == "OF0082" and mid in derived_ids_success:
             notes.append(
-                "Monthly sickness rate files for Jan-Jul 2026 make the 2026/27 Q1 "
-                "(Jan-Mar 2026) and Q2 (Apr-Jun 2026) quarters complete. Q2 matches all "
-                "201 published rows (within tolerance; 201 exact at published 2dp). Q1 "
-                "has 45 mismatches up to 0.053 percentage points, kept as a real "
-                "source/vintage finding, not tuned. The four 2025/26 quarters still lack "
-                "all three monthly files and are not built."
+                "Monthly sickness absence rate CSVs for all 12 months of 2025 are "
+                "held from the published NHS England monthly releases, so all four "
+                "2025/26 quarters and both 2026/27 quarters build. Differences from "
+                "published NOF values (up to about 0.05 percentage points in some "
+                "2025/26 quarters) are kept as source/vintage findings, not tuned; "
+                "2025/26 Q1 and Q4 match all published rows, while Q2/Q3 have partial "
+                "mismatches."
+            )
+        if mid == "OF0041" and mid in derived_ids_success:
+            notes.append(
+                "OF0041 is derived from the published MHSDS annual/quarterly provider "
+                "files using the NOF definition; residual differences (about 207 rows) "
+                "are kept as real MHSDS rounding/source-vintage findings, not tuned."
+            )
+        if mid in ("OF0077", "OF0081") and mid in derived_ids_success:
+            notes.append(
+                "OF0077 uses Table 10 provider rows from the revised monthly "
+                "Intermediate Care workbooks; OF0081 uses the YTD variance-to-plan "
+                "percentage from the 2026/27 Q1/Q2 financial performance workbooks. "
+                "Residual mismatches in each (about 55 rows per quarter for OF0077, "
+                "and the 2025/26 quarters not built for OF0081) are kept as findings; "
+                "2025/26 finance reports are HTML-only with one-decimal variance "
+                "percentages and no downloadable workbook."
+            )
+        if re.match(r"^OF(?:4|5)\d{3}$", mid) and mid in derived_ids_success:
+            notes.append(
+                "Summary values use the published individual NOF metric scores as "
+                "inputs with the published 2025/26 scoring-code formulas or 2026/27 "
+                "methodology-manual formulas; the published summary value is never an "
+                "input. 2026/27 component membership/exclusions were validated against "
+                "the published component rows because the 2026/27 technical annex is "
+                "unpublished. Residual segment-boundary mismatches (about 40 rows) are "
+                "kept as findings."
             )
         if mid == "OF0094" and mid in derived_ids_success:
             notes.append(
@@ -3136,6 +3314,13 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
                     "difference; kept in comparison.csv."
                 )
 
+    gap_reason_by_metric: dict[str, str] = {}
+    for gap in derivation_gaps:
+        gmid = str(gap.get("metric_id") or "")
+        greason = str(gap.get("missing") or gap.get("reason") or gap.get("gap") or "")
+        if gmid and greason:
+            gap_reason_by_metric.setdefault(gmid, greason)
+
     # Published Metric_ID registry (all definitions observed in the NOF CSVs).
     published_registry: list[dict[str, object]] = []
     for mid in sorted(definitions):
@@ -3175,7 +3360,7 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
         reason = (
             metric_stats[mid]["definitional_gaps"][0]
             if mid in metric_stats and metric_stats[mid]["definitional_gaps"]
-            else _metric_reason(mid)
+            else gap_reason_by_metric.get(mid) or _metric_reason(mid)
         )
         published_registry.append(
             {

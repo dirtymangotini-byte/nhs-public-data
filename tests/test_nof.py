@@ -766,6 +766,32 @@ def test_dqmi_provider_score_weights_standard_items_and_coverage():
     assert dqmi == 45.0
 
 
+def test_ncci_totals_from_2023_24_organisation_source_csv(tmp_path):
+    path = tmp_path / "Organisation_level_source_data_2_2324-v2.zip"
+    with zipfile.ZipFile(path, "w") as archive:
+        archive.writestr(
+            "Organisation_level_source_data_2_2324 v2.csv",
+            "Provider Code,Department Code,Currency code,Service Code,Activity,"
+            "MFFd National Mean,MFFd Actual Cost,MFFd Expected Cost,Mapping Pot,Scaled MFF\n"
+            "RRP,ACC,XC02Z,CCU01,10,100,120.5,150.0,04_CCS,1\n"
+            "RRP,MH,XC02Z,CCU01,5,100,79.5,100.0,08_MH,1\n"
+            "RRP,OP,XC02Z,CCU01,1,100,*,-,04_CCS,0\n"
+            "RRP,OP,XC02Z,CCU01,1,100,N/A,Not applicable,04_CCS,0\n",
+        )
+    totals = _load_ncci_totals(path)
+    assert totals["RRP"]["rows"] == 2
+    assert round(float(totals["RRP"]["ncci"]), 4) == 80.0
+
+
+def test_ncci_reporting_period_maps_2023_24():
+    from nhs_public_data.nof_derivation import _ncci_reporting_period
+
+    assert _ncci_reporting_period("2023/24") == "2023-24"
+    assert _ncci_reporting_period("2024/25") == "2024-25"
+    assert _ncci_reporting_period("2025") == "2024-25"
+    assert _ncci_reporting_period("2025/26") == "2025-26"
+
+
 def test_ncci_totals_use_mff_adjusted_mapping_pot_workbook(tmp_path):
     from io import BytesIO
     from openpyxl import Workbook
