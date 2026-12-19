@@ -216,17 +216,17 @@ every other source keeps plain HTTP.
   dimensions and listed under `rule_not_published_metrics` in
   `data/nof/unverified_metrics.json`. Such rows are excluded from compared and
   mismatch totals; all 2025/26 comparisons remain unchanged. Current result:
-  55 of 154 Metric_IDs derived (12 raw, 43 scores); 24,219 comparison rows, of
-  which 19,295 are compared: 15,558 exact, 325 within rounding tolerance only,
-  3,412 real mismatches (kept as findings) and 4,924 rows across 17 `OF2xxx`
-  metrics marked `rule not published`. Of the 55 derived metrics, 19 pass every
-  comparison, 19 have at least one real mismatch, 17 are unverified
-  legacy-rule 2026/27 scores, and 99 Metric_IDs remain on the unverified, not
+  57 of 154 Metric_IDs derived (14 raw, 43 scores); 25,480 comparison rows, of
+  which 20,556 are compared: 16,664 exact, 434 within rounding tolerance only,
+  3,458 real mismatches (kept as findings) and 4,924 rows across 17 `OF2xxx`
+  metrics marked `rule not published`. Of the 57 derived metrics, 19 pass every
+  comparison, 21 have at least one real mismatch, 17 are unverified
+  legacy-rule 2026/27 scores, and 97 Metric_IDs remain on the unverified, not
   built list in `data/nof/unverified_metrics.json` with reasons. The 32 domain,
   segment and average summary Metric_IDs also have clearly labelled unverified
   mean-based calculations in `data/nof/unverified_summary_derivations.json`;
   they are not compared and not counted as matches. All 86 atlas NOF measures
-  are registered; 12 are derived and 74 unverified.
+  are registered; 14 are derived and 72 unverified.
 - **Newly wired inputs:** NHS Staff Survey benchmark (`OF0047`, `OF0061`,
   `OF0084`, `OF0120`) derives 2025 values that match published rows and 2024
   values that differ for some trusts because of benchmark v2 vintage
@@ -235,21 +235,31 @@ every other source keeps plain HTTP.
   six-standard question list with BME `eth_summary_2` columns; BME Q16a is not
   published, so all-staff Q16a is a documented proxy and differences (up to
   0.355) are kept as findings. Sickness absence (`OF0082`) is wired to monthly
-  rates as a quarterly aggregate, but the held March/June/July 2026 files never
-  cover all three months of any published quarter, so it is not built and no
-  single month is substituted. National Cost Collection (`OF0086`) workbooks
-  contain national aggregate rows only without trust ODS codes, so trust-level
-  NCCI cannot be derived. Clinical trials (`OF0094`) parses the public UKCRD
-  trust-level HTML tables directly (tables 0+1: 208 trust rows including
-  0-study `-` rows taken as 0%; report date 03 Dec 2026; whole-percent values;
-  tolerance 0.5) and records the page URL and HTML SHA-256 in derived
-  dimensions and the registry; all 168 Q1 and 176 Q2 published trusts are
-  compared, and differences are real source/definition differences (NIHR
-  first-participant definition versus public set-up table). DQMI April/July 2026
-  was retried on 2026-12-19 through the plain HTTP Fetcher (HTTP 403 Cloudflare
-  `Just a moment...`, `text/html`) and the Playwright Chromium route (Chromium
-  executable missing in this environment); it remains recorded as blocked with
-  both URLs and the response in
+  rates as a quarterly aggregate; the held rates files cover January-July 2026,
+  so 2026/27 Q1 (Jan-Mar) and Q2 (Apr-Jun) are complete and built. Q2 matches
+  all 201 rows exactly; Q1 has 45 mismatches up to 0.053 percentage points,
+  kept as a source/vintage finding. The four 2025/26 quarters still lack all
+  three monthly files and no single month is substituted. National Cost
+  Collection (`OF0086`) uses the trust-level NCCI ZIPs from the 2024/25 and
+  2025/26 NCC publications: the provider overall NCCI Total from the
+  MFF-adjusted NCCI by Mapping Pot workbook. All 612 built rows match exactly
+  (70 each for 2025/26 Q2-Q4 and 201 for 2026/27 Q1/Q2); G6V2S is absent from
+  the 2024/25 NCCI workbook and no 2023/24 NCCI ZIP was published, so 2025/26
+  Q1 is not built. The National Schedule is national aggregate only. Data
+  Quality Maturity Index (`OF0096`) uses the monthly DQMI-103 April 2026 and
+  DQMI-106 July 2026 CSVs downloaded through a real browser navigation because
+  plain HTTP gets HTTP 403 from Cloudflare; provider DQMI = mean of standard
+  data item scores (dataset score weighted by Standard Item=1 row count) times
+  the row-weighted coverage factor. All 193 Q1 and 186 Q2 published rows are
+  compared (321 exact, 57 within rounding, 1 mismatch: Q1 RMY published 96.5
+  vs derived 59.6 because its OP dataset has coverage 0; kept as a finding).
+  Clinical trials (`OF0094`) parses the public UKCRD trust-level HTML tables
+  directly (tables 0+1: 208 trust rows including 0-study `-` rows taken as 0%;
+  report date 03 Dec 2026; whole-percent values; tolerance 0.5) and records the
+  page URL and HTML SHA-256 in derived dimensions and the registry; all 168 Q1
+  and 176 Q2 published trusts are compared, and differences are real
+  source/definition differences (NIHR first-participant definition versus
+  public set-up table). URLs and SHA-256 are recorded in
   `data/reference/nof_missing_dataset_collection.json`. No value is fitted,
   calibrated or invented.
 - **Update rhythm:** quarterly.

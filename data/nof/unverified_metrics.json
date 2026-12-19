@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:08:50Z",
+  "generated_at": "2026-12-19T20:07:37Z",
   "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
   "published_metric_ids": [
     {
@@ -57,6 +57,14 @@
       "sub_domain": "Urgent care",
       "units": "mins",
       "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September category 2 mean response definition was evidenced."
+    },
+    {
+      "metric_id": "OF0020",
+      "description": "Number of cases of MRSA in the last 12 months",
+      "domain": "Patient safety",
+      "sub_domain": "Safe outcomes",
+      "units": "count",
+      "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column"
     },
     {
       "metric_id": "OF0025",
@@ -171,28 +179,12 @@
       "reason": "Finance plan variance data are not collected by the pipeline."
     },
     {
-      "metric_id": "OF0082",
-      "description": "Sickness absence rate",
-      "domain": "People",
-      "sub_domain": "People and culture",
-      "units": "%",
-      "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
-    },
-    {
       "metric_id": "OF0085",
       "description": "Implied productivity level",
       "domain": "Finance and productivity",
       "sub_domain": "Productivity",
       "units": "%",
       "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
-    },
-    {
-      "metric_id": "OF0086",
-      "description": "Relative cost difference (National Cost Collection Index)",
-      "domain": "Finance, productivity and innovation",
-      "sub_domain": "Productivity",
-      "units": "%",
-      "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
     },
     {
       "metric_id": "OF0088",
@@ -217,14 +209,6 @@
       "sub_domain": "Patient flow",
       "units": "days",
       "reason": "MHSDS length-of-stay cohort data are not held in the current local snapshot and the NOF older adult definition is not exposed in the pipeline tables."
-    },
-    {
-      "metric_id": "OF0096",
-      "description": "Overall Data Quality Maturity Index",
-      "domain": "Finance, productivity and innovation",
-      "sub_domain": "Innovation",
-      "units": "index",
-      "reason": "Data Quality Maturity Index data are not collected by the pipeline."
     },
     {
       "metric_id": "OF0101",
@@ -1360,6 +1344,17 @@
       "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; the input dataset/definition is not held by the pipeline."
     },
     {
+      "key": "mrsa",
+      "id": "nof.mrsa",
+      "label": "Cases of MRSA in the last 12 months",
+      "domain": "safety",
+      "applies_to": "Trusts",
+      "metric_ids": [
+        "OF0020"
+      ],
+      "reason": "full original UKHSA MRSA monthly ODS is not available in the raw layer or download cache; tidy HCAI rows do not retain the Month column"
+    },
+    {
       "key": "ecoli",
       "id": "nof.ecoli",
       "label": "Rate of E. coli",
@@ -1440,17 +1435,6 @@
       "reason": "Finance plan variance data are not collected by the pipeline."
     },
     {
-      "key": "relative_cost",
-      "id": "nof.relative_cost",
-      "label": "Relative cost difference (National Cost Collection Index)",
-      "domain": "finance",
-      "applies_to": "All trusts",
-      "metric_ids": [
-        "OF0086"
-      ],
-      "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
-    },
-    {
       "key": "productivity_growth",
       "id": "nof.productivity_growth",
       "label": "Implied productivity growth",
@@ -1460,28 +1444,6 @@
         "OF0085"
       ],
       "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
-    },
-    {
-      "key": "dqmi",
-      "id": "nof.dqmi",
-      "label": "Data Quality Maturity Index",
-      "domain": "finance",
-      "applies_to": "All trusts",
-      "metric_ids": [
-        "OF0096"
-      ],
-      "reason": "Data Quality Maturity Index data are not collected by the pipeline."
-    },
-    {
-      "key": "sickness_absence",
-      "id": "nof.sickness_absence",
-      "label": "Sickness absence rate",
-      "domain": "people",
-      "applies_to": "All organisations",
-      "metric_ids": [
-        "OF0082"
-      ],
-      "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
     },
     {
       "key": "nets",

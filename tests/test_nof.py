@@ -11,6 +11,8 @@ from nhs_public_data.http import FileCache
 from nhs_public_data.nof_derivation import (
     ATLAS_NOF_METRICS,
     _comparison_row,
+    _dqmi_provider_score,
+    _load_ncci_totals,
     _nss_staff_standards_score,
     _parse_clinical_trials_html,
     _sickness_quarter_months,
@@ -746,6 +748,52 @@ def test_clinical_trials_html_parser_and_sickness_quarter_mapping():
     assert _sickness_quarter_months("Mar-26") == ["2026-01", "2026-02", "2026-03"]
     assert _sickness_quarter_months("Q1 26/27") == ["2026-04", "2026-05", "2026-06"]
     assert _sickness_quarter_months("Q4 2024-25") == ["2025-01", "2025-02", "2025-03"]
+
+
+def test_dqmi_provider_score_weights_standard_items_and_coverage():
+    rows = [
+        {"Dataset": "A", "Standard Item": "1", "Dataset Score": "90", "Coverage per dataset": "1"},
+        {"Dataset": "A", "Standard Item": "1", "Dataset Score": "90", "Coverage per dataset": "1"},
+        {"Dataset": "A", "Standard Item": "0", "Dataset Score": "90", "Coverage per dataset": "1"},
+        {"Dataset": "B", "Standard Item": "1", "Dataset Score": "0", "Coverage per dataset": "0"},
+    ]
+    result = _dqmi_provider_score(rows)
+    assert result is not None
+    dqmi, mean_score, coverage, standard_count = result
+    assert standard_count == 3
+    assert mean_score == 60.0
+    assert coverage == 0.75
+    assert dqmi == 45.0
+
+
+def test_ncci_totals_use_mff_adjusted_mapping_pot_workbook(tmp_path):
+    from io import BytesIO
+    from openpyxl import Workbook
+
+    def sheet_bytes(total):
+        workbook = Workbook()
+        sheet = workbook.active
+        sheet.append(["Mapping pot", "01_EI", "Total"])
+        sheet.append(["Provider", "NCCI", "NCCI"])
+        sheet.append(["R0A - Trust Alpha", 50.0, total])
+        payload = BytesIO()
+        workbook.save(payload)
+        workbook.close()
+        return payload.getvalue()
+
+    path = tmp_path / "NCCI.zip"
+    with zipfile.ZipFile(path, "w") as archive:
+        archive.writestr(
+            "NCCI by Mapping Pot MFF Adjusted.xlsx",
+            sheet_bytes(150.0),
+        )
+        archive.writestr(
+            "NCCI by Mapping Pot MFF Unadjusted.xlsx",
+            sheet_bytes(999.0),
+        )
+    totals = _load_ncci_totals(path)
+    assert totals["R0A"]["ncci"] == 150.0
+    assert totals["R0A"]["source"] == "NCCI by Mapping Pot MFF Adjusted.xlsx"
 
 
 def test_nss_staff_standards_score_uses_six_equal_standards():
