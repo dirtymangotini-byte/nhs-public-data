@@ -45,6 +45,7 @@ class Options:
     raw_total_mb: float = 24.0
     raw_sample_kb: int = 32
     raw_sample_total_mb: float = 12.0
+    derive_nof: bool = False
 
 
 @dataclass

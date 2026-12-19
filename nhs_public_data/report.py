@@ -527,6 +527,11 @@ def markdown_report(report: dict[str, object]) -> str:
         lines.append(f"- Derived Metric_IDs: {', '.join(nof_derivation.get('derived_metrics') or []) or 'none'}")
         lines.append(f"- Derived rows: {_fmt(nof_derivation.get('derived_rows', 0))}")
         lines.append(f"- Compared rows: {_fmt(nof_derivation.get('compared', 0))}; matched: {_fmt(nof_derivation.get('matched', 0))}")
+        lines.append(
+            f"- Exact at published rounding: {_fmt(nof_derivation.get('exact_matches', 0))}; "
+            f"within tolerance only: {_fmt(nof_derivation.get('within_tolerance_only', 0))}; "
+            f"mismatches: {_fmt(nof_derivation.get('mismatches', 0))}"
+        )
         rate = nof_derivation.get("match_rate")
         lines.append(f"- Match rate: {rate:.4%}" if isinstance(rate, (int, float)) else "- Match rate: n/a")
         lines.append(f"- Published Metric_IDs: {nof_derivation.get('published_metric_ids_total', 0)} total, {nof_derivation.get('published_metric_ids_derived', 0)} derived, {nof_derivation.get('published_metric_ids_unverified', 0)} unverified/not built")

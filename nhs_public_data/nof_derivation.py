@@ -13,10 +13,15 @@ from __future__ import annotations
 
 import calendar
 import csv
+import hashlib
+import html as html_lib
 import json
 import re
+import urllib.request
 from collections import defaultdict
 from datetime import date
+from decimal import Decimal, ROUND_HALF_UP
+from html.parser import HTMLParser
 from pathlib import Path
 
 from .http import FileCache, sha256_file, utc_now
@@ -41,9 +46,12 @@ CURRENT_RAW_IDS = (
 
 RAW_REASONS = {
     "OF0003": (
-        "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds "
-        "only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports "
-        "Jun-26), so no same-period comparison can be verified."
+        "Derived from original RTT full CSV ZIPs for 2026/27 (Jun-26, Sep-26) and "
+        "historical 2025/26 (Jun-25, Sep-25, Dec-25, Mar-26 revised) in "
+        "data/reference/nof_original_sources.json, SHA-256 verified. Rows with "
+        "Commissioner Org Code == NONC are excluded from numerator and denominator. "
+        "RHQ (Sheffield Teaching Hospitals) did not submit Dec-25 RTT data, so the "
+        "published Q3 2025/26 trust row has no input row and is counted as a missing input."
     ),
     "OF0004": (
         "Input exists in nhs-england/ambulance-quality-indicators, but the "
@@ -57,25 +65,28 @@ RAW_REASONS = {
         "period is Sep-26. Required input is missing."
     ),
     "OF0010": (
-        "Input exists in nhs-england/cancer-waiting-times, but the snapshot "
-        "holds September 2026 monthly rows while NOF reports Q2 26/27; values "
-        "differ (e.g. R0A local Sep 80.22 vs published 80.43), so period and "
-        "definition alignment are not verified."
+        "Derived from monthly combined/provisional cancer waiting-times originals "
+        "for all four 2025/26 quarters and Q1/Q2 2026/27, recorded with URL and "
+        "SHA-256 in data/reference/nof_original_sources.json. Published 2025/26 NOF "
+        "values match the provisional monthly files, not the later final files."
     ),
     "OF0011": (
-        "Input exists in nhs-england/cancer-waiting-times, but the snapshot "
-        "holds September 2026 monthly rows while NOF reports Q2 26/27; the "
-        "quarterly cohort/definition was not verified against published values."
+        "Derived from monthly combined/provisional cancer waiting-times originals "
+        "for all four 2025/26 quarters and Q1/Q2 2026/27, recorded with URL and "
+        "SHA-256 in data/reference/nof_original_sources.json. Five Q2 2026/27 "
+        "trusts differ by up to 0.096 percentage points; see comparison.csv."
     ),
     "OF0013": (
-        "Input exists in nhs-england/ae-waiting-times-and-activity, but the "
-        "provider activity snapshot is November 2026 while NOF Q2 2026/27 is "
-        "Jul-Sep 2026. Period mismatch."
+        "Monthly A&E provider files for Jul-Sep 2026 are now in the snapshot, "
+        "but they report raw type 1/2/3 counts while the NOF 4-hour measure uses "
+        "apportioned ECDS/type-of-department definitions that are not fully "
+        "specified in the public metadata; not rebuilt."
     ),
     "OF0014": (
-        "Input exists in nhs-england/ae-waiting-times-and-activity, but the "
-        "provider activity snapshot is November 2026 while NOF Q2 2026/27 is "
-        "Jul-Sep 2026. Period mismatch."
+        "Monthly A&E provider files for Jul-Sep 2026 are now in the snapshot, "
+        "but the provider CSV does not publish the trust-level 12-hour DTA "
+        "measure (it is in the ECDS/all-type tables) and the NOF apportionment "
+        "definition is not evidenced; not rebuilt."
     ),
     "OF0015": (
         "Input exists in nhs-england/ambulance-quality-indicators, but the "
@@ -95,9 +106,12 @@ RAW_REASONS = {
         "mean response definition was evidenced."
     ),
     "OF0023": (
-        "Input exists in nhs-england/rtt-waiting-times, but the snapshot holds "
-        "only October 2026 while NOF Q2 2026/27 reports Sep-26 (and Q1 reports "
-        "Jun-26), so no same-period comparison can be verified."
+        "Derived from original RTT full CSV ZIPs for 2026/27 (Jun-26, Sep-26) and "
+        "historical 2025/26 (Jun-25, Sep-25, Dec-25, Mar-26 revised) in "
+        "data/reference/nof_original_sources.json, SHA-256 verified. Rows with "
+        "Commissioner Org Code == NONC are excluded from numerator and denominator. "
+        "RHQ (Sheffield Teaching Hospitals) did not submit Dec-25 RTT data, so the "
+        "published Q3 2025/26 trust row has no input row and is counted as a missing input."
     ),
     "OF0029": (
         "MHSDS paired-outcome cohort data are not held in the current local "
@@ -119,30 +133,39 @@ RAW_REASONS = {
         "snapshot and the exact NOF readmission cohort is not exposed in the "
         "pipeline tables."
     ),
-    "OF0047": "NHS Staff Survey data are not collected by the pipeline.",
+    "OF0047": "NHS Staff Survey benchmark workbook is held in nof-inputs; historical 2024 values differ slightly from published NOF values (benchmark v2 revision).",
     "OF0060": "Inpatient tobacco treatment service data are not collected by the pipeline.",
-    "OF0061": "NHS Staff Survey data are not collected by the pipeline.",
+    "OF0061": "NHS Staff Survey benchmark workbook is held in nof-inputs; historical 2024 values differ slightly from published NOF values (benchmark v2 revision).",
     "OF0077": (
-        "Input exists in nhs-england/intermediate-care, but the snapshot is "
-        "November 2026 monthly while NOF reports Q2 2026/27; the tidy table "
-        "also lacks trust-level codes for the required numerator/denominator. "
-        "Period and structure do not align."
+        "Monthly intermediate-care tables for Jul-Sep 2026 are now in the "
+        "snapshot, but they publish national/regional aggregates with no "
+        "trust-level organisation codes, so the trust-level NOF metric cannot "
+        "be rebuilt from the held tables."
     ),
     "OF0079": "Finance plan/surplus data are not collected by the pipeline.",
     "OF0081": "Finance plan variance data are not collected by the pipeline.",
     "OF0082": (
-        "The NHS staff sickness absence publication is not collected; the NHS "
-        "Workforce Statistics snapshot (September 2026) contains no sickness "
-        "absence measures."
+        "NHS Sickness Absence monthly rate files held in nof-inputs are single months "
+        "only (March, June and July 2026). The published NOF definition is a quarterly "
+        "aggregate of FTE days sick / FTE days available over three months. Complete "
+        "quarter input windows needed for the published quarters are missing: "
+        "Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), "
+        "and all 2025/26 quarter months. No single-month value is substituted for a quarter."
     ),
-    "OF0084": "NHS Staff Survey data are not collected by the pipeline.",
-    "OF0086": "National Cost Collection / relative cost data are not collected by the pipeline.",
+    "OF0084": "NHS Staff Survey benchmark workbook is held in nof-inputs; historical 2024 values differ slightly from published NOF values (benchmark v2 revision).",
+    "OF0086": (
+        "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 "
+        "are held in nof-inputs, but they contain national aggregate cost rows only and "
+        "no trust ODS code. OF0086 needs trust-level provider actual cost / expected "
+        "cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be "
+        "rebuilt from the held files."
+    ),
     "OF0093": (
         "MHSDS length-of-stay cohort data are not held in the current local "
         "snapshot and the NOF adult acute/PICU definition is not exposed in the "
         "pipeline tables."
     ),
-    "OF0094": "Clinical trials setup data are not collected by the pipeline.",
+    "OF0094": "Clinical trials trust-level HTML tables are fetched directly from the public UKCRD report; parsed rows are the input.",
     "OF0095": (
         "MHSDS length-of-stay cohort data are not held in the current local "
         "snapshot and the NOF older adult definition is not exposed in the "
@@ -164,7 +187,7 @@ RAW_REASONS = {
         "denominator is held in the snapshot (maternity-and-breastfeeding is "
         "historical). Required input/definition mapping is missing."
     ),
-    "OF0120": "NHS Staff Survey data are not collected by the pipeline.",
+    "OF0120": "NHS Staff Survey benchmark workbook is held in nof-inputs; staff standards score uses the six-standard question list and BME responses for tackling racism. The detailed scoring/BME Q16a method is not fully public, so derived values are best-evidence and differences are kept as findings.",
     "OF0048": (
         "Published for earlier quarters (e.g. Jul 24-Jun 25), but the current "
         "UKHSA HCAI monthly tables cover Oct 2025-Oct 2026 and the Q2 2026/27 "
@@ -239,8 +262,9 @@ DERIVED_DEFINITIONS = {
         "tolerance": 0.01,
         "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
         "period_mapping": (
-            "NOF Q1 2026/27 reporting date Jun-26 -> RTT June 2026; "
-            "NOF Q2 2026/27 reporting date Sep-26 -> RTT September 2026"
+            "NOF Q1 2026/27 reporting date Jun-26 -> original RTT full CSV ZIP "
+            "for 2026-06; NOF Q2 2026/27 reporting date Sep-26 -> original RTT "
+            "full CSV ZIP for 2026-09, each verified against raw/index.json SHA-256"
         ),
     },
     "OF0023": {
@@ -256,8 +280,45 @@ DERIVED_DEFINITIONS = {
         "tolerance": 0.01,
         "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
         "period_mapping": (
-            "NOF Q1 2026/27 reporting date Jun-26 -> RTT June 2026; "
-            "NOF Q2 2026/27 reporting date Sep-26 -> RTT September 2026"
+            "NOF Q1 2026/27 reporting date Jun-26 -> original RTT full CSV ZIP "
+            "for 2026-06; NOF Q2 2026/27 reporting date Sep-26 -> original RTT "
+            "full CSV ZIP for 2026-09, each verified against raw/index.json SHA-256"
+        ),
+    },
+    "OF0010": {
+        "formula": (
+            "sum of cancer waiting-times 'Within' counts for Standard_or_Item=FDS "
+            "over the three months of the NOF quarter / sum of 'Total' counts for "
+            "the same months and filter * 100"
+        ),
+        "numerator": "Sum of monthly FDS 'Within' counts for ALL CANCERS, ALL ROUTES, Basis=Provider",
+        "denominator": "Sum of monthly FDS 'Total' counts for the same cohort",
+        "unit": "percent",
+        "source_dataset": "nhs-england/cancer-waiting-times",
+        "source_dataset_name": "Cancer waiting times monthly combined",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
+        "period_mapping": (
+            "NOF Q1 2026/27 -> monthly combined datasets Apr, May and Jun 2026; "
+            "NOF Q2 2026/27 -> Jul, Aug and Sep 2026"
+        ),
+    },
+    "OF0011": {
+        "formula": (
+            "sum of cancer waiting-times 'Within' counts for Standard_or_Item=62D "
+            "over the three months of the NOF quarter / sum of 'Total' counts for "
+            "the same months and filter * 100"
+        ),
+        "numerator": "Sum of monthly 62-day 'Within' counts for ALL CANCERS, ALL ROUTES, Basis=Provider",
+        "denominator": "Sum of monthly 62-day 'Total' counts for the same cohort",
+        "unit": "percent",
+        "source_dataset": "nhs-england/cancer-waiting-times",
+        "source_dataset_name": "Cancer waiting times monthly combined",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
+        "period_mapping": (
+            "NOF Q1 2026/27 -> monthly combined datasets Apr, May and Jun 2026; "
+            "NOF Q2 2026/27 -> Jul, Aug and Sep 2026"
         ),
     },
     "OF0020": {
@@ -279,6 +340,132 @@ DERIVED_DEFINITIONS = {
         "period_mapping": (
             "NOF reporting date '12 months to September 2026' -> UKHSA monthly "
             "Year/Month rows October 2025 through September 2026"
+        ),
+    },
+    "OF0047": {
+        "formula": (
+            "NHS Staff Survey benchmark advocacy sub-score E_3 for the reporting year "
+            "(E_3_2025 for 2025 data; E_3_2024 for 2024 data)"
+        ),
+        "numerator": "Survey response mean score on 0-10 scale (NHS Staff Survey benchmark E_3)",
+        "denominator": "Not applicable (published survey score)",
+        "unit": "score",
+        "source_dataset": "nof-inputs/nhs-staff-survey-benchmark-2021-2025",
+        "source_dataset_name": "NHS Staff Survey benchmark report Excel data 2021-2025",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 score points. 2024 benchmark v2 values differ from some published 2024 NOF values; differences are reported, not tuned.",
+        "period_mapping": (
+            "Published reporting date 2025 or Dec-25 -> benchmark E_3_2025; "
+            "reporting date 2024 -> benchmark E_3_2024"
+        ),
+    },
+    "OF0061": {
+        "formula": (
+            "NHS Staff Survey benchmark raising-concerns sub-score PP3_2 for the reporting "
+            "year (PP3_2_2025 for 2025 data; PP3_2_2024 for 2024 data)"
+        ),
+        "numerator": "Survey response mean score on 0-10 scale (NHS Staff Survey benchmark PP3_2)",
+        "denominator": "Not applicable (published survey score)",
+        "unit": "score",
+        "source_dataset": "nof-inputs/nhs-staff-survey-benchmark-2021-2025",
+        "source_dataset_name": "NHS Staff Survey benchmark report Excel data 2021-2025",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 score points. 2024 benchmark v2 values differ from some published 2024 NOF values; differences are reported, not tuned.",
+        "period_mapping": (
+            "Published reporting date 2025 or Dec-25 -> benchmark PP3_2_2025; "
+            "reporting date 2024 -> benchmark PP3_2_2024"
+        ),
+    },
+    "OF0084": {
+        "formula": (
+            "NHS Staff Survey benchmark staff engagement theme score theme_engagement for "
+            "the reporting year (theme_engagement_2025 or theme_engagement_2024)"
+        ),
+        "numerator": "Survey response mean score on 0-10 scale (NHS Staff Survey benchmark theme_engagement)",
+        "denominator": "Not applicable (published survey score)",
+        "unit": "score",
+        "source_dataset": "nof-inputs/nhs-staff-survey-benchmark-2021-2025",
+        "source_dataset_name": "NHS Staff Survey benchmark report Excel data 2021-2025",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 score points. 2024 benchmark v2 values differ from some published 2024 NOF values; differences are reported, not tuned.",
+        "period_mapping": (
+            "Published reporting date 2025 or Dec-25 -> benchmark theme_engagement_2025; "
+            "reporting date 2024 -> benchmark theme_engagement_2024"
+        ),
+    },
+    "OF0120": {
+        "formula": (
+            "Mean of six equal NHS staff standards standard sub-scores (0-10): "
+            "line management (q9d,q9f,q9i,q7a,q7h,q23a,q23c,q23d,q24d,q24e), health and "
+            "wellbeing (q11a,q11c,q12b), violence (q13a,q13b,q13c,q13d), sexual safety "
+            "(q17b), tackling racism (BME responses: q15, q14a, q14b/c combined, q16a, "
+            "q16b) and flexible working (q4d,q6b,q6d). Each question is scored as "
+            "favourable proportion * 10 (negative questions inverted)."
+        ),
+        "numerator": "Average of six equal standard sub-scores; each sub-score is the mean of its listed question favourable-proportion scores (0-10)",
+        "denominator": "6 standards (equal weighting); questions equal weighted within each standard; q14b/c treated as one combined question",
+        "unit": "score",
+        "source_dataset": "nof-inputs/nhs-staff-survey-benchmark-2021-2025",
+        "source_dataset_name": "NHS Staff Survey benchmark report Excel data 2021-2025",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 score points. The detailed staff-standards scoring method and BME Q16a value are not fully public; Q16a uses the all-staff benchmark value as a documented proxy and differences are kept as findings.",
+        "period_mapping": (
+            "Published OF0120 reporting date 2025 -> NSS 2025 benchmark question and "
+            "BME summary columns"
+        ),
+    },
+    "OF0082": {
+        "formula": (
+            "Sum of monthly FTE_DAYS_LOST over the three months of the NOF quarter / "
+            "sum of monthly FTE_DAYS_AVAILABLE over the same months * 100"
+        ),
+        "numerator": "FTE days sick (including non-working days) summed over the quarter",
+        "denominator": "FTE days available summed over the quarter",
+        "unit": "percent",
+        "source_dataset": "nof-inputs/nhs-sickness-absence-rates",
+        "source_dataset_name": "NHS Sickness Absence Rates monthly CSV files",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 percentage points.",
+        "period_mapping": (
+            "Published reporting date Mar-26 -> Jan-Feb-Mar 2026; Q1 26/27 -> Apr-May-Jun 2026; "
+            "Q4 2024-25 -> Jan-Feb-Mar 2025; Q1 2025/26 -> Apr-May-Jun 2025; "
+            "Q2 2025/26 -> Jul-Aug-Sep 2025; Q3 2025/26 -> Oct-Nov-Dec 2025"
+        ),
+    },
+    "OF0086": {
+        "formula": (
+            "Trust-level provider actual cost / provider expected cost * 100 (National "
+            "Cost Collection Index adjusted for Market Forces Factor)"
+        ),
+        "numerator": "Trust/provider actual cost from NCCI trust-level data",
+        "denominator": "Trust/provider expected cost from NCCI trust-level data",
+        "unit": "percent",
+        "source_dataset": "nof-inputs/national-cost-collection-national-schedule",
+        "source_dataset_name": "National Cost Collection National Schedule workbooks",
+        "tolerance": 0.01,
+        "tolerance_note": "Published NOF values are rounded to 2 decimal places; match tolerance is 0.01 index points.",
+        "period_mapping": (
+            "Published OF0086 reporting year 2025/26 -> annual National Cost Collection "
+            "trust-level NCCI data"
+        ),
+    },
+    "OF0094": {
+        "formula": (
+            "Parsed trust-level public HTML row: inferred count within 90 days / "
+            "reported studies count * 100, where inferred count = round_half_up(" 
+            "displayed whole percent / 100 * reported studies count); rows with 0 "
+            "studies and displayed '-' are taken as 0% (NOF convention for an empty cohort)"
+        ),
+        "numerator": "Inferred count of studies within 90 days of approval/selection from parsed HTML row",
+        "denominator": "Reported studies count ('Studies that recruited the first participant' / 'Number of studies')",
+        "unit": "percent",
+        "source_dataset": "ukcrd/clinical-trials-setup-html",
+        "source_dataset_name": "UKCRD trust-level study set-up report HTML tables",
+        "tolerance": 0.5,
+        "tolerance_note": "The public HTML table publishes whole-percent values only; tolerance 0.5 percentage points covers display rounding. Differences above 0.5 are kept as real source/definition differences.",
+        "period_mapping": (
+            "Published OF0094 Q1/Q2 2026/27 compared with the parsed public UKCRD "
+            "trust-level HTML tables fetched on the derivation run (report date 03 Dec 2026)"
         ),
     },
 }
@@ -635,8 +822,15 @@ def _comparison_row(
     derived_value: float,
     tolerance: float,
     source_dataset: str,
+    round_dp: int = 2,
 ) -> dict[str, object]:
     diff = abs(derived_value - published_value)
+    quant = Decimal(1).scaleb(-round_dp)
+    exact = (
+        Decimal(str(derived_value)).quantize(quant, rounding=ROUND_HALF_UP)
+        == Decimal(str(published_value)).quantize(quant, rounding=ROUND_HALF_UP)
+    )
+    matched = bool(exact) or diff <= tolerance
     return {
         "metric_id": metric_id,
         "metric_description": description,
@@ -648,7 +842,9 @@ def _comparison_row(
         "derived_value": format_number(round(derived_value, 6)),
         "abs_diff": f"{diff:.6f}",
         "tolerance": format_number(tolerance),
-        "matched": diff <= tolerance,
+        "matched": matched,
+        "exact_match": exact,
+        "status": "exact" if exact else ("within_tolerance" if matched else "mismatch"),
         "source_dataset": source_dataset,
     }
 
@@ -1054,7 +1250,24 @@ def _cached_full_file(entry: dict[str, object], cache_dirs: list[Path]) -> Path 
         if expected and sha256_file(candidate) != expected:
             continue
         return candidate
-    return None
+    # No verified full original in cache: fetch it from the original publisher
+    # into the cache and verify the SHA-256 recorded in raw/index.json.
+    target = FileCache(cache_dirs[0]).path_for("ukhsa", url)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        request = urllib.request.Request(
+            url, headers={"User-Agent": "Mozilla/5.0 (compatible; nhs-public-data/1.0)"}
+        )
+        with urllib.request.urlopen(request, timeout=120) as response:  # noqa: S310
+            payload = response.read()
+        target.write_bytes(payload)
+    except Exception:  # noqa: BLE001 - report the gap instead of failing the run
+        target.unlink(missing_ok=True)
+        return None
+    if expected and sha256_file(target) != expected:
+        target.unlink(missing_ok=True)
+        return None
+    return target
 
 
 def _find_mrsa_raw(
@@ -1305,6 +1518,731 @@ def _derive_mrsa(
     return derived_rows, comparisons, metric_periods, gaps
 
 
+NSS_BENCHMARK_URL = (
+    "https://nhsstaffsurveys.com/static/be505cf2e70c080aa35d34279f68e3f2/"
+    "NSS-Benchmark-report-excel-data-for-2021-2025-v2.xlsx"
+)
+NSS_BENCHMARK_FILENAME = "NSS-Benchmark-report-excel-data-for-2021-2025-v2.xlsx"
+NSS_DIRECT_COLUMNS = {
+    "OF0047": "E_3",
+    "OF0061": "PP3_2",
+    "OF0084": "theme_engagement",
+}
+NSS_QUESTION_COLUMNS = (
+    "q9d", "q9f", "q9i", "q7a", "q7h", "q23a", "q23c", "q23d", "q24d", "q24e",
+    "q11a", "q11c", "q12b", "q13a", "q13b", "q13c", "q13d", "q17b",
+    "q4d", "q6b", "q6d", "q16a",
+)
+NSS_ETH_COLUMNS = (
+    "equal_eth_summary_2", "har_from_pat_eth_summary_2",
+    "har_from_staff_eth_summary_2", "q16b_eth_summary_2",
+)
+NSS_NEGATIVE_QUESTIONS = frozenset(
+    {"q11c", "q12b", "q13a", "q13b", "q13c", "q14a", "q14b", "q14c", "q16a", "q16b", "q17b"}
+)
+CLINICAL_TRIALS_URL = (
+    "https://ukcrd.org/ukcrd-projects/ukcrd-projects/study-set-up/"
+    "study-set-up-trust-level-set-up-report"
+)
+
+
+def _nof_cache_dirs(out_dir: Path, cache_dir: Path | str | None) -> list[Path]:
+    dirs: list[Path] = []
+    for candidate in (
+        Path(cache_dir) if cache_dir else None,
+        out_dir.parent / ".cache" / "downloads",
+        Path(".cache/downloads"),
+    ):
+        if candidate is not None and candidate not in dirs:
+            dirs.append(candidate)
+    return dirs
+
+
+def _find_nof_input(
+    out_dir: Path, cache_dir: Path | str | None, url: str, filename: str
+) -> Path | None:
+    dirs = _nof_cache_dirs(out_dir, cache_dir)
+    for directory in dirs:
+        candidate = FileCache(directory).path_for("nof-inputs", url)
+        if candidate.exists() and candidate.is_file():
+            return candidate
+    for directory in dirs:
+        root = directory / "nof-inputs"
+        if root.exists():
+            matches = sorted(root.rglob(filename))
+            if matches:
+                return matches[0]
+    return None
+
+
+def _cached_fetched_at(path: Path) -> str:
+    meta_path = Path(str(path) + ".meta.json")
+    if meta_path.exists():
+        try:
+            payload = json.loads(meta_path.read_text(encoding="utf-8"))
+            return str(payload.get("fetched_at") or "")
+        except (OSError, ValueError):
+            return ""
+    return ""
+
+
+def _as_float(value: object) -> float | None:
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    return float(value)
+
+
+def _load_nss_benchmark(path: Path) -> dict[str, dict[str, object]]:
+    from openpyxl import load_workbook
+
+    workbook = load_workbook(path, read_only=True, data_only=True)
+    records: dict[str, dict[str, object]] = {}
+    wanted_direct = [f"{col}_{year}" for col in NSS_DIRECT_COLUMNS.values() for year in ("2024", "2025")]
+    wanted_questions = [f"{q}_2025" for q in NSS_QUESTION_COLUMNS]
+    wanted_eth = [f"{col}_2025" for col in NSS_ETH_COLUMNS]
+    wanted = wanted_direct + wanted_questions + wanted_eth
+    for sheet in workbook.sheetnames:
+        if sheet in ("Notes", "Organisation Benchmark groups"):
+            continue
+        ws = workbook[sheet]
+        rows_iter = ws.iter_rows(values_only=True)
+        try:
+            header = [str(cell) if cell is not None else "" for cell in next(rows_iter)]
+        except StopIteration:
+            continue
+        if "org_id" not in header:
+            continue
+        index = {name: pos for pos, name in enumerate(header) if name}
+        for row in rows_iter:
+            org_pos = index.get("org_id")
+            if org_pos is None or org_pos >= len(row):
+                continue
+            code = str(row[org_pos] or "").strip()
+            if not code:
+                continue
+            record = records.setdefault(code, {})
+            for name in wanted:
+                pos = index.get(name)
+                if pos is not None and pos < len(row):
+                    record[name] = row[pos]
+    workbook.close()
+    return records
+
+
+def _nss_question_score(record: dict[str, object], qid: str, *, invert: bool = False) -> float | None:
+    value = _as_float(record.get(f"{qid}_2025"))
+    if value is None:
+        return None
+    if invert or qid in NSS_NEGATIVE_QUESTIONS:
+        value = 1.0 - value
+    return value * 10.0
+
+
+def _nss_mean(values: list[float | None]) -> float | None:
+    if not values or any(value is None for value in values):
+        return None
+    return sum(float(value) for value in values if value is not None) / len(values)
+
+
+def _nss_staff_standards_score(record: dict[str, object]) -> float | None:
+    line = _nss_mean([
+        _nss_question_score(record, q)
+        for q in ("q9d", "q9f", "q9i", "q7a", "q7h", "q23a", "q23c", "q23d", "q24d", "q24e")
+    ])
+    health = _nss_mean([
+        _nss_question_score(record, q) for q in ("q11a", "q11c", "q12b")
+    ])
+    violence = _nss_mean([
+        _nss_question_score(record, q) for q in ("q13a", "q13b", "q13c", "q13d")
+    ])
+    sexual = _nss_mean([_nss_question_score(record, "q17b")])
+    q15 = _as_float(record.get("equal_eth_summary_2_2025"))
+    q14a = _as_float(record.get("har_from_pat_eth_summary_2_2025"))
+    q14bc = _as_float(record.get("har_from_staff_eth_summary_2_2025"))
+    q16b = _as_float(record.get("q16b_eth_summary_2_2025"))
+    q16a = _nss_question_score(record, "q16a")  # BME Q16a not published; all-staff proxy documented.
+    racism = _nss_mean([
+        None if q15 is None else q15 * 10.0,
+        None if q14a is None else (1.0 - q14a) * 10.0,
+        None if q14bc is None else (1.0 - q14bc) * 10.0,
+        q16a,
+        None if q16b is None else (1.0 - q16b) * 10.0,
+    ])
+    flex = _nss_mean([
+        _nss_question_score(record, q) for q in ("q4d", "q6b", "q6d")
+    ])
+    return _nss_mean([line, health, violence, sexual, racism, flex])
+
+
+def _nss_year(reporting_date: str, quarter_label: str) -> str:
+    text = str(reporting_date or "")
+    if "2025" in text or "Dec-25" in text:
+        return "2025"
+    if "2024" in text:
+        return "2024"
+    if quarter_label.startswith("2025-26") and quarter_label[-1:] in {"1", "2", "3"}:
+        return "2024"
+    return "2025"
+
+
+def _derive_nss(
+    out_dir: Path,
+    definitions: dict[str, dict[str, object]],
+    published_rows: list[dict[str, object]],
+    cache_dir: Path | str | None = None,
+) -> tuple[list[dict[str, object]], list[dict[str, object]], dict[str, dict[str, object]], list[dict[str, object]]]:
+    derived_rows: list[dict[str, object]] = []
+    comparisons: list[dict[str, object]] = []
+    metric_periods: dict[str, dict[str, object]] = {}
+    gaps: list[dict[str, object]] = []
+    nss_mids = {"OF0047", "OF0061", "OF0084", "OF0120"}
+    groups: dict[tuple[str, str, str], list[dict[str, object]]] = defaultdict(list)
+    for row in published_rows:
+        mid = str(row.get("metric") or "")
+        if mid not in nss_mids:
+            continue
+        dims = row.get("dims") or {}
+        reporting_date = str(dims.get("Reporting_date") or "")
+        groups[(mid, str(row.get("period") or ""), reporting_date)].append(row)
+    if not groups:
+        return derived_rows, comparisons, metric_periods, gaps
+    path = _find_nof_input(out_dir, cache_dir, NSS_BENCHMARK_URL, NSS_BENCHMARK_FILENAME)
+    if path is None:
+        gaps.append({
+            "metric_ids": sorted(nss_mids),
+            "reason": "NHS Staff Survey benchmark workbook is not available in the cache/no-f-inputs or download cache",
+        })
+        return derived_rows, comparisons, metric_periods, gaps
+    try:
+        records = _load_nss_benchmark(path)
+    except Exception as error:  # noqa: BLE001
+        gaps.append({
+            "metric_ids": sorted(nss_mids),
+            "reason": f"could not read NHS Staff Survey benchmark workbook {path.name}: {type(error).__name__}: {error}",
+        })
+        return derived_rows, comparisons, metric_periods, gaps
+    sha = sha256_file(path)
+    fetched_at = _cached_fetched_at(path)
+    for (mid, quarter_label, reporting_date), pub_group in sorted(groups.items()):
+        definition = DERIVED_DEFINITIONS[mid]
+        description = str(
+            definitions.get(mid, {}).get("Description")
+            or (pub_group[0].get("dims") or {}).get("Metric_description")
+            or ""
+        )
+        year = _nss_year(reporting_date, quarter_label)
+        stats: dict[str, object] = {
+            "quarter": quarter_label,
+            "reporting_date": reporting_date,
+            "input_year": year,
+            "input_source_file": path.name,
+            "published_rows": len(pub_group),
+            "derived_rows": 0,
+            "compared": 0,
+            "matched": 0,
+            "match_rate": None,
+            "max_abs_diff": None,
+            "tolerance": definition["tolerance"],
+        }
+        diffs: list[float] = []
+        missing = 0
+        for pub in pub_group:
+            code = str(pub.get("org_code") or "")
+            pub_value = pub.get("value")
+            record = records.get(code)
+            if record is None or pub_value is None:
+                missing += 1
+                continue
+            value: float | None = None
+            input_columns: list[str] = []
+            if mid in NSS_DIRECT_COLUMNS:
+                column = f"{NSS_DIRECT_COLUMNS[mid]}_{year}"
+                value = _as_float(record.get(column))
+                input_columns = [column]
+            elif mid == "OF0120" and year == "2025":
+                value = _nss_staff_standards_score(record)
+                input_columns = [
+                    "NSS 2025 question columns and BME eth_summary_2 columns",
+                ]
+            if value is None:
+                missing += 1
+                continue
+            org_name = str(pub.get("org_name") or "")
+            dims: dict[str, object] = {
+                "input_year": year,
+                "input_columns": input_columns,
+                "nof_reporting_date": reporting_date,
+                "source_file": path.name,
+                "source_urls": [NSS_BENCHMARK_URL],
+                "source_file_sha256s": [sha],
+            }
+            if mid == "OF0120":
+                dims["definitional_note"] = (
+                    "Six equal standards from the published question list; BME responses used for "
+                    "tackling racism; BME Q16a is not published in the benchmark so all-staff Q16a "
+                    "is used as a documented proxy; scoring uses benchmark favourable proportions * 10."
+                )
+            derived_rows.append(
+                _nof_derived_row(
+                    metric_id=mid,
+                    definition={**definition, "Description": description},
+                    quarter={"period": quarter_label, "reporting_date": reporting_date},
+                    org_code=code,
+                    org_name=org_name,
+                    value=value,
+                    dimensions=dims,
+                    source_url=NSS_BENCHMARK_URL,
+                    sha256=sha,
+                    fetched_at=fetched_at,
+                )
+            )
+            comparison = _comparison_row(
+                metric_id=mid,
+                description=description,
+                quarter_label=quarter_label,
+                reporting_date=reporting_date,
+                org_code=code,
+                org_name=org_name,
+                published_value=float(pub_value),  # type: ignore[arg-type]
+                derived_value=value,
+                tolerance=float(definition["tolerance"]),
+                source_dataset=str(definition["source_dataset"]),
+                round_dp=2,
+            )
+            comparisons.append(comparison)
+            diffs.append(float(comparison["abs_diff"]))
+            stats["derived_rows"] += 1
+            stats["compared"] += 1
+            if comparison["matched"]:
+                stats["matched"] += 1
+        if stats["compared"]:
+            stats["match_rate"] = stats["matched"] / stats["compared"]  # type: ignore[operator]
+        if diffs:
+            stats["max_abs_diff"] = max(diffs)
+        if missing:
+            stats["missing_input_trusts"] = missing
+        metric_periods.setdefault(mid, {})[quarter_label] = stats
+    return derived_rows, comparisons, metric_periods, gaps
+
+
+def _sickness_quarter_months(reporting_date: str) -> list[str]:
+    text = str(reporting_date or "").strip()
+    month_match = re.match(r"^([A-Za-z]{3})-(\d{2})$", text)
+    if month_match:
+        month = list(calendar.month_abbr).index(month_match.group(1).capitalize())
+        year = 2000 + int(month_match.group(2))
+        months = []
+        for offset in (2, 1, 0):
+            m = month - offset
+            y = year
+            if m <= 0:
+                m += 12
+                y -= 1
+            months.append(f"{y:04d}-{m:02d}")
+        return months
+    quarter_match = re.match(r"^Q([1-4])\s+(\d{4})", text)
+    if not quarter_match:
+        quarter_match = re.match(r"^Q([1-4])\s+(\d{2})[/-](\d{2})$", text)
+    if not quarter_match:
+        return []
+    q = int(quarter_match.group(1))
+    raw_year = quarter_match.group(2)
+    year = int(raw_year) if len(raw_year) == 4 else 2000 + int(raw_year)
+    start_month = {1: 4, 2: 7, 3: 10, 4: 1}[q]
+    if q == 4:
+        year += 1
+    return [f"{year:04d}-{start_month + offset:02d}" for offset in (0, 1, 2)]
+
+
+def _derive_sickness(
+    out_dir: Path,
+    definitions: dict[str, dict[str, object]],
+    published_rows: list[dict[str, object]],
+    cache_dir: Path | str | None = None,
+) -> tuple[list[dict[str, object]], list[dict[str, object]], dict[str, dict[str, object]], list[dict[str, object]]]:
+    derived_rows: list[dict[str, object]] = []
+    comparisons: list[dict[str, object]] = []
+    metric_periods: dict[str, dict[str, object]] = {}
+    gaps: list[dict[str, object]] = []
+    groups: dict[tuple[str, str], list[dict[str, object]]] = defaultdict(list)
+    for row in published_rows:
+        if str(row.get("metric") or "") != "OF0082":
+            continue
+        dims = row.get("dims") or {}
+        reporting_date = str(dims.get("Reporting_date") or "")
+        groups[(str(row.get("period") or ""), reporting_date)].append(row)
+    if not groups:
+        return derived_rows, comparisons, metric_periods, gaps
+    gaps.append({"metric_id": "OF0082", "reason": RAW_REASONS["OF0082"]})
+    from .sources.nof_inputs import CURATED_FILES
+
+    monthly: dict[str, dict[str, tuple[float, float]]] = {}
+    month_meta: dict[str, dict[str, object]] = {}
+    for item in CURATED_FILES:
+        if "OF0082" not in str(item.get("nof_metrics") or "") or "rates" not in str(item.get("url") or ""):
+            continue
+        url = str(item["url"])
+        filename = str(item.get("dataset") or "")
+        path = _find_nof_input(out_dir, cache_dir, url, filename)
+        if path is None:
+            continue
+        period = str(item.get("period") or "")
+        if not re.match(r"^\d{4}-\d{2}$", period):
+            continue
+        try:
+            with path.open(encoding="utf-8-sig", errors="replace", newline="") as handle:
+                reader = csv.DictReader(handle)
+                bucket: dict[str, tuple[float, float]] = {}
+                for row in reader:
+                    code = str(row.get("ORG_CODE") or "").strip()
+                    lost = parse_number(row.get("FTE_DAYS_LOST"))
+                    available = parse_number(row.get("FTE_DAYS_AVAILABLE"))
+                    if not code or lost is None or available is None:
+                        continue
+                    bucket[code] = (bucket.get(code, (0.0, 0.0))[0] + float(lost),
+                                    bucket.get(code, (0.0, 0.0))[1] + float(available))
+            if bucket:
+                monthly[period] = bucket
+                month_meta[period] = {
+                    "url": url,
+                    "sha256": sha256_file(path),
+                    "fetched_at": _cached_fetched_at(path),
+                }
+        except Exception:  # noqa: BLE001 - leave missing month as a gap
+            continue
+    held_months = sorted(monthly)
+    for (quarter_label, reporting_date), pub_group in sorted(groups.items()):
+        definition = DERIVED_DEFINITIONS["OF0082"]
+        description = str(
+            definitions.get("OF0082", {}).get("Description")
+            or (pub_group[0].get("dims") or {}).get("Metric_description")
+            or ""
+        )
+        months = _sickness_quarter_months(reporting_date)
+        missing_months = [month for month in months if month not in monthly]
+        stats: dict[str, object] = {
+            "quarter": quarter_label,
+            "reporting_date": reporting_date,
+            "input_months": months,
+            "published_rows": len(pub_group),
+            "derived_rows": 0,
+            "compared": 0,
+            "matched": 0,
+            "match_rate": None,
+            "max_abs_diff": None,
+            "tolerance": definition["tolerance"],
+        }
+        if not months or missing_months:
+            stats["gap"] = (
+                "No complete quarter: reporting date " + (reporting_date or "unknown")
+                + " needs monthly sickness rate files " + ", ".join(months or ["unknown"])
+                + "; missing " + ", ".join(missing_months or ["unknown"])
+                + " (held months: " + (", ".join(held_months) or "none") + ")."
+            )
+            gaps.append({"metric_id": "OF0082", **stats})
+            metric_periods.setdefault("OF0082", {})[quarter_label] = stats
+            continue
+        computed: dict[str, float] = {}
+        for code in set.intersection(*(set(monthly[m]) for m in months)):
+            lost = sum(monthly[m][code][0] for m in months)
+            available = sum(monthly[m][code][1] for m in months)
+            if available > 0:
+                computed[code] = lost / available * 100.0
+        source_urls = sorted({str(month_meta[m]["url"]) for m in months})
+        shas = sorted({str(month_meta[m]["sha256"]) for m in months})
+        fetched_at = str(month_meta[months[0]]["fetched_at"])
+        diffs: list[float] = []
+        missing = 0
+        for pub in pub_group:
+            code = str(pub.get("org_code") or "")
+            pub_value = pub.get("value")
+            if code not in computed or pub_value is None:
+                missing += 1
+                continue
+            value = computed[code]
+            org_name = str(pub.get("org_name") or "")
+            dims = {
+                "input_months": months,
+                "nof_reporting_date": reporting_date,
+                "source_urls": source_urls,
+                "source_file_sha256s": shas,
+                "numerator": sum(monthly[m][code][0] for m in months),
+                "denominator": sum(monthly[m][code][1] for m in months),
+            }
+            derived_rows.append(_nof_derived_row(
+                metric_id="OF0082", definition={**definition, "Description": description},
+                quarter={"period": quarter_label, "reporting_date": reporting_date},
+                org_code=code, org_name=org_name, value=value, dimensions=dims,
+                source_url=source_urls[0] if source_urls else "",
+                sha256=shas[0] if shas else "", fetched_at=fetched_at,
+            ))
+            comparison = _comparison_row(
+                metric_id="OF0082", description=description, quarter_label=quarter_label,
+                reporting_date=reporting_date, org_code=code, org_name=org_name,
+                published_value=float(pub_value),  # type: ignore[arg-type]
+                derived_value=value, tolerance=float(definition["tolerance"]),
+                source_dataset=str(definition["source_dataset"]),
+            )
+            comparisons.append(comparison)
+            diffs.append(float(comparison["abs_diff"]))
+            stats["derived_rows"] += 1
+            stats["compared"] += 1
+            if comparison["matched"]:
+                stats["matched"] += 1
+        if stats["compared"]:
+            stats["match_rate"] = stats["matched"] / stats["compared"]  # type: ignore[operator]
+        if diffs:
+            stats["max_abs_diff"] = max(diffs)
+        if missing:
+            stats["missing_input_trusts"] = missing
+        metric_periods.setdefault("OF0082", {})[quarter_label] = stats
+    return derived_rows, comparisons, metric_periods, gaps
+
+
+def _derive_ncc(
+    out_dir: Path,
+    definitions: dict[str, dict[str, object]],
+    published_rows: list[dict[str, object]],
+    cache_dir: Path | str | None = None,
+) -> tuple[list[dict[str, object]], list[dict[str, object]], dict[str, dict[str, object]], list[dict[str, object]]]:
+    del out_dir, definitions, cache_dir
+    gaps: list[dict[str, object]] = []
+    if any(str(row.get("metric") or "") == "OF0086" for row in published_rows):
+        gaps.append({"metric_id": "OF0086", "reason": RAW_REASONS["OF0086"]})
+    return [], [], {}, gaps
+
+
+class _SimpleTableParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.tables: list[list[list[str]]] = []
+        self._table: list[list[str]] | None = None
+        self._row: list[str] | None = None
+        self._cell: list[str] | None = None
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        del attrs
+        if tag == "table" and self._table is None:
+            self._table = []
+        elif self._table is not None and tag == "tr":
+            self._row = []
+        elif self._table is not None and tag in ("td", "th"):
+            self._cell = []
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "table" and self._table is not None:
+            self.tables.append(self._table)
+            self._table = None
+        elif self._table is not None and tag == "tr" and self._row is not None:
+            self._table.append(self._row)
+            self._row = None
+        elif self._table is not None and tag in ("td", "th") and self._cell is not None:
+            if self._row is not None:
+                self._row.append(" ".join(html_lib.unescape("".join(self._cell)).split()))
+            self._cell = None
+
+    def handle_data(self, data: str) -> None:
+        if self._cell is not None:
+            self._cell.append(data)
+
+
+def _parse_clinical_trials_html(text: str) -> tuple[dict[str, dict[str, object]], str]:
+    parser = _SimpleTableParser()
+    parser.feed(text)
+    rows: dict[str, dict[str, object]] = {}
+    for table in parser.tables:
+        if not table:
+            continue
+        header_index = None
+        for pos, row in enumerate(table):
+            if any(cell.strip().lower() == "trust code" for cell in row):
+                header_index = pos
+                break
+        if header_index is None:
+            continue
+        header = [cell.strip().lower() for cell in table[header_index]]
+        try:
+            code_col = header.index("trust code")
+        except ValueError:
+            continue
+        count_col = next((j for j, h in enumerate(header) if "studies that recruited" in h or "number of studies" in h), None)
+        pct_col = next((j for j, h in enumerate(header) if "within 90" in h or "% studies completing set-up" in h), None)
+        if count_col is None or pct_col is None:
+            continue
+        for row in table[header_index + 1:]:
+            if len(row) <= max(code_col, count_col, pct_col):
+                continue
+            code = row[code_col].strip()
+            if not re.match(r"^[A-Z0-9]{3,6}$", code) or code in rows:
+                continue
+            count = parse_number(row[count_col])
+            pct_text = row[pct_col].strip().replace("%", "").replace(",", "")
+            n = int(round(float(count))) if count is not None else None
+            if pct_text in ("", "-", "–"):
+                if n == 0:
+                    rows[code] = {
+                        "org_name": row[0].strip() if row else "",
+                        "studies_count": 0,
+                        "displayed_percent": None,
+                        "inferred_numerator": 0,
+                        "derived_percent": 0.0,
+                        "zero_studies_dash": True,
+                    }
+                continue
+            try:
+                pct = float(pct_text)
+            except ValueError:
+                continue
+            if n is None or n <= 0:
+                continue
+            numerator = int((Decimal(str(n)) * Decimal(str(pct)) / Decimal(100)).quantize(Decimal("1"), rounding=ROUND_HALF_UP))
+            rows[code] = {
+                "org_name": row[0].strip() if row else "",
+                "studies_count": n,
+                "displayed_percent": pct,
+                "inferred_numerator": numerator,
+                "derived_percent": numerator / n * 100.0 if n else None,
+                "zero_studies_dash": False,
+            }
+    plain = html_lib.unescape(re.sub(r"<[^>]+>", " ", text))
+    plain = re.sub(r"\s+", " ", plain)
+    match = re.search(r"Report date\s*:\s*([0-9]{1,2}\s+[A-Za-z]+\s+20\d\d)", plain)
+    report_date = match.group(1) if match else ""
+    return rows, report_date
+
+
+def _fetch_clinical_trials_html(
+    out_dir: Path, cache_dir: Path | str | None = None
+) -> tuple[bytes, str, str]:
+    dirs = _nof_cache_dirs(out_dir, cache_dir)
+    for directory in dirs:
+        path = FileCache(directory).path_for("nof-inputs", CLINICAL_TRIALS_URL)
+        if path.exists() and path.is_file():
+            payload = path.read_bytes()
+            return payload, hashlib.sha256(payload).hexdigest(), _cached_fetched_at(path)
+    target = FileCache(dirs[0]).path_for("nof-inputs", CLINICAL_TRIALS_URL)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    request = urllib.request.Request(
+        CLINICAL_TRIALS_URL,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; nhs-public-data/1.0)"},
+    )
+    with urllib.request.urlopen(request, timeout=60) as response:  # noqa: S310
+        payload = response.read()
+    target.write_bytes(payload)
+    fetched_at = utc_now()
+    sha = hashlib.sha256(payload).hexdigest()
+    Path(str(target) + ".meta.json").write_text(
+        json.dumps({"url": CLINICAL_TRIALS_URL, "sha256": sha, "bytes": len(payload), "fetched_at": fetched_at}, indent=2),
+        encoding="utf-8",
+    )
+    return payload, sha, fetched_at
+
+
+def _derive_clinical_trials(
+    out_dir: Path,
+    definitions: dict[str, dict[str, object]],
+    published_rows: list[dict[str, object]],
+    cache_dir: Path | str | None = None,
+) -> tuple[list[dict[str, object]], list[dict[str, object]], dict[str, dict[str, object]], list[dict[str, object]]]:
+    derived_rows: list[dict[str, object]] = []
+    comparisons: list[dict[str, object]] = []
+    metric_periods: dict[str, dict[str, object]] = {}
+    gaps: list[dict[str, object]] = []
+    groups: dict[tuple[str, str], list[dict[str, object]]] = defaultdict(list)
+    for row in published_rows:
+        if str(row.get("metric") or "") != "OF0094":
+            continue
+        dims = row.get("dims") or {}
+        reporting_date = str(dims.get("Reporting_date") or "")
+        groups[(str(row.get("period") or ""), reporting_date)].append(row)
+    if not groups:
+        return derived_rows, comparisons, metric_periods, gaps
+    try:
+        payload, sha, fetched_at = _fetch_clinical_trials_html(out_dir, cache_dir)
+        text = payload.decode("utf-8", errors="replace")
+        parsed_rows, report_date = _parse_clinical_trials_html(text)
+    except Exception as error:  # noqa: BLE001
+        gaps.append({
+            "metric_id": "OF0094",
+            "reason": f"could not fetch/parse public UKCRD trust-level HTML tables: {type(error).__name__}: {error}",
+        })
+        return derived_rows, comparisons, metric_periods, gaps
+    if not parsed_rows:
+        gaps.append({"metric_id": "OF0094", "reason": "public UKCRD trust-level HTML tables contained no parsable trust rows"})
+        return derived_rows, comparisons, metric_periods, gaps
+    definition = DERIVED_DEFINITIONS["OF0094"]
+    description = str(
+        definitions.get("OF0094", {}).get("Description")
+        or (next(iter(groups.values()))[0].get("dims") or {}).get("Metric_description")
+        or ""
+    )
+    for (quarter_label, reporting_date), pub_group in sorted(groups.items()):
+        stats: dict[str, object] = {
+            "quarter": quarter_label,
+            "reporting_date": reporting_date,
+            "input_source_url": CLINICAL_TRIALS_URL,
+            "input_source_sha256": sha,
+            "html_report_date": report_date,
+            "parsed_trust_rows": len(parsed_rows),
+            "published_rows": len(pub_group),
+            "derived_rows": 0,
+            "compared": 0,
+            "matched": 0,
+            "match_rate": None,
+            "max_abs_diff": None,
+            "tolerance": definition["tolerance"],
+        }
+        diffs: list[float] = []
+        missing = 0
+        for pub in pub_group:
+            code = str(pub.get("org_code") or "")
+            pub_value = pub.get("value")
+            parsed = parsed_rows.get(code)
+            if parsed is None or parsed.get("derived_percent") is None or pub_value is None:
+                missing += 1
+                continue
+            value = float(parsed["derived_percent"])
+            org_name = str(pub.get("org_name") or parsed.get("org_name") or "")
+            dims: dict[str, object] = {
+                "input_page_url": CLINICAL_TRIALS_URL,
+                "input_page_sha256": sha,
+                "html_report_date": report_date,
+                "parsed_studies_count": parsed["studies_count"],
+                "parsed_displayed_percent": parsed["displayed_percent"],
+                "zero_studies_dash": parsed.get("zero_studies_dash", False),
+                "inferred_numerator": parsed["inferred_numerator"],
+                "inferred_denominator": parsed["studies_count"],
+                "nof_reporting_date": reporting_date,
+            }
+            derived_rows.append(_nof_derived_row(
+                metric_id="OF0094", definition={**definition, "Description": description},
+                quarter={"period": quarter_label, "reporting_date": reporting_date},
+                org_code=code, org_name=org_name, value=value, dimensions=dims,
+                source_url=CLINICAL_TRIALS_URL, sha256=sha, fetched_at=fetched_at,
+            ))
+            comparison = _comparison_row(
+                metric_id="OF0094", description=description, quarter_label=quarter_label,
+                reporting_date=reporting_date, org_code=code, org_name=org_name,
+                published_value=float(pub_value),  # type: ignore[arg-type]
+                derived_value=value, tolerance=float(definition["tolerance"]),
+                source_dataset=str(definition["source_dataset"]), round_dp=2,
+            )
+            comparisons.append(comparison)
+            diffs.append(float(comparison["abs_diff"]))
+            stats["derived_rows"] += 1
+            stats["compared"] += 1
+            if comparison["matched"]:
+                stats["matched"] += 1
+        if stats["compared"]:
+            stats["match_rate"] = stats["matched"] / stats["compared"]  # type: ignore[operator]
+        if diffs:
+            stats["max_abs_diff"] = max(diffs)
+        if missing:
+            stats["missing_input_trusts"] = missing
+        metric_periods.setdefault("OF0094", {})[quarter_label] = stats
+    return derived_rows, comparisons, metric_periods, gaps
+
+
 def _write_derived_parquet(rows: list[dict[str, object]], path: Path) -> None:
     import pyarrow as pa
     import pyarrow.parquet as pq
@@ -1331,7 +2269,8 @@ def _write_comparison_csv(rows: list[dict[str, object]], path: Path) -> None:
     fieldnames = [
         "metric_id", "metric_description", "quarter", "reporting_date",
         "trust_code", "trust_name", "published_value", "derived_value",
-        "abs_diff", "tolerance", "matched", "source_dataset",
+        "abs_diff", "tolerance", "matched", "exact_match", "status",
+        "source_dataset",
     ]
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
@@ -1353,14 +2292,24 @@ def _metric_reason(mid: str) -> str:
         return RAW_REASONS[mid]
     if re.match(r"^OF1\d{3}$", mid):
         return (
-            "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF "
-            "methodology outputs and are not rebuilt from pipeline inputs here."
+            "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined "
+            "finance proprietary scoring is not reproducible from public raw "
+            "values, or the technical annex rule/threshold could not be evidenced "
+            "or did not reconstruct the published score."
         )
-    if re.match(r"^OF(?:2\d{3}|4\d{3}|5\d{3})$", mid):
+    if re.match(r"^OF(?:2\d{3})$", mid):
         return (
-            "Published NOF score, segment or domain summary, not a raw measure. "
-            "It is a methodology transform of published NOF values and is not "
-            "derived from pipeline inputs here."
+            "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not "
+            "publish this metric's scoring model/threshold (the linked technical "
+            "annex is 2025/26), or the input raw measure is not available for the "
+            "NOF period; independent derivation cannot be evidenced."
+        )
+    if re.match(r"^OF(?:4\d{3}|5\d{3})$", mid):
+        return (
+            "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component "
+            "membership/weights are not public, so no verified derivation is claimed. "
+            "An unweighted mean of the available derived individual metric scores is "
+            "written separately to nof/unverified_summary_derivations.json."
         )
     if re.match(r"^OF0\d{3}$", mid):
         return (
@@ -1373,15 +2322,128 @@ def _metric_reason(mid: str) -> str:
     )
 
 
+def _derive_unverified_summaries(
+    all_derived: list[dict[str, object]],
+    definitions: dict[str, dict[str, object]],
+) -> dict[str, object]:
+    """Mean of available derived individual metric scores, clearly unverified.
+
+    This is deliberately NOT added to comparison.csv or counted as matched.
+    Published component membership and weights are not public, so this is only
+    a transparent mean-based proxy over independently derived score rows.
+    """
+    domain_aliases = {
+        "Finance, productivity and innovation": "Finance and productivity",
+        "People": "People and workforce",
+        "Experience of care": "Effectiveness and experience",
+        "Effectiveness of care and population health": "Effectiveness and experience",
+    }
+    score_rows = [
+        row for row in all_derived
+        if re.match(r"^OF[12]\d{3}$", str(row.get("metric") or ""))
+        and row.get("value") is not None
+    ]
+    by_period: dict[str, list[dict[str, object]]] = defaultdict(list)
+    for row in score_rows:
+        by_period[str(row.get("period") or "")].append(row)
+    metrics: list[dict[str, object]] = []
+    summary_ids = sorted(
+        mid for mid in definitions
+        if re.match(r"^OF(?:4|5)\d{3}$", str(mid))
+    )
+    for mid in summary_ids:
+        defn = definitions.get(mid) or {}
+        domain = str(defn.get("Domain") or "")
+        expected = "2026-27" if mid.startswith(("OF42", "OF43", "OF52")) else "2025-26"
+        periods: dict[str, object] = {}
+        for period, period_rows in sorted(by_period.items()):
+            if not period.startswith(expected):
+                continue
+            if domain and domain != "Summary":
+                targets = {domain, domain_aliases.get(domain, domain)}
+                rows = [
+                    row for row in period_rows
+                    if str((definitions.get(str(row.get("metric"))) or {}).get("Domain") or "") in targets
+                ]
+            else:
+                rows = period_rows
+            fallback = False
+            if domain and domain != "Summary" and not rows:
+                rows = period_rows
+                fallback = True
+            components = sorted({str(row.get("metric") or "") for row in rows if row.get("metric")})
+            grouped: dict[str, list[float]] = defaultdict(list)
+            for row in rows:
+                code = str(row.get("org_code") or "")
+                if code:
+                    grouped[code].append(float(row["value"]))  # type: ignore[arg-type]
+            organisations: dict[str, float] = {}
+            for code, values in sorted(grouped.items()):
+                mean = Decimal(str(sum(values) / len(values))).quantize(
+                    Decimal("0.01"), rounding=ROUND_HALF_UP
+                )
+                organisations[code] = float(mean)
+            periods[period] = {
+                "organisations": organisations,
+                "organisation_count": len(organisations),
+                "component_metrics": components,
+                "component_count": len(components),
+                "proxy_basis": (
+                    "fallback unweighted mean across all available derived individual metric scores "
+                    "(no derived metric in this domain); 2dp half-up"
+                    if fallback else
+                    "unweighted mean of available derived individual metric scores, 2dp half-up"
+                ),
+                "domain_component_fallback": fallback,
+            }
+        metrics.append(
+            {
+                "metric_id": mid,
+                "description": str(defn.get("Description") or ""),
+                "domain": domain,
+                "sub_domain": str(defn.get("Sub-domain") or ""),
+                "verified": False,
+                "label": "UNVERIFIED MEAN-BASED CALCULATION - NOT A NOF MATCH",
+                "periods": periods,
+            }
+        )
+    return {
+        "generated_at": utc_now(),
+        "label": "UNVERIFIED MEAN-BASED SUMMARY CALCULATIONS - OUR CALCULATION, NOT A MATCH",
+        "method_manual_url": METHOD_MANUAL_URL,
+        "caveat": (
+            "Official component metric membership and weights for domain, segment and "
+            "average summaries are not public. Each value is the unweighted mean of "
+            "available independently derived individual metric scores for that trust "
+            "and period. It is not compared with published aggregates and is not "
+            "counted as verified or matched."
+        ),
+        "metric_count": len(metrics),
+        "metrics": metrics,
+    }
+
+
 def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, object]:
-    """Run the NOF derivation/comparison and write nof/ outputs."""
+    """Run the manual-only NOF derivation/comparison and write nof/ outputs."""
+    from .nof_extended import (
+        SCORE_RULES,
+        derive_cancer,
+        derive_rtt_from_originals,
+        derive_scores,
+        score_definition,
+    )
+
     out_dir = Path(out_dir)
     tidy_dir = out_dir / "tidy"
     nof_dir = out_dir / "nof"
     nof_dir.mkdir(parents=True, exist_ok=True)
     definitions = _load_definitions(out_dir, tidy_dir)
-    derived_ids = list(DERIVED_DEFINITIONS)
-    published_rows = _load_published_nof(tidy_dir, derived_ids)
+    all_defs: dict[str, dict[str, object]] = {
+        **DERIVED_DEFINITIONS,
+        **{mid: score_definition(rule) for mid, rule in SCORE_RULES.items()},
+    }
+    derived_ids = list(all_defs)
+    published_rows = _load_published_nof(tidy_dir, list(DERIVED_DEFINITIONS))
 
     all_derived: list[dict[str, object]] = []
     all_comparisons: list[dict[str, object]] = []
@@ -1389,8 +2451,35 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
     derivation_gaps: list[dict[str, object]] = []
     for fn, ids in (
         (lambda: _derive_community(out_dir, tidy_dir, definitions, published_rows), ["OF0001", "OF0005"]),
-        (lambda: _derive_rtt(out_dir, tidy_dir, definitions, published_rows), ["OF0003", "OF0023"]),
+        (
+            lambda: derive_rtt_from_originals(out_dir, tidy_dir, definitions, published_rows, cache_dir),
+            ["OF0003", "OF0023"],
+        ),
         (lambda: _derive_mrsa(out_dir, definitions, published_rows, cache_dir), ["OF0020"]),
+        (
+            lambda: derive_cancer(out_dir, tidy_dir, definitions, published_rows, cache_dir),
+            ["OF0010", "OF0011"],
+        ),
+        (
+            lambda: _derive_nss(out_dir, definitions, published_rows, cache_dir),
+            ["OF0047", "OF0061", "OF0084", "OF0120"],
+        ),
+        (
+            lambda: _derive_sickness(out_dir, definitions, published_rows, cache_dir),
+            ["OF0082"],
+        ),
+        (
+            lambda: _derive_ncc(out_dir, definitions, published_rows, cache_dir),
+            ["OF0086"],
+        ),
+        (
+            lambda: _derive_clinical_trials(out_dir, definitions, published_rows, cache_dir),
+            ["OF0094"],
+        ),
+        (
+            lambda: derive_scores(out_dir, tidy_dir, definitions, all_derived),
+            list(SCORE_RULES),
+        ),
     ):
         rows, comps, periods, gaps = fn()
         all_derived.extend(rows)
@@ -1405,6 +2494,7 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             for stats in metric_periods.get(mid, {}).values()
         )
     )
+    unverified_summaries = _derive_unverified_summaries(all_derived, definitions)
 
     # Build per-metric derivation stats, including published periods not attempted.
     published_by_metric: dict[str, set[str]] = defaultdict(set)
@@ -1413,11 +2503,22 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
         if mid:
             published_by_metric[mid].add(str(row.get("period") or ""))
     metric_stats: dict[str, dict[str, object]] = {}
+    comparisons_by_metric: dict[str, list[dict[str, object]]] = defaultdict(list)
+    for comparison in all_comparisons:
+        comparisons_by_metric[str(comparison.get("metric_id") or "")].append(comparison)
     for mid in derived_ids:
-        definition = DERIVED_DEFINITIONS[mid]
+        definition = all_defs[mid]
         periods = metric_periods.get(mid, {})
         compared = sum(int(stats.get("compared") or 0) for stats in periods.values())
         matched = sum(int(stats.get("matched") or 0) for stats in periods.values())
+        metric_comparisons = comparisons_by_metric.get(mid, [])
+        exact_count = sum(1 for item in metric_comparisons if item.get("exact_match") is True)
+        mismatch_count = sum(1 for item in metric_comparisons if item.get("matched") is False)
+        rule_rows = sum(1 for item in metric_comparisons if item.get("status") == "rule not published")
+        within_only = sum(
+            1 for item in metric_comparisons
+            if item.get("matched") is True and item.get("exact_match") is not True
+        )
         diffs = [
             float(stats["max_abs_diff"])
             for stats in periods.values()
@@ -1433,14 +2534,25 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
                 "Published NOF quarter(s) not compared because the input snapshot "
                 "does not cover that reporting period: " + ", ".join(untried)
             )
+        verification = (
+            "not_built"
+            if mid not in derived_ids_success
+            else (
+                "mismatch"
+                if mismatch_count > 0
+                else ("exact" if compared and exact_count == compared else "within_tolerance" if compared else "rule not published" if rule_rows > 0 else "derived_no_comparison")
+            )
+        )
         metric_stats[mid] = {
             "metric_id": mid,
             "description": str(definitions.get(mid, {}).get("Description", "")),
             "status": "derived" if mid in derived_ids_success else "unverified_not_built",
+            "verification": verification,
             "formula": definition["formula"],
             "numerator": definition["numerator"],
             "denominator": definition["denominator"],
             "period_mapping": definition["period_mapping"],
+            "rule_source_url": definition.get("rule_source_url", ""),
             "units": definition["unit"],
             "source_dataset": definition["source_dataset"],
             "source_dataset_name": definition["source_dataset_name"],
@@ -1453,14 +2565,106 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             "derived_rows": sum(int(stats.get("derived_rows") or 0) for stats in periods.values()),
             "compared": compared,
             "matched": matched,
+            "exact_matches": exact_count,
+            "within_tolerance_only": within_only,
+            "mismatches": mismatch_count,
+            "rule_not_published_rows": rule_rows,
+            "legacy_rule_unverified": bool(rule_rows),
             "match_rate": (matched / compared) if compared else None,
             "max_abs_diff": max(diffs) if diffs else None,
+            "mismatch_details": [
+                {
+                    "quarter": item.get("quarter"),
+                    "trust_code": item.get("trust_code"),
+                    "published_value": item.get("published_value"),
+                    "derived_value": item.get("derived_value"),
+                    "abs_diff": item.get("abs_diff"),
+                    "tolerance": item.get("tolerance"),
+                }
+                for item in metric_comparisons
+                if item.get("matched") is False
+            ],
             "definitional_gaps": notes,
         }
         if metric_stats[mid]["status"] == "unverified_not_built" and not metric_stats[mid]["definitional_gaps"]:
-            metric_stats[mid]["definitional_gaps"] = [
-                "Required input rows for the NOF reporting period were not available in this snapshot."
-            ]
+            metric_stats[mid]["definitional_gaps"] = [_metric_reason(mid)]
+        if rule_rows > 0 and mid.startswith("OF2"):
+            notes.append(
+                "2026/27 per-metric scoring rule is not published. The legacy 2025/26 "
+                "technical annex rule was applied; the derived value is labelled "
+                "UNVERIFIED and comparisons are marked 'rule not published', not counted "
+                "as mismatches. 2025/26 comparisons are unchanged."
+            )
+        elif rule_rows > 0:
+            notes.append(
+                "Comparison rows for a 2026/27 scoring rule that is not published are "
+                "marked 'rule not published' and the legacy-rule values are unverified."
+            )
+        if mid == "OF0094" and mid in derived_ids_success:
+            notes.append(
+                "Public UKCRD trust-level HTML tables report whole-percent values for "
+                "studies completing set-up within 90 days (report date "
+                + next((str(s.get("html_report_date") or "") for s in periods.values() if s.get("html_report_date")), "")
+                + "); rows with 0 studies and displayed '-' are taken as 0%. Parsed "
+                "trust rows cover all 168 Q1 and 176 Q2 published trusts. NOF published "
+                "values use NIHR portfolio studies recruiting the first participant within "
+                "90 days (different data cut/definition), so differences above the 0.5 "
+                "whole-percent display tolerance are kept as real source/definition "
+                "differences, not forced to match."
+            )
+        elif mid == "OF0120" and mid in derived_ids_success:
+            notes.append(
+                "Staff standards score uses the published six-standard question list and "
+                "BME responses for tackling racism. BME Q16a is not published in the "
+                "benchmark (all-staff Q16a used as proxy) and the detailed scoring method "
+                "is not fully public, so small differences are kept as findings, not tuned."
+            )
+        if mid in ("OF0047", "OF0061", "OF0084") and mid in derived_ids_success:
+            notes.append(
+                "2025 benchmark values match the published NOF rows exactly; 2024 benchmark "
+                "v2 values differ for some trusts (up to about 0.03) from the published 2024 "
+                "NOF values, likely a benchmark revision/vintage difference. Differences are "
+                "reported as mismatches, not tuned."
+            )
+        if mid in ("OF0047", "OF0061", "OF0084", "OF0120") and mid in derived_ids_success:
+            nss_missing = sum(int(s.get("missing_input_trusts") or 0) for s in periods.values())
+            if nss_missing:
+                notes.append(
+                    f"{nss_missing} published trust rows were not built because the trust "
+                    "is absent from the benchmark workbook (R1F in 2025; 10 published trusts "
+                    "in the 2024 benchmark v2, including new trust G6V2S). They are counted "
+                    "as missing input rows, not mismatches."
+                )
+        if metric_stats[mid]["verification"] == "mismatch":
+            if mid in SCORE_RULES:
+                if mid.startswith("OF2"):
+                    notes.append(
+                        "Mismatch is a real finding: the 2025/26 technical annex rule was "
+                        "applied because the 2026/27 per-metric scoring model/threshold is "
+                        "not published in the 2026/27 manual; published 2026/27 scores differ "
+                        "for this metric (or the unrounded source values/ties differ)."
+                    )
+                else:
+                    notes.append(
+                        "Mismatch is a real finding: the score was derived from published 2dp "
+                        "raw measure values; most differences are 0.02-0.08 with a few "
+                        "threshold-boundary differences of 1.0, consistent with published "
+                        "scores using unrounded source values, tie handling or a changed threshold."
+                    )
+            elif mid in ("OF0003", "OF0023"):
+                notes.append(
+                    "RL1 Q1 2026/27 mismatch was fixed by excluding the NONC commissioner "
+                    "row: published 65.05% vs derived 65.045% for OF0023 and 1.46% for OF0003. "
+                    "Residual rows are reported in comparison.csv; RHQ Dec-25 has no public "
+                    "submission and is counted as a missing input rather than a mismatch."
+                )
+            elif mid == "OF0011":
+                notes.append(
+                    "Mismatch is a real finding: Q1 2026/27 matches for every compared trust; "
+                    "five Q2 2026/27 trusts differ by up to 0.096 percentage points (RFF "
+                    "published 73.94 vs derived 74.04), likely a published source revision "
+                    "difference; kept in comparison.csv."
+                )
 
     # Published Metric_ID registry (all definitions observed in the NOF CSVs).
     published_registry: list[dict[str, object]] = []
@@ -1476,15 +2680,24 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
                     "sub_domain": defn.get("Sub-domain", ""),
                     "units": defn.get("Units", ""),
                     "status": "derived",
+                    "verification": stats["verification"],
                     "formula": stats["formula"],
                     "numerator": stats["numerator"],
                     "denominator": stats["denominator"],
                     "period_mapping": stats["period_mapping"],
+                    "rule_source_url": stats.get("rule_source_url", ""),
                     "source_dataset": stats["source_dataset"],
                     "periods": stats["periods"],
                     "compared": stats["compared"],
                     "matched": stats["matched"],
+                    "exact_matches": stats["exact_matches"],
+                    "within_tolerance_only": stats["within_tolerance_only"],
+                    "mismatches": stats["mismatches"],
+                    "rule_not_published_rows": stats.get("rule_not_published_rows", 0),
+                    "legacy_rule_unverified": stats.get("legacy_rule_unverified", False),
                     "match_rate": stats["match_rate"],
+                    "max_abs_diff": stats["max_abs_diff"],
+                    "mismatch_details": stats["mismatch_details"][:50],
                     "definitional_gaps": stats["definitional_gaps"],
                 }
             )
@@ -1585,38 +2798,105 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
         for item in atlas_measures
         if item["status"] != "derived"
     ]
+    legacy_rule_unverified = [
+        {
+            "metric_id": item["metric_id"],
+            "description": item.get("description", ""),
+            "domain": item.get("domain", ""),
+            "sub_domain": item.get("sub_domain", ""),
+            "units": item.get("units", ""),
+            "status": "unverified_legacy_rule",
+            "legacy_rule_value": "unverified",
+            "rule_status": "rule not published",
+            "rule_not_published_rows": item.get("rule_not_published_rows", 0),
+            "reason": (
+                "2026/27 per-metric scoring rule is not published; the derived value "
+                "uses the legacy 2025/26 technical annex rule and is unverified."
+            ),
+        }
+        for item in published_registry
+        if item.get("status") == "derived" and item.get("verification") == "rule not published"
+    ]
 
     derived_path = nof_dir / "derived.parquet"
     comparison_path = nof_dir / "comparison.csv"
     registry_path = nof_dir / "derivation_registry.json"
     unverified_path = nof_dir / "unverified_metrics.json"
+    unverified_summary_path = nof_dir / "unverified_summary_derivations.json"
+    unverified_summary_path.write_text(
+        json.dumps(unverified_summaries, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     _write_derived_parquet(all_derived, derived_path)
     _write_comparison_csv(all_comparisons, comparison_path)
 
     compared_total = sum(1 for row in all_comparisons if row.get("matched") in (True, False))
     matched_total = sum(1 for row in all_comparisons if row.get("matched") is True)
+    exact_total = sum(1 for row in all_comparisons if row.get("exact_match") is True)
+    mismatch_total = sum(1 for row in all_comparisons if row.get("matched") is False)
+    rule_total = sum(1 for row in all_comparisons if row.get("status") == "rule not published")
     max_diff_values = [
         float(row["abs_diff"])
         for row in all_comparisons
-        if row.get("abs_diff") not in ("", None)
+        if row.get("status") != "rule not published" and row.get("abs_diff") not in ("", None)
     ]
+    mismatch_metric_ids = sorted({
+        str(row.get("metric_id") or "")
+        for row in all_comparisons
+        if row.get("matched") is False
+    })
+    rule_metric_ids = sorted({
+        str(row.get("metric_id") or "")
+        for row in all_comparisons
+        if row.get("status") == "rule not published"
+    })
     summary = {
         "status": "ok" if all_derived else "unverified_not_built",
         "derived_metrics": derived_ids_success,
         "derived_metric_count": len(derived_ids_success),
+        "verified_metric_count": sum(
+            1 for item in metric_stats.values()
+            if item["status"] == "derived" and item["verification"] in ("exact", "within_tolerance")
+        ),
+        "mismatch_metric_count": sum(
+            1 for item in metric_stats.values()
+            if item["status"] == "derived" and item["verification"] == "mismatch"
+        ),
         "derived_rows": len(all_derived),
         "derivation_attempted_metrics": derived_ids,
         "comparison_rows": len(all_comparisons),
         "compared": compared_total,
         "matched": matched_total,
+        "exact_matches": exact_total,
+        "within_tolerance_only": matched_total - exact_total,
+        "mismatches": mismatch_total,
+        "mismatch_metric_ids": mismatch_metric_ids,
+        "rule_not_published_rows": rule_total,
+        "rule_not_published_metric_ids": rule_metric_ids,
+        "rule_not_published_metric_count": len(rule_metric_ids),
+        "legacy_rule_unverified_metric_count": len(legacy_rule_unverified),
         "match_rate": (matched_total / compared_total) if compared_total else None,
+        "exact_match_rate": (exact_total / compared_total) if compared_total else None,
         "max_abs_diff": max(max_diff_values) if max_diff_values else None,
         "published_metric_ids_total": len(publication_metric := published_registry),
         "published_metric_ids_derived": sum(1 for item in publication_metric if item["status"] == "derived"),
+        "published_metric_ids_verified": sum(
+            1 for item in publication_metric
+            if item["status"] == "derived" and item.get("verification") in ("exact", "within_tolerance")
+        ),
+        "published_metric_ids_mismatch": sum(
+            1 for item in publication_metric
+            if item["status"] == "derived" and item.get("verification") == "mismatch"
+        ),
+        "published_metric_ids_rule_not_published": sum(
+            1 for item in publication_metric
+            if item["status"] == "derived" and item.get("verification") == "rule not published"
+        ),
         "published_metric_ids_unverified": len(unverified_published),
         "atlas_measures_total": len(atlas_measures),
         "atlas_measures_derived": sum(1 for item in atlas_measures if item["status"] == "derived"),
         "atlas_measures_unverified": len(unverified_atlas),
+        "unverified_mean_summary_metrics": unverified_summaries["metric_count"],
+        "unverified_mean_summary_label": unverified_summaries["label"],
         "method_manual_url": METHOD_MANUAL_URL,
         "derived_source": DERIVED_SOURCE,
         "published_source": NOF_SOURCE,
@@ -1625,10 +2905,13 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             "comparison": "nof/comparison.csv",
             "registry": "nof/derivation_registry.json",
             "unverified": "nof/unverified_metrics.json",
+            "unverified_summaries": "nof/unverified_summary_derivations.json",
         },
         "notes": [
             "Derived rows use source='nhs-oversight-framework-derived' and are kept separate from published NOF tidy rows under source='nhs-oversight-framework'.",
-            "Only same-trust, same-period comparisons are counted in the match rate; no value is invented.",
+            "Only same-trust, same-period comparisons are counted; no value is invented, fitted or calibrated.",
+            "exact_matches means derived rounded to the published precision equals published; within_tolerance_only means abs diff <= tolerance but not exact; mismatches are kept as real findings. rule_not_published rows are 2026/27 score metrics whose per-metric scoring rule is not published; legacy-rule values are unverified and excluded from mismatches.",
+            "NOF derivation is manual-only (derive_nof) and is not run by scheduled workflows. RTT originals are downloaded to the cache with SHA-256 verified against raw/index.json; cancer waits use monthly combined tidy rows for the three months of each quarter.",
         ],
     }
     registry = {
@@ -1645,6 +2928,16 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
             "atlas_measures": unverified_atlas,
         },
         "derivation_gaps": derivation_gaps,
+        "rule_not_published": {
+            "label": "UNVERIFIED LEGACY-RULE VALUES - 2026/27 SCORING RULE NOT PUBLISHED",
+            "metrics": legacy_rule_unverified,
+        },
+        "unverified_summary_derivations": {
+            "label": unverified_summaries["label"],
+            "caveat": unverified_summaries["caveat"],
+            "file": "nof/unverified_summary_derivations.json",
+            "metric_count": unverified_summaries["metric_count"],
+        },
     }
     registry_path.write_text(json.dumps(registry, indent=2, ensure_ascii=False), encoding="utf-8")
     unverified_path.write_text(
@@ -1654,6 +2947,19 @@ def derive_nof(out_dir: Path, cache_dir: Path | str | None = None) -> dict[str, 
                 "method_manual_url": METHOD_MANUAL_URL,
                 "published_metric_ids": unverified_published,
                 "atlas_measures": unverified_atlas,
+                "rule_not_published_metrics": legacy_rule_unverified,
+                "rule_not_published_note": (
+                    "These derived score values use the legacy 2025/26 technical annex "
+                    "scoring rule because the 2026/27 per-metric scoring rule is not "
+                    "published. They are labelled unverified and their comparison rows "
+                    "have status 'rule not published', not mismatch."
+                ),
+                "unverified_mean_summary_derivations": {
+                    "label": unverified_summaries["label"],
+                    "caveat": unverified_summaries["caveat"],
+                    "file": "nof/unverified_summary_derivations.json",
+                    "metric_count": unverified_summaries["metric_count"],
+                },
             },
             indent=2,
             ensure_ascii=False,
