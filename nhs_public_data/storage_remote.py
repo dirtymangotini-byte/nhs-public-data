@@ -93,10 +93,12 @@ class RemoteRangeFile(io.RawIOBase):
         block_size: int = 8 * 1024 * 1024,
         cache_blocks: int = 8,
         timeout: int = 300,
+        url_refresh: Callable[[], tuple[str, dict[str, str]]] | None = None,
     ) -> None:
         super().__init__()
         self.url = url
         self.headers = dict(headers or {})
+        self.url_refresh = url_refresh
         self.block_size = max(64 * 1024, int(block_size))
         self.cache_blocks = max(2, int(cache_blocks))
         self.timeout = timeout
@@ -142,6 +144,20 @@ class RemoteRangeFile(io.RawIOBase):
             response.close()
             raise StorageError(f"could not read artifact size: {detail}")
         raise StorageError(f"could not read artifact size: {last_error}")
+
+    def _refresh_url(self) -> bool:
+        """Refresh an expired signed artifact URL; keep existing blocks."""
+        if self.url_refresh is None:
+            return False
+        try:
+            url, headers = self.url_refresh()
+        except Exception:
+            return False
+        if not url:
+            return False
+        self.url = url
+        self.headers = dict(headers or {})
+        return True
 
     def readable(self) -> bool:
         return True
@@ -194,6 +210,9 @@ class RemoteRangeFile(io.RawIOBase):
                     time.sleep(min(30, 2 ** attempt))
                     continue
                 break
+            if response.status_code in (401, 403, 410) and self._refresh_url():
+                response.close()
+                continue
             if response.status_code in (429, 500, 502, 503, 504):
                 last_error = f"HTTP {response.status_code}"
                 response.close()
