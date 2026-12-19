@@ -72,7 +72,7 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run || false }}
           FAD_PAGE_EXCLUDE: govuk
         run: |
-          main_sources="nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework,nof-inputs,fad-england"
+          main_sources="nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework,nof-inputs"
           args=(--out-dir data --cache-dir .cache/downloads --max-file-mb "$MAX_FILE_MB")
           if [ -n "$SOURCES" ]; then
             args+=(--sources "$SOURCES")
@@ -222,16 +222,75 @@ jobs:
           if-no-files-found: ignore
           retention-days: 3
 
+  fad_shards:
+    if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore download cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/downloads
+          key: nhs-public-data-downloads-${{ github.run_id }}-fad-${{ matrix.shard }}
+          restore-keys: |
+            nhs-public-data-downloads-
+
+      - name: Run GOV.UK F&D non-GOV.UK pages shard ${{ matrix.shard }}
+        env:
+          MAX_FILE_MB: ${{ inputs.max_file_mb || '300' }}
+          FAD_PAGE_EXCLUDE: govuk
+          FAD_PAGE_SHARD_INDEX: ${{ matrix.shard }}
+          FAD_PAGE_SHARD_TOTAL: 6
+        run: |
+          python -m nhs_public_data collect \
+            --out-dir "data-fad-${{ matrix.shard }}" \
+            --cache-dir .cache/downloads \
+            --max-file-mb "$MAX_FILE_MB" \
+            --sources fad-england
+
+      - name: Upload F&D shard output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-fad-${{ matrix.shard }}
+          path: |
+            data-fad-${{ matrix.shard }}/report.json
+            data-fad-${{ matrix.shard }}/report.md
+            data-fad-${{ matrix.shard }}/manifest.json
+            data-fad-${{ matrix.shard }}/state.json
+            data-fad-${{ matrix.shard }}/tidy
+            data-fad-${{ matrix.shard }}/raw
+          if-no-files-found: ignore
+          retention-days: 3
+
   publish:
-    needs: [collect, open, govuk]
+    needs: [collect, open, govuk, fad_shards]
     if: >-
       always() &&
       needs.collect.result == 'success' &&
       (needs.open.result == 'success' || needs.open.result == 'skipped') &&
       (needs.govuk.result == 'success' || needs.govuk.result == 'skipped') &&
+      (needs.fad_shards.result == 'success' || needs.fad_shards.result == 'skipped') &&
       !cancelled()
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -328,10 +387,14 @@ jobs:
           retention-days: 14
 
   month:
-    needs: publish
+    # Builds from the snapshot already stored in the repo and bigfiles release,
+    # so a slow or failed collection cannot skip the monthly release.
     if: >-
       github.event_name == 'schedule' ||
       (inputs.sources == '' && inputs.dry_run != true)
+    concurrency:
+      group: nhs-public-data-month
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
