@@ -8,7 +8,14 @@ import pyarrow.parquet as pq
 
 from nhs_public_data.core import Collector, DatasetWriter, Options
 from nhs_public_data.http import FileCache
-from nhs_public_data.nof_derivation import ATLAS_NOF_METRICS, derive_nof
+from nhs_public_data.nof_derivation import (
+    ATLAS_NOF_METRICS,
+    _comparison_row,
+    _nss_staff_standards_score,
+    _parse_clinical_trials_html,
+    _sickness_quarter_months,
+    derive_nof,
+)
 from nhs_public_data.periods import parse_period
 from nhs_public_data.sources import nof
 
@@ -385,6 +392,9 @@ def test_nof_derivation_and_unverified_registry(tmp_path):
     assert summary["derived_rows"] == 5
     assert summary["compared"] == 5
     assert summary["matched"] == 5
+    assert summary["exact_matches"] == 5
+    assert summary["within_tolerance_only"] == 0
+    assert summary["mismatches"] == 0
     assert summary["match_rate"] == 1.0
     assert summary["published_metric_ids_total"] == 6
     assert summary["published_metric_ids_derived"] == 3
@@ -392,6 +402,8 @@ def test_nof_derivation_and_unverified_registry(tmp_path):
     assert summary["atlas_measures_total"] == 86
     assert summary["atlas_measures_derived"] == 2
     assert summary["atlas_measures_unverified"] == 84
+    assert summary["unverified_mean_summary_metrics"] == 0
+    assert (tmp_path / "nof" / "unverified_summary_derivations.json").exists()
     assert len({item[0] for item in ATLAS_NOF_METRICS}) == 86
 
     derived_rows = pq.read_table(tmp_path / "nof" / "derived.parquet").to_pylist()
@@ -409,6 +421,8 @@ def test_nof_derivation_and_unverified_registry(tmp_path):
     comparison = list(csv.DictReader((tmp_path / "nof" / "comparison.csv").open(encoding="utf-8")))
     assert len(comparison) == 5
     assert all(item["matched"] == "True" for item in comparison)
+    assert all(item["exact_match"] == "True" for item in comparison)
+    assert all(item["status"] == "exact" for item in comparison)
 
     registry = json.loads((tmp_path / "nof" / "derivation_registry.json").read_text())
     assert registry["method_manual_url"] == nof.METHOD_MANUAL_URL
@@ -421,6 +435,25 @@ def test_nof_derivation_and_unverified_registry(tmp_path):
     assert all(item.get("reason") for item in unverified["atlas_measures"])
     # No invented derived row for an unverified metric.
     assert {row["metric"] for row in derived_rows} == {"OF0001", "OF0005", "OF0020"}
+
+
+def test_nof_comparison_exact_at_published_precision_counts_as_matched():
+    row = _comparison_row(
+        metric_id="OF0023",
+        description="RTT within 18 weeks",
+        quarter_label="2025-26 Q3",
+        reporting_date="Dec-25",
+        org_code="R0A",
+        org_name="Trust Alpha",
+        published_value=56.1,
+        derived_value=56.060598,
+        tolerance=0.01,
+        source_dataset="nhs-england/rtt-waiting-times",
+        round_dp=1,
+    )
+    assert row["exact_match"] is True
+    assert row["matched"] is True
+    assert row["status"] == "exact"
 
 
 def test_nof_mrsa_uses_full_cached_ods_when_raw_is_sample(tmp_path):
@@ -503,3 +536,232 @@ def test_nof_mrsa_uses_full_cached_ods_when_raw_is_sample(tmp_path):
     assert len(derived_rows) == 1
     assert derived_rows[0]["metric"] == "OF0020"
     assert derived_rows[0]["value"] == 2.0
+
+
+def test_nof_rtt_derived_from_indexed_original_and_exact_reporting(tmp_path):
+    writer = DatasetWriter(tmp_path)
+
+    def published(metric_id: str, code: str, name: str, value: str):
+        writer.write(
+            {
+                "source": "nhs-oversight-framework",
+                "area": "nhs-oversight-framework",
+                "dataset": "acute-trust-data",
+                "period": "2026-27 Q2",
+                "period_start": "2026-07-01",
+                "period_end": "2026-09-30",
+                "period_type": "quarter",
+                "org_code": code,
+                "org_name": name,
+                "geography_level": "trust",
+                "metric": metric_id,
+                "dimensions": json.dumps(
+                    {
+                        "Metric_ID": metric_id,
+                        "Metric_description": f"Description {metric_id}",
+                        "Reporting_date": "Sep-26",
+                        "Units": "%",
+                    }
+                ),
+                "value": value,
+                "unit": "percent",
+            }
+        )
+
+    published("OF0003", "R0A", "Trust Alpha", "5")
+    published("OF0003", "R0B", "Trust Beta", "10")
+    published("OF0023", "R0A", "Trust Alpha", "80")
+    published("OF0023", "R0B", "Trust Beta", "70")
+    writer.close()
+
+    zip_dir = tmp_path / "raw" / "nhs-england" / "2026-09"
+    zip_dir.mkdir(parents=True)
+    zip_path = zip_dir / "Full-CSV-data-file-Sep26-test.zip"
+    header = (
+        "Period,Provider Org Code,Provider Org Name,RTT Part Description,"
+        "Treatment Function Name,Gt 00 To 01 Weeks SUM 1,Gt 17 To 18 Weeks SUM 1,"
+        "Gt 52 To 53 Weeks SUM 1,Total All\n"
+    )
+    lines = [
+        "RTT-September-2026,R0A,Trust Alpha,Incomplete Pathways,Total,80,0,5,100\n",
+        "RTT-September-2026,R0A,Trust Alpha,Incomplete Pathways,Trauma,10,0,1,20\n",
+        "RTT-September-2026,R0B,Trust Beta,Incomplete Pathways,Total,70,0,10,100\n",
+        "RTT-September-2026,R0B,Trust Beta,Completed Pathways For Admitted Patients,Total,80,0,20,100\n",
+    ]
+    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("20260930-RTT-September-2026-full-extract.csv", header + "".join(lines))
+    sha = hashlib.sha256(zip_path.read_bytes()).hexdigest()
+    url = "https://example.test/Full-CSV-data-file-Sep26-test.zip"
+    (tmp_path / "raw" / "index.json").write_text(
+        json.dumps(
+            {
+                "files": [
+                    {
+                        "source": "nhs-england",
+                        "area": "rtt-waiting-times",
+                        "period": "2026-09",
+                        "url": url,
+                        "filename": zip_path.name,
+                        "raw_path": str(zip_path),
+                        "kind": "original",
+                        "sha256": sha,
+                        "fetched_at": "2026-12-16T00:00:00Z",
+                    }
+                ]
+            }
+        )
+    )
+    result = derive_nof(tmp_path)
+    summary = result["summary"]
+    assert summary["derived_metrics"] == ["OF0003", "OF0023"]
+    assert summary["compared"] == 4
+    assert summary["matched"] == 4
+    assert summary["exact_matches"] == 4
+    assert summary["within_tolerance_only"] == 0
+    assert summary["mismatches"] == 0
+    derived_rows = pq.read_table(tmp_path / "nof" / "derived.parquet").to_pylist()
+    assert len(derived_rows) == 4
+    assert {row["source_url"] for row in derived_rows} == {url}
+    assert {row["source_file_sha256"] for row in derived_rows} == {sha}
+    of0003 = next(row for row in derived_rows if row["metric"] == "OF0003" and row["org_code"] == "R0A")
+    assert of0003["value"] == 5.0
+    dims = json.loads(of0003["dimensions"])
+    assert dims["numerator"] == 5.0 and dims["denominator"] == 100.0
+    comparison = list(csv.DictReader((tmp_path / "nof" / "comparison.csv").open(encoding="utf-8")))
+    assert all(item["status"] == "exact" and item["exact_match"] == "True" for item in comparison)
+
+
+def test_nof_score_derived_independently_and_mismatch_reported(tmp_path):
+    writer = DatasetWriter(tmp_path)
+
+    def row(metric: str, code: str, value: str, unit: str, description: str):
+        writer.write(
+            {
+                "source": "nhs-oversight-framework",
+                "area": "nhs-oversight-framework",
+                "dataset": "acute-trust-data",
+                "period": "2026-27 Q2",
+                "period_start": "2026-07-01",
+                "period_end": "2026-09-30",
+                "period_type": "quarter",
+                "org_code": code,
+                "org_name": f"Trust {code}",
+                "geography_level": "trust",
+                "metric": metric,
+                "dimensions": json.dumps(
+                    {
+                        "Metric_ID": metric,
+                        "Metric_description": description,
+                        "Reporting_date": "Q2 26/27",
+                        "Units": unit,
+                        "Trust_type": "Acute trust",
+                    }
+                ),
+                "value": value,
+                "unit": unit,
+                "source_url": "https://example.test/nof-q2-acute.csv",
+                "source_file_sha256": "sha-nof-q2",
+                "fetched_at": "2026-12-16T00:00:00Z",
+            }
+        )
+
+    for code, raw_value in [("R0A", "85"), ("R0B", "75"), ("R0C", "65")]:
+        row("OF0010", code, raw_value, "percent", "Cancer 28-day FDS")
+    # OF2010 is a 2026/27 score whose per-metric scoring rule is not published.
+    # The legacy-rule derived score is still computed from raw values, but the
+    # comparison is marked 'rule not published' instead of mismatch.
+    for code, score in [("R0A", "1"), ("R0B", "2"), ("R0C", "3.5")]:
+        row("OF2010", code, score, "score", "Cancer 28-day score")
+    writer.close()
+    ref_dir = tmp_path / "reference"
+    ref_dir.mkdir()
+    (ref_dir / "nof_metrics.json").write_text(
+        json.dumps(
+            {
+                "method_manual_url": nof.METHOD_MANUAL_URL,
+                "metrics": [
+                    {"Metric_ID": "OF0010", "Description": "Cancer 28-day FDS", "Domain": "Access to services", "Sub-domain": "Cancer", "Units": "%"},
+                    {"Metric_ID": "OF2010", "Description": "Cancer 28-day score", "Domain": "Access to services", "Sub-domain": "Cancer", "Units": "score"},
+                ],
+            }
+        )
+    )
+    result = derive_nof(tmp_path)
+    summary = result["summary"]
+    assert summary["derived_metrics"] == ["OF2010"]
+    assert summary["compared"] == 0
+    assert summary["matched"] == 0
+    assert summary["exact_matches"] == 0
+    assert summary["mismatches"] == 0
+    assert summary["mismatch_metric_ids"] == []
+    assert summary["rule_not_published_rows"] == 3
+    assert summary["rule_not_published_metric_ids"] == ["OF2010"]
+    assert summary["rule_not_published_metric_count"] == 1
+    assert summary["legacy_rule_unverified_metric_count"] == 1
+    derived_rows = pq.read_table(tmp_path / "nof" / "derived.parquet").to_pylist()
+    values = {row["org_code"]: row["value"] for row in derived_rows}
+    assert values == {"R0A": 1.0, "R0B": 2.0, "R0C": 4.0}
+    assert all(row["source_url"] == "https://example.test/nof-q2-acute.csv" for row in derived_rows)
+    assert all(json.loads(row["dimensions"])["verified"] is False for row in derived_rows)
+    comparison = list(csv.DictReader((tmp_path / "nof" / "comparison.csv").open(encoding="utf-8")))
+    rule_row = next(item for item in comparison if item["trust_code"] == "R0C")
+    assert rule_row["published_value"] == "3.5"
+    assert float(rule_row["derived_value"]) == 4.0
+    assert rule_row["status"] == "rule not published"
+    assert rule_row["matched"] == ""
+    assert rule_row["exact_match"] == ""
+    registry = json.loads((tmp_path / "nof" / "derivation_registry.json").read_text())
+    stats = registry["derived_metrics"]["OF2010"]
+    assert stats["verification"] == "rule not published"
+    assert stats["mismatches"] == 0
+    assert stats["rule_not_published_rows"] == 3
+    assert stats["legacy_rule_unverified"] is True
+    assert stats["mismatch_details"] == []
+    assert any("2026/27 per-metric scoring rule is not published" in note for note in stats["definitional_gaps"])
+    unverified = json.loads((tmp_path / "nof" / "unverified_metrics.json").read_text())
+    assert [item["metric_id"] for item in unverified["rule_not_published_metrics"]] == ["OF2010"]
+    assert unverified["rule_not_published_metrics"][0]["legacy_rule_value"] == "unverified"
+
+
+def test_clinical_trials_html_parser_and_sickness_quarter_mapping():
+    html = (
+        "<html><body><p>Report date: 03 December 2026</p>"
+        "<table><tr><th>Trust name</th><th>Trust code</th>"
+        "<th>Studies that recruited the first participant</th>"
+        "<th>Within 90 days of approval or selection</th></tr>"
+        "<tr><td>Example Acute Trust</td><td>R1H</td><td>4</td><td>75%</td></tr>"
+        "<tr><td>North London NHS Foundation Trust</td><td>G6V2S</td><td>0</td><td>-</td></tr>"
+        "<tr><td>Average for all Trusts in England</td><td>-</td><td>-</td><td>61%</td></tr>"
+        "</table></body></html>"
+    )
+    rows, report_date = _parse_clinical_trials_html(html)
+    assert report_date == "03 December 2026"
+    assert set(rows) == {"R1H", "G6V2S"}
+    assert rows["R1H"]["studies_count"] == 4
+    assert rows["R1H"]["derived_percent"] == 75.0
+    assert rows["R1H"]["inferred_numerator"] == 3
+    assert rows["G6V2S"]["studies_count"] == 0
+    assert rows["G6V2S"]["derived_percent"] == 0.0
+    assert rows["G6V2S"]["zero_studies_dash"] is True
+    assert _sickness_quarter_months("Mar-26") == ["2026-01", "2026-02", "2026-03"]
+    assert _sickness_quarter_months("Q1 26/27") == ["2026-04", "2026-05", "2026-06"]
+    assert _sickness_quarter_months("Q4 2024-25") == ["2025-01", "2025-02", "2025-03"]
+
+
+def test_nss_staff_standards_score_uses_six_equal_standards():
+    record = {
+        "q9d_2025": 1.0, "q9f_2025": 1.0, "q9i_2025": 1.0, "q7a_2025": 1.0,
+        "q7h_2025": 1.0, "q23a_2025": 1.0, "q23c_2025": 1.0, "q23d_2025": 1.0,
+        "q24d_2025": 1.0, "q24e_2025": 1.0,
+        "q11a_2025": 1.0, "q11c_2025": 0.0, "q12b_2025": 0.0,
+        "q13a_2025": 0.0, "q13b_2025": 0.0, "q13c_2025": 0.0, "q13d_2025": 1.0,
+        "q17b_2025": 0.0, "q4d_2025": 1.0, "q6b_2025": 1.0, "q6d_2025": 1.0,
+        "equal_eth_summary_2_2025": 1.0,
+        "har_from_pat_eth_summary_2_2025": 0.0,
+        "har_from_staff_eth_summary_2_2025": 0.0,
+        "q16b_eth_summary_2_2025": 0.0,
+        "q16a_2025": 0.0,
+    }
+    assert abs(_nss_staff_standards_score(record) - 10.0) < 1e-9
+    record["q4d_2025"] = 0.0
+    assert abs(_nss_staff_standards_score(record) - 9.444444444444445) < 1e-9

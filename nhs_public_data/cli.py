@@ -166,7 +166,7 @@ def run(options: Options) -> dict[str, object]:
         )
 
     nof_derivation: dict[str, object] | None = None
-    if not options.dry_run and "nhs-oversight-framework" in selected:
+    if not options.dry_run and options.derive_nof and "nhs-oversight-framework" in selected:
         try:
             nof_derivation = derive_nof(out_dir, cache_dir=options.cache_dir).get("summary")  # type: ignore[union-attr]
         except Exception as error:  # noqa: BLE001 - derivation must not hide the collection
@@ -384,6 +384,11 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--raw-sample-kb", type=int, default=32, help="prefix sample size for larger raw files")
         sub.add_argument("--raw-sample-total-mb", type=float, default=12.0, help="total budget for raw samples")
         sub.add_argument("--dry-run", action="store_true", help="discover only; do not write the dataset or state")
+        sub.add_argument(
+            "--derive-nof",
+            action="store_true",
+            help="run the manual NOF derivation/comparison after collection (off by default; scheduled workflows do not use it)",
+        )
 
     merge_runs = subparsers.add_parser("merge-runs", help="merge parallel job outputs into one snapshot")
     merge_runs.add_argument("--out-dir", default=str(PROJECT_ROOT / "data"), help="output folder")

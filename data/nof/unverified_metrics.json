@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-18T11:48:52Z",
+  "generated_at": "2026-12-19T19:08:50Z",
   "method_manual_url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
   "published_metric_ids": [
-    {
-      "metric_id": "OF0003",
-      "description": "Percentage of cases where a patient is waiting more than 52 weeks for elective treatment",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "%",
-      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
-    },
     {
       "metric_id": "OF0004",
       "description": "Average time to answer 999 calls",
@@ -27,28 +19,12 @@
       "reason": "NOF needs the main provider diagnostics waiting list; the pipeline's diagnostics area holds only 139 CDC test-type rows, and the reporting period is Sep-26. Required input is missing."
     },
     {
-      "metric_id": "OF0010",
-      "description": "Percentage of cases meeting the 28 day faster diagnosis standard",
-      "domain": "Access to services",
-      "sub_domain": "Cancer care",
-      "units": "%",
-      "reason": "Input exists in nhs-england/cancer-waiting-times, but the snapshot holds September 2026 monthly rows while NOF reports Q2 26/27; values differ (e.g. R0A local Sep 80.22 vs published 80.43), so period and definition alignment are not verified."
-    },
-    {
-      "metric_id": "OF0011",
-      "description": "Percentage of cases treated within 62 days of referral",
-      "domain": "Access to services",
-      "sub_domain": "Cancer care",
-      "units": "%",
-      "reason": "Input exists in nhs-england/cancer-waiting-times, but the snapshot holds September 2026 monthly rows while NOF reports Q2 26/27; the quarterly cohort/definition was not verified against published values."
-    },
-    {
       "metric_id": "OF0013",
       "description": "Percentage of A&E patients admitted, transferred or discharged within four hours of arrival",
       "domain": "Access to services",
       "sub_domain": "Urgent care",
       "units": "%",
-      "reason": "Input exists in nhs-england/ae-waiting-times-and-activity, but the provider activity snapshot is November 2026 while NOF Q2 2026/27 is Jul-Sep 2026. Period mismatch."
+      "reason": "Monthly A&E provider files for Jul-Sep 2026 are now in the snapshot, but they report raw type 1/2/3 counts while the NOF 4-hour measure uses apportioned ECDS/type-of-department definitions that are not fully specified in the public metadata; not rebuilt."
     },
     {
       "metric_id": "OF0014",
@@ -56,7 +32,7 @@
       "domain": "Access to services",
       "sub_domain": "Urgent care",
       "units": "%",
-      "reason": "Input exists in nhs-england/ae-waiting-times-and-activity, but the provider activity snapshot is November 2026 while NOF Q2 2026/27 is Jul-Sep 2026. Period mismatch."
+      "reason": "Monthly A&E provider files for Jul-Sep 2026 are now in the snapshot, but the provider CSV does not publish the trust-level 12-hour DTA measure (it is in the ECDS/all-type tables) and the NOF apportionment definition is not evidenced; not rebuilt."
     },
     {
       "metric_id": "OF0015",
@@ -81,14 +57,6 @@
       "sub_domain": "Urgent care",
       "units": "mins",
       "reason": "Input exists in nhs-england/ambulance-quality-indicators, but the AmbSYS table uses coded metric rows and the snapshot period is Nov 2026; no verified mapping to the NOF 2026/27-to-September category 2 mean response definition was evidenced."
-    },
-    {
-      "metric_id": "OF0023",
-      "description": "Percentage of cases where a patient is waiting 18 weeks or less for elective treatment",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "%",
-      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
     },
     {
       "metric_id": "OF0025",
@@ -147,14 +115,6 @@
       "reason": "MHSDS 14-day readmission cohort data are not held in the current local snapshot and the exact NOF readmission cohort is not exposed in the pipeline tables."
     },
     {
-      "metric_id": "OF0047",
-      "description": "NHS staff survey advocacy sub-score",
-      "domain": "Experience of care",
-      "sub_domain": "Experience",
-      "units": "out of 10",
-      "reason": "NHS Staff Survey data are not collected by the pipeline."
-    },
-    {
       "metric_id": "OF0048",
       "description": "Proportion of E. coli bacteraemia",
       "domain": "Patient safety",
@@ -179,14 +139,6 @@
       "reason": "Inpatient tobacco treatment service data are not collected by the pipeline."
     },
     {
-      "metric_id": "OF0061",
-      "description": "NHS Staff survey - raising concerns sub-score",
-      "domain": "Patient safety",
-      "sub_domain": "Safe culture",
-      "units": "out of 10",
-      "reason": "NHS Staff Survey data are not collected by the pipeline."
-    },
-    {
       "metric_id": "OF0063",
       "description": "Percentage of inpatients with >60 day length of stay",
       "domain": "Effectiveness and experience",
@@ -200,7 +152,7 @@
       "domain": "Experience of care",
       "sub_domain": "Patient flow",
       "units": "%",
-      "reason": "Input exists in nhs-england/intermediate-care, but the snapshot is November 2026 monthly while NOF reports Q2 2026/27; the tidy table also lacks trust-level codes for the required numerator/denominator. Period and structure do not align."
+      "reason": "Monthly intermediate-care tables for Jul-Sep 2026 are now in the snapshot, but they publish national/regional aggregates with no trust-level organisation codes, so the trust-level NOF metric cannot be rebuilt from the held tables."
     },
     {
       "metric_id": "OF0079",
@@ -224,15 +176,7 @@
       "domain": "People",
       "sub_domain": "People and culture",
       "units": "%",
-      "reason": "The NHS staff sickness absence publication is not collected; the NHS Workforce Statistics snapshot (September 2026) contains no sickness absence measures."
-    },
-    {
-      "metric_id": "OF0084",
-      "description": "NHS staff survey engagement theme sub-score",
-      "domain": "People",
-      "sub_domain": "People and culture",
-      "units": "out of 10",
-      "reason": "NHS Staff Survey data are not collected by the pipeline."
+      "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
     },
     {
       "metric_id": "OF0085",
@@ -248,7 +192,7 @@
       "domain": "Finance, productivity and innovation",
       "sub_domain": "Productivity",
       "units": "%",
-      "reason": "National Cost Collection / relative cost data are not collected by the pipeline."
+      "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
     },
     {
       "metric_id": "OF0088",
@@ -265,14 +209,6 @@
       "sub_domain": "Patient flow",
       "units": "days",
       "reason": "MHSDS length-of-stay cohort data are not held in the current local snapshot and the NOF adult acute/PICU definition is not exposed in the pipeline tables."
-    },
-    {
-      "metric_id": "OF0094",
-      "description": "Percentage of clinical trials set up within 90 days",
-      "domain": "Finance, productivity and innovation",
-      "sub_domain": "Innovation",
-      "units": "%",
-      "reason": "Clinical trials setup data are not collected by the pipeline."
     },
     {
       "metric_id": "OF0095",
@@ -331,124 +267,12 @@
       "reason": "No current maternity delayed-induction dataset with the NOF Q2 2026/27 denominator is held in the snapshot (maternity-and-breastfeeding is historical). Required input/definition mapping is missing."
     },
     {
-      "metric_id": "OF0120",
-      "description": "NHS staff standards sub-score",
-      "domain": "People",
-      "sub_domain": "People and culture",
-      "units": "out of 10",
-      "reason": "NHS Staff Survey data are not collected by the pipeline."
-    },
-    {
-      "metric_id": "OF1003",
-      "description": "Percentage of patients waiting over 52 weeks for elective treatment",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1005",
-      "description": "Percentage of patients waiting over 52 weeks for community services",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1010",
-      "description": "Percentage of patients with cancer diagnosed or ruled out within 28 days of an urgent referral",
-      "domain": "Access to services",
-      "sub_domain": "Cancer care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1011",
-      "description": "Percentage of patients treated for cancer within 62 days of referral",
-      "domain": "Access to services",
-      "sub_domain": "Cancer care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1013",
-      "description": "Percentage of emergency department attendances admitted, transferred or discharged within four hours",
-      "domain": "Access to services",
-      "sub_domain": "Urgent and emergency care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1014",
-      "description": "Percentage of emergency department attendances spending over 12 hours in the department",
-      "domain": "Access to services",
-      "sub_domain": "Urgent and emergency care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1016",
-      "description": "Percentage of patients in mental health crisis to receive face-to-face contact within 24 hours",
-      "domain": "Patient safety",
-      "sub_domain": "Patient safety",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1017",
-      "description": "Average Category 2 ambulance response time",
-      "domain": "Access to services",
-      "sub_domain": "Urgent and emergency care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1020",
-      "description": "Number of MRSA bacteraemia cases (12 months)",
-      "domain": "Patient safety",
-      "sub_domain": "Patient safety",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1023",
-      "description": "Percentage of cases where a patient is waiting 18 weeks or less for elective treatment",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1025",
-      "description": "Average number of days from discharge ready date to actual discharge date (including zero days)",
-      "domain": "Effectiveness and experience",
-      "sub_domain": "Effective flow and discharge",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1028",
-      "description": "Percentage of ambulance patients conveyed to emergency departments",
-      "domain": "Effectiveness and experience",
-      "sub_domain": "Effective out of hospital care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
       "metric_id": "OF1035",
       "description": "CQC community mental health survey satisfaction rate",
       "domain": "Effectiveness and experience",
       "sub_domain": "Patient experience",
       "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1041",
-      "description": "Annual change in the number of children and young people accessing NHS-funded MH services",
-      "domain": "Access to services",
-      "sub_domain": "Mental health care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+      "reason": "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined finance proprietary scoring is not reproducible from public raw values, or the technical annex rule/threshold could not be evidenced or did not reconstruct the published score."
     },
     {
       "metric_id": "OF1046",
@@ -456,47 +280,7 @@
       "domain": "Effectiveness and experience",
       "sub_domain": "Patient experience",
       "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1047",
-      "description": "NHS staff survey advocacy score",
-      "domain": "Effectiveness and experience",
-      "sub_domain": "Patient experience",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1048",
-      "description": "Proportion of E. coli bacteraemia",
-      "domain": "Patient safety",
-      "sub_domain": "Patient safety",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1057",
-      "description": "Urgent Community Response 2-hour performance",
-      "domain": "Effectiveness and experience",
-      "sub_domain": "Effective out of hospital care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1061",
-      "description": "NHS Staff survey - raising concerns sub-score",
-      "domain": "Patient safety",
-      "sub_domain": "Patient safety",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1063",
-      "description": "Percentage of inpatients with >60 day length of stay",
-      "domain": "Effectiveness and experience",
-      "sub_domain": "Effective flow and discharge",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+      "reason": "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined finance proprietary scoring is not reproducible from public raw values, or the technical annex rule/threshold could not be evidenced or did not reconstruct the published score."
     },
     {
       "metric_id": "OF1067",
@@ -504,7 +288,7 @@
       "domain": "Patient safety",
       "sub_domain": "Patient safety",
       "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+      "reason": "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined finance proprietary scoring is not reproducible from public raw values, or the technical annex rule/threshold could not be evidenced or did not reconstruct the published score."
     },
     {
       "metric_id": "OF1069",
@@ -512,15 +296,7 @@
       "domain": "Effectiveness and experience",
       "sub_domain": "Patient experience",
       "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1079",
-      "description": "Planned surplus/deficit",
-      "domain": "Finance and productivity",
-      "sub_domain": "Finance",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+      "reason": "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined finance proprietary scoring is not reproducible from public raw values, or the technical annex rule/threshold could not be evidenced or did not reconstruct the published score."
     },
     {
       "metric_id": "OF1080",
@@ -528,63 +304,7 @@
       "domain": "Finance and productivity",
       "sub_domain": "Finance",
       "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1081",
-      "description": "Variance year-to-date to financial plan",
-      "domain": "Finance and productivity",
-      "sub_domain": "Finance",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1082",
-      "description": "Sickness absence rate",
-      "domain": "People and workforce",
-      "sub_domain": "Retention and culture",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1084",
-      "description": "NHS staff survey engagement theme sub-score",
-      "domain": "People and workforce",
-      "sub_domain": "Retention and culture",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1085",
-      "description": "Implied productivity level",
-      "domain": "Finance and productivity",
-      "sub_domain": "Productivity",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1086",
-      "description": "Relative difference in costs",
-      "domain": "Finance and productivity",
-      "sub_domain": "Productivity",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1088",
-      "description": "Proportion of C. difficile infections",
-      "domain": "Patient safety",
-      "sub_domain": "Patient safety",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF1106",
-      "description": "Difference between planned and actual 18 week performance",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "score",
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+      "reason": "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined finance proprietary scoring is not reproducible from public raw values, or the technical annex rule/threshold could not be evidenced or did not reconstruct the published score."
     },
     {
       "metric_id": "OF2001",
@@ -592,15 +312,7 @@
       "domain": "Access to services",
       "sub_domain": "Elective care",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2003",
-      "description": "Percentage of cases where a patient is waiting more than 52 weeks for elective treatment",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2004",
@@ -608,15 +320,7 @@
       "domain": "Access to services",
       "sub_domain": "Urgent care",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2005",
-      "description": "Percentage of cases where a patient is waiting more than 52 weeks for community treatment",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2008",
@@ -624,39 +328,7 @@
       "domain": "Access to services",
       "sub_domain": "Diagnostics",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2010",
-      "description": "Percentage of cases meeting the 28 day faster diagnosis standard",
-      "domain": "Access to services",
-      "sub_domain": "Cancer care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2011",
-      "description": "Percentage of cases treated within 62 days of referral",
-      "domain": "Access to services",
-      "sub_domain": "Cancer care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2013",
-      "description": "Percentage of A&E patients admitted, transferred or discharged within four hours of arrival",
-      "domain": "Access to services",
-      "sub_domain": "Urgent care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2014",
-      "description": "Percentage of patients spending 12 hours or longer in an emergency department without being admitted, discharged or transferred",
-      "domain": "Access to services",
-      "sub_domain": "Urgent care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2015",
@@ -664,39 +336,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Outcomes",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2016",
-      "description": "Urgent crisis response within 24 hours",
-      "domain": "Patient safety",
-      "sub_domain": "High quality care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2017",
-      "description": "Mean response time to category 2 calls",
-      "domain": "Access to services",
-      "sub_domain": "Urgent care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2020",
-      "description": "Number of cases of MRSA in the last 12 months",
-      "domain": "Patient safety",
-      "sub_domain": "Safe outcomes",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2023",
-      "description": "Percentage of cases where a patient is waiting 18 weeks or less for elective treatment",
-      "domain": "Access to services",
-      "sub_domain": "Elective care",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2029",
@@ -704,7 +344,7 @@
       "domain": "Access to services",
       "sub_domain": "Mental health care",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2035",
@@ -712,7 +352,7 @@
       "domain": "Experience of care",
       "sub_domain": "Experience",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2036",
@@ -720,7 +360,7 @@
       "domain": "Access to services",
       "sub_domain": "Mental health care",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2043",
@@ -728,7 +368,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Effective discharge",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2045",
@@ -736,7 +376,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Effective discharge",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2046",
@@ -744,15 +384,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Outcomes",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2047",
-      "description": "NHS staff survey advocacy sub-score",
-      "domain": "Experience of care",
-      "sub_domain": "Experience",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2048",
@@ -760,7 +392,7 @@
       "domain": "Patient safety",
       "sub_domain": "Safe outcomes",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "raw NOF measure OF0048 is not published for 2026-27 Q1, so the score cohort cannot be reconstructed independently"
     },
     {
       "metric_id": "OF2060",
@@ -768,15 +400,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Preventing ill health",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2061",
-      "description": "NHS Staff survey - raising concerns sub-score",
-      "domain": "Patient safety",
-      "sub_domain": "Safe culture",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2069",
@@ -784,7 +408,7 @@
       "domain": "Experience of care",
       "sub_domain": "Experience",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2077",
@@ -792,15 +416,7 @@
       "domain": "Experience of care",
       "sub_domain": "Patient flow",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2079",
-      "description": "Planned surplus/deficit",
-      "domain": "Finance, productivity and innovation",
-      "sub_domain": "Finance",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2080",
@@ -808,39 +424,7 @@
       "domain": "Finance, productivity and innovation",
       "sub_domain": "Finance",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2081",
-      "description": "Variance to plan year-to-date",
-      "domain": "Finance, productivity and innovation",
-      "sub_domain": "Finance",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2082",
-      "description": "Sickness absence rate",
-      "domain": "People",
-      "sub_domain": "People and culture",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2084",
-      "description": "NHS staff survey engagement theme sub-score",
-      "domain": "People",
-      "sub_domain": "People and culture",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
-    },
-    {
-      "metric_id": "OF2086",
-      "description": "Relative cost difference (National Cost Collection Index)",
-      "domain": "Finance, productivity and innovation",
-      "sub_domain": "Productivity",
-      "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2088",
@@ -848,7 +432,7 @@
       "domain": "Patient safety",
       "sub_domain": "Safe outcomes",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "raw NOF measure OF0088 is not published for 2026-27 Q1, so the score cohort cannot be reconstructed independently"
     },
     {
       "metric_id": "OF2093",
@@ -856,7 +440,7 @@
       "domain": "Experience of care",
       "sub_domain": "Patient flow",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2094",
@@ -864,7 +448,7 @@
       "domain": "Finance, productivity and innovation",
       "sub_domain": "Innovation",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2095",
@@ -872,7 +456,7 @@
       "domain": "Experience of care",
       "sub_domain": "Patient flow",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2096",
@@ -880,7 +464,7 @@
       "domain": "Finance, productivity and innovation",
       "sub_domain": "Innovation",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2097",
@@ -888,7 +472,7 @@
       "domain": "Patient safety",
       "sub_domain": "High quality care",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2101",
@@ -896,7 +480,7 @@
       "domain": "People",
       "sub_domain": "People and culture",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2102",
@@ -904,7 +488,7 @@
       "domain": "People",
       "sub_domain": "People and culture",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2108",
@@ -912,7 +496,7 @@
       "domain": "People",
       "sub_domain": "Workforce",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2113",
@@ -920,7 +504,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Outcomes",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2116",
@@ -928,7 +512,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Outcomes",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2120",
@@ -936,7 +520,7 @@
       "domain": "People",
       "sub_domain": "People and culture",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2207",
@@ -944,7 +528,7 @@
       "domain": "People",
       "sub_domain": "Workforce",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF2208",
@@ -952,7 +536,7 @@
       "domain": "People",
       "sub_domain": "Workforce",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "metric_id": "OF4000",
@@ -960,7 +544,7 @@
       "domain": "Access to services",
       "sub_domain": "Access to services domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4002",
@@ -968,7 +552,7 @@
       "domain": "Patient safety",
       "sub_domain": "Patient safety",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4003",
@@ -976,7 +560,7 @@
       "domain": "Finance and productivity",
       "sub_domain": "Finance and productivity domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4004",
@@ -984,7 +568,7 @@
       "domain": "People and workforce",
       "sub_domain": "People and workforce domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4005",
@@ -992,7 +576,7 @@
       "domain": "Effectiveness and experience",
       "sub_domain": "Effectiveness and experience domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4100",
@@ -1000,7 +584,7 @@
       "domain": "Access to services",
       "sub_domain": "Access to services domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4102",
@@ -1008,7 +592,7 @@
       "domain": "Patient safety",
       "sub_domain": "Patient safety domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4103",
@@ -1016,7 +600,7 @@
       "domain": "Finance and productivity",
       "sub_domain": "Finance and productivity domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4104",
@@ -1024,7 +608,7 @@
       "domain": "People and workforce",
       "sub_domain": "People and workforce domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4105",
@@ -1032,7 +616,7 @@
       "domain": "Effectiveness and experience",
       "sub_domain": "Effectiveness and experience domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4200",
@@ -1040,7 +624,7 @@
       "domain": "Access to services",
       "sub_domain": "Access to services domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4202",
@@ -1048,7 +632,7 @@
       "domain": "Patient safety",
       "sub_domain": "Patient safety domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4203",
@@ -1056,7 +640,7 @@
       "domain": "Finance, productivity and innovation",
       "sub_domain": "Finance, productivity and innovation domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4204",
@@ -1064,7 +648,7 @@
       "domain": "People",
       "sub_domain": "People domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4205",
@@ -1072,7 +656,7 @@
       "domain": "Experience of care",
       "sub_domain": "Experience of care domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4209",
@@ -1080,7 +664,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Effectiveness of care and population health domain score",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4300",
@@ -1088,7 +672,7 @@
       "domain": "Access to services",
       "sub_domain": "Access to services domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4302",
@@ -1096,7 +680,7 @@
       "domain": "Patient safety",
       "sub_domain": "Patient safety domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4303",
@@ -1104,7 +688,7 @@
       "domain": "Finance, productivity and innovation",
       "sub_domain": "Finance, productivity and innovation domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4304",
@@ -1112,7 +696,7 @@
       "domain": "People",
       "sub_domain": "People domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4305",
@@ -1120,7 +704,7 @@
       "domain": "Experience of care",
       "sub_domain": "Experience of care domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF4309",
@@ -1128,7 +712,7 @@
       "domain": "Effectiveness of care and population health",
       "sub_domain": "Effectiveness of care and population health domain segment",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5000",
@@ -1136,7 +720,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5002",
@@ -1144,7 +728,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5003",
@@ -1152,7 +736,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5004",
@@ -1160,7 +744,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "flag",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5005",
@@ -1168,7 +752,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5007",
@@ -1176,7 +760,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "flag",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5200",
@@ -1184,7 +768,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5202",
@@ -1192,7 +776,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "score",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5203",
@@ -1200,7 +784,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "segment",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     },
     {
       "metric_id": "OF5204",
@@ -1208,7 +792,7 @@
       "domain": "Summary",
       "sub_domain": "Summary",
       "units": "flag",
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "UNVERIFIED MEAN-BASED CALCULATION ONLY (not a match): official component membership/weights are not public, so no verified derivation is claimed. An unweighted mean of the available derived individual metric scores is written separately to nof/unverified_summary_derivations.json."
     }
   ],
   "atlas_measures": [
@@ -1404,39 +988,6 @@
       "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
     },
     {
-      "key": "rtt_18_weeks",
-      "id": "nof.rtt_18_weeks",
-      "label": "Patients waiting up to 18 weeks for care",
-      "domain": "access",
-      "applies_to": "Trusts",
-      "metric_ids": [
-        "OF0023"
-      ],
-      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
-    },
-    {
-      "key": "rtt_18_target",
-      "id": "nof.rtt_18_target",
-      "label": "Cases waiting up to 18 weeks versus target",
-      "domain": "access",
-      "applies_to": "Trusts",
-      "metric_ids": [
-        "OF0023"
-      ],
-      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
-    },
-    {
-      "key": "rtt_52_weeks",
-      "id": "nof.rtt_52_weeks",
-      "label": "Patients waiting over 52 weeks for care",
-      "domain": "access",
-      "applies_to": "Trusts",
-      "metric_ids": [
-        "OF0003"
-      ],
-      "reason": "no RTT full CSV rows for reporting month Jun-25 in the snapshot"
-    },
-    {
       "key": "diagnostics_6_weeks",
       "id": "nof.diagnostics_6_weeks",
       "label": "Diagnostic referrals waiting over 6 weeks",
@@ -1448,28 +999,6 @@
       "reason": "NOF needs the main provider diagnostics waiting list; the pipeline's diagnostics area holds only 139 CDC test-type rows, and the reporting period is Sep-26. Required input is missing."
     },
     {
-      "key": "cancer_28_days",
-      "id": "nof.cancer_28_days",
-      "label": "Cases meeting the 28-day faster diagnosis standard",
-      "domain": "access",
-      "applies_to": "Trusts",
-      "metric_ids": [
-        "OF0010"
-      ],
-      "reason": "Input exists in nhs-england/cancer-waiting-times, but the snapshot holds September 2026 monthly rows while NOF reports Q2 26/27; values differ (e.g. R0A local Sep 80.22 vs published 80.43), so period and definition alignment are not verified."
-    },
-    {
-      "key": "cancer_62_days",
-      "id": "nof.cancer_62_days",
-      "label": "Cases treated within 62 days of referral",
-      "domain": "access",
-      "applies_to": "Trusts",
-      "metric_ids": [
-        "OF0011"
-      ],
-      "reason": "Input exists in nhs-england/cancer-waiting-times, but the snapshot holds September 2026 monthly rows while NOF reports Q2 26/27; the quarterly cohort/definition was not verified against published values."
-    },
-    {
       "key": "ae_4_hours",
       "id": "nof.ae_4_hours",
       "label": "Patients admitted, discharged or transferred within 4 hours",
@@ -1478,7 +1007,7 @@
       "metric_ids": [
         "OF0013"
       ],
-      "reason": "Input exists in nhs-england/ae-waiting-times-and-activity, but the provider activity snapshot is November 2026 while NOF Q2 2026/27 is Jul-Sep 2026. Period mismatch."
+      "reason": "Monthly A&E provider files for Jul-Sep 2026 are now in the snapshot, but they report raw type 1/2/3 counts while the NOF 4-hour measure uses apportioned ECDS/type-of-department definitions that are not fully specified in the public metadata; not rebuilt."
     },
     {
       "key": "ae_12_hours",
@@ -1489,7 +1018,7 @@
       "metric_ids": [
         "OF0014"
       ],
-      "reason": "Input exists in nhs-england/ae-waiting-times-and-activity, but the provider activity snapshot is November 2026 while NOF Q2 2026/27 is Jul-Sep 2026. Period mismatch."
+      "reason": "Monthly A&E provider files for Jul-Sep 2026 are now in the snapshot, but the provider CSV does not publish the trust-level 12-hour DTA measure (it is in the ECDS/all-type tables) and the NOF apportionment definition is not evidenced; not rebuilt."
     },
     {
       "key": "ambulance_cat2",
@@ -1545,7 +1074,7 @@
       "metric_ids": [
         "OF1069"
       ],
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+      "reason": "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined finance proprietary scoring is not reproducible from public raw values, or the technical annex rule/threshold could not be evidenced or did not reconstruct the published score."
     },
     {
       "key": "cqc_community_mh_survey",
@@ -1556,7 +1085,7 @@
       "metric_ids": [
         "OF1035"
       ],
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+      "reason": "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined finance proprietary scoring is not reproducible from public raw values, or the technical annex rule/threshold could not be evidenced or did not reconstruct the published score."
     },
     {
       "key": "gp_access_easy",
@@ -1575,17 +1104,6 @@
       "applies_to": "ICB",
       "metric_ids": [],
       "reason": "ICB allocating/contextual measure: the NOF trust CSV files do not publish ICB values, and the pipeline does not hold the NOF ICB cohort/attribution needed to build this measure."
-    },
-    {
-      "key": "staff_advocacy",
-      "id": "nof.staff_advocacy",
-      "label": "NHS staff survey advocacy rate",
-      "domain": "experience",
-      "applies_to": "All trusts",
-      "metric_ids": [
-        "OF0047"
-      ],
-      "reason": "NHS Staff Survey data are not collected by the pipeline."
     },
     {
       "key": "complaints_6_months",
@@ -1654,7 +1172,7 @@
       "metric_ids": [
         "OF0077"
       ],
-      "reason": "Input exists in nhs-england/intermediate-care, but the snapshot is November 2026 monthly while NOF reports Q2 2026/27; the tidy table also lacks trust-level codes for the required numerator/denominator. Period and structure do not align."
+      "reason": "Monthly intermediate-care tables for Jul-Sep 2026 are now in the snapshot, but they publish national/regional aggregates with no trust-level organisation codes, so the trust-level NOF metric cannot be rebuilt from the held tables."
     },
     {
       "key": "discharge_ready_days",
@@ -1674,7 +1192,7 @@
       "metric_ids": [
         "OF1046"
       ],
-      "reason": "Legacy 2025/26 NOF score field, not a raw measure. Scores are NOF methodology outputs and are not rebuilt from pipeline inputs here."
+      "reason": "Legacy 2025/26 NOF score/summary not rebuilt: either CQC or combined finance proprietary scoring is not reproducible from public raw values, or the technical annex rule/threshold could not be evidenced or did not reconstruct the published score."
     },
     {
       "key": "delayed_induction",
@@ -1810,7 +1328,7 @@
       "metric_ids": [
         "OF2097"
       ],
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     },
     {
       "key": "urgent_crisis_24h",
@@ -1900,17 +1418,6 @@
       "reason": "No published trust-level NOF Metric_ID in the downloaded quarters; patient-safety incident data are local context and not the NOF definition."
     },
     {
-      "key": "staff_raise_concerns",
-      "id": "nof.staff_raise_concerns",
-      "label": "NHS staff survey raising concerns sub-score",
-      "domain": "safety",
-      "applies_to": "All trusts",
-      "metric_ids": [
-        "OF0061"
-      ],
-      "reason": "NHS Staff Survey data are not collected by the pipeline."
-    },
-    {
       "key": "planned_surplus_deficit",
       "id": "nof.planned_surplus_deficit",
       "label": "Planned surplus or deficit",
@@ -1941,7 +1448,7 @@
       "metric_ids": [
         "OF0086"
       ],
-      "reason": "National Cost Collection / relative cost data are not collected by the pipeline."
+      "reason": "National Cost Collection National Schedule workbooks for 2024/25 and 2025/26 are held in nof-inputs, but they contain national aggregate cost rows only and no trust ODS code. OF0086 needs trust-level provider actual cost / expected cost (NCCI dashboard calculation) for non-acute trusts, so it cannot be rebuilt from the held files."
     },
     {
       "key": "productivity_growth",
@@ -1953,17 +1460,6 @@
         "OF0085"
       ],
       "reason": "Historical/withdrawn NOF raw measure not part of the current 2026/27 trust metrics; no same-period input or derivation was evidenced."
-    },
-    {
-      "key": "clinical_trials_90d",
-      "id": "nof.clinical_trials_90d",
-      "label": "Clinical trials set up within 90 days",
-      "domain": "finance",
-      "applies_to": "All organisations",
-      "metric_ids": [
-        "OF0094"
-      ],
-      "reason": "Clinical trials setup data are not collected by the pipeline."
     },
     {
       "key": "dqmi",
@@ -1985,18 +1481,7 @@
       "metric_ids": [
         "OF0082"
       ],
-      "reason": "The NHS staff sickness absence publication is not collected; the NHS Workforce Statistics snapshot (September 2026) contains no sickness absence measures."
-    },
-    {
-      "key": "staff_engagement",
-      "id": "nof.staff_engagement",
-      "label": "NHS staff survey engagement theme score",
-      "domain": "people",
-      "applies_to": "All trusts",
-      "metric_ids": [
-        "OF0084"
-      ],
-      "reason": "NHS Staff Survey data are not collected by the pipeline."
+      "reason": "NHS Sickness Absence monthly rate files held in nof-inputs are single months only (March, June and July 2026). The published NOF definition is a quarterly aggregate of FTE days sick / FTE days available over three months. Complete quarter input windows needed for the published quarters are missing: Jan/Feb/Apr/May 2026 for Q1/Q2 2026/27 (reporting dates Mar-26 and Q1 26/27), and all 2025/26 quarter months. No single-month value is substituted for a quarter."
     },
     {
       "key": "nets",
@@ -2008,17 +1493,6 @@
         "OF0102"
       ],
       "reason": "National Education and Training Survey data are not collected by the pipeline."
-    },
-    {
-      "key": "staff_standards",
-      "id": "nof.staff_standards",
-      "label": "NHS staff standards score",
-      "domain": "people",
-      "applies_to": "All trusts",
-      "metric_ids": [
-        "OF0120"
-      ],
-      "reason": "NHS Staff Survey data are not collected by the pipeline."
     },
     {
       "key": "flu_vaccination",
@@ -2049,7 +1523,220 @@
       "metric_ids": [
         "OF2108"
       ],
-      "reason": "Published NOF score, segment or domain summary, not a raw measure. It is a methodology transform of published NOF values and is not derived from pipeline inputs here."
+      "reason": "2026/27 NOF score not rebuilt: the 2026/27 methodology manual does not publish this metric's scoring model/threshold (the linked technical annex is 2025/26), or the input raw measure is not available for the NOF period; independent derivation cannot be evidenced."
     }
-  ]
+  ],
+  "rule_not_published_metrics": [
+    {
+      "metric_id": "OF2003",
+      "description": "Percentage of cases where a patient is waiting more than 52 weeks for elective treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 258,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2005",
+      "description": "Percentage of cases where a patient is waiting more than 52 weeks for community treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 244,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2010",
+      "description": "Percentage of cases meeting the 28 day faster diagnosis standard",
+      "domain": "Access to services",
+      "sub_domain": "Cancer care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 233,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2011",
+      "description": "Percentage of cases treated within 62 days of referral",
+      "domain": "Access to services",
+      "sub_domain": "Cancer care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 235,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2013",
+      "description": "Percentage of A&E patients admitted, transferred or discharged within four hours of arrival",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 245,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2014",
+      "description": "Percentage of patients spending 12 hours or longer in an emergency department without being admitted, discharged or transferred",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 243,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2016",
+      "description": "Urgent crisis response within 24 hours",
+      "domain": "Patient safety",
+      "sub_domain": "High quality care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 98,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2017",
+      "description": "Mean response time to category 2 calls",
+      "domain": "Access to services",
+      "sub_domain": "Urgent care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 22,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2020",
+      "description": "Number of cases of MRSA in the last 12 months",
+      "domain": "Patient safety",
+      "sub_domain": "Safe outcomes",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 267,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2023",
+      "description": "Percentage of cases where a patient is waiting 18 weeks or less for elective treatment",
+      "domain": "Access to services",
+      "sub_domain": "Elective care",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 258,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2047",
+      "description": "NHS staff survey advocacy sub-score",
+      "domain": "Experience of care",
+      "sub_domain": "Experience",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 403,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2061",
+      "description": "NHS Staff survey - raising concerns sub-score",
+      "domain": "Patient safety",
+      "sub_domain": "Safe culture",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 403,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2079",
+      "description": "Planned surplus/deficit",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 403,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2081",
+      "description": "Variance to plan year-to-date",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Finance",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 403,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2082",
+      "description": "Sickness absence rate",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 403,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2084",
+      "description": "NHS staff survey engagement theme sub-score",
+      "domain": "People",
+      "sub_domain": "People and culture",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 403,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    },
+    {
+      "metric_id": "OF2086",
+      "description": "Relative cost difference (National Cost Collection Index)",
+      "domain": "Finance, productivity and innovation",
+      "sub_domain": "Productivity",
+      "units": "score",
+      "status": "unverified_legacy_rule",
+      "legacy_rule_value": "unverified",
+      "rule_status": "rule not published",
+      "rule_not_published_rows": 403,
+      "reason": "2026/27 per-metric scoring rule is not published; the derived value uses the legacy 2025/26 technical annex rule and is unverified."
+    }
+  ],
+  "rule_not_published_note": "These derived score values use the legacy 2025/26 technical annex scoring rule because the 2026/27 per-metric scoring rule is not published. They are labelled unverified and their comparison rows have status 'rule not published', not mismatch.",
+  "unverified_mean_summary_derivations": {
+    "label": "UNVERIFIED MEAN-BASED SUMMARY CALCULATIONS - OUR CALCULATION, NOT A MATCH",
+    "caveat": "Official component metric membership and weights for domain, segment and average summaries are not public. Each value is the unweighted mean of available independently derived individual metric scores for that trust and period. It is not compared with published aggregates and is not counted as verified or matched.",
+    "file": "nof/unverified_summary_derivations.json",
+    "metric_count": 32
+  }
 }

@@ -1,0 +1,222 @@
+{
+  "generated_at": "2026-12-19T19:00:53Z",
+  "scope": "NOF inputs that the pipeline did not hold before this pass. NOF derivation stays manual-only.",
+  "datasets": [
+    {
+      "id": "nhs-staff-survey-benchmark-2021-2025",
+      "nof_metrics": [
+        "OF0047",
+        "OF0061",
+        "OF0084",
+        "OF0120"
+      ],
+      "publisher": "NHS Staff Survey Coordination Centre",
+      "source_page": "https://www.nhsstaffsurveys.com/results/local-results",
+      "source_url": "https://nhsstaffsurveys.com/static/be505cf2e70c080aa35d34279f68e3f2/NSS-Benchmark-report-excel-data-for-2021-2025-v2.xlsx",
+      "reporting_period": "2025",
+      "status": "collected_in_nof_inputs_and_wired",
+      "note": "Wired for OF0047 (E_3), OF0061 (PP3_2), OF0084 (theme_engagement) and OF0120 (six-standard score using BME eth_summary_2 columns and all-staff q16a proxy where BME q16a is not published). 2025 benchmark values match published rows exactly; 2024 benchmark v2 differs for some trusts (up to about 0.03) and lacks 10 published trusts (R1F is also absent from 2025); missing trust rows are counted as missing inputs, not mismatches."
+    },
+    {
+      "id": "nhs-staff-survey-2025-local-data",
+      "nof_metrics": [
+        "OF0047",
+        "OF0061",
+        "OF0084",
+        "OF0120"
+      ],
+      "publisher": "NHS Staff Survey Coordination Centre",
+      "source_page": "https://www.nhsstaffsurveys.com/results/interactive-results",
+      "source_url": "https://nhsstaffsurveys.com/static/305912560d76c82103edb7111251805f/2025_Local_data_files_v1.zip",
+      "reporting_period": "2025",
+      "status": "added_to_nof_inputs_curated_files",
+      "note": "Held but not needed by current derivations; the benchmark workbook supplies the columns used by OF0047/OF0061/OF0084/OF0120."
+    },
+    {
+      "id": "nhs-staff-survey-2025-detailed-spreadsheets",
+      "nof_metrics": [
+        "OF0047",
+        "OF0061",
+        "OF0084",
+        "OF0120"
+      ],
+      "publisher": "NHS Staff Survey Coordination Centre",
+      "source_page": "https://www.nhsstaffsurveys.com/results/national-results",
+      "source_url": "https://nhsstaffsurveys.com/static/98d750b25a18cce79ff98383f0d6d1d4/NSS25-Detailed-spreadsheets.zip",
+      "reporting_period": "2025",
+      "status": "added_to_nof_inputs_curated_files",
+      "note": "Held but not needed by current derivations; the benchmark workbook supplies the columns used by OF0047/OF0061/OF0084/OF0120."
+    },
+    {
+      "id": "nhs-finance-plan-and-variance",
+      "nof_metrics": [
+        "OF0079",
+        "OF0081"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "source_url": "",
+      "reporting_period": "2026/27",
+      "status": "not_public",
+      "note": "The technical metric specification states these are 'not currently published' and are based on annual financial plan returns / monthly financial returns, so there is no public original file to collect."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-march-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/march-2026",
+      "source_url": "https://files.digital.nhs.uk/BE/026860/NHS%20Sickness%20Absence%20rates%20CSV%2C%20March%202026.csv",
+      "reporting_period": "2026-03",
+      "status": "added_to_nof_inputs_curated_files",
+      "note": "Trust/organisation monthly sickness absence rate CSV. Wired lookup uses monthly rates files, but OF0082 is a quarterly aggregate (sum FTE days lost / sum FTE days available over three months). The held months are March, June and July 2026 only; no published NOF quarter has all three required months, so OF0082 remains unverified/not built and no single month is substituted."
+    },
+    {
+      "id": "nhs-sickness-absence-by-reason-staff-group-organisation-march-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/march-2026",
+      "source_url": "https://files.digital.nhs.uk/2D/9F9146/NHS%20Sickness%20Absence%20by%20reason%2C%20staff%20group%20and%20organisation%20CSV%2C%20March%202026.csv",
+      "reporting_period": "2026-03",
+      "status": "added_to_nof_inputs_curated_files",
+      "note": "Detailed March 2026 sickness absence CSV."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-june-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/june-2026",
+      "source_url": "https://files.digital.nhs.uk/EB/613C34/NHS%20Sickness%20Absence%20rates%20CSV%2C%20June%202026.csv",
+      "reporting_period": "2026-06",
+      "status": "added_to_nof_inputs_curated_files",
+      "note": "Trust/organisation monthly sickness absence rate CSV. Wired lookup uses monthly rates files, but OF0082 is a quarterly aggregate (sum FTE days lost / sum FTE days available over three months). The held months are March, June and July 2026 only; no published NOF quarter has all three required months, so OF0082 remains unverified/not built and no single month is substituted."
+    },
+    {
+      "id": "nhs-sickness-absence-by-reason-staff-group-organisation-june-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates/june-2026",
+      "source_url": "https://files.digital.nhs.uk/10/8BE61E/NHS%20Sickness%20Absence%20by%20reason%2C%20staff%20group%20and%20organisation%20CSV%2C%20June%202026.csv",
+      "reporting_period": "2026-06",
+      "status": "added_to_nof_inputs_curated_files",
+      "note": "Detailed June 2026 sickness absence CSV."
+    },
+    {
+      "id": "nhs-sickness-absence-rates-july-2026",
+      "nof_metrics": [
+        "OF0082"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-sickness-absence-rates",
+      "source_url": "https://files.digital.nhs.uk/E1/B48B72/NHS%20Sickness%20Absence%20rates%20CSV%2C%20July%202026.csv",
+      "reporting_period": "2026-07",
+      "status": "collected_in_nof_inputs",
+      "note": "Curated before this pass; two files (rates and detailed) held. Wired lookup uses monthly rates files, but OF0082 is a quarterly aggregate (sum FTE days lost / sum FTE days available over three months). The held months are March, June and July 2026 only; no published NOF quarter has all three required months, so OF0082 remains unverified/not built and no single month is substituted."
+    },
+    {
+      "id": "national-cost-collection-2025-26",
+      "nof_metrics": [
+        "OF0086"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/national-cost-collection",
+      "source_url": "https://england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_National_Schedule.zip",
+      "reporting_period": "2025-26",
+      "status": "collected_in_nof_inputs",
+      "note": "Curated before this pass. Inspected: the National Schedule workbooks contain national aggregate rows only and no trust ODS codes, so trust-level provider actual/expected cost (NCCI) for OF0086 cannot be derived from the held files."
+    },
+    {
+      "id": "national-cost-collection-2024-25",
+      "nof_metrics": [
+        "OF0086"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/publication/2024-25-national-cost-collection-data-publication/",
+      "source_url": "https://england.nhs.uk/wp-content/uploads/2025/11/NCC_National-Schedule_2024_25.zip",
+      "reporting_period": "2024-25",
+      "status": "added_to_nof_inputs_curated_files",
+      "note": "Original National Schedule ZIP, needed for the 2025/26 NOF reporting year. Inspected: the National Schedule workbooks contain national aggregate rows only and no trust ODS codes, so trust-level provider actual/expected cost (NCCI) for OF0086 cannot be derived from the held files."
+    },
+    {
+      "id": "data-quality-maturity-index-april-and-july-2026",
+      "nof_metrics": [
+        "OF0096"
+      ],
+      "publisher": "NHS England Digital",
+      "source_page": "https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/data-quality/archive",
+      "source_url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/july/dqmi_103_csv-v1.csv",
+      "secondary_url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/november/dqmi_106_csv-v1.csv",
+      "reporting_period": "2026-04 and 2026-07",
+      "status": "public_but_automated_download_blocked",
+      "note": "Retried on 2026-12-19T19:00:53Z. The pipeline plain HTTP Fetcher route returns HTTP 403 for both CSV URLs. Direct response: HTTP 403, server cloudflare, content-type text/html; charset=UTF-8, page title \"Just a moment...\" (Cloudflare challenge), not CSV data. The Playwright Chromium route used by the nhs_digital source could not make a request because the Chromium executable is missing in this environment (playwright install chromium would be required). Left recorded as blocked with both URLs and the response.",
+      "blocked_urls": [
+        "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/july/dqmi_103_csv-v1.csv",
+        "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/data-tools-and-services/data-services/data-quality/dqmi-2026/november/dqmi_106_csv-v1.csv"
+      ],
+      "retried_at": "2026-12-19T19:00:53Z",
+      "response": "HTTP 403 (Cloudflare), content-type text/html; charset=UTF-8, title \"Just a moment...\"",
+      "browser_route": "Playwright Chromium executable missing: .cache/ms-playwright/chromium-1259/chrome-linux64/chrome does not exist"
+    },
+    {
+      "id": "national-education-and-training-survey-2025",
+      "nof_metrics": [
+        "OF0102"
+      ],
+      "publisher": "NHS England Workforce, Training and Education",
+      "source_page": "https://www.hee.nhs.uk/our-work/quality/national-education-training-survey-nets/nets-2025-reporting",
+      "source_url": "",
+      "reporting_period": "2025",
+      "status": "public_dashboard_only_no_file_found",
+      "note": "NETS 2025 reporting page links only to a Power BI reporting tool and PPTX guidance; no CSV/XLSX data download was found on the page."
+    },
+    {
+      "id": "clinical-trials-set-up-within-90-days",
+      "nof_metrics": [
+        "OF0094"
+      ],
+      "publisher": "UK Clinical Research Delivery / NIHR RDN",
+      "source_page": "https://ukcrd.org/ukcrd-projects/ukcrd-projects/study-set-up/study-set-up-trust-level-set-up-report",
+      "source_url": "https://ukcrd.org/ukcrd-projects/ukcrd-projects/study-set-up/study-set-up-trust-level-set-up-report",
+      "reporting_period": "monthly trust-level report (latest report 03 Dec 2026, data cut 01 Dec 2026)",
+      "status": "parsed_from_public_html_tables_in_derivation",
+      "note": "Parsed directly from the public trust-level HTML tables and treated as the input (tables 0+1 union = 208 trust rows including rows with 0 studies and displayed \"-\"; table 2 is a duplicate top-20 subset). Page URL and SHA-256 are recorded in data/nof/derived.parquet dimensions and data/nof/derivation_registry.json. The HTML publishes whole percents; inferred numerator = round_half_up(n * displayed_pct / 100); 0-study \"-\" rows are taken as 0%. All 168 Q1 and 176 Q2 published trusts are covered; differences above the 0.5 display tolerance are kept as real source/definition differences (public table is study set-up within 90 days of approval/selection; NOF published uses NIHR portfolio studies recruiting first participant within 90 days).",
+      "fetched_at": "2026-12-19T18:57:47Z",
+      "fetched_sha256": "9b4c24af1c779dd73949f2d36b0f7c7f90763ae045286ad887c185ef06332d3e",
+      "bytes": 256109,
+      "report_date": "03 December 2026",
+      "parsed_trust_rows": 208
+    },
+    {
+      "id": "inpatient-tobacco-treatment-services",
+      "nof_metrics": [
+        "OF0060"
+      ],
+      "publisher": "NHS England",
+      "source_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/",
+      "source_url": "",
+      "reporting_period": "Q4 2025/26 and Q1 2026/27",
+      "status": "public_source_not_found",
+      "note": "No public NHS England statistical data file for in-house inpatient tobacco treatment referrals/seen was located; the local stop smoking services publication is a different service and was not substituted."
+    }
+  ],
+  "scoring_rules_2026_27": {
+    "status": "not_public_found",
+    "finding": "All official pages checked point to the 2025/26 technical metric specification annex as the latest published annex. The annex page states that 2026/27 metric details are pending accessibility and gives the interim contact england.nhs.oversightandassessment@nhs.net. No per-metric 2026/27 scoring models/thresholds were found public.",
+    "urls_checked": [
+      "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+      "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
+      "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+      "https://www.england.nhs.uk/publication/nhs-oversight-framework-2026-27/",
+      "https://data.england.nhs.uk/nhs-oversight-framework/reference",
+      "https://www.england.nhs.uk/wp-json/wp/v2/long-read?slug=nhs-oversight-framework-technical-metric-specification-document-2026-27"
+    ],
+    "handling": "2026/27 OF2xxx comparison rows (17 score metrics, 4,924 rows) are marked status \"rule not published\" with matched/exact_match blank and are excluded from compared/mismatch totals. Their derived legacy-rule values are labelled UNVERIFIED in dimensions and listed under rule_not_published_metrics in unverified_metrics.json; registry entries list 19 verified, 19 mismatch and 17 rule-not-published derived metrics. All 2025/26 OF1xxx comparisons are unchanged."
+  }
+}

@@ -1,0 +1,271 @@
+DATE,NHSE_REGION_CODE,NHSE_REGION_NAME,ICS_CODE,ICS_NAME,ORG_CODE,ORG_NAME,ORG_TYPE,FTE_DAYS_LOST,FTE_DAYS_AVAILABLE,SICKNESS_ABSENCE_RATE_PERCENT
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,0AR,NHS North of England Commissioning Support Unit,Commissioning Support Unit,950.21343,25201.397249999998,3.77
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,0CX,NHS Midlands and Lancashire Commissioning Support Unit,Commissioning Support Unit,565.92001,23172.7218,2.44
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,0DE,NHS Arden and Greater East Midlands Commissioning Support Unit,Commissioning Support Unit,626.40657,23690.4239,2.64
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,0DF,"NHS South, Central and West Commissioning Support Unit",Commissioning Support Unit,1757.3600099999999,41946.80836,4.19
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,8JX76,ENGIE Services Ltd,Others,1171.96607,19751.78841,5.93
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,T1150,NHS Resolution,Others,567.36011,25500.4246,2.22
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,T1450,NHS Business Services Authority,Others,7056.347779999999,164483.37841,4.29
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,T1460,NHS Blood and Transplant,Others,10045.73995,182908.52376,5.49
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,T1480,Health Research Authority,Others,219.7,7933.5279,2.77
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,T1540,NHS Counter Fraud Authority,Others,146.3,6479.0159,2.26
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,X24,NHS England,Others,14781.00601,522054.1125,2.83
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,X80,National Institute for Health and Care Excellence,Others,705.26,23800.7798,2.96
+30/06/2026,QZZ,Special Health Authorities and other statutory bodies,QZZ,Special Health Authorities and other statutory bodies,Z1E5K,Health Services Safety Investigations Body,Others,91.42,1440.9999,6.34
+30/06/2026,Y56,London,QKK,South East London,DEQ,King's Facilities Management (KFM),Others,358.50666,9862.7201,3.63
+30/06/2026,Y56,London,QKK,South East London,NQV,Bromley Healthcare,Community Provider Trust,1114.9086,30605.73133,3.64
+30/06/2026,Y56,London,QKK,South East London,QKK,NHS South East London ICB,Integrated Care Board,516.98002,17253.46435,3.0
+30/06/2026,Y56,London,QKK,South East London,RJ1,Guy's and St Thomas' NHS Foundation Trust,Acute,31246.47098,693560.60275,4.51
+30/06/2026,Y56,London,QKK,South East London,RJ2,Lewisham and Greenwich NHS Trust,Acute,11812.90333,230319.50277,5.13
+30/06/2026,Y56,London,QKK,South East London,RJZ,King's College Hospital NHS Foundation Trust,Acute,17460.2038,402593.92059,4.34
+30/06/2026,Y56,London,QKK,South East London,RPG,Oxleas NHS Foundation Trust,Mental Health,7851.10339,141360.78689,5.55
+30/06/2026,Y56,London,QKK,South East London,RRU,London Ambulance Service NHS Trust,Ambulance,16013.33228,237383.32200000001,6.75
+30/06/2026,Y56,London,QKK,South East London,RV5,South London and Maudsley NHS Foundation Trust,Mental Health,8388.21128,189541.97753,4.43
+30/06/2026,Y56,London,QMF,North East London,AXA,Tower Hamlets GP Care Group CIC,Community Provider Trust,556.24293,12449.82596,4.47
+30/06/2026,Y56,London,QMF,North East London,QMF,NHS North East London ICB,Integrated Care Board,374.0,20925.294,1.79
+30/06/2026,Y56,London,QMF,North East London,R1H,Barts Health NHS Trust,Acute,27090.67971,607037.99968,4.46
+30/06/2026,Y56,London,QMF,North East London,RAT,North East London NHS Foundation Trust,Mental Health,11416.32589,200319.80953,5.7
+30/06/2026,Y56,London,QMF,North East London,RF4,"Barking, Havering and Redbridge University Hospitals NHS Trust",Acute,12184.13321,248928.38134,4.89
+30/06/2026,Y56,London,QMF,North East London,RQX,Homerton Healthcare NHS Foundation Trust,Acute,6691.38871,130140.36756,5.14
+30/06/2026,Y56,London,QMF,North East London,RWK,East London NHS Foundation Trust,Mental Health,13179.02125,218194.55189,6.04
+30/06/2026,Y56,London,QWE,South West London,NNV,Your Healthcare,Community Provider Trust,541.10326,12257.98409,4.41
+30/06/2026,Y56,London,QWE,South West London,QWE,NHS South West London ICB,Integrated Care Board,420.1999,17913.5998,2.35
+30/06/2026,Y56,London,QWE,South West London,RAX,Kingston and Richmond NHS Foundation Trust,Acute,5814.12043,131345.46808,4.43
+30/06/2026,Y56,London,QWE,South West London,RJ6,Croydon Health Services NHS Trust,Acute,7440.7314,129632.29087,5.74
+30/06/2026,Y56,London,QWE,South West London,RJ7,St George's University Hospitals NHS Foundation Trust,Acute,15342.04389,304886.29082,5.03
+30/06/2026,Y56,London,QWE,South West London,RQY,South West London and St George's Mental Health NHS Trust,Mental Health,4251.38121,95460.06744,4.45
+30/06/2026,Y56,London,QWE,South West London,RVR,Epsom and St Helier University Hospitals NHS Trust,Acute,10672.09523,193270.75406,5.52
+30/06/2026,Y56,London,Z9B2Z,West and North London,A6V4U,Quality Trusted Solutions,Others,99.0,2231.0,4.44
+30/06/2026,Y56,London,Z9B2Z,West and North London,G6V2S,North London NHS Foundation Trust,Mental Health,8194.798639999999,190909.014,4.29
+30/06/2026,Y56,London,Z9B2Z,West and North London,R1K,London North West University Healthcare NHS Trust,Acute,13119.26948,265520.9681,4.94
+30/06/2026,Y56,London,Z9B2Z,West and North London,RAL,Royal Free London NHS Foundation Trust,Acute,24864.14,567820.85391,4.38
+30/06/2026,Y56,London,Z9B2Z,West and North London,RAN,Royal National Orthopaedic Hospital NHS Trust,Acute,2065.55579,51010.24905,4.05
+30/06/2026,Y56,London,Z9B2Z,West and North London,RAS,Hillingdon Hospitals NHS Foundation Trust,Acute,5798.52877,105580.85955,5.49
+30/06/2026,Y56,London,Z9B2Z,West and North London,RKE,Whittington Health NHS Trust,Acute,7192.74168,152521.0942,4.72
+30/06/2026,Y56,London,Z9B2Z,West and North London,RKL,West London NHS Trust,Mental Health,8653.03175,168035.19267,5.15
+30/06/2026,Y56,London,Z9B2Z,West and North London,RP4,Great Ormond Street Hospital for Children NHS Foundation Trust,Acute,7994.7563900000005,172837.34919,4.63
+30/06/2026,Y56,London,Z9B2Z,West and North London,RP6,Moorfields Eye Hospital NHS Foundation Trust,Acute,3718.16166,78985.80016,4.71
+30/06/2026,Y56,London,Z9B2Z,West and North London,RPY,Royal Marsden NHS Foundation Trust,Acute,5259.85603,140292.2501,3.75
+30/06/2026,Y56,London,Z9B2Z,West and North London,RQM,Chelsea and Westminster Hospital NHS Foundation Trust,Acute,9458.94662,219958.86496,4.3
+30/06/2026,Y56,London,Z9B2Z,West and North London,RRV,University College London Hospitals NHS Foundation Trust,Acute,14619.58463,338173.82994,4.32
+30/06/2026,Y56,London,Z9B2Z,West and North London,RV3,Central and North West London NHS Foundation Trust,Mental Health,9974.17435,244658.76631,4.08
+30/06/2026,Y56,London,Z9B2Z,West and North London,RYJ,Imperial College Healthcare NHS Trust,Acute,20544.73418,432514.9985,4.75
+30/06/2026,Y56,London,Z9B2Z,West and North London,RYX,Central London Community Healthcare NHS Trust,Community Provider Trust,8489.74513,146867.07284,5.78
+30/06/2026,Y56,London,Z9B2Z,West and North London,Z9B2Z,NHS West and North London ICB,Integrated Care Board,636.93328,30858.9411,2.06
+30/06/2026,Y58,South West,QJK,Devon,NR5,Livewell Southwest,Community Provider Trust,5242.72281,75361.87158,6.96
+30/06/2026,Y58,South West,QJK,Devon,QJK,NHS Devon ICB,Integrated Care Board,796.3603,11929.82547,6.68
+30/06/2026,Y58,South West,QJK,Devon,RA9,Torbay and South Devon NHS Foundation Trust,Acute,9402.44931,178814.4248,5.26
+30/06/2026,Y58,South West,QJK,Devon,RH8,Royal Devon University Healthcare NHS Foundation Trust,Acute,18295.37533,378591.61802,4.83
+30/06/2026,Y58,South West,QJK,Devon,RK9,University Hospitals Plymouth NHS Trust,Acute,16692.87932,310768.81547,5.37
+30/06/2026,Y58,South West,QJK,Devon,RWV,Devon Partnership NHS Trust,Mental Health,7909.73976,119159.18749,6.64
+30/06/2026,Y58,South West,QJK,Devon,RYF,South Western Ambulance Service NHS Foundation Trust,Ambulance,9488.92636,172067.01825999998,5.51
+30/06/2026,Y58,South West,QOX,"Bath and North East Somerset, Swindon and Wiltshire",QOX,"NHS Bath and North East Somerset, Swindon and Wiltshire ICB",Integrated Care Board,348.26658,7851.0273,4.44
+30/06/2026,Y58,South West,QOX,"Bath and North East Somerset, Swindon and Wiltshire",RD1,Royal United Hospitals Bath NHS Foundation Trust,Acute,9104.16601,179641.11748,5.07
+30/06/2026,Y58,South West,QOX,"Bath and North East Somerset, Swindon and Wiltshire",RN3,Great Western Hospitals NHS Foundation Trust,Acute,6639.26357,149621.73164,4.44
+30/06/2026,Y58,South West,QOX,"Bath and North East Somerset, Swindon and Wiltshire",RNZ,Salisbury NHS Foundation Trust,Acute,5362.64067,123482.46825,4.34
+30/06/2026,Y58,South West,QOX,"Bath and North East Somerset, Swindon and Wiltshire",RVN,Avon and Wiltshire Mental Health Partnership NHS Trust,Mental Health,7117.7873,144253.82229,4.93
+30/06/2026,Y58,South West,QR1,Gloucestershire,QR1,NHS Gloucestershire ICB,Integrated Care Board,446.71345,8801.5712,5.08
+30/06/2026,Y58,South West,QR1,Gloucestershire,RTE,Gloucestershire Hospitals NHS Foundation Trust,Acute,11861.38865,262699.30463,4.52
+30/06/2026,Y58,South West,QR1,Gloucestershire,RTQ,Gloucestershire Health and Care NHS Foundation Trust,Mental Health,7017.71529,131121.66616,5.35
+30/06/2026,Y58,South West,QSL,Somerset,QSL,NHS Somerset ICB,Integrated Care Board,218.25333,7764.743,2.81
+30/06/2026,Y58,South West,QSL,Somerset,RH5,Somerset NHS Foundation Trust,Acute,17777.13605,358023.94288,4.97
+30/06/2026,Y58,South West,QT6,Cornwall and the Isles of Scilly,AWK,Smile Together Dental CIC,Community Provider Trust,56.0,2620.125,2.14
+30/06/2026,Y58,South West,QT6,Cornwall and the Isles of Scilly,QT6,NHS Cornwall and the Isles of Scilly ICB,Integrated Care Board,407.41455,7988.61408,5.1
+30/06/2026,Y58,South West,QT6,Cornwall and the Isles of Scilly,REF,Royal Cornwall Hospitals NHS Trust,Acute,11047.1927,203649.30738,5.42
+30/06/2026,Y58,South West,QT6,Cornwall and the Isles of Scilly,RJ8,Cornwall Partnership NHS Foundation Trust,Mental Health,8118.24803,130068.67032,6.24
+30/06/2026,Y58,South West,QUY,"Bristol, North Somerset and South Gloucestershire",NLX,Sirona Care and Health,Community Provider Trust,5243.90968,89036.16877999999,5.89
+30/06/2026,Y58,South West,QUY,"Bristol, North Somerset and South Gloucestershire",QUY,"NHS Bristol, North Somerset and South Gloucestershire ICB",Integrated Care Board,342.09995000000004,11238.77476,3.04
+30/06/2026,Y58,South West,QUY,"Bristol, North Somerset and South Gloucestershire",RA7,Bristol NHS Foundation Trust,Acute,30807.13173,657065.56238,4.69
+30/06/2026,Y58,South West,QVV,Dorset,QVV,NHS Dorset ICB,Integrated Care Board,431.26659,9297.9289,4.64
+30/06/2026,Y58,South West,QVV,Dorset,R0D,University Hospitals Dorset NHS Foundation Trust,Acute,12660.73437,273838.10396,4.62
+30/06/2026,Y58,South West,QVV,Dorset,RBD,Dorset County Hospital NHS Foundation Trust,Acute,4513.94882,100389.47931,4.5
+30/06/2026,Y58,South West,QVV,Dorset,RDY,Dorset Healthcare University NHS Foundation Trust,Mental Health,9369.29548,171996.54835,5.45
+30/06/2026,Y59,South East,QKS,Kent and Medway,NQ7,Medway Community Healthcare,Community Provider Trust,1435.65561,34487.93407,4.16
+30/06/2026,Y59,South East,QKS,Kent and Medway,QKS,NHS Kent and Medway ICB,Integrated Care Board,375.29995,10182.6509,3.69
+30/06/2026,Y59,South East,QKS,Kent and Medway,RN7,Dartford and Gravesham NHS Trust,Acute,5763.08655,128601.26295,4.48
+30/06/2026,Y59,South East,QKS,Kent and Medway,RPA,Medway NHS Foundation Trust,Acute,8664.99771,155777.70839,5.56
+30/06/2026,Y59,South East,QKS,Kent and Medway,RVV,East Kent Hospitals University NHS Foundation Trust,Acute,15605.555550000001,316901.30938,4.92
+30/06/2026,Y59,South East,QKS,Kent and Medway,RWF,Maidstone and Tunbridge Wells NHS Trust,Acute,9946.83517,225135.3847,4.42
+30/06/2026,Y59,South East,QKS,Kent and Medway,RXY,Kent and Medway Mental Health NHS Trust,Mental Health,6977.29325,124617.60102,5.6
+30/06/2026,Y59,South East,QKS,Kent and Medway,RYY,Kent Community Health NHS Foundation Trust,Community Provider Trust,6464.75733,136389.10397,4.74
+30/06/2026,Y59,South East,QRL,Hampshire and Isle of Wight,QRL,NHS Hampshire and Isle of Wight ICB,Integrated Care Board,200.41338000000002,12558.54388,1.6
+30/06/2026,Y59,South East,QRL,Hampshire and Isle of Wight,R1F,Isle of Wight NHS Trust,Acute,3687.77193,70572.95586,5.23
+30/06/2026,Y59,South East,QRL,Hampshire and Isle of Wight,RHM,University Hospital Southampton NHS Foundation Trust,Acute,15348.22911,379292.62948,4.05
+30/06/2026,Y59,South East,QRL,Hampshire and Isle of Wight,RHU,Portsmouth Hospitals University NHS Trust,Acute,11608.71275,250885.93847,4.63
+30/06/2026,Y59,South East,QRL,Hampshire and Isle of Wight,RN5,Hampshire Hospitals NHS Foundation Trust,Acute,10080.34244,222569.00812,4.53
+30/06/2026,Y59,South East,QRL,Hampshire and Isle of Wight,RW1,Hampshire and Isle of Wight Healthcare NHS Foundation Trust,Mental Health,18934.52087,351377.14634,5.39
+30/06/2026,Y59,South East,S0E4D,Thames Valley,RHW,Royal Berkshire NHS Foundation Trust,Acute,5906.64292,187540.37662,3.15
+30/06/2026,Y59,South East,S0E4D,Thames Valley,RNU,Oxford Health NHS Foundation Trust,Mental Health,10267.50467,202884.64718,5.06
+30/06/2026,Y59,South East,S0E4D,Thames Valley,RTH,Oxford University Hospitals NHS Foundation Trust,Acute,17051.80316,408743.60499,4.17
+30/06/2026,Y59,South East,S0E4D,Thames Valley,RWX,Berkshire Healthcare NHS Foundation Trust,Mental Health,6347.01704,143041.65548,4.44
+30/06/2026,Y59,South East,S0E4D,Thames Valley,RXQ,Buckinghamshire Healthcare NHS Trust,Acute,7953.84411,188087.28453,4.23
+30/06/2026,Y59,South East,S0E4D,Thames Valley,RYE,South Central Ambulance Service NHS Foundation Trust,Ambulance,7852.16406,115292.71257,6.81
+30/06/2026,Y59,South East,S0E4D,Thames Valley,S0E4D,NHS Thames Valley ICB,Integrated Care Board,630.1467,19718.22057,3.2
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,AQG,Procare Health Ltd,Community Provider Trust,214.42677,2264.6005,9.47
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,NDJ,First Community Health and Care CIC,Community Provider Trust,399.79331,11397.8983,3.51
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,NTV,CSH Surrey,Community Provider Trust,396.49349,11930.4686,3.32
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RA2,Royal Surrey NHS Foundation Trust,Acute,5321.20806,152997.20703,3.48
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RDR,Sussex Community NHS Foundation Trust,Community Provider Trust,7419.39292,143093.38673,5.19
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RDU,Frimley Health NHS Foundation Trust,Acute,11020.18304,328878.80927,3.35
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RPC,Queen Victoria Hospital NHS Foundation Trust,Acute,1230.71239,32362.42018,3.8
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RTK,Ashford and St. Peter's Hospitals NHS Foundation Trust,Acute,5868.69978,144966.56149,4.05
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RTP,Surrey and Sussex Healthcare NHS Trust,Acute,6821.44475,147100.90021,4.64
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RX2,Sussex Partnership NHS Foundation Trust,Mental Health,8712.11687,148776.53704,5.86
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RXC,East Sussex Healthcare NHS Trust,Acute,12949.02881,231241.04849,5.6
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RXX,Surrey and Borders Partnership NHS Foundation Trust,Mental Health,4213.95356,96654.57742,4.36
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RYD,South East Coast Ambulance Service NHS Foundation Trust,Ambulance,9812.82182,137630.49755,7.13
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,RYR,University Hospitals Sussex NHS Foundation Trust,Acute,21636.12915,503552.58144,4.3
+30/06/2026,Y59,South East,S9B9J,Surrey and Sussex,S9B9J,NHS Surrey and Sussex ICB,Integrated Care Board,718.65323,25551.26688,2.81
+30/06/2026,Y60,Midlands,QGH,Herefordshire and Worcestershire,QGH,NHS Herefordshire and Worcestershire ICB,Integrated Care Board,332.30005,7474.5221,4.45
+30/06/2026,Y60,Midlands,QGH,Herefordshire and Worcestershire,R1A,Herefordshire and Worcestershire Health and Care NHS Trust,Community Provider Trust,7012.61511,125120.37761,5.6
+30/06/2026,Y60,Midlands,QGH,Herefordshire and Worcestershire,RLQ,Wye Valley NHS Trust,Acute,4855.77699,113918.27826,4.26
+30/06/2026,Y60,Midlands,QGH,Herefordshire and Worcestershire,RWP,Worcestershire Acute Hospitals NHS Trust,Acute,11452.60177,217133.26507,5.27
+30/06/2026,Y60,Midlands,QHL,Birmingham and Solihull,QHL,NHS Birmingham and Solihull ICB,Integrated Care Board,776.17347,14144.57633,5.49
+30/06/2026,Y60,Midlands,QHL,Birmingham and Solihull,RQ3,Birmingham Women's and Children's NHS Foundation Trust,Acute,8674.22153,172182.81006,5.04
+30/06/2026,Y60,Midlands,QHL,Birmingham and Solihull,RRJ,Royal Orthopaedic Hospital NHS Foundation Trust,Acute,2011.41491,38037.89096,5.29
+30/06/2026,Y60,Midlands,QHL,Birmingham and Solihull,RRK,University Hospitals Birmingham NHS Foundation Trust,Acute,42036.78819,711743.80065,5.91
+30/06/2026,Y60,Midlands,QHL,Birmingham and Solihull,RXK,Sandwell and West Birmingham Hospitals NHS Trust,Acute,12677.15109,218940.23405,5.79
+30/06/2026,Y60,Midlands,QHL,Birmingham and Solihull,RXT,Birmingham and Solihull Mental Health NHS Foundation Trust,Mental Health,10690.693440000001,168495.37749,6.34
+30/06/2026,Y60,Midlands,QHL,Birmingham and Solihull,RYW,Birmingham Community Healthcare NHS Foundation Trust,Community Provider Trust,10982.9131,148372.82132,7.4
+30/06/2026,Y60,Midlands,QJ2,Derby and Derbyshire,QJ2,NHS Derby and Derbyshire ICB,Integrated Care Board,743.28685,12544.53086,5.93
+30/06/2026,Y60,Midlands,QJ2,Derby and Derbyshire,RFS,Chesterfield Royal Hospital NHS Foundation Trust,Acute,8744.37175,139095.42075,6.29
+30/06/2026,Y60,Midlands,QJ2,Derby and Derbyshire,RTG,University Hospitals of Derby and Burton NHS Foundation Trust,Acute,21879.88079,388042.58351,5.64
+30/06/2026,Y60,Midlands,QJ2,Derby and Derbyshire,RXM,Derbyshire Healthcare NHS Foundation Trust,Mental Health,5969.48118,96090.26582,6.21
+30/06/2026,Y60,Midlands,QJ2,Derby and Derbyshire,RY8,Derbyshire Community Health Services NHS Foundation Trust,Community Provider Trust,6010.08892,103459.50345999999,5.81
+30/06/2026,Y60,Midlands,QJM,Lincolnshire,QJM,NHS Lincolnshire ICB,Integrated Care Board,283.2999,8334.26014,3.4
+30/06/2026,Y60,Midlands,QJM,Lincolnshire,RP7,Lincolnshire Partnership NHS Foundation Trust,Mental Health,4353.25707,82136.07751,5.3
+30/06/2026,Y60,Midlands,QJM,Lincolnshire,RWD,United Lincolnshire Teaching Hospitals NHS Trust,Acute,15407.88361,269376.68219,5.72
+30/06/2026,Y60,Midlands,QJM,Lincolnshire,RY5,Lincolnshire Community Health Services NHS Trust,Community Provider Trust,3298.32194,56299.20027,5.86
+30/06/2026,Y60,Midlands,QK1,"Leicester, Leicestershire and Rutland",QK1,"NHS Leicester, Leicestershire and Rutland ICB",Integrated Care Board,231.0,6722.1168,3.44
+30/06/2026,Y60,Midlands,QK1,"Leicester, Leicestershire and Rutland",RT5,Leicestershire Partnership NHS Trust,Mental Health,10838.96271,187108.19495,5.79
+30/06/2026,Y60,Midlands,QK1,"Leicester, Leicestershire and Rutland",RWE,University Hospitals of Leicester NHS Trust,Acute,24567.42014,516567.01572,4.76
+30/06/2026,Y60,Midlands,QNC,Staffordshire and Stoke-on-Trent,QNC,NHS Staffordshire and Stoke-on-Trent ICB,Integrated Care Board,384.5999,9414.17266,4.09
+30/06/2026,Y60,Midlands,QNC,Staffordshire and Stoke-on-Trent,RJE,University Hospitals of North Midlands NHS Trust,Acute,19579.94465,362868.34675,5.4
+30/06/2026,Y60,Midlands,QNC,Staffordshire and Stoke-on-Trent,RLY,North Staffordshire Combined Healthcare NHS Trust,Mental Health,3404.01474,55576.40904,6.12
+30/06/2026,Y60,Midlands,QNC,Staffordshire and Stoke-on-Trent,RRE,Midlands Partnership University NHS Foundation Trust,Mental Health,17198.45705,281129.67558,6.12
+30/06/2026,Y60,Midlands,QOC,"Shropshire, Telford and Wrekin",QOC,"NHS Shropshire, Telford and Wrekin ICB",Integrated Care Board,182.84,9285.7479,1.97
+30/06/2026,Y60,Midlands,QOC,"Shropshire, Telford and Wrekin",R1D,Shropshire Community Health NHS Trust,Community Provider Trust,2771.42388,48249.55998,5.74
+30/06/2026,Y60,Midlands,QOC,"Shropshire, Telford and Wrekin",RL1,Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust,Acute,2206.50729,48720.71825,4.53
+30/06/2026,Y60,Midlands,QOC,"Shropshire, Telford and Wrekin",RXW,Shrewsbury and Telford Hospital NHS Trust,Acute,12317.45152,226963.41622,5.43
+30/06/2026,Y60,Midlands,QPM,Northamptonshire,QPM,NHS Northamptonshire ICB,Integrated Care Board,360.87993,7320.8906799999995,4.93
+30/06/2026,Y60,Midlands,QPM,Northamptonshire,RNQ,Kettering General Hospital NHS Foundation Trust,Acute,6696.85658,140426.5311,4.77
+30/06/2026,Y60,Midlands,QPM,Northamptonshire,RNS,Northampton General Hospital NHS Trust,Acute,8787.9538,175140.04153,5.02
+30/06/2026,Y60,Midlands,QPM,Northamptonshire,RP1,Northamptonshire Healthcare NHS Foundation Trust,Mental Health,9420.57098,146819.33314,6.42
+30/06/2026,Y60,Midlands,QT1,Nottingham and Nottinghamshire,NR3,Nottingham Citycare Partnership,Community Provider Trust,1594.72819,27680.73866,5.76
+30/06/2026,Y60,Midlands,QT1,Nottingham and Nottinghamshire,QT1,NHS Nottingham and Nottinghamshire ICB,Integrated Care Board,510.00672,13530.32772,3.77
+30/06/2026,Y60,Midlands,QT1,Nottingham and Nottinghamshire,RHA,Nottinghamshire Healthcare NHS Foundation Trust,Mental Health,16937.72669,243610.74861,6.95
+30/06/2026,Y60,Midlands,QT1,Nottingham and Nottinghamshire,RK5,Sherwood Forest Hospitals NHS Foundation Trust,Acute,8539.06815,167102.71912,5.11
+30/06/2026,Y60,Midlands,QT1,Nottingham and Nottinghamshire,RX1,Nottingham University Hospitals NHS Trust,Acute,30564.72825,542379.72933,5.64
+30/06/2026,Y60,Midlands,QT1,Nottingham and Nottinghamshire,RX9,East Midlands Ambulance Service NHS Trust,Ambulance,9330.76438,137063.66700000002,6.81
+30/06/2026,Y60,Midlands,QUA,Black Country,QUA,NHS Black Country ICB,Integrated Care Board,366.2399,12244.05294,2.99
+30/06/2026,Y60,Midlands,QUA,Black Country,RBK,Walsall Healthcare NHS Trust,Acute,9284.5166,135757.02884,6.84
+30/06/2026,Y60,Midlands,QUA,Black Country,RL4,Royal Wolverhampton NHS Trust,Acute,15878.32391,303988.13903,5.22
+30/06/2026,Y60,Midlands,QUA,Black Country,RNA,Dudley Group NHS Foundation Trust,Acute,9561.24494,174784.06432,5.47
+30/06/2026,Y60,Midlands,QUA,Black Country,RYA,West Midlands Ambulance Service University NHS Foundation Trust,Ambulance,9202.56478,200487.34758,4.59
+30/06/2026,Y60,Midlands,QUA,Black Country,TAJ,Black Country Healthcare NHS Foundation Trust,Mental Health,7620.13996,112933.27937,6.75
+30/06/2026,Y60,Midlands,QWU,Coventry and Warwickshire,QWU,NHS Coventry and Warwickshire ICB,Integrated Care Board,300.8,7953.907,3.78
+30/06/2026,Y60,Midlands,QWU,Coventry and Warwickshire,RJC,South Warwickshire University NHS Foundation Trust,Acute,8356.38604,149120.69895,5.6
+30/06/2026,Y60,Midlands,QWU,Coventry and Warwickshire,RKB,University Hospitals Coventry and Warwickshire NHS Trust,Acute,15799.08376,299295.88751,5.28
+30/06/2026,Y60,Midlands,QWU,Coventry and Warwickshire,RLT,George Eliot Hospital NHS Trust,Acute,4979.27528,91561.2803,5.44
+30/06/2026,Y60,Midlands,QWU,Coventry and Warwickshire,RYG,Coventry and Warwickshire Partnership NHS Trust,Mental Health,7586.90483,109873.79734,6.91
+30/06/2026,Y61,East of England,D7T5G,Essex,D7T5G,NHS Essex ICB,Integrated Care Board,418.24,11326.72323,3.69
+30/06/2026,Y61,East of England,D7T5G,Essex,NQA,Provide,Community Provider Trust,910.85582,27051.73882,3.37
+30/06/2026,Y61,East of England,D7T5G,Essex,R1L,Essex Partnership University NHS Foundation Trust,Mental Health,11449.38638,192617.24501,5.94
+30/06/2026,Y61,East of England,D7T5G,Essex,RAJ,Mid and South Essex NHS Foundation Trust,Acute,19715.25889,459785.87104,4.29
+30/06/2026,Y61,East of England,D7T5G,Essex,RDE,East Suffolk and North Essex NHS Foundation Trust,Acute,16169.08741,333631.20116,4.85
+30/06/2026,Y61,East of England,D7T5G,Essex,RQW,Princess Alexandra Hospital NHS Trust,Acute,4967.69099,115052.14423,4.32
+30/06/2026,Y61,East of England,S1Y5D,Central East,NRR,Community Dental Services CIC,Community Provider Trust,433.37737,12506.2649,3.47
+30/06/2026,Y61,East of England,S1Y5D,Central East,RC9,Bedfordshire Hospitals NHS Foundation Trust,Acute,11726.73674,259976.81189,4.51
+30/06/2026,Y61,East of England,S1Y5D,Central East,RD8,Milton Keynes University Hospital NHS Foundation Trust,Acute,6968.03225,125791.04287,5.54
+30/06/2026,Y61,East of England,S1Y5D,Central East,RGM,Royal Papworth Hospital NHS Foundation Trust,Acute,2792.88574,67688.95132,4.13
+30/06/2026,Y61,East of England,S1Y5D,Central East,RGN,North West Anglia NHS Foundation Trust,Acute,10814.95499,209357.51756,5.17
+30/06/2026,Y61,East of England,S1Y5D,Central East,RGT,Cambridge University Hospitals NHS Foundation Trust,Acute,15171.53983,372445.63738,4.07
+30/06/2026,Y61,East of England,S1Y5D,Central East,RT1,Cambridgeshire and Peterborough NHS Foundation Trust,Mental Health,6401.4848,131464.7186,4.87
+30/06/2026,Y61,East of England,S1Y5D,Central East,RWG,West Hertfordshire Teaching Hospitals NHS Trust,Acute,5964.97626,164523.76933,3.63
+30/06/2026,Y61,East of England,S1Y5D,Central East,RWH,East and North Hertfordshire Teaching NHS Trust,Acute,8800.23401,185854.6777,4.74
+30/06/2026,Y61,East of England,S1Y5D,Central East,RWR,Hertfordshire Partnership University NHS Foundation Trust,Mental Health,7280.8452,127701.88951,5.7
+30/06/2026,Y61,East of England,S1Y5D,Central East,RY4,Hertfordshire Community NHS Trust,Community Provider Trust,3050.65765,69107.40805,4.41
+30/06/2026,Y61,East of England,S1Y5D,Central East,RYC,East of England Ambulance Service NHS Trust,Ambulance,13175.28147,187173.81012,7.04
+30/06/2026,Y61,East of England,S1Y5D,Central East,S1Y5D,NHS Central East ICB,Integrated Care Board,742.97678,27775.05656,2.67
+30/06/2026,Y61,East of England,T6Y0W,Norfolk and Suffolk,NAX,East Coast Community Healthcare CIC,Community Provider Trust,1135.20667,19316.59032,5.88
+30/06/2026,Y61,East of England,T6Y0W,Norfolk and Suffolk,RCX,Queen Elizabeth Hospital King's Lynn NHS Foundation Trust,Acute,5733.09592,105818.95354,5.42
+30/06/2026,Y61,East of England,T6Y0W,Norfolk and Suffolk,RGP,James Paget University Hospitals NHS Foundation Trust,Acute,5501.86906,108400.80171,5.08
+30/06/2026,Y61,East of England,T6Y0W,Norfolk and Suffolk,RGR,West Suffolk NHS Foundation Trust,Acute,6065.80381,138520.9672,4.38
+30/06/2026,Y61,East of England,T6Y0W,Norfolk and Suffolk,RM1,Norfolk and Norwich University Hospitals NHS Foundation Trust,Acute,11374.33827,268278.45268,4.24
+30/06/2026,Y61,East of England,T6Y0W,Norfolk and Suffolk,RMY,Norfolk and Suffolk NHS Foundation Trust,Mental Health,9630.33988,146220.98274,6.59
+30/06/2026,Y61,East of England,T6Y0W,Norfolk and Suffolk,RY3,East of England Community Health and Care NHS Trust,Community Provider Trust,8317.09265,141511.93271,5.88
+30/06/2026,Y61,East of England,T6Y0W,Norfolk and Suffolk,T6Y0W,NHS Norfolk and Suffolk ICB,Integrated Care Board,763.23725,23502.83099,3.25
+30/06/2026,Y62,North West,QE1,Lancashire and South Cumbria,QE1,NHS Lancashire and South Cumbria ICB,Integrated Care Board,894.77342,20451.3666,4.38
+30/06/2026,Y62,North West,QE1,Lancashire and South Cumbria,RTX,University Hospitals of Morecambe Bay NHS Foundation Trust,Acute,9421.8969,159689.9781,5.9
+30/06/2026,Y62,North West,QE1,Lancashire and South Cumbria,RW5,Lancashire and South Cumbria NHS Foundation Trust,Mental Health,16189.24266,211717.67404,7.65
+30/06/2026,Y62,North West,QE1,Lancashire and South Cumbria,RXL,Blackpool Teaching Hospitals NHS Foundation Trust,Acute,13872.20082,192089.333,7.22
+30/06/2026,Y62,North West,QE1,Lancashire and South Cumbria,RXN,Lancashire Teaching Hospitals NHS Foundation Trust,Acute,13969.41351,243277.78296,5.74
+30/06/2026,Y62,North West,QE1,Lancashire and South Cumbria,RXR,East Lancashire Hospitals NHS Trust,Acute,21510.19495,341958.69585,6.29
+30/06/2026,Y62,North West,QOP,Greater Manchester,QOP,NHS Greater Manchester ICB,Integrated Care Board,1362.89291,36552.3187,3.73
+30/06/2026,Y62,North West,QOP,Greater Manchester,R0A,Manchester University NHS Foundation Trust,Acute,50242.19872,839372.574,5.99
+30/06/2026,Y62,North West,QOP,Greater Manchester,RBV,Christie NHS Foundation Trust,Acute,5636.43945,119466.76328,4.72
+30/06/2026,Y62,North West,QOP,Greater Manchester,RM3,Northern Care Alliance NHS Foundation Trust,Acute,37603.97447,560657.68121,6.71
+30/06/2026,Y62,North West,QOP,Greater Manchester,RMC,Bolton NHS Foundation Trust,Acute,9762.45113,175060.78407,5.58
+30/06/2026,Y62,North West,QOP,Greater Manchester,RMP,Tameside and Glossop Integrated Care NHS Foundation Trust,Acute,7597.86136,132448.36947,5.74
+30/06/2026,Y62,North West,QOP,Greater Manchester,RRF,"Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust",Acute,11290.904340000001,189931.67189,5.94
+30/06/2026,Y62,North West,QOP,Greater Manchester,RT2,Pennine Care NHS Foundation Trust,Mental Health,8116.97017,127691.37483,6.36
+30/06/2026,Y62,North West,QOP,Greater Manchester,RWJ,Stockport NHS Foundation Trust,Acute,9114.93302,171646.48283,5.31
+30/06/2026,Y62,North West,QOP,Greater Manchester,RX7,North West Ambulance Service NHS Trust,Ambulance,16074.69132,224620.24504,7.16
+30/06/2026,Y62,North West,QOP,Greater Manchester,RXV,Greater Manchester Mental Health NHS Foundation Trust,Mental Health,14932.88614,204596.58781,7.3
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,QYG,NHS Cheshire and Merseyside ICB,Integrated Care Board,955.25994,26824.24097,3.56
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RBL,Wirral University Teaching Hospital NHS Foundation Trust,Acute,9456.32844,175539.23509,5.39
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,Acute,28618.67262,654970.2893,4.37
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,Acute,3203.67528,47530.72213,6.74
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RBS,Alder Hey Children's NHS Foundation Trust,Acute,7057.93924,118317.173,5.97
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RBT,Mid Cheshire Hospitals NHS Foundation Trust,Acute,8316.78811,155229.31048,5.36
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,REM,Liverpool University Hospitals NHS Foundation Trust,Acute,25481.44578,437134.1797,5.83
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,REN,Clatterbridge Cancer Centre NHS Foundation Trust,Acute,2689.44474,56355.08654,4.77
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,REP,Liverpool Women's NHS Foundation Trust,Acute,2827.10622,42947.130880000004,6.58
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RET,Walton Centre NHS Foundation Trust,Acute,2293.56372,43173.28326,5.31
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RJN,East Cheshire NHS Trust,Acute,3701.80808,71230.72849,5.2
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RJR,Countess of Chester Hospital NHS Foundation Trust,Acute,7355.52421,131623.5725,5.59
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RW4,Mersey Care NHS Foundation Trust,Mental Health,22198.98696,309112.68436,7.18
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RWW,North Cheshire and Mersey NHS Foundation Trust,Acute,9049.27577,159442.26554,5.68
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RXA,Cheshire and Wirral Partnership NHS Foundation Trust,Mental Health,7714.71228,119964.49158,6.43
+30/06/2026,Y62,North West,QYG,Cheshire and Merseyside,RY7,Wirral Community Health and Care NHS Foundation Trust,Community Provider Trust,2218.88373,38804.54835,5.72
+30/06/2026,Y63,North East and Yorkshire,QF7,South Yorkshire,QF7,NHS South Yorkshire ICB,Integrated Care Board,748.49989,16500.85264,4.54
+30/06/2026,Y63,North East and Yorkshire,QF7,South Yorkshire,RCU,Sheffield Children's NHS Foundation Trust,Acute,5823.92367,108685.30846,5.36
+30/06/2026,Y63,North East and Yorkshire,QF7,South Yorkshire,RFF,Barnsley Hospital NHS Foundation Trust,Acute,7526.42525,118133.54574,6.37
+30/06/2026,Y63,North East and Yorkshire,QF7,South Yorkshire,RFR,Rotherham NHS Foundation Trust,Acute,7687.9854000000005,126990.52953,6.05
+30/06/2026,Y63,North East and Yorkshire,QF7,South Yorkshire,RHQ,Sheffield Teaching Hospitals NHS Foundation Trust,Acute,25907.79046,514190.7279,5.04
+30/06/2026,Y63,North East and Yorkshire,QF7,South Yorkshire,RP5,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,Acute,11001.51701,187305.24624,5.87
+30/06/2026,Y63,North East and Yorkshire,QF7,South Yorkshire,RXE,Rotherham Doncaster and South Humber NHS Foundation Trust,Mental Health,8246.92312,104574.68717,7.89
+30/06/2026,Y63,North East and Yorkshire,QF7,South Yorkshire,TAH,Sheffield Health Partnership University NHS Foundation Trust,Mental Health,4376.78273,69058.40388,6.34
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,QHM,NHS North East and North Cumbria ICB,Integrated Care Board,1144.9466,22505.0405,5.09
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,R0B,South Tyneside and Sunderland NHS Foundation Trust,Acute,14963.4298,253063.69431,5.91
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RNN,North Cumbria Integrated Care NHS Foundation Trust,Acute,10666.43799,189082.13641,5.64
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RR7,Gateshead Health NHS Foundation Trust,Acute,6866.74126,134648.58166,5.1
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RTD,Newcastle Upon Tyne Hospitals NHS Foundation Trust,Acute,25055.43205,442434.59134,5.66
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RTF,Northumbria Healthcare NHS Foundation Trust,Acute,13583.40896,279039.47678,4.87
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RTR,South Tees Hospitals NHS Foundation Trust,Acute,16863.62916,274998.65045,6.13
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RVW,North Tees and Hartlepool NHS Foundation Trust,Acute,9306.53478,151416.88824,6.15
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RX3,"Tees, Esk and Wear Valleys NHS Foundation Trust",Mental Health,15566.71898,223903.21983,6.95
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RX4,"Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",Mental Health,15380.61296,232866.44601,6.6
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RX6,North East Ambulance Service NHS Foundation Trust,Ambulance,7003.49696,100763.62569,6.95
+30/06/2026,Y63,North East and Yorkshire,QHM,North East and North Cumbria,RXP,County Durham and Darlington NHS Foundation Trust,Acute,13516.36376,229163.51899,5.9
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,NL3,Care Plus Group,Community Provider Trust,898.61347,17350.76356,5.18
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,NNF,City Health Care Partnership CIC,Community Provider Trust,3458.6511,53677.65062,6.44
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,NQL,NAViGO Health and Social Care CIC,Community Provider Trust,857.59981,27320.38408,3.14
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,QOQ,NHS Humber and North Yorkshire ICB,Integrated Care Board,672.41328,19793.49606,3.4
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,Acute,15998.17492,282855.09539,5.66
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,RCD,Harrogate and District NHS Foundation Trust,Acute,7635.2917,148695.91763,5.13
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,RJL,Northern Lincolnshire and Goole NHS Foundation Trust,Acute,10722.29204,200936.04094,5.34
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,RV9,Humber Teaching NHS Foundation Trust,Mental Health,5589.00074,93936.52412,5.95
+30/06/2026,Y63,North East and Yorkshire,QOQ,Humber and North Yorkshire,RWA,Hull University Teaching Hospitals NHS Trust,Acute,11825.8874,272955.22797,4.33
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,NL8,Locala Community Partnerships CIC,Community Provider Trust,1963.75093,36202.46787,5.42
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,QWO,NHS West Yorkshire ICB,Integrated Care Board,799.18668,20826.3102,3.84
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RAE,Bradford Teaching Hospitals NHS Foundation Trust,Acute,13518.4978,202233.35823,6.68
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RCF,Airedale NHS Foundation Trust,Acute,5729.71757,106281.8264,5.39
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RGD,Leeds and York Partnership NHS Foundation Trust,Mental Health,6243.03226,91004.49275,6.86
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RR8,Leeds Teaching Hospitals NHS Trust,Acute,29475.56303,586118.39223,5.03
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RWY,Calderdale and Huddersfield NHS Foundation Trust,Acute,11406.31245,201503.21335,5.66
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RX8,Yorkshire Ambulance Service NHS Trust,Ambulance,15261.32475,198004.81682,7.71
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RXF,Mid Yorkshire Teaching NHS Trust,Acute,18025.34417,276591.96072,6.52
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RXG,South West Yorkshire Partnership NHS Foundation Trust,Mental Health,7822.1618100000005,151164.74756,5.17
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,RY6,Leeds Community Healthcare NHS Trust,Community Provider Trust,5836.85422,88162.9088,6.62
+30/06/2026,Y63,North East and Yorkshire,QWO,West Yorkshire,TAD,Bradford District Care NHS Foundation Trust,Mental Health,6434.15739,92369.39644,6.97

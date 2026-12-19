@@ -182,14 +182,76 @@ every other source keeps plain HTTP.
   `Average_score`, `Segment` and `Rank`. Metric definitions and reporting
   dates are in `dimensions`; the full definition table is written to
   `data/reference/nof_metrics.json` with the methodology manual URL.
-- **Derived NOF metrics:** `nhs_public_data/nof_derivation.py` compares derived
-  values with published NOF values only for the same trust and period and
-  writes them separately to `data/nof/derived.parquet` with
+- **Derived NOF metrics:** `nhs_public_data/nof_derivation.py` and
+  `nhs_public_data/nof_extended.py` compare independently derived values with
+  published NOF values only for the same trust and period, and write them
+  separately to `data/nof/derived.parquet` with
   `source=nhs-oversight-framework-derived`. Each derivation records its
-  formula, numerator, denominator, period mapping and source dataset/file.
-  Measures that cannot be derived from the pipeline data, or whose input
-  period/definition does not match, are listed in
-  `data/nof/unverified_metrics.json` with reasons; no value is invented.
+  formula, numerator, denominator, period mapping, source URL, file SHA-256
+  and source dataset/file. The derivation is manual-only: run
+  `derive_nof(data_dir)` by hand or use the collect CLI flag `--derive-nof`;
+  scheduled workflows do not run it. RTT originals and full MRSA ODS files are
+  fetched into the cache with SHA-256 checked against `raw/index.json` when the
+  snapshot holds only a sample. RTT excludes `Commissioner Org Code == NONC`
+  rows (fixing OF0003 and OF0023 RL1); RHQ Dec-25 has no public submission and
+  is counted as a missing input. Historical 2025/26 RTT and cancer originals
+  are recorded with URL and SHA-256 in
+  `data/reference/nof_original_sources.json` (cancer uses the provisional
+  monthly files for published 2025/26 values, with final files retained for
+  traceability). Individual scores use the documented scoring models in the
+  2025/26 technical metric specification annex linked from the 2026/27
+  methodology manual; raw measure values are separate from published score
+  rows until comparison. 2026/27 per-metric scoring rules were searched and
+  are not public; URLs checked are in
+  `data/reference/nof_missing_dataset_collection.json`. `comparison.csv`
+  records published vs derived values, absolute difference, tolerance,
+  `exact_match` (at published rounding) and `status` (`exact`,
+  `within_tolerance`, `mismatch`, `rule not published`). A value that matches
+  at the published precision counts as matched even when the raw difference
+  exceeds the tolerance because the published value is coarser than 0.01. For
+  any metric and quarter where the published value comes from an unpublished
+  2026/27 scoring rule, the row has `status="rule not published"` with
+  `matched`/`exact_match` blank; the legacy-rule derived value is labelled
+  `UNVERIFIED LEGACY-RULE VALUE - 2026/27 SCORING RULE NOT PUBLISHED` in its
+  dimensions and listed under `rule_not_published_metrics` in
+  `data/nof/unverified_metrics.json`. Such rows are excluded from compared and
+  mismatch totals; all 2025/26 comparisons remain unchanged. Current result:
+  55 of 154 Metric_IDs derived (12 raw, 43 scores); 24,219 comparison rows, of
+  which 19,295 are compared: 15,558 exact, 325 within rounding tolerance only,
+  3,412 real mismatches (kept as findings) and 4,924 rows across 17 `OF2xxx`
+  metrics marked `rule not published`. Of the 55 derived metrics, 19 pass every
+  comparison, 19 have at least one real mismatch, 17 are unverified
+  legacy-rule 2026/27 scores, and 99 Metric_IDs remain on the unverified, not
+  built list in `data/nof/unverified_metrics.json` with reasons. The 32 domain,
+  segment and average summary Metric_IDs also have clearly labelled unverified
+  mean-based calculations in `data/nof/unverified_summary_derivations.json`;
+  they are not compared and not counted as matches. All 86 atlas NOF measures
+  are registered; 12 are derived and 74 unverified.
+- **Newly wired inputs:** NHS Staff Survey benchmark (`OF0047`, `OF0061`,
+  `OF0084`, `OF0120`) derives 2025 values that match published rows and 2024
+  values that differ for some trusts because of benchmark v2 vintage
+  differences (up to about 0.03); missing benchmark trusts (R1F, and 10 trusts
+  in 2024) are missing inputs, not mismatches. `OF0120` uses the published
+  six-standard question list with BME `eth_summary_2` columns; BME Q16a is not
+  published, so all-staff Q16a is a documented proxy and differences (up to
+  0.355) are kept as findings. Sickness absence (`OF0082`) is wired to monthly
+  rates as a quarterly aggregate, but the held March/June/July 2026 files never
+  cover all three months of any published quarter, so it is not built and no
+  single month is substituted. National Cost Collection (`OF0086`) workbooks
+  contain national aggregate rows only without trust ODS codes, so trust-level
+  NCCI cannot be derived. Clinical trials (`OF0094`) parses the public UKCRD
+  trust-level HTML tables directly (tables 0+1: 208 trust rows including
+  0-study `-` rows taken as 0%; report date 03 Dec 2026; whole-percent values;
+  tolerance 0.5) and records the page URL and HTML SHA-256 in derived
+  dimensions and the registry; all 168 Q1 and 176 Q2 published trusts are
+  compared, and differences are real source/definition differences (NIHR
+  first-participant definition versus public set-up table). DQMI April/July 2026
+  was retried on 2026-12-19 through the plain HTTP Fetcher (HTTP 403 Cloudflare
+  `Just a moment...`, `text/html`) and the Playwright Chromium route (Chromium
+  executable missing in this environment); it remains recorded as blocked with
+  both URLs and the response in
+  `data/reference/nof_missing_dataset_collection.json`. No value is fitted,
+  calibrated or invented.
 - **Update rhythm:** quarterly.
 
 ## Facts and Dimensions (F&D) catalogue and England page crawl
