@@ -1,0 +1,222 @@
+name: Move big files to GitHub Releases storage
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: "Big-file workflow run ID holding the big-raw-* artifacts"
+        required: true
+        default: "50401810327"
+      release_tag:
+        description: "GitHub Release tag that holds the big file assets"
+        required: true
+        default: "bigfiles-2026-12-19"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: nhs-public-data-store-bigfiles
+  cancel-in-progress: false
+
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout metadata and code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /.github/
+            /nhs_public_data/
+            /requirements.txt
+            /pyproject.toml
+            /data/manifest.json
+            /data/bigfiles_bundle.json
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Upload existing big tidy files as Release archives
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli migrate-tidy \
+            --repository "${{ github.repository }}" \
+            --commit "${{ github.sha }}" \
+            --manifest data/manifest.json \
+            --bundle data/bigfiles_bundle.json \
+            --release-tag "${{ inputs.release_tag }}" \
+            --output /tmp/tidy-storage.json
+
+      - name: Upload tidy storage index
+        uses: actions/upload-artifact@v4
+        with:
+          name: tidy-storage-index
+          path: /tmp/tidy-storage.json
+          retention-days: 3
+
+  raw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - name: Checkout metadata and code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /.github/
+            /nhs_public_data/
+            /requirements.txt
+            /pyproject.toml
+            /data/manifest.json
+            /data/bigfiles_bundle.json
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Copy raw originals from artifact ${{ matrix.chunk }} to Releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli migrate-raw \
+            --repository "${{ github.repository }}" \
+            --run-id "${{ inputs.source_run_id }}" \
+            --artifact "big-raw-${{ inputs.source_run_id }}-${{ matrix.chunk }}" \
+            --manifest data/manifest.json \
+            --bundle data/bigfiles_bundle.json \
+            --release-tag "${{ inputs.release_tag }}" \
+            --output "/tmp/raw-storage-${{ matrix.chunk }}.json"
+
+      - name: Upload raw storage index
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-storage-index-${{ matrix.chunk }}
+          path: /tmp/raw-storage-${{ matrix.chunk }}.json
+          retention-days: 3
+
+  finalize:
+    needs: [tidy, raw]
+    if: always() && needs.tidy.result == 'success' && needs.raw.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout metadata, code and base snapshot
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /.github/
+            /nhs_public_data/
+            /tests/
+            /requirements.txt
+            /pyproject.toml
+            /data/manifest.json
+            /data/bigfiles_bundle.json
+            /data/bigfiles_queue.json
+            /data/report.json
+            /data/state.json
+            /data/reference/
+            /data/base/
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download tidy storage index
+        uses: actions/download-artifact@v4
+        with:
+          name: tidy-storage-index
+          path: idx/tidy
+
+      - name: Download raw storage indexes
+        uses: actions/download-artifact@v4
+        with:
+          pattern: raw-storage-index-*
+          path: idx/raw
+          merge-multiple: true
+
+      - name: Merge storage index and rebuild combined outputs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli finalize \
+            --out-dir data \
+            --repository "${{ github.repository }}" \
+            --release-tag "${{ inputs.release_tag }}" \
+            --tidy idx/tidy/tidy-storage.json \
+            --raw-dir idx/raw
+
+      - name: Run tests
+        run: python -m pytest -q
+
+      - name: Commit storage index and remove big tidy files from git tree
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git ls-files -z data/tidy/source=fad-bigfiles | git update-index --force-remove -z --stdin
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+            exit 0
+          fi
+          git commit -m "Move big tidy files to GitHub Releases storage ($(date -u +%Y-%m-%d))"
+          pushed=0
+          for attempt in 1 2 3; do
+            echo "Push attempt $attempt"
+            git fetch origin main
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort || true
+              echo "Rebase failed on attempt $attempt"
+              sleep 10
+              continue
+            fi
+            if git push origin HEAD:main; then
+              pushed=1
+              break
+            fi
+            echo "Push rejected on attempt $attempt"
+            sleep 10
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "Could not push storage commit after retries" >&2
+            exit 1
+          fi
+
+      - name: Upload storage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: storage-report-${{ github.run_id }}
+          path: |
+            data/report.md
+            data/bigfiles_storage.json
+          if-no-files-found: ignore
+          retention-days: 14
