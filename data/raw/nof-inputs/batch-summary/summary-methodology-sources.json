@@ -1,0 +1,28 @@
+{
+  "fetched_at": "2026-12-19T21:42:29Z",
+  "source": "NHS England Oversight Framework 2026/27 methodology manual and technical annex page",
+  "urls": {
+    "methodology_manual": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27-methodology-manual/",
+    "technical_annex_2025_26": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-technical-metric-specification-document-2025-26/",
+    "framework_page": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
+    "public_repo": "https://github.com/nhsengland/Oversight-Framework",
+    "public_repo_commit": "d0d6612dd000b9db9fb4263cc9f0e79f1f8840da"
+  },
+  "2025_26_summary_formulas": {
+    "domain_score": "Unweighted mean of published individual OF1xxx metric scores in the domain; excludes OF1020/OF1048/OF1088 and adds combined HCAI average OF5006 for Patient safety; excludes OF1079/OF1081 and includes OF1080 combined finance for Finance and productivity.",
+    "domain_segment": "Quartile bands of domain scores rounded to 2dp using numpy linear percentiles [25,50,75]: <=Q1=1, (Q1,Q2]=2, (Q2,Q3]=3, >Q3=4.",
+    "average_metric_score": "Unweighted mean of published individual OF1xxx scores excluding OF1020, OF1048, OF1088, OF1079, OF1081, plus combined HCAI score OF5006.",
+    "unadjusted_segment": "Quartile bands of the average metric score rounded to 2dp.",
+    "combined_hcai": "Mean of available OF1020, OF1048 and OF1088 published individual metric scores.",
+    "adjusted_segment": "OF5003 unadjusted segment, capped at 3 when segments 1 or 2 and the pre-supplied financial override flag OF5004 is 1.",
+    "final_segment_override": "OF5000 adjusted segment; set to 5 where the pre-supplied Recovery Support Programme flag OF5007 is 1."
+  },
+  "2026_27_summary_formulas": {
+    "domain_scores": "Unweighted mean of individual scoring metric scores in the domain, except the three infection rates are averaged as one combined score (each weighted one-third), combined finance OF2080 replaces individual finance scores OF2079/OF2081, and temporary staffing bank/agency scores OF2207/OF2208 are excluded from the domain average.",
+    "domain_segments": "Quartile bands (1-4) of domain scores using linear percentiles, rounded to 2dp before ranking.",
+    "average_metric_score": "Mean of individual scoring metric scores (40 components: excludes OF2020/OF2048/OF2088 replaced by one combined infection score; excludes OF2079/OF2081 with OF2080 combined finance; excludes temporary staffing bank/agency OF2207/OF2208).",
+    "unadjusted_segment_thresholds": "Manual thresholds: below 1.94 -> 1; 1.94-2.33 -> 2; 2.34-2.77 -> 3; above 2.77 -> 4.",
+    "adjusted_segment": "Unadjusted segment capped at 3 for segments 1-2 where the pre-supplied financial override flag OF5204 is 1.",
+    "flags": "The technical annex for 2026/27 is not published; pre-supplied financial override and RSP flags are not in public source files."
+  }
+}
