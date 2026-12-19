@@ -263,6 +263,21 @@ jobs:
           done
           python -m nhs_public_data merge-runs "${args[@]}"
 
+      - name: Store large tidy parts in GitHub Releases
+        if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m nhs_public_data.storage_cli store-large \
+            --out-dir data \
+            --release-tag "bigfiles-${{ github.run_id }}" \
+            --threshold-mb 50
+
+      - name: Attach storage index to manifest and report
+        if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+        run: |
+          python -m nhs_public_data.storage_cli apply --out-dir data
+
       - name: Run tests
         run: python -m pytest -q
 
