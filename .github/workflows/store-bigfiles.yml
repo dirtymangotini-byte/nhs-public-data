@@ -134,10 +134,13 @@ jobs:
             /requirements.txt
             /pyproject.toml
             /data/manifest.json
+            /data/bigfiles_storage.json
             /data/bigfiles_bundle.json
             /data/bigfiles_queue.json
             /data/report.json
+            /data/report.md
             /data/state.json
+            /data/raw/index.json
             /data/reference/
             /data/base/
           sparse-checkout-cone-mode: false
@@ -177,12 +180,16 @@ jobs:
       - name: Run tests
         run: python -m pytest -q
 
-      - name: Commit storage index and remove big tidy files from git tree
+      - name: Commit storage metadata and remove big tidy files
         run: |
+          set -x
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config maintenance.auto false
+          git config gc.auto 0
           git ls-files -z data/tidy/source=fad-bigfiles | git update-index --force-remove -z --stdin
-          git add data/
+          echo "tracked big tidy remaining: $(git ls-files data/tidy/source=fad-bigfiles | wc -l)"
+          git add --sparse data/manifest.json data/report.json data/report.md data/state.json data/raw/index.json data/bigfiles_storage.json data/reference
           if git diff --cached --quiet; then
             echo "No output changes to commit."
             exit 0
