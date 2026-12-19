@@ -1,0 +1,79 @@
+name: Publish big-file outputs from a big run
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Big-file workflow run ID whose big-chunk-* artifacts to publish"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: nhs-public-data-bigfiles
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download big chunk outputs
+        uses: actions/download-artifact@v4
+        with:
+          pattern: big-chunk-*
+          path: chunks
+          merge-multiple: false
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Merge big-file chunks into the snapshot
+        run: |
+          args=(--out-dir data)
+          for dir in chunks/big-chunk-*; do
+            if [ -d "$dir" ]; then
+              args+=(--chunk "$dir")
+            fi
+          done
+          python -m nhs_public_data merge-bigfiles "${args[@]}"
+
+      - name: Run tests
+        run: python -m pytest -q
+
+      - name: Commit updated outputs in push-sized batches
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m nhs_public_data.commit_snapshot \
+            --out-dir data \
+            --message "Update NHS public data big files ($(date -u +%Y-%m-%d))" \
+            --batch-mb 800
+
+      - name: Upload final report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: big-report-publish-${{ github.run_id }}
+          path: |
+            data/report.json
+            data/report.md
+            data/reference/facts_and_dimensions_coverage.json
+            data/reference/facts_and_dimensions_coverage.md
+            data/bigfiles_queue.json
+          if-no-files-found: ignore
+          retention-days: 14
