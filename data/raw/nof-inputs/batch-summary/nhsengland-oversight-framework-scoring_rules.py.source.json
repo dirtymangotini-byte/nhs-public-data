@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/nhsengland/Oversight-Framework/blob/d0d6612dd000b9db9fb4263cc9f0e79f1f8840da/src/processing/definitions/scoring_rules.py",
+  "repo": "https://github.com/nhsengland/Oversight-Framework",
+  "commit_sha": "d0d6612dd000b9db9fb4263cc9f0e79f1f8840da",
+  "path": "src/processing/definitions/scoring_rules.py",
+  "sha256": "e07f63b001ca957223d1ab691640f96e28889a6af3dc686ca7c167202f22c0c6",
+  "bytes": 59360,
+  "fetched_at": "2026-12-19T21:42:29Z",
+  "source": "NHS England Oversight Framework public scoring repository (2025/26 snapshot)",
+  "note": "Used for 2025/26 metric-to-domain membership and summary/segment formulas. Checked 2026-12-19: the repository parameters set QUARTER = Q2_2025_26; no 2026/27 per-metric scoring annex exists."
+}
