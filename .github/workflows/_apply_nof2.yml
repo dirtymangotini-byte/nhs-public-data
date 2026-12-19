@@ -1,0 +1,35 @@
+name: Apply NOF rebuild patch 2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Apply NOF patch and push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          page=$(curl -fsSL -A 'Mozilla/5.0' https://tmpfiles.org/wZAAsoWSJ38w/nof-full2.patch.gz)
+          URL=$(printf '%s' "$page" | grep -oE 'https://tmpfiles.org/dl/[^\"]+/nof-full2.patch.gz' | head -1)
+          test -n "$URL"
+          curl -fsSL -A 'Mozilla/5.0' "$URL" -o /tmp/nof-full2.patch.gz
+          echo "d7b8c23b0d2e95bdafd02d63f7ad717d96bec3bad0f56373426cee4aca96259c  /tmp/nof-full2.patch.gz" | sha256sum -c -
+          gzip -dc /tmp/nof-full2.patch.gz > /tmp/nof-full2.patch
+          git apply --binary /tmp/nof-full2.patch
+          git rm -q .github/workflows/_apply_nof2.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add DQMI, complete sickness quarters and trust-level NCCI to NOF" -m "🤖 Generated with Freebuff" -m "Co-Authored-By: Freebuff <noreply@freebuff.com>"
+          git push origin HEAD:main
