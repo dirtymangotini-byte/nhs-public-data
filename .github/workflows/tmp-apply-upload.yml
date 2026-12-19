@@ -1,0 +1,33 @@
+name: TMP apply upload
+
+on:
+  push:
+    paths:
+      - '.tmp_upload/**'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    if: github.event.head_commit.message == 'TMP upload chunks'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply archive and commit
+        run: |
+          python3 - <<'PY'
+          import base64, glob, io, tarfile
+          parts = sorted(glob.glob('.tmp_upload/chunk-*.b64'))
+          raw = base64.b64decode(''.join(open(p).read() for p in parts))
+          with tarfile.open(fileobj=io.BytesIO(raw), mode='r:gz') as tf:
+              tf.extractall('.')
+          PY
+          python3 -m py_compile nhs_public_data/month_snapshot.py nhs_public_data/month_fetch.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md docs/monthly_snapshots.md nhs_public_data/month_snapshot.py nhs_public_data/month_fetch.py
+          git rm -r .tmp_upload
+          git rm .github/workflows/tmp-apply-upload.yml
+          git commit -m 'Add monthly snapshot module, fetch CLI and guide'
+          git push origin HEAD:main
