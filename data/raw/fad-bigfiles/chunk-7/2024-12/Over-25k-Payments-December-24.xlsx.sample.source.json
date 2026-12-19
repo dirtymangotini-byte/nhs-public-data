@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "resources-spend-over-25k",
+  "period": "2024-12",
+  "url": "https://www.nlg.nhs.uk/wp-content/uploads/2021/10/Over-25k-Payments-December-24.xlsx",
+  "fetched_at": "2026-12-19T00:29:49Z",
+  "sha256": "de603935ac85992fd2f596106a471a095e04422afb6d1496e7df01b05c10b479",
+  "bytes": 22805151,
+  "published_sha256": "1c3e7b451149ececd4ac72fd0e16c193c1fe02ad6ddcc0a46208cea6bfe614a0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 22805151 bytes and stays in the run cache"
+}

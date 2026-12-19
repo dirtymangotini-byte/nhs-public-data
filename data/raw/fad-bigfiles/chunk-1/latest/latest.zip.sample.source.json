@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "data-archive-latest-zip",
+  "period": "latest",
+  "url": "https://data.police.uk/data/archive/latest.zip",
+  "fetched_at": "2026-12-18T22:30:49Z",
+  "sha256": "b7d4fce1167c48fe4fc367fdeda9f495849891cb3e8b89c7c70f166b2d1bcf1a",
+  "bytes": 1732978348,
+  "published_sha256": "ed299138ca2db16cb034ec91ab6cec0c68a907cdb6881b6be8ecd981ccdb241e",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1732978348 bytes and stays in the run cache"
+}

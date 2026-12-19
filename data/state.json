@@ -56,6 +56,11 @@
    "status": "ok",
    "rows": 156116015,
    "datasets": 2231
+  },
+  "fad-bigfiles": {
+   "status": "ok",
+   "rows": 4385296198,
+   "datasets": 108
   }
  },
  "datasets": {
@@ -108747,6 +108752,2054 @@
    ],
    "file_sha256": [
     "1080ad0ad7842a691e265a05d47c277722007b7afff348dff4f66da23ff11b35"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|dental-official-statistics|geo_patient_location_dental_clinical_treatment_ward_201920_202526|2019-20": {
+   "source": "fad-bigfiles",
+   "area": "dental-official-statistics",
+   "dataset": "geo_patient_location_dental_clinical_treatment_ward_201920_202526",
+   "period": "2019-20",
+   "status": "ok",
+   "rows": 83052270,
+   "rows_in": 83052270,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6ee29a99-14a2-435b-aef4-a31dd173dece/download/geo_patient_location_dental_clinical_treatment_ward_201920_202526.csv": "0a672674f09b0f5bbf034bb03346a6a95dfff31440491fa7a3fdabf3dfec7546"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6ee29a99-14a2-435b-aef4-a31dd173dece/download/geo_patient_location_dental_clinical_treatment_ward_201920_202526.csv"
+   ],
+   "file_sha256": [
+    "0a672674f09b0f5bbf034bb03346a6a95dfff31440491fa7a3fdabf3dfec7546"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|data-archive-latest-zip|latest|latest": {
+   "source": "fad-bigfiles",
+   "area": "data-archive-latest-zip",
+   "dataset": "latest",
+   "period": "latest",
+   "status": "ok",
+   "rows": 65587800,
+   "rows_in": 33360284,
+   "files": {
+    "https://data.police.uk/data/archive/latest.zip": "b7d4fce1167c48fe4fc367fdeda9f495849891cb3e8b89c7c70f166b2d1bcf1a"
+   },
+   "source_urls": [
+    "https://data.police.uk/data/archive/latest.zip"
+   ],
+   "file_sha256": [
+    "b7d4fce1167c48fe4fc367fdeda9f495849891cb3e8b89c7c70f166b2d1bcf1a"
+   ],
+   "note": "2023-11-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2023-11-warwickshire-stop-and-search.csv: no numeric metric columns; 2023-12-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2023-12-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-01-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-01-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-02-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-02-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-03-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-03-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-04-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-04-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-05-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-05-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-06-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-06-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-07-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-07-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-08-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-08-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-09-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-09-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-10-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-10-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-11-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-11-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-12-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-12-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-01-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-01-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-02-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-02-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-03-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-03-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-04-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-04-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-05-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-05-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-06-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-06-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-07-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-07-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-08-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-08-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-09-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-09-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-10-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-10-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-11-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-11-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-12-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-12-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-01-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-01-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-02-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-02-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-03-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-03-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-04-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-04-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-05-lancashire-stop-and-search.csv: no numeric metric columns; 2026-05-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-05-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-06-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-06-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-07-lancashire-stop-and-search.csv: no numeric metric columns; 2026-07-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-07-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-08-lancashire-stop-and-search.csv: no numeric metric columns; 2026-08-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-08-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-09-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-09-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-10-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-10-warwickshire-stop-and-search.csv: no numeric metric columns"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|2022_Identified_Capacity_10yr_central_fert_std|2022": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "2022_Identified_Capacity_10yr_central_fert_std",
+   "period": "2022",
+   "status": "ok",
+   "rows": 6326832,
+   "rows_in": 215736,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/3605309d-ebbb-47ee-9560-a0a5e2253f4b/2022_Identified_Capacity_10yr_central_fert_std.xlsx": "aa3b09538f4297f02814f58bb943d6b039a17f54ed2fbaff018d099b7080bffe"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/3605309d-ebbb-47ee-9560-a0a5e2253f4b/2022_Identified_Capacity_10yr_central_fert_std.xlsx"
+   ],
+   "file_sha256": [
+    "aa3b09538f4297f02814f58bb943d6b039a17f54ed2fbaff018d099b7080bffe"
+   ],
+   "note": "Metadata: no header row found"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|Housing%20Targets%2010-year%20migration|2010": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "Housing%20Targets%2010-year%20migration",
+   "period": "2010",
+   "status": "ok",
+   "rows": 6369552,
+   "rows_in": 215736,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/ae5aad87-917c-4e62-a618-8c31315f0a22/Housing%20Targets%2010-year%20migration.xlsx": "3af9c835ac206f4a2e4a774a94c2e3f7c0216b595b5d72c5009689a8492f9ed7"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/ae5aad87-917c-4e62-a618-8c31315f0a22/Housing%20Targets%2010-year%20migration.xlsx"
+   ],
+   "file_sha256": [
+    "3af9c835ac206f4a2e4a774a94c2e3f7c0216b595b5d72c5009689a8492f9ed7"
+   ],
+   "note": "Metadata: no header row found"
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2026-12-18-part4_7|2026-12-18": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-18-part4_7",
+   "period": "2026-12-18",
+   "status": "ok",
+   "rows": 7524246,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part4_7.zip": "eef958386c552465fcd26280a4a44be7ea22895ac4390d89e086f2d2be7aaa3c"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part4_7.zip"
+   ],
+   "file_sha256": [
+    "eef958386c552465fcd26280a4a44be7ea22895ac4390d89e086f2d2be7aaa3c"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|financial-accounting-and-reporting-nhs-providers-tac-data-publications|TAC-data-published-in-NHS-foundation-trusts-accounts-for-2021-22|2021-22": {
+   "source": "fad-bigfiles",
+   "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2021-22",
+   "period": "2021-22",
+   "status": "ok",
+   "rows": 1768683,
+   "rows_in": 884395,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2023/07/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2021-22.xlsx": "769a76da61bd41f78059d129057ea6bf9d60471c8deb75f920ebcbd7e1a3cdd5"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2023/07/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2021-22.xlsx"
+   ],
+   "file_sha256": [
+    "769a76da61bd41f78059d129057ea6bf9d60471c8deb75f920ebcbd7e1a3cdd5"
+   ],
+   "note": "Intro: no header row found; List of Providers: no numeric metric columns"
+  },
+  "fad-bigfiles|financial-accounting-and-reporting-nhs-providers-tac-data-publications|TAC-data-published-in-NHS-foundation-trusts-accounts-for-2025-26|2025-26": {
+   "source": "fad-bigfiles",
+   "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2025-26",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 1993199,
+   "rows_in": 996656,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2026/12/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2025-26.xlsx": "c634d38511976c97132c74eb7186ebcfc5ed8b1a7f11339f7a6bdba7784213bb"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2026/12/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2025-26.xlsx"
+   ],
+   "file_sha256": [
+    "c634d38511976c97132c74eb7186ebcfc5ed8b1a7f11339f7a6bdba7784213bb"
+   ],
+   "note": "Intro: no header row found; List of providers: no numeric metric columns"
+  },
+  "fad-bigfiles|government-collections-cancer-survival-for-england|Data_Tables_IndexofCancerSurvival_2002_2017_102.|2002": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-cancer-survival-for-england",
+   "dataset": "Data_Tables_IndexofCancerSurvival_2002_2017_102.",
+   "period": "2002",
+   "status": "ok",
+   "rows": 1640036,
+   "rows_in": 233005,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/5ddf7cd2e5274a65d7a614cc/Data_Tables_IndexofCancerSurvival_2002_2017_102..ods": "4cc9ca1616c7dbb1f6418a606c0d50ef0db71342699dfad8192f7be21f063b23"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/5ddf7cd2e5274a65d7a614cc/Data_Tables_IndexofCancerSurvival_2002_2017_102..ods"
+   ],
+   "file_sha256": [
+    "4cc9ca1616c7dbb1f6418a606c0d50ef0db71342699dfad8192f7be21f063b23"
+   ],
+   "note": "Introduction: no numeric metric columns"
+  },
+  "fad-bigfiles|government-statistical-data-sets-journey-time-statistics-data-tables-jts|jts0506|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-statistical-data-sets-journey-time-statistics-data-tables-jts",
+   "dataset": "jts0506",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 164220,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6182b8f1d3bf7f5605904253/jts0506.ods": "4e846df78b83baf6672426eb59455fe6256549fff4bda45a9e8d774cc469791a"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6182b8f1d3bf7f5605904253/jts0506.ods"
+   ],
+   "file_sha256": [
+    "4e846df78b83baf6672426eb59455fe6256549fff4bda45a9e8d774cc469791a"
+   ],
+   "note": "Metadata: no numeric metric columns"
+  },
+  "fad-bigfiles|government-statistical-data-sets-journey-time-statistics-data-tables-jts|jts0507|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-statistical-data-sets-journey-time-statistics-data-tables-jts",
+   "dataset": "jts0507",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 164220,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6182b95bd3bf7f56003e98e0/jts0507.ods": "b0dc4e2c3d58056e37ec071eca85a42767c7008fb818477fe3001ee53534a87d"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6182b95bd3bf7f56003e98e0/jts0507.ods"
+   ],
+   "file_sha256": [
+    "b0dc4e2c3d58056e37ec071eca85a42767c7008fb818477fe3001ee53534a87d"
+   ],
+   "note": "Metadata: no numeric metric columns"
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_ICB_SNOMED_2024_2025|2024": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_ICB_SNOMED_2024_2025",
+   "period": "2024",
+   "status": "ok",
+   "rows": 6186384,
+   "rows_in": 773298,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/b8cf68a5-4a93-4940-a5c1-4064bc947ffb/download/pca_icb_snomed_2024_2025.csv": "d6ceb47f6f801ce97e597cef05693355c75b30c0bb45306b67a9688a2d956b7d"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/b8cf68a5-4a93-4940-a5c1-4064bc947ffb/download/pca_icb_snomed_2024_2025.csv"
+   ],
+   "file_sha256": [
+    "d6ceb47f6f801ce97e597cef05693355c75b30c0bb45306b67a9688a2d956b7d"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2016|2016": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2016",
+   "period": "2016",
+   "status": "ok",
+   "rows": 6858830,
+   "rows_in": 857354,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/83b95097-3845-46d8-b58d-f53b45cb9b85/download/pca_stp_snomed_2016.csv": "84ffd8ac04b1eefae264b8124d2d1cef6e6502c0a22b2178240116944ecef7f8"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/83b95097-3845-46d8-b58d-f53b45cb9b85/download/pca_stp_snomed_2016.csv"
+   ],
+   "file_sha256": [
+    "84ffd8ac04b1eefae264b8124d2d1cef6e6502c0a22b2178240116944ecef7f8"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2019_2020|2019": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2019_2020",
+   "period": "2019",
+   "status": "ok",
+   "rows": 6373304,
+   "rows_in": 796663,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/859b5124-7166-4197-9a08-d706e93905c8/download/pca_stp_snomed_2019_2020.csv": "597e2a42c0d75ad300f27c0f4e60db1d57a1fbb1beb333a93b4a5085235e4a5c"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/859b5124-7166-4197-9a08-d706e93905c8/download/pca_stp_snomed_2019_2020.csv"
+   ],
+   "file_sha256": [
+    "597e2a42c0d75ad300f27c0f4e60db1d57a1fbb1beb333a93b4a5085235e4a5c"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2020_2021|2020": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2020_2021",
+   "period": "2020",
+   "status": "ok",
+   "rows": 6096664,
+   "rows_in": 762083,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ea753e03-3631-4ab0-99c7-10aad13e4f74/download/pca_stp_snomed_2020_2021.csv": "5e14481f16ea0002c5e3788cc97beb73eadde56f161b1e2607064441c5a5b866"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ea753e03-3631-4ab0-99c7-10aad13e4f74/download/pca_stp_snomed_2020_2021.csv"
+   ],
+   "file_sha256": [
+    "5e14481f16ea0002c5e3788cc97beb73eadde56f161b1e2607064441c5a5b866"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|dental_patients_seen_individual_contracts_201920_202627|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_patients_seen_individual_contracts_201920_202627",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 13638185,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_individual_contracts_201920_202627.zip": "c93a31f7c19c65ce1fdef7caed636d534a37c1a50cd345f4d50aa6cd52454111"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_individual_contracts_201920_202627.zip"
+   ],
+   "file_sha256": [
+    "c93a31f7c19c65ce1fdef7caed636d534a37c1a50cd345f4d50aa6cd52454111"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|adult-social-care-workforce-data-workforceintelligence-about-our-data-data-downloads-aspx|Local-area-data-download-2025-26|2025-26": {
+   "source": "fad-bigfiles",
+   "area": "adult-social-care-workforce-data-workforceintelligence-about-our-data-data-downloads-aspx",
+   "dataset": "Local-area-data-download-2025-26",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 1432272,
+   "rows_in": 41796,
+   "files": {
+    "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/Local-area-data-download-2025-26.xlsx": "b598a721c7b220e53bbe3ce92b4a360176d3b2d10aff04802fc7bdbde485e18c"
+   },
+   "source_urls": [
+    "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/Local-area-data-download-2025-26.xlsx"
+   ],
+   "file_sha256": [
+    "b598a721c7b220e53bbe3ce92b4a360176d3b2d10aff04802fc7bdbde485e18c"
+   ],
+   "note": " : no numeric metric columns; Information: no numeric metric columns; Glossary: no numeric metric columns"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_fertility_variants_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_fertility_variants_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 724475742,
+   "rows_in": 21636397,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/0sr/gla_2024_housing_led_fertility_variants_msoa.zip": "a668d384f16e4a18baa4f0150581bff9cdef14a0eddce93517357a9323d83ddd"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/0sr/gla_2024_housing_led_fertility_variants_msoa.zip"
+   ],
+   "file_sha256": [
+    "a668d384f16e4a18baa4f0150581bff9cdef14a0eddce93517357a9323d83ddd"
+   ],
+   "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns"
+  },
+  "fad-bigfiles|dental-official-statistics|GEO_CONTRACT_LOCATION_DENTAL_CLINICAL_201920_202526|2019-20": {
+   "source": "fad-bigfiles",
+   "area": "dental-official-statistics",
+   "dataset": "GEO_CONTRACT_LOCATION_DENTAL_CLINICAL_201920_202526",
+   "period": "2019-20",
+   "status": "ok",
+   "rows": 4978932,
+   "rows_in": 4978932,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/85e6339e-0a83-47b1-8f60-7c64a74b014e/download/geo_contract_location_dental_clinical_201920_202526.csv": "1031df8826ece04c8dd5ca331da564b8daf1b4486ea286fd77e67deb94afc964"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/85e6339e-0a83-47b1-8f60-7c64a74b014e/download/geo_contract_location_dental_clinical_201920_202526.csv"
+   ],
+   "file_sha256": [
+    "1031df8826ece04c8dd5ca331da564b8daf1b4486ea286fd77e67deb94afc964"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2026-12-18-part6_7|2026-12-18": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-18-part6_7",
+   "period": "2026-12-18",
+   "status": "ok",
+   "rows": 7504007,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part6_7.zip": "3c082188deaf48e19c42e91eb4e2d53e0d5ec379e5bac4f85bf312f67727f560"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part6_7.zip"
+   ],
+   "file_sha256": [
+    "3c082188deaf48e19c42e91eb4e2d53e0d5ec379e5bac4f85bf312f67727f560"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|financial-accounting-and-reporting-nhs-providers-tac-data-publications|TAC-data-published-in-NHS-foundation-trusts-accounts-for-2022-23|2022-23": {
+   "source": "fad-bigfiles",
+   "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2022-23",
+   "period": "2022-23",
+   "status": "ok",
+   "rows": 1941385,
+   "rows_in": 970747,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2024/04/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2022-23.xlsx": "7a56668bad5b60a6c84e76b9a258789cdf80930855c6ac906334a68ba89de6b6"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2024/04/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2022-23.xlsx"
+   ],
+   "file_sha256": [
+    "7a56668bad5b60a6c84e76b9a258789cdf80930855c6ac906334a68ba89de6b6"
+   ],
+   "note": "Intro: no header row found; List of Providers: no numeric metric columns"
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|timeliness_tool_Crown_Court|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "timeliness_tool_Crown_Court",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 24,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6b181fe72272dd0224bc7f58/timeliness_tool_Crown_Court.xlsx": "f3ecbff7dcc1e436a855fff2ae0f872c5f5d02c03b9a212d4943e39a1455a798"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6b181fe72272dd0224bc7f58/timeliness_tool_Crown_Court.xlsx"
+   ],
+   "file_sha256": [
+    "f3ecbff7dcc1e436a855fff2ae0f872c5f5d02c03b9a212d4943e39a1455a798"
+   ],
+   "note": "Contents: no header row found; Notes: no numeric metric columns"
+  },
+  "fad-bigfiles|national-cost-collection|NCC_FY2025-26_Org_File1|latest": {
+   "source": "fad-bigfiles",
+   "area": "national-cost-collection",
+   "dataset": "NCC_FY2025-26_Org_File1",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 1677548,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_Org_File1.zip": "c331b574b70db4fd6ec039d34d2a0aeb5433fa05edcd39f6e352b97c37c48f1f"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_Org_File1.zip"
+   ],
+   "file_sha256": [
+    "c331b574b70db4fd6ec039d34d2a0aeb5433fa05edcd39f6e352b97c37c48f1f"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_ICB_SNOMED_2023|2023": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_ICB_SNOMED_2023",
+   "period": "2023",
+   "status": "ok",
+   "rows": 6138480,
+   "rows_in": 767310,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ee9372f6-1b28-4c3f-8c15-802d6289bce7/download/pca_icb_snomed_2023.csv": "5b746c277f4373c45cf1199634e9db7a5c544a5d260ee2a86d89b8355d355b5c"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ee9372f6-1b28-4c3f-8c15-802d6289bce7/download/pca_icb_snomed_2023.csv"
+   ],
+   "file_sha256": [
+    "5b746c277f4373c45cf1199634e9db7a5c544a5d260ee2a86d89b8355d355b5c"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2015|2015": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2015",
+   "period": "2015",
+   "status": "ok",
+   "rows": 6685288,
+   "rows_in": 835661,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/e1345538-d934-4448-a3cf-e1832daaf14b/download/pca_stp_snomed_2015.csv": "9614e6f83ec69e9b1060a6037915bf8b5d9cae0fdfd3d1d7a3b587f19e16f86d"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/e1345538-d934-4448-a3cf-e1832daaf14b/download/pca_stp_snomed_2015.csv"
+   ],
+   "file_sha256": [
+    "9614e6f83ec69e9b1060a6037915bf8b5d9cae0fdfd3d1d7a3b587f19e16f86d"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2017_2018|2017": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2017_2018",
+   "period": "2017",
+   "status": "ok",
+   "rows": 6754023,
+   "rows_in": 844253,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/772eb4fd-fdfb-42fd-84b8-da18bc762412/download/pca_stp_snomed_2017_2018.csv": "b40081199139a8d882e5859db1c5e229648fa8c3e3f67a6860656238a5ba3ffb"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/772eb4fd-fdfb-42fd-84b8-da18bc762412/download/pca_stp_snomed_2017_2018.csv"
+   ],
+   "file_sha256": [
+    "b40081199139a8d882e5859db1c5e229648fa8c3e3f67a6860656238a5ba3ffb"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|results-interactive-results|2025_ICS_data_files_v1|2025": {
+   "source": "fad-bigfiles",
+   "area": "results-interactive-results",
+   "dataset": "2025_ICS_data_files_v1",
+   "period": "2025",
+   "status": "ok",
+   "rows": 6630298,
+   "rows_in": 3371900,
+   "files": {
+    "https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_ICS_data_files_v1.zip": "a1e5fd0cb6f4321712f656372600d43177de063fae2e99809824114a3ec788eb"
+   },
+   "source_urls": [
+    "https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_ICS_data_files_v1.zip"
+   ],
+   "file_sha256": [
+    "a1e5fd0cb6f4321712f656372600d43177de063fae2e99809824114a3ec788eb"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|dental_activity_201920_202425|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_activity_201920_202425",
+   "period": "latest",
+   "status": "ok",
+   "rows": 4350188,
+   "rows_in": 2175094,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_activity_201920_202425.zip": "80aba41f80fa211bd8acf3c3edb65c844221871ebca218f1c31eed2f455995e1"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_activity_201920_202425.zip"
+   ],
+   "file_sha256": [
+    "80aba41f80fa211bd8acf3c3edb65c844221871ebca218f1c31eed2f455995e1"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|dental_patients_seen_201920_202425|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_patients_seen_201920_202425",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 9837981,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_201920_202425.zip": "831e138889d67876dc0cdabf77b25b1ccdfd08a4f9bdcb060e388224669bc881"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_201920_202425.zip"
+   ],
+   "file_sha256": [
+    "831e138889d67876dc0cdabf77b25b1ccdfd08a4f9bdcb060e388224669bc881"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_dental_clinical_201920_202324|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_dental_clinical_201920_202324",
+   "period": "latest",
+   "status": "ok",
+   "rows": 3133600,
+   "rows_in": 3133600,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_dental_clinical_201920_202324.zip": "66c79befb9c6deac7af74a6f3bcc6920482d1a0ea6e5bb4729d72774b0a7ae16"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_dental_clinical_201920_202324.zip"
+   ],
+   "file_sha256": [
+    "66c79befb9c6deac7af74a6f3bcc6920482d1a0ea6e5bb4729d72774b0a7ae16"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_pat_dental_clinical_201920_202425|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_pat_dental_clinical_201920_202425",
+   "period": "latest",
+   "status": "ok",
+   "rows": 4232130,
+   "rows_in": 4232130,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_201920_202425.zip": "bd024b5e26181c916fc5cd1653355bcc4d7d95ef8d56d7e6132a6d2c22f0fd75"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_201920_202425.zip"
+   ],
+   "file_sha256": [
+    "bd024b5e26181c916fc5cd1653355bcc4d7d95ef8d56d7e6132a6d2c22f0fd75"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|2022_Identified_Capacity_5yr_low_fert_std|2022": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "2022_Identified_Capacity_5yr_low_fert_std",
+   "period": "2022",
+   "status": "ok",
+   "rows": 6326832,
+   "rows_in": 215736,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/e776023b-a2ca-44a0-9c0d-6bb2176889bd/2022_Identified_Capacity_5yr_low_fert_std.xlsx": "01993928c342dcd0fa86390f156fa8c8ff7483aef394eb09ed2efcf759c5a7ab"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/e776023b-a2ca-44a0-9c0d-6bb2176889bd/2022_Identified_Capacity_5yr_low_fert_std.xlsx"
+   ],
+   "file_sha256": [
+    "01993928c342dcd0fa86390f156fa8c8ff7483aef394eb09ed2efcf759c5a7ab"
+   ],
+   "note": "Metadata: no header row found"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_development_variants_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_development_variants_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 525104345,
+   "rows_in": 15454690,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/ft0/gla_2024_housing_led_development_variants_msoa.zip": "d05d70a8160cfdf7bf5b2c9e9ffe99e34995967d308bceb58101246f9c16608c"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/ft0/gla_2024_housing_led_development_variants_msoa.zip"
+   ],
+   "file_sha256": [
+    "d05d70a8160cfdf7bf5b2c9e9ffe99e34995967d308bceb58101246f9c16608c"
+   ],
+   "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_high_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_high_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 3858607,
+   "rows_in": 96449,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/kcy/gla_2024_housing_led_high_msoa.xlsx": "bcf61aeaebb4a7679aa4b15a35c5c042b605084c6fb23d8d45d368abdde1c743"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/kcy/gla_2024_housing_led_high_msoa.xlsx"
+   ],
+   "file_sha256": [
+    "bcf61aeaebb4a7679aa4b15a35c5c042b605084c6fb23d8d45d368abdde1c743"
+   ],
+   "note": "Metadata: no header row found; contents: no numeric metric columns"
+  },
+  "fad-bigfiles|dental-official-statistics|GEO_PATIENT_LOCATION_DENTAL_CLINICAL_201920_202526|2019-20": {
+   "source": "fad-bigfiles",
+   "area": "dental-official-statistics",
+   "dataset": "GEO_PATIENT_LOCATION_DENTAL_CLINICAL_201920_202526",
+   "period": "2019-20",
+   "status": "ok",
+   "rows": 5074356,
+   "rows_in": 5074356,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/c7600e52-7bf5-4aa6-aec1-9fe24ddc6b5e/download/geo_patient_location_dental_clinical_201920_202526.csv": "edb623e1ffa6c19d5b16f8cc28c45e9b32040c72fa3bf21a70833e10454c4563"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/c7600e52-7bf5-4aa6-aec1-9fe24ddc6b5e/download/geo_patient_location_dental_clinical_201920_202526.csv"
+   ],
+   "file_sha256": [
+    "edb623e1ffa6c19d5b16f8cc28c45e9b32040c72fa3bf21a70833e10454c4563"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyDataAsOneFile-2026-12-18|2026-12-18": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-18",
+   "period": "2026-12-18",
+   "status": "ok",
+   "rows": 50342064,
+   "rows_in": 5693359,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-18.zip": "51fb5b9dd99c89a046c177042a8218e6e3494fbb88b5ab2b001e8ef4d13e7e59"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-18.zip"
+   ],
+   "file_sha256": [
+    "51fb5b9dd99c89a046c177042a8218e6e3494fbb88b5ab2b001e8ef4d13e7e59"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|transparency|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "transparency",
+   "period": "latest",
+   "status": "ok",
+   "rows": 24615068,
+   "rows_in": 4889276,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/685c0e7c4cd6b03168709838/transparency.zip": "d46ab96c2d2db62259b561d91e45626db5094a42b4e39756af0dbecb866ab9ef"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/685c0e7c4cd6b03168709838/transparency.zip"
+   ],
+   "file_sha256": [
+    "d46ab96c2d2db62259b561d91e45626db5094a42b4e39756af0dbecb866ab9ef"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|government-collections-homelessness-statistics|Detailed_local_authority_level_homelessness_figures_2009_to_2016|2009-2016": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-homelessness-statistics",
+   "dataset": "Detailed_local_authority_level_homelessness_figures_2009_to_2016",
+   "period": "2009-2016",
+   "status": "ok",
+   "rows": 1262502,
+   "rows_in": 42044,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/5ab27eb340f0b65bb5842872/Detailed_local_authority_level_homelessness_figures_2009_to_2016.zip": "dd29bc5620c5da214f75356f6e34ff56257ce377864fa6f53b2e04c8104bc24d"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/5ab27eb340f0b65bb5842872/Detailed_local_authority_level_homelessness_figures_2009_to_2016.zip"
+   ],
+   "file_sha256": [
+    "dd29bc5620c5da214f75356f6e34ff56257ce377864fa6f53b2e04c8104bc24d"
+   ],
+   "note": "April to June 2009.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2009.xlsx: Codes2: no numeric metric columns; April to June 2009.xlsx: Contents: no numeric metric columns; April to June 2009.xlsx: P1E_form_with_codes: no numeric metric columns; April to June 2009.xlsx: LA List: no numeric metric columns; April to June 2009.xlsx: Sheet1: no numeric metric columns; April to June 2010.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2010.xlsx: Codes2: no numeric metric columns; April to June 2010.xlsx: Contents: no numeric metric columns; April to June 2010.xlsx: P1E_form_with_codes: no numeric metric columns; April to June 2010.xlsx: LA List: no numeric metric columns; April to June 2010.xlsx: Sheet1: no numeric metric columns; April to June 2011.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2011.xlsx: Codes2: no numeric metric columns; April to June 2011.xlsx: Contents: no numeric metric columns; April to June 2011.xlsx: P1E_form_with_codes: no numeric metric columns; April to June 2011.xlsx: LA List: no numeric metric columns; April to June 2011.xlsx: Sheet1: no numeric metric columns; April to June 2014.xlsx: Contents: no numeric metric columns; April to June 2014.xlsx: LA List: no numeric metric columns; April to June 2014.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2015.xlsx: Contents: no numeric metric columns; April to June 2015.xlsx: LA List: no numeric metric columns; April to June 2015.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2016.xlsx: Contents: no numeric metric columns; April to June 2016.xlsx: LA List: no numeric metric columns; April to June 2016.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2016.xlsx: Codes2: no numeric metric columns; January to March 2010.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2010.xlsx: Codes2: no numeric metric columns; January to March 2010.xlsx: Contents: no numeric metric columns; January to March 2010.xlsx: P1E_form_with_codes: no numeric metric columns; January to March 2010.xlsx: LA List: no numeric metric columns; January to March 2010.xlsx: Sheet1: no numeric metric columns; January to March 2011.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2011.xlsx: Codes2: no numeric metric columns; January to March 2011.xlsx: Contents: no numeric metric columns; January to March 2011.xlsx: P1E_form_with_codes: no numeric metric columns; January to March 2011.xlsx: LA List: no numeric metric columns; January to March 2011.xlsx: Sheet1: no numeric metric columns; January to March 2012.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2012.xlsx: Codes2: no numeric metric columns; January to March 2012.xlsx: Contents: no numeric metric columns; January to March 2012.xlsx: P1E_form_with_codes: no numeric metric columns; January to March 2012.xlsx: LA List: no numeric metric columns; January to March 2012.xlsx: Sheet1: no numeric metric columns; January to March 2014.xlsx: Contents: no numeric metric columns; January to March 2014.xlsx: LA List: no numeric metric columns; January to March 2014.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2015.xlsx: Contents: no numeric metric columns; January to March 2015.xlsx: LA List: no numeric metric columns; January to March 2015.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2016.xlsx: Contents: no numeric metric columns; January to March 2016.xlsx: LA List: no numeric metric columns; January to March 2016.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2016.xlsx: Codes2: no numeric metric columns; July to September 2009.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2009.xlsx: Codes2: no numeric metric columns; July to September 2009.xlsx: Contents: no numeric metric columns; July to September 2009.xlsx: P1E_form_with_codes: no numeric metric columns; July to September 2009.xlsx: LA List: no numeric metric columns; July to September 2009.xlsx: Sheet1: no numeric metric columns; July to September 2010.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2010.xlsx: Codes2: no numeric metric columns; July to September 2010.xlsx: Contents: no numeric metric columns; July to September 2010.xlsx: P1E_form_with_codes: no numeric metric columns; July to September 2010.xlsx: LA List: no numeric metric columns; July to September 2010.xlsx: Sheet1: no numeric metric columns; July to September 2011.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2011.xlsx: Codes2: no numeric metric columns; July to September 2011.xlsx: Contents: no numeric metric columns; July to September 2011.xlsx: P1E_form_with_codes: no numeric metric columns; July to September 2011.xlsx: LA List: no numeric metric columns; July to September 2011.xlsx: Sheet1: no numeric metric columns; July to September 2014.xlsx: Contents: no numeric metric columns; July to September 2014.xlsx: LA List: no numeric metric columns; July to September 2014.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2015.xlsx: Contents: no numeric metric columns; July to September 2015.xlsx: LA List: no numeric metric columns; July to September 2015.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2016.xlsx: Contents: no numeric metric columns; July to September 2016.xlsx: LA List: no numeric metric columns; July to September 2016.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2016.xlsx: Codes2: no numeric metric columns; October to December 2009.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2009.xlsx: Codes2: no numeric metric columns; October to December 2009.xlsx: Contents: no numeric metric columns; October to December 2009.xlsx: P1E_form_with_codes: no numeric metric columns; October to December 2009.xlsx: LA List: no numeric metric columns; October to December 2009.xlsx: Sheet1: no numeric metric columns; October to December 2010.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2010.xlsx: Codes2: no numeric metric columns; October to December 2010.xlsx: Contents: no numeric metric columns; October to December 2010.xlsx: P1E_form_with_codes: no numeric metric columns; October to December 2010.xlsx: LA List: no numeric metric columns; October to December 2010.xlsx: Sheet1: no numeric metric columns; October to December 2011.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2011.xlsx: Codes2: no numeric metric columns; October to December 2011.xlsx: Contents: no numeric metric columns; October to December 2011.xlsx: P1E_form_with_codes: no numeric metric columns; October to December 2011.xlsx: LA List: no numeric metric columns; October to December 2011.xlsx: Sheet1: no numeric metric columns; October to December 2014.xlsx: Contents: no numeric metric columns; October to December 2014.xlsx: LA List: no numeric metric columns; October to December 2014.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2015.xlsx: Contents: no numeric metric columns; October to December 2015.xlsx: LA List: no numeric metric columns; October to December 2015.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2015.xlsx: Codes2: no numeric metric columns; October to December 2016.xlsx: Contents: no numeric metric columns; October to December 2016.xlsx: LA List: no numeric metric columns; October to December 2016.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2016.xlsx: Codes2: no numeric metric columns"
+  },
+  "fad-bigfiles|government-statistical-data-sets-journey-time-statistics-data-tables-jts|jts0508|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-statistical-data-sets-journey-time-statistics-data-tables-jts",
+   "dataset": "jts0508",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 164220,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6182ba17d3bf7f55fc098fec/jts0508.ods": "5af78c07eb42602756fecd31b97a4114b6785e29961d518b204960771191b3f8"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6182ba17d3bf7f55fc098fec/jts0508.ods"
+   ],
+   "file_sha256": [
+    "5af78c07eb42602756fecd31b97a4114b6785e29961d518b204960771191b3f8"
+   ],
+   "note": "Metadata: no numeric metric columns"
+  },
+  "fad-bigfiles|national-cost-collection|NCC_FY2025-26_Org_File2|latest": {
+   "source": "fad-bigfiles",
+   "area": "national-cost-collection",
+   "dataset": "NCC_FY2025-26_Org_File2",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 1677548,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_Org_File2.zip": "34b0dbf1b0ac7214005b8fcda770ef8a12fc260d6c3a796b6d3a07ffbb5d48ea"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_Org_File2.zip"
+   ],
+   "file_sha256": [
+    "34b0dbf1b0ac7214005b8fcda770ef8a12fc260d6c3a796b6d3a07ffbb5d48ea"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_ICB_SNOMED_2022|2022": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_ICB_SNOMED_2022",
+   "period": "2022",
+   "status": "ok",
+   "rows": 6046104,
+   "rows_in": 755763,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/58e00ae9-56e7-45c6-ad8c-8ae1acb8605f/download/pca_icb_snomed_2022.csv": "e934b204c6333d071e2743b784d274db009647aa66d0381b82c30eb21f82d8ca"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/58e00ae9-56e7-45c6-ad8c-8ae1acb8605f/download/pca_icb_snomed_2022.csv"
+   ],
+   "file_sha256": [
+    "e934b204c6333d071e2743b784d274db009647aa66d0381b82c30eb21f82d8ca"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2014_2015|2014": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2014_2015",
+   "period": "2014",
+   "status": "ok",
+   "rows": 6510632,
+   "rows_in": 813829,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/38bd586a-da64-44cf-b218-e22307c79827/download/pca_stp_snomed_2014_2015.csv": "dd796a9012f5693166fbad1f6a106d5298f60c2eed7b3a45e5a16d9ca4b8430e"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/38bd586a-da64-44cf-b218-e22307c79827/download/pca_stp_snomed_2014_2015.csv"
+   ],
+   "file_sha256": [
+    "dd796a9012f5693166fbad1f6a106d5298f60c2eed7b3a45e5a16d9ca4b8430e"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2017|2017": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2017",
+   "period": "2017",
+   "status": "ok",
+   "rows": 6802038,
+   "rows_in": 850255,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ed3df1d5-3225-48d1-a030-3b8402da84de/download/pca_stp_snomed_2017.csv": "32969de5a421ce01e78a8cfd3dd73d668c5d724c5b1bf8c061693688471c9d04"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/ed3df1d5-3225-48d1-a030-3b8402da84de/download/pca_stp_snomed_2017.csv"
+   ],
+   "file_sha256": [
+    "32969de5a421ce01e78a8cfd3dd73d668c5d724c5b1bf8c061693688471c9d04"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|results-interactive-results|2025_Local_breakdowns_1of2_v1|2025": {
+   "source": "fad-bigfiles",
+   "area": "results-interactive-results",
+   "dataset": "2025_Local_breakdowns_1of2_v1",
+   "period": "2025",
+   "status": "ok",
+   "rows": 11628602,
+   "rows_in": 5814301,
+   "files": {
+    "https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_1of2_v1.zip": "b794ab5453a5a76c54405f8bc8ca5be99223e8b4164b9405a4950beed176eabd"
+   },
+   "source_urls": [
+    "https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_1of2_v1.zip"
+   ],
+   "file_sha256": [
+    "b794ab5453a5a76c54405f8bc8ca5be99223e8b4164b9405a4950beed176eabd"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|dental_pat_seen_pat_201920_202526|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_pat_seen_pat_201920_202526",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 11678773,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_pat_seen_pat_201920_202526.zip": "65be931c8f4bdf26387ac3c2e6276181c1691eabce651529d1d16a3e631a0121"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_pat_seen_pat_201920_202526.zip"
+   ],
+   "file_sha256": [
+    "65be931c8f4bdf26387ac3c2e6276181c1691eabce651529d1d16a3e631a0121"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_contract_location_dental_clinical_treatment_201920_202526|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_contract_location_dental_clinical_treatment_201920_202526",
+   "period": "latest",
+   "status": "ok",
+   "rows": 4978932,
+   "rows_in": 4978932,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_contract_location_dental_clinical_treatment_201920_202526.zip": "f0b75c8971118e9d5c44bd174f204a3fa02996f885b65cb7cad500b162d2ce1c"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_contract_location_dental_clinical_treatment_201920_202526.zip"
+   ],
+   "file_sha256": [
+    "f0b75c8971118e9d5c44bd174f204a3fa02996f885b65cb7cad500b162d2ce1c"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|dataset-english-prescribing-dataset-epd-with-snomed-code|EPD_SNOMED_202610|2026-10": {
+   "source": "fad-bigfiles",
+   "area": "dataset-english-prescribing-dataset-epd-with-snomed-code",
+   "dataset": "EPD_SNOMED_202610",
+   "period": "2026-10",
+   "status": "ok",
+   "rows": 110179602,
+   "rows_in": 18363267,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/906115a6-4155-44be-8b81-f8e83cebfb84/resource/c43edecd-f549-400f-aaf7-a77e8d2f28eb/download/epd_snomed_202610.csv": "2ca3811ac676384b2793dcf2d9be1da12653cdae6e856314cd05975373173d4a"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/906115a6-4155-44be-8b81-f8e83cebfb84/resource/c43edecd-f549-400f-aaf7-a77e8d2f28eb/download/epd_snomed_202610.csv"
+   ],
+   "file_sha256": [
+    "2ca3811ac676384b2793dcf2d9be1da12653cdae6e856314cd05975373173d4a"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|Identified%20Capacity%2010-year%20migration|2010": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "Identified%20Capacity%2010-year%20migration",
+   "period": "2010",
+   "status": "ok",
+   "rows": 6369552,
+   "rows_in": 215736,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/9f86b4ce-069e-44ac-ba21-c17ce4444771/Identified%20Capacity%2010-year%20migration.xlsx": "e3b9df91277702208e5146d53110ffef8bf869bb1f58418d708131abfa81cb3a"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/9f86b4ce-069e-44ac-ba21-c17ce4444771/Identified%20Capacity%2010-year%20migration.xlsx"
+   ],
+   "file_sha256": [
+    "e3b9df91277702208e5146d53110ffef8bf869bb1f58418d708131abfa81cb3a"
+   ],
+   "note": "Metadata: no header row found"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_migration_variants_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_migration_variants_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 524086141,
+   "rows_in": 15454626,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/66h/gla_2024_housing_led_migration_variants_msoa.zip": "fb736eeba7e52500c0579c8820f49ea476496a5cf6ce6d2da715236965f2fea7"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/66h/gla_2024_housing_led_migration_variants_msoa.zip"
+   ],
+   "file_sha256": [
+    "fb736eeba7e52500c0579c8820f49ea476496a5cf6ce6d2da715236965f2fea7"
+   ],
+   "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns"
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2026-12-18-part2_7|2026-12-18": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-18-part2_7",
+   "period": "2026-12-18",
+   "status": "ok",
+   "rows": 7510759,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part2_7.zip": "f2f309d676b0cdf526ef2f9635a6ffe0a0450979b13cf6a8aa8e7bb19edd74a7"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part2_7.zip"
+   ],
+   "file_sha256": [
+    "f2f309d676b0cdf526ef2f9635a6ffe0a0450979b13cf6a8aa8e7bb19edd74a7"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|financial-accounting-and-reporting-nhs-providers-tac-data-publications|TAC-data-published-in-NHS-foundation-trusts-accounts-for-2023-24|2023-24": {
+   "source": "fad-bigfiles",
+   "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2023-24",
+   "period": "2023-24",
+   "status": "ok",
+   "rows": 2012301,
+   "rows_in": 1006207,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2025/01/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2023-24.xlsx": "358657e90e3e216d3d3cc4cf634a351ce24228460ac6cf8aa19ab6731e8b159c"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2025/01/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2023-24.xlsx"
+   ],
+   "file_sha256": [
+    "358657e90e3e216d3d3cc4cf634a351ce24228460ac6cf8aa19ab6731e8b159c"
+   ],
+   "note": "Intro: no header row found; List of Providers: no numeric metric columns; Number of FTs check: no numeric metric columns"
+  },
+  "fad-bigfiles|financial-accounting-and-reporting-nhs-providers-tac-data-publications|TAC-data-published-in-NHS-trusts-accounts-for-2022-23|2022-23": {
+   "source": "fad-bigfiles",
+   "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+   "dataset": "TAC-data-published-in-NHS-trusts-accounts-for-2022-23",
+   "period": "2022-23",
+   "status": "ok",
+   "rows": 929711,
+   "rows_in": 464896,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2024/04/TAC-data-published-in-NHS-trusts-accounts-for-2022-23.xlsx": "1d5c8e30e64e598a0ca83a55c803aab19583ff812e803e663dd9407cdce751fd"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2024/04/TAC-data-published-in-NHS-trusts-accounts-for-2022-23.xlsx"
+   ],
+   "file_sha256": [
+    "1d5c8e30e64e598a0ca83a55c803aab19583ff812e803e663dd9407cdce751fd"
+   ],
+   "note": "Intro: no header row found; List of Providers: no numeric metric columns"
+  },
+  "fad-bigfiles|find-statistics-special-educational-needs-in-england|special-educational-needs-in-england|latest": {
+   "source": "fad-bigfiles",
+   "area": "find-statistics-special-educational-needs-in-england",
+   "dataset": "special-educational-needs-in-england",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 28590483,
+   "files": {
+    "https://content.explore-education-statistics.service.gov.uk/api/all-files/ab86a50f-6c96-46f2-853f-74dd2196fc1a/v1": "fc958b8aa3c812bb291349669e8367e07f1e1b3ebcd8ee17149fae511857d5c1"
+   },
+   "source_urls": [
+    "https://content.explore-education-statistics.service.gov.uk/api/all-files/ab86a50f-6c96-46f2-853f-74dd2196fc1a/v1"
+   ],
+   "file_sha256": [
+    "fc958b8aa3c812bb291349669e8367e07f1e1b3ebcd8ee17149fae511857d5c1"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|timeliness_tool|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "timeliness_tool",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 24,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/685c1091c07c71e5a870984f/timeliness_tool.xlsx": "cd8d6331989fe953d3ac24b0f108d23cfcc2e5f1832f4b2b3094fb348d8232ec"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/685c1091c07c71e5a870984f/timeliness_tool.xlsx"
+   ],
+   "file_sha256": [
+    "cd8d6331989fe953d3ac24b0f108d23cfcc2e5f1832f4b2b3094fb348d8232ec"
+   ],
+   "note": "Contents: no header row found; Notes: no numeric metric columns"
+  },
+  "fad-bigfiles|government-statistical-data-sets-journey-time-statistics-data-tables-jts|jts0503|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-statistical-data-sets-journey-time-statistics-data-tables-jts",
+   "dataset": "jts0503",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 164220,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6182b792e90e07197d8fb957/jts0503.ods": "939d1679804f7ba8becd816e5c1fe6cf0da77190a06c3ac7990c885c15911b3a"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6182b792e90e07197d8fb957/jts0503.ods"
+   ],
+   "file_sha256": [
+    "939d1679804f7ba8becd816e5c1fe6cf0da77190a06c3ac7990c885c15911b3a"
+   ],
+   "note": "Metadata: no numeric metric columns"
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_ICB_SNOMED_2022_2023|2022": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_ICB_SNOMED_2022_2023",
+   "period": "2022",
+   "status": "ok",
+   "rows": 6059176,
+   "rows_in": 757397,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/015dfd47-1296-4ccb-80ac-3725787ed185/download/pca_icb_snomed_2022_2023.csv": "2c210e2cf20ffa7c25cb7d9bca3d328c5bcd9bf5833ad064b397fe73a64764c5"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/015dfd47-1296-4ccb-80ac-3725787ed185/download/pca_icb_snomed_2022_2023.csv"
+   ],
+   "file_sha256": [
+    "2c210e2cf20ffa7c25cb7d9bca3d328c5bcd9bf5833ad064b397fe73a64764c5"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_ICB_SNOMED_2025|2025": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_ICB_SNOMED_2025",
+   "period": "2025",
+   "status": "ok",
+   "rows": 6130152,
+   "rows_in": 766269,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/f1122fb6-2938-4bda-9c16-a320b7738f04/download/pca_icb_snomed_2025.csv": "5db715eb37ee95c69c9f11bb01fa3c49b1b126959d07be775b57efb510914aec"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/f1122fb6-2938-4bda-9c16-a320b7738f04/download/pca_icb_snomed_2025.csv"
+   ],
+   "file_sha256": [
+    "5db715eb37ee95c69c9f11bb01fa3c49b1b126959d07be775b57efb510914aec"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2015_2016|2015": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2015_2016",
+   "period": "2015",
+   "status": "ok",
+   "rows": 6728224,
+   "rows_in": 841028,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/2473fd72-465b-411f-817b-dcf766421c83/download/pca_stp_snomed_2015_2016.csv": "1ee81eaaca8cda3eb880fe29d740772d2f02579b2ffae2c0dfe7910553261e3a"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/2473fd72-465b-411f-817b-dcf766421c83/download/pca_stp_snomed_2015_2016.csv"
+   ],
+   "file_sha256": [
+    "1ee81eaaca8cda3eb880fe29d740772d2f02579b2ffae2c0dfe7910553261e3a"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|rcrd|Treatment_combinations_All_geographies|latest": {
+   "source": "fad-bigfiles",
+   "area": "rcrd",
+   "dataset": "Treatment_combinations_All_geographies",
+   "period": "latest",
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
+   "source_urls": [
+    "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv"
+   ],
+   "file_sha256": [],
+   "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv"
+  },
+  "fad-bigfiles|statistical-collections-dental-england|dental_patients_seen_patient_location_201920_202627|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_patients_seen_patient_location_201920_202627",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 13496195,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_patient_location_201920_202627.zip": "4e095792ac59242f827b2e662f5faac2065ecc733f5a5276bb1ae77074fd8178"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_patient_location_201920_202627.zip"
+   ],
+   "file_sha256": [
+    "4e095792ac59242f827b2e662f5faac2065ecc733f5a5276bb1ae77074fd8178"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_cont_dental_clinical_201920_202425|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_cont_dental_clinical_201920_202425",
+   "period": "latest",
+   "status": "ok",
+   "rows": 4122888,
+   "rows_in": 4122888,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_cont_dental_clinical_201920_202425.zip": "31a3bca418b50abe0cd15cefcdde9f55466cf630bd371ac418a1937ac2697bce"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_cont_dental_clinical_201920_202425.zip"
+   ],
+   "file_sha256": [
+    "31a3bca418b50abe0cd15cefcdde9f55466cf630bd371ac418a1937ac2697bce"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_pat_dental_clinical_ward_201920_202425|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_pat_dental_clinical_ward_201920_202425",
+   "period": "latest",
+   "status": "ok",
+   "rows": 69932478,
+   "rows_in": 69932478,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_ward_201920_202425.zip": "a53f980bd8e2fb7acb2e31b8da356988c3b40638b471a0f43f80372d34493130"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_clinical_ward_201920_202425.zip"
+   ],
+   "file_sha256": [
+    "a53f980bd8e2fb7acb2e31b8da356988c3b40638b471a0f43f80372d34493130"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_patient_location_dental_clinical_treatment_201920_202526|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_patient_location_dental_clinical_treatment_201920_202526",
+   "period": "latest",
+   "status": "ok",
+   "rows": 5074356,
+   "rows_in": 5074356,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_clinical_treatment_201920_202526.zip": "ae32507a9807af0910d54bc6a7b458717881a46867b0b06bdcf202b433bfa135"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_clinical_treatment_201920_202526.zip"
+   ],
+   "file_sha256": [
+    "ae32507a9807af0910d54bc6a7b458717881a46867b0b06bdcf202b433bfa135"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_patient_location_dental_clinical_treatment_ward_201920_202526|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_patient_location_dental_clinical_treatment_ward_201920_202526",
+   "period": "latest",
+   "status": "ok",
+   "rows": 83052270,
+   "rows_in": 83052270,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_clinical_treatment_ward_201920_202526.zip": "af91e2f485fba2bcda983718c5478f4ca158f1b4dbd5b4b79267409c7cb8eae3"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_clinical_treatment_ward_201920_202526.zip"
+   ],
+   "file_sha256": [
+    "af91e2f485fba2bcda983718c5478f4ca158f1b4dbd5b4b79267409c7cb8eae3"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_central_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_central_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 3858607,
+   "rows_in": 96449,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/kpy/gla_2024_housing_led_central_msoa.xlsx": "d90c62ea8b88308f749f63326d2cc1d36d970c28cbcc73587b1b3098e547a833"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/kpy/gla_2024_housing_led_central_msoa.xlsx"
+   ],
+   "file_sha256": [
+    "d90c62ea8b88308f749f63326d2cc1d36d970c28cbcc73587b1b3098e547a833"
+   ],
+   "note": "Metadata: no header row found; contents: no numeric metric columns"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_core_variants_ward|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_core_variants_ward",
+   "period": "2024",
+   "status": "ok",
+   "rows": 353894708,
+   "rows_in": 8867538,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/jvh/gla_2024_housing_led_core_variants_ward.zip": "c0481959528956a66063a618f823dd012ac64746506c6f5d51e3f3ab1936f1f1"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/jvh/gla_2024_housing_led_core_variants_ward.zip"
+   ],
+   "file_sha256": [
+    "c0481959528956a66063a618f823dd012ac64746506c6f5d51e3f3ab1936f1f1"
+   ],
+   "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns"
+  },
+  "fad-bigfiles|dental-official-statistics|SDC_DENTAL_PATIENTS_SEEN_INDIVIDUAL_CONTRACTS_201920_202627|2019-20": {
+   "source": "fad-bigfiles",
+   "area": "dental-official-statistics",
+   "dataset": "SDC_DENTAL_PATIENTS_SEEN_INDIVIDUAL_CONTRACTS_201920_202627",
+   "period": "2019-20",
+   "status": "ok",
+   "rows": 23213093,
+   "rows_in": 13638185,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/10acba59-17ae-4d52-95f4-7b69909356b5/download/sdc_dental_patients_seen_individual_contracts_201920_202627.csv": "e440736d27a075ed41a5d1dd30dbddb126f2e323f2c7bf193d0f9cc8f33640ad"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/10acba59-17ae-4d52-95f4-7b69909356b5/download/sdc_dental_patients_seen_individual_contracts_201920_202627.csv"
+   ],
+   "file_sha256": [
+    "e440736d27a075ed41a5d1dd30dbddb126f2e323f2c7bf193d0f9cc8f33640ad"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2026-12-18-part5_7|2026-12-18": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-18-part5_7",
+   "period": "2026-12-18",
+   "status": "ok",
+   "rows": 7522121,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part5_7.zip": "3a642a7ad70f5af9a547d5af989a45d108701e037de13ad96378aa24a8d86803"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part5_7.zip"
+   ],
+   "file_sha256": [
+    "3a642a7ad70f5af9a547d5af989a45d108701e037de13ad96378aa24a8d86803"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|financial-accounting-and-reporting-nhs-providers-tac-data-publications|TAC-data-published-in-NHS-foundation-trust-accounts-for-2020-21|2020-21": {
+   "source": "fad-bigfiles",
+   "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+   "dataset": "TAC-data-published-in-NHS-foundation-trust-accounts-for-2020-21",
+   "period": "2020-21",
+   "status": "ok",
+   "rows": 1782778,
+   "rows_in": 891444,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2022/07/TAC-data-published-in-NHS-foundation-trust-accounts-for-2020-21.xlsx": "8351047b8b2249befa6f889e0c606fd9c3232dbe8104b44f6d625e8ceec2ed25"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2022/07/TAC-data-published-in-NHS-foundation-trust-accounts-for-2020-21.xlsx"
+   ],
+   "file_sha256": [
+    "8351047b8b2249befa6f889e0c606fd9c3232dbe8104b44f6d625e8ceec2ed25"
+   ],
+   "note": "Intro: no header row found; List of Providers: no numeric metric columns"
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|cc_open_tool|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "cc_open_tool",
+   "period": "latest",
+   "status": "ok",
+   "rows": 154,
+   "rows_in": 86,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6b181c5d140264bd7abc7f47/cc_open_tool.xlsx": "b29120b3c422fa317db158bd86467baf66762e0de67efca98cc524cb422757aa"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6b181c5d140264bd7abc7f47/cc_open_tool.xlsx"
+   ],
+   "file_sha256": [
+    "b29120b3c422fa317db158bd86467baf66762e0de67efca98cc524cb422757aa"
+   ],
+   "note": "Contents: no header row found; Notes: no numeric metric columns"
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|cc_plea_counts_2024Q3|2024 Q3": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "cc_plea_counts_2024Q3",
+   "period": "2024 Q3",
+   "status": "ok",
+   "rows": 22024076,
+   "rows_in": 5711847,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/67586010134b685863cfc95e/cc_plea_counts_2024Q3.zip": "3ce50da5ff541977088857f898ebd6ac7817e766b5cc7b41103c514d721a2c19"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/67586010134b685863cfc95e/cc_plea_counts_2024Q3.zip"
+   ],
+   "file_sha256": [
+    "3ce50da5ff541977088857f898ebd6ac7817e766b5cc7b41103c514d721a2c19"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|cc_waiting_hearing_tool|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "cc_waiting_hearing_tool",
+   "period": "latest",
+   "status": "ok",
+   "rows": 99,
+   "rows_in": 43,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6b23b972151adcdc01d0c9ce/cc_waiting_hearing_tool.xlsx": "c647774a067a08e3d7c251a64b4a8585b90f6b5568daa06d6ad49f5313c41ff8"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6b23b972151adcdc01d0c9ce/cc_waiting_hearing_tool.xlsx"
+   ],
+   "file_sha256": [
+    "c647774a067a08e3d7c251a64b4a8585b90f6b5568daa06d6ad49f5313c41ff8"
+   ],
+   "note": "Contents: no header row found; Notes: no numeric metric columns"
+  },
+  "fad-bigfiles|government-statistical-data-sets-immigration-system-statistics-data-tables|entry-clearance-visa-outcomes-datasets-sep-2026|2026-09": {
+   "source": "fad-bigfiles",
+   "area": "government-statistical-data-sets-immigration-system-statistics-data-tables",
+   "dataset": "entry-clearance-visa-outcomes-datasets-sep-2026",
+   "period": "2026-09",
+   "status": "ok",
+   "rows": 670379,
+   "rows_in": 670052,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx": "e43c612005bca999558b8f0b9eca069e7f9c316c77b50816b79171a81bd28004"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx"
+   ],
+   "file_sha256": [
+    "e43c612005bca999558b8f0b9eca069e7f9c316c77b50816b79171a81bd28004"
+   ],
+   "note": "Cover_Sheet: no header row found; Contents: no numeric metric columns; List_of_Fields: no numeric metric columns"
+  },
+  "fad-bigfiles|government-statistical-data-sets-journey-time-statistics-data-tables-jts|jts0501|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-statistical-data-sets-journey-time-statistics-data-tables-jts",
+   "dataset": "jts0501",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 164220,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/61efd12de90e070372b3aa4d/jts0501.ods": "553f764f1b16aa0416ede94deebb11be5bd3fb0c375ef6608a48bddb2eeca01c"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/61efd12de90e070372b3aa4d/jts0501.ods"
+   ],
+   "file_sha256": [
+    "553f764f1b16aa0416ede94deebb11be5bd3fb0c375ef6608a48bddb2eeca01c"
+   ],
+   "note": "Metadata: no numeric metric columns"
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_ICB_SNOMED_2024|2024": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_ICB_SNOMED_2024",
+   "period": "2024",
+   "status": "ok",
+   "rows": 6175264,
+   "rows_in": 771908,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/f0eb04b8-02ed-484b-9230-9a3073b3bfeb/download/pca_icb_snomed_2024.csv": "ece87cc737ad2a046394b606bfbf25bb367dbf732428baf8b6aa9e9009bf6581"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/f0eb04b8-02ed-484b-9230-9a3073b3bfeb/download/pca_icb_snomed_2024.csv"
+   ],
+   "file_sha256": [
+    "ece87cc737ad2a046394b606bfbf25bb367dbf732428baf8b6aa9e9009bf6581"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_ICB_SNOMED_2025_2026|2025": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_ICB_SNOMED_2025_2026",
+   "period": "2025",
+   "status": "ok",
+   "rows": 6095064,
+   "rows_in": 761883,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/72fa5515-4740-40fe-8ee7-5cbc390720a0/download/pca_icb_snomed_2025_2026.csv": "e2d8fd66e3bdaa220096d64215502183087ab7faffd59461829dfac972afa640"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/72fa5515-4740-40fe-8ee7-5cbc390720a0/download/pca_icb_snomed_2025_2026.csv"
+   ],
+   "file_sha256": [
+    "e2d8fd66e3bdaa220096d64215502183087ab7faffd59461829dfac972afa640"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2018_2019|2018": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2018_2019",
+   "period": "2018",
+   "status": "ok",
+   "rows": 6771807,
+   "rows_in": 846476,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/30a0d47d-17c9-421c-adbf-7917ca1b911c/download/pca_stp_snomed_2018_2019.csv": "b4f89795ab9c5cad667f6ab22b8fa122fa36c07f6f9d07ebbda3e77aae2aacac"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/30a0d47d-17c9-421c-adbf-7917ca1b911c/download/pca_stp_snomed_2018_2019.csv"
+   ],
+   "file_sha256": [
+    "b4f89795ab9c5cad667f6ab22b8fa122fa36c07f6f9d07ebbda3e77aae2aacac"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2020|2020": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2020",
+   "period": "2020",
+   "status": "ok",
+   "rows": 6145848,
+   "rows_in": 768231,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/23e8a5b3-da96-47bb-9153-354cf09b2f58/download/pca_stp_snomed_2020.csv": "77f5d276a13b340552b8ae50094ee28d4c72c148eb40669d73cb55b3351dfe34"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/23e8a5b3-da96-47bb-9153-354cf09b2f58/download/pca_stp_snomed_2020.csv"
+   ],
+   "file_sha256": [
+    "77f5d276a13b340552b8ae50094ee28d4c72c148eb40669d73cb55b3351dfe34"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|management_info_dental_imd_patients_seen_population_201920_202627|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "management_info_dental_imd_patients_seen_population_201920_202627",
+   "period": "latest",
+   "status": "ok",
+   "rows": 22542951,
+   "rows_in": 6082171,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/management_info_dental_imd_patients_seen_population_201920_202627.zip": "2b1dc9819fbdadd4a2df5ca02f109386ab39d25de449979a34b935603b4a72b3"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/management_info_dental_imd_patients_seen_population_201920_202627.zip"
+   ],
+   "file_sha256": [
+    "2b1dc9819fbdadd4a2df5ca02f109386ab39d25de449979a34b935603b4a72b3"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|2022_Identified_Capacity_15yr_high_fert_std|2022": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "2022_Identified_Capacity_15yr_high_fert_std",
+   "period": "2022",
+   "status": "ok",
+   "rows": 6326832,
+   "rows_in": 215736,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/71254da7-bd46-4b7c-998f-1ab6a0f63d4b/2022_Identified_Capacity_15yr_high_fert_std.xlsx": "c819ed0c4aa5dc70a598c8b4b4622d4c1d0c836ff8cd0b73c4f9da1820e2dc2f"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/71254da7-bd46-4b7c-998f-1ab6a0f63d4b/2022_Identified_Capacity_15yr_high_fert_std.xlsx"
+   ],
+   "file_sha256": [
+    "c819ed0c4aa5dc70a598c8b4b4622d4c1d0c836ff8cd0b73c4f9da1820e2dc2f"
+   ],
+   "note": "Metadata: no header row found"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_alternative_hma_variants_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_alternative_hma_variants_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 480941979,
+   "rows_in": 12049593,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/b7y/gla_2024_housing_led_alternative_hma_variants_msoa.zip": "eadafa8dbfdaee42af7047af9636a714a9a5e56054a5455bfed90b89da69fe25"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/b7y/gla_2024_housing_led_alternative_hma_variants_msoa.zip"
+   ],
+   "file_sha256": [
+    "eadafa8dbfdaee42af7047af9636a714a9a5e56054a5455bfed90b89da69fe25"
+   ],
+   "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_core_variants_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_core_variants_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 370125468,
+   "rows_in": 9272778,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/wph/gla_2024_housing_led_core_variants_msoa.zip": "0b6e88f157fa68e53bf93351dc479cf768b868a05d94d791bc50b19f2da68b0a"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/wph/gla_2024_housing_led_core_variants_msoa.zip"
+   ],
+   "file_sha256": [
+    "0b6e88f157fa68e53bf93351dc479cf768b868a05d94d791bc50b19f2da68b0a"
+   ],
+   "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_low_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_low_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 3858607,
+   "rows_in": 96449,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/8mv/gla_2024_housing_led_low_msoa.xlsx": "4d6827db09768d9c9e7f3945674e0f18a1c7a3867dc882751bdc60c6bae896ba"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/8mv/gla_2024_housing_led_low_msoa.xlsx"
+   ],
+   "file_sha256": [
+    "4d6827db09768d9c9e7f3945674e0f18a1c7a3867dc882751bdc60c6bae896ba"
+   ],
+   "note": "Metadata: no header row found; contents: no numeric metric columns"
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2026-12-18-part1_7|2026-12-18": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-18-part1_7",
+   "period": "2026-12-18",
+   "status": "ok",
+   "rows": 7519084,
+   "rows_in": 849998,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part1_7.zip": "43c9e8d4020ab2fdba936c9d12a0b2204a8e5d1fec10d233bae01e49092e88d5"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part1_7.zip"
+   ],
+   "file_sha256": [
+    "43c9e8d4020ab2fdba936c9d12a0b2204a8e5d1fec10d233bae01e49092e88d5"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|Transparency_files|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "Transparency_files",
+   "period": "latest",
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip"
+   ],
+   "file_sha256": [
+    "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5"
+   ],
+   "note": "NotImplementedError: That compression method is not supported"
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|Transparency_file|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "Transparency_file",
+   "period": "latest",
+   "status": "ok",
+   "rows": 24143692,
+   "rows_in": 4838464,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6825cd4cb2527e8de9b014cb/Transparency_file.zip": "c80e53124e39d3b608e5e35a4ce6d9a76ef7521624e0124c01c676d1b0924568"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6825cd4cb2527e8de9b014cb/Transparency_file.zip"
+   ],
+   "file_sha256": [
+    "c80e53124e39d3b608e5e35a4ce6d9a76ef7521624e0124c01c676d1b0924568"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|government-collections-criminal-court-statistics|time_mags_tool|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "dataset": "time_mags_tool",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 14,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6b18201a8265074ba5ae2584/time_mags_tool.xlsx": "bdadce66bda02d12db108020b476ebc2f7906c919e64a75cfaf6ea79cf4d696e"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6b18201a8265074ba5ae2584/time_mags_tool.xlsx"
+   ],
+   "file_sha256": [
+    "bdadce66bda02d12db108020b476ebc2f7906c919e64a75cfaf6ea79cf4d696e"
+   ],
+   "note": "Contents: no header row found; Notes: no numeric metric columns"
+  },
+  "fad-bigfiles|government-statistical-data-sets-journey-time-statistics-data-tables-jts|jts0505|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-statistical-data-sets-journey-time-statistics-data-tables-jts",
+   "dataset": "jts0505",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 164220,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6182b8838fa8f52986e61e74/jts0505.ods": "070fcd5fbc9b074ed0b7f24845fbd9d18a72917e3e585b2d814a9d478bc3003c"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6182b8838fa8f52986e61e74/jts0505.ods"
+   ],
+   "file_sha256": [
+    "070fcd5fbc9b074ed0b7f24845fbd9d18a72917e3e585b2d814a9d478bc3003c"
+   ],
+   "note": "Metadata: no numeric metric columns"
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2014|2014": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2014",
+   "period": "2014",
+   "status": "ok",
+   "rows": 6531016,
+   "rows_in": 816377,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/5c85fa7d-8edd-4e17-a4c1-dec05ec3ef83/download/pca_stp_snomed_2014.csv": "6f878bb6ba04bf3f45dab5083077bc6555e739941a29f005e381f2a1e4d945e5"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/5c85fa7d-8edd-4e17-a4c1-dec05ec3ef83/download/pca_stp_snomed_2014.csv"
+   ],
+   "file_sha256": [
+    "6f878bb6ba04bf3f45dab5083077bc6555e739941a29f005e381f2a1e4d945e5"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2016_2017|2016": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2016_2017",
+   "period": "2016",
+   "status": "ok",
+   "rows": 6858422,
+   "rows_in": 857303,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/82e7bc60-8a4a-434b-9720-a46135ca34a8/download/pca_stp_snomed_2016_2017.csv": "4ca2c2631930ee140faa5978d38d452b9af0c0e199f519420b9f852340c9471a"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/82e7bc60-8a4a-434b-9720-a46135ca34a8/download/pca_stp_snomed_2016_2017.csv"
+   ],
+   "file_sha256": [
+    "4ca2c2631930ee140faa5978d38d452b9af0c0e199f519420b9f852340c9471a"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2018|2018": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2018",
+   "period": "2018",
+   "status": "ok",
+   "rows": 6793775,
+   "rows_in": 849222,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/b61375e5-ff50-4619-9d3f-b0daf9e2ce3d/download/pca_stp_snomed_2018.csv": "aa1d70c1730ab54902d10bba583eaa7d008665d717c7724875ba53d1c2c0d56a"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/b61375e5-ff50-4619-9d3f-b0daf9e2ce3d/download/pca_stp_snomed_2018.csv"
+   ],
+   "file_sha256": [
+    "aa1d70c1730ab54902d10bba583eaa7d008665d717c7724875ba53d1c2c0d56a"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|dental_imd_patients_seen_patient_location_201920_202627|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_imd_patients_seen_patient_location_201920_202627",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 6082171,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_imd_patients_seen_patient_location_201920_202627.zip": "ec904b0449946f9b4973217bc97379981703238b4362873c3feaee93488cb48b"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_imd_patients_seen_patient_location_201920_202627.zip"
+   ],
+   "file_sha256": [
+    "ec904b0449946f9b4973217bc97379981703238b4362873c3feaee93488cb48b"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|statistical-collections-dental-england|dental_patients_seen_201920_202526|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_patients_seen_201920_202526",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 11770939,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_201920_202526.zip": "9042211557716844bef96f99422a3cd84b1884e7ee58e27f430076300be8140d"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patients_seen_201920_202526.zip"
+   ],
+   "file_sha256": [
+    "9042211557716844bef96f99422a3cd84b1884e7ee58e27f430076300be8140d"
+   ],
+   "note": "no numeric metric rows"
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_patient_activity_201920_202425|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_patient_activity_201920_202425",
+   "period": "latest",
+   "status": "ok",
+   "rows": 5199421,
+   "rows_in": 2599711,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_activity_201920_202425.zip": "093ddda168f604c437bdc4724dc89d78d116712f17e5b9ed34e0d62538ca84b2"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_activity_201920_202425.zip"
+   ],
+   "file_sha256": [
+    "093ddda168f604c437bdc4724dc89d78d116712f17e5b9ed34e0d62538ca84b2"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|Past%20Delivery%2010-year%20migration|2010": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "Past%20Delivery%2010-year%20migration",
+   "period": "2010",
+   "status": "ok",
+   "rows": 6369552,
+   "rows_in": 215736,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/57ff8539-c875-499f-86ed-c8399b2f8f4b/Past%20Delivery%2010-year%20migration.xlsx": "5989029b82804cde77c95d33c7e96f102da7732cb88268f916e303a3aa9345ac"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/57ff8539-c875-499f-86ed-c8399b2f8f4b/Past%20Delivery%2010-year%20migration.xlsx"
+   ],
+   "file_sha256": [
+    "5989029b82804cde77c95d33c7e96f102da7732cb88268f916e303a3aa9345ac"
+   ],
+   "note": "Metadata: no header row found"
+  },
+  "fad-bigfiles|dataset-housing-led-population-projections|gla_2024_housing_led_mortality_variants_msoa|2024": {
+   "source": "fad-bigfiles",
+   "area": "dataset-housing-led-population-projections",
+   "dataset": "gla_2024_housing_led_mortality_variants_msoa",
+   "period": "2024",
+   "status": "ok",
+   "rows": 423907621,
+   "rows_in": 12363704,
+   "files": {
+    "https://data.london.gov.uk/download/2zp76/d2x/gla_2024_housing_led_mortality_variants_msoa.zip": "4f902cf7ca74fac5c9e6769e38ca1e585e172dd89ce07350c18b9d3db38d300d"
+   },
+   "source_urls": [
+    "https://data.london.gov.uk/download/2zp76/d2x/gla_2024_housing_led_mortality_variants_msoa.zip"
+   ],
+   "file_sha256": [
+    "4f902cf7ca74fac5c9e6769e38ca1e585e172dd89ce07350c18b9d3db38d300d"
+   ],
+   "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns"
+  },
+  "fad-bigfiles|dental-official-statistics|SDC_GEO_DENTAL_IMD_PATIENTS_SEEN_PATIENT_LOCATION_201920_202627|2019-20": {
+   "source": "fad-bigfiles",
+   "area": "dental-official-statistics",
+   "dataset": "SDC_GEO_DENTAL_IMD_PATIENTS_SEEN_PATIENT_LOCATION_201920_202627",
+   "period": "2019-20",
+   "status": "ok",
+   "rows": 16963233,
+   "rows_in": 6082171,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6dbf06c4-95ee-4bdb-8c06-8b8be6eb568b/download/sdc_geo_dental_imd_patients_seen_patient_location_201920_202627.csv": "5e7f57327d08efe1a5149eb184234ae5e2da3a9145f3ee7d82ea8cc47da996ef"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/6dbf06c4-95ee-4bdb-8c06-8b8be6eb568b/download/sdc_geo_dental_imd_patients_seen_patient_location_201920_202627.csv"
+   ],
+   "file_sha256": [
+    "5e7f57327d08efe1a5149eb184234ae5e2da3a9145f3ee7d82ea8cc47da996ef"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|dental-official-statistics|SDC_GEO_DENTAL_PATIENTS_SEEN_PATIENT_LOCATION_201920_202627|2019-20": {
+   "source": "fad-bigfiles",
+   "area": "dental-official-statistics",
+   "dataset": "SDC_GEO_DENTAL_PATIENTS_SEEN_PATIENT_LOCATION_201920_202627",
+   "period": "2019-20",
+   "status": "ok",
+   "rows": 37014709,
+   "rows_in": 13496195,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/626c970d-5016-437f-b02b-311645eca03a/download/sdc_geo_dental_patients_seen_patient_location_201920_202627.csv": "4a13315aade1730ba71a17e641b7d1b31c378dcc756edfb09c85ecca3443d6c5"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/626c970d-5016-437f-b02b-311645eca03a/download/sdc_geo_dental_patients_seen_patient_location_201920_202627.csv"
+   ],
+   "file_sha256": [
+    "4a13315aade1730ba71a17e641b7d1b31c378dcc756edfb09c85ecca3443d6c5"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2026-12-18-part3_7|2026-12-18": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-18-part3_7",
+   "period": "2026-12-18",
+   "status": "ok",
+   "rows": 7511099,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part3_7.zip": "0c493872def40ebcf4ea70e316ab2166714f81e41a49ab224aee81f4337b70fd"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part3_7.zip"
+   ],
+   "file_sha256": [
+    "0c493872def40ebcf4ea70e316ab2166714f81e41a49ab224aee81f4337b70fd"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2026-12-18-part7_7|2026-12-18": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-18-part7_7",
+   "period": "2026-12-18",
+   "status": "ok",
+   "rows": 5250748,
+   "rows_in": 593361,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part7_7.zip": "04553d5856c71aa7028a47f51ee48b10e4b36cc3dd5d79eba94621dfabb1f1a1"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-18-part7_7.zip"
+   ],
+   "file_sha256": [
+    "04553d5856c71aa7028a47f51ee48b10e4b36cc3dd5d79eba94621dfabb1f1a1"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|financial-accounting-and-reporting-nhs-providers-tac-data-publications|TAC-data-published-in-NHS-foundation-trusts-accounts-for-2024-25|2024-25": {
+   "source": "fad-bigfiles",
+   "area": "financial-accounting-and-reporting-nhs-providers-tac-data-publications",
+   "dataset": "TAC-data-published-in-NHS-foundation-trusts-accounts-for-2024-25",
+   "period": "2024-25",
+   "status": "ok",
+   "rows": 1991703,
+   "rows_in": 995909,
+   "files": {
+    "https://www.england.nhs.uk/wp-content/uploads/2026/04/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2024-25.xlsx": "b733c8444203b75954adb5635245cf2ee844ea3d63564811d6870586cf88962b"
+   },
+   "source_urls": [
+    "https://www.england.nhs.uk/wp-content/uploads/2026/04/TAC-data-published-in-NHS-foundation-trusts-accounts-for-2024-25.xlsx"
+   ],
+   "file_sha256": [
+    "b733c8444203b75954adb5635245cf2ee844ea3d63564811d6870586cf88962b"
+   ],
+   "note": "Intro: no header row found; List of providers: no numeric metric columns"
+  },
+  "fad-bigfiles|government-statistical-data-sets-journey-time-statistics-data-tables-jts|jts0504|latest": {
+   "source": "fad-bigfiles",
+   "area": "government-statistical-data-sets-journey-time-statistics-data-tables-jts",
+   "dataset": "jts0504",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 164220,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/6182b80a8fa8f529777ffda7/jts0504.ods": "9f82d89c3b9bf8b9291533f21fc9cd9f0ec4d91e5c17325fe78d40950a70d812"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/6182b80a8fa8f529777ffda7/jts0504.ods"
+   ],
+   "file_sha256": [
+    "9f82d89c3b9bf8b9291533f21fc9cd9f0ec4d91e5c17325fe78d40950a70d812"
+   ],
+   "note": "Metadata: no numeric metric columns"
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_ICB_SNOMED_2023_2024|2023": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_ICB_SNOMED_2023_2024",
+   "period": "2023",
+   "status": "ok",
+   "rows": 6119944,
+   "rows_in": 764993,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/d899fe97-32fd-44c6-b059-6b067cf22924/download/pca_icb_snomed_2023_2024.csv": "4f0c4754cc7d0bce91744e95345d9377250bfd4c47a91c37ceb9a5ae423f3c1e"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/d899fe97-32fd-44c6-b059-6b067cf22924/download/pca_icb_snomed_2023_2024.csv"
+   ],
+   "file_sha256": [
+    "4f0c4754cc7d0bce91744e95345d9377250bfd4c47a91c37ceb9a5ae423f3c1e"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2019|2019": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2019",
+   "period": "2019",
+   "status": "ok",
+   "rows": 6422840,
+   "rows_in": 802855,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/5dcd7321-8258-4668-82de-23ced7f6bbbc/download/pca_stp_snomed_2019.csv": "311d12de2b5cc998ac9db6c3bb6d87e3817bc2d1ef1ba2f7ef2068fd86cb0710"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/5dcd7321-8258-4668-82de-23ced7f6bbbc/download/pca_stp_snomed_2019.csv"
+   ],
+   "file_sha256": [
+    "311d12de2b5cc998ac9db6c3bb6d87e3817bc2d1ef1ba2f7ef2068fd86cb0710"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|prescription-cost-analysis-pca-annual-statistics|PCA_STP_SNOMED_2021_2022B|2021": {
+   "source": "fad-bigfiles",
+   "area": "prescription-cost-analysis-pca-annual-statistics",
+   "dataset": "PCA_STP_SNOMED_2021_2022B",
+   "period": "2021",
+   "status": "ok",
+   "rows": 6080088,
+   "rows_in": 760011,
+   "files": {
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/c0861d07-b0c7-440b-9657-e25b2a9fb769/download/pca_stp_snomed_2021_2022.csv": "25885fa65d6d4ebc5078673779ec8aa0716026fe387f16166e5646f2b4c0c9d1"
+   },
+   "source_urls": [
+    "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/c0861d07-b0c7-440b-9657-e25b2a9fb769/download/pca_stp_snomed_2021_2022.csv"
+   ],
+   "file_sha256": [
+    "25885fa65d6d4ebc5078673779ec8aa0716026fe387f16166e5646f2b4c0c9d1"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|resources-spend-over-25k|Over-25k-Payments-December-24|2024-12": {
+   "source": "fad-bigfiles",
+   "area": "resources-spend-over-25k",
+   "dataset": "Over-25k-Payments-December-24",
+   "period": "2024-12",
+   "status": "ok",
+   "rows": 189,
+   "rows_in": 63,
+   "files": {
+    "https://www.nlg.nhs.uk/wp-content/uploads/2021/10/Over-25k-Payments-December-24.xlsx": "de603935ac85992fd2f596106a471a095e04422afb6d1496e7df01b05c10b479"
+   },
+   "source_urls": [
+    "https://www.nlg.nhs.uk/wp-content/uploads/2021/10/Over-25k-Payments-December-24.xlsx"
+   ],
+   "file_sha256": [
+    "de603935ac85992fd2f596106a471a095e04422afb6d1496e7df01b05c10b479"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|results-interactive-results|2025_Local_breakdowns_2of2_v1|2025": {
+   "source": "fad-bigfiles",
+   "area": "results-interactive-results",
+   "dataset": "2025_Local_breakdowns_2of2_v1",
+   "period": "2025",
+   "status": "ok",
+   "rows": 14530714,
+   "rows_in": 7265357,
+   "files": {
+    "https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_2of2_v1.zip": "ec452743ddac3d0f19e0b2a0ad9f22bab4cea477112f199016985f942a7c429e"
+   },
+   "source_urls": [
+    "https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_2of2_v1.zip"
+   ],
+   "file_sha256": [
+    "ec452743ddac3d0f19e0b2a0ad9f22bab4cea477112f199016985f942a7c429e"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|dental_individual_contract_activity_201920_202526|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_individual_contract_activity_201920_202526",
+   "period": "latest",
+   "status": "ok",
+   "rows": 5185352,
+   "rows_in": 2592676,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_individual_contract_activity_201920_202526.zip": "ad2c81e2ec6c3d3643889d9c0b02cf3602a3348106cd47fe1550450aa0132534"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_individual_contract_activity_201920_202526.zip"
+   ],
+   "file_sha256": [
+    "ad2c81e2ec6c3d3643889d9c0b02cf3602a3348106cd47fe1550450aa0132534"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|statistical-collections-dental-england|geo_patient_location_dental_activity_201920_202526|latest": {
+   "source": "fad-bigfiles",
+   "area": "statistical-collections-dental-england",
+   "dataset": "geo_patient_location_dental_activity_201920_202526",
+   "period": "latest",
+   "status": "ok",
+   "rows": 6181324,
+   "rows_in": 3090662,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_activity_201920_202526.zip": "470b30f5098e9c17c8a45e45d2e87f5a0fe068da3fe4abf6d8b982412d307ddc"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_location_dental_activity_201920_202526.zip"
+   ],
+   "file_sha256": [
+    "470b30f5098e9c17c8a45e45d2e87f5a0fe068da3fe4abf6d8b982412d307ddc"
    ],
    "note": ""
   }

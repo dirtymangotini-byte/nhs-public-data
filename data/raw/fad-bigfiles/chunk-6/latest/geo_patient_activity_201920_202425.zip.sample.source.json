@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_patient_activity_201920_202425.zip",
+  "fetched_at": "2026-12-19T00:53:19Z",
+  "sha256": "093ddda168f604c437bdc4724dc89d78d116712f17e5b9ed34e0d62538ca84b2",
+  "bytes": 25352115,
+  "published_sha256": "5684d6da2c83a183e39895c8b0ad523e831d3f69ae3ee54ca9d5b5b3b556b611",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 25352115 bytes and stays in the run cache"
+}

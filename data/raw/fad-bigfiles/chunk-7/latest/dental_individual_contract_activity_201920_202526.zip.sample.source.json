@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_individual_contract_activity_201920_202526.zip",
+  "fetched_at": "2026-12-19T00:27:13Z",
+  "sha256": "ad2c81e2ec6c3d3643889d9c0b02cf3602a3348106cd47fe1550450aa0132534",
+  "bytes": 24899312,
+  "published_sha256": "f6682074fce75e5dc0207128b161fe91fad2f1b69ff409ecf3c2184767983099",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 24899312 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "government-collections-criminal-court-statistics",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/6b181fe72272dd0224bc7f58/timeliness_tool_Crown_Court.xlsx",
+  "fetched_at": "2026-12-19T00:02:09Z",
+  "sha256": "f3ecbff7dcc1e436a855fff2ae0f872c5f5d02c03b9a212d4943e39a1455a798",
+  "bytes": 156216587,
+  "published_sha256": "56f5961fffb8cdd9eacf71246fab730093b62b257785e7c6be344173861d7fdf",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 156216587 bytes and stays in the run cache"
+}

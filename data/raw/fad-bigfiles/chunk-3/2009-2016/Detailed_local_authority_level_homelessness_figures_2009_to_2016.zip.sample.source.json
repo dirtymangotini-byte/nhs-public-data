@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "government-collections-homelessness-statistics",
+  "period": "2009-2016",
+  "url": "https://assets.publishing.service.gov.uk/media/5ab27eb340f0b65bb5842872/Detailed_local_authority_level_homelessness_figures_2009_to_2016.zip",
+  "fetched_at": "2026-12-19T00:57:05Z",
+  "sha256": "dd29bc5620c5da214f75356f6e34ff56257ce377864fa6f53b2e04c8104bc24d",
+  "bytes": 25821848,
+  "published_sha256": "58a667aa9b61f3177df3a88396f0979bd6a8ab107e1cec967133ca18d05ddaaf",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 25821848 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "prescription-cost-analysis-pca-annual-statistics",
+  "period": "2014",
+  "url": "https://opendata.nhsbsa.net/dataset/52423b6a-9605-4620-a425-2d4f9c323873/resource/5c85fa7d-8edd-4e17-a4c1-dec05ec3ef83/download/pca_stp_snomed_2014.csv",
+  "fetched_at": "2026-12-19T00:33:18Z",
+  "sha256": "6f878bb6ba04bf3f45dab5083077bc6555e739941a29f005e381f2a1e4d945e5",
+  "bytes": 342445195,
+  "published_sha256": "a63120853bad9812996436149cb68bd044062a810757dbba1b4d35724765cfab",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 342445195 bytes and stays in the run cache"
+}

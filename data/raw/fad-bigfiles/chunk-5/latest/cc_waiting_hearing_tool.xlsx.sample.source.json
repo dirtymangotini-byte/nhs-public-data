@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "government-collections-criminal-court-statistics",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/6b23b972151adcdc01d0c9ce/cc_waiting_hearing_tool.xlsx",
+  "fetched_at": "2026-12-19T00:05:03Z",
+  "sha256": "c647774a067a08e3d7c251a64b4a8585b90f6b5568daa06d6ad49f5313c41ff8",
+  "bytes": 48592376,
+  "published_sha256": "85c3f8ebb133b883be0e5e3f40ab4ba58c30038b4982b15d3e341737a43951f3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 48592376 bytes and stays in the run cache"
+}

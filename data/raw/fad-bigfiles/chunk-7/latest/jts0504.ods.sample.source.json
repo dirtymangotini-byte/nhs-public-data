@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "government-statistical-data-sets-journey-time-statistics-data-tables-jts",
+  "period": "latest",
+  "url": "https://assets.publishing.service.gov.uk/media/6182b80a8fa8f529777ffda7/jts0504.ods",
+  "fetched_at": "2026-12-19T00:21:58Z",
+  "sha256": "9f82d89c3b9bf8b9291533f21fc9cd9f0ec4d91e5c17325fe78d40950a70d812",
+  "bytes": 33953821,
+  "published_sha256": "1e997b85d0f44c759c5c1b553c6c0f505987c0fb3aa9d18b9f0938fd74a55b3c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 33953821 bytes and stays in the run cache"
+}

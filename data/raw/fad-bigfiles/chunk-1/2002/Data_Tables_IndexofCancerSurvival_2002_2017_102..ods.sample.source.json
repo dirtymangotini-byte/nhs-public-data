@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "government-collections-cancer-survival-for-england",
+  "period": "2002",
+  "url": "https://assets.publishing.service.gov.uk/media/5ddf7cd2e5274a65d7a614cc/Data_Tables_IndexofCancerSurvival_2002_2017_102..ods",
+  "fetched_at": "2026-12-18T23:18:59Z",
+  "sha256": "4cc9ca1616c7dbb1f6418a606c0d50ef0db71342699dfad8192f7be21f063b23",
+  "bytes": 22290353,
+  "published_sha256": "33aa665fdd37100285bb7aa2ef8d2be4147735d62d386feaaf634c5ea05b4db1",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 22290353 bytes and stays in the run cache"
+}

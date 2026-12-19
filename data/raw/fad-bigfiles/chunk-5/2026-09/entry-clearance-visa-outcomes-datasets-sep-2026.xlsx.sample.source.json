@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "government-statistical-data-sets-immigration-system-statistics-data-tables",
+  "period": "2026-09",
+  "url": "https://assets.publishing.service.gov.uk/media/6afd7db5df17de35d3a44e5f/entry-clearance-visa-outcomes-datasets-sep-2026.xlsx",
+  "fetched_at": "2026-12-19T00:05:58Z",
+  "sha256": "e43c612005bca999558b8f0b9eca069e7f9c316c77b50816b79171a81bd28004",
+  "bytes": 33477183,
+  "published_sha256": "6d1c1d08431533cba64e7dd9a45c39fa5d47e804ee794bf4c5ba8d82499794f5",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 33477183 bytes and stays in the run cache"
+}

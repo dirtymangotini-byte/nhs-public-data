@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "government-collections-criminal-court-statistics",
+  "period": "2024 Q3",
+  "url": "https://assets.publishing.service.gov.uk/media/67586010134b685863cfc95e/cc_plea_counts_2024Q3.zip",
+  "fetched_at": "2026-12-18T23:46:36Z",
+  "sha256": "3ce50da5ff541977088857f898ebd6ac7817e766b5cc7b41103c514d721a2c19",
+  "bytes": 77036754,
+  "published_sha256": "7f149e918ccf70cc5f1f03076a9e8ad6bd61cbc3ff887faacf1783947b371bd4",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 77036754 bytes and stays in the run cache"
+}

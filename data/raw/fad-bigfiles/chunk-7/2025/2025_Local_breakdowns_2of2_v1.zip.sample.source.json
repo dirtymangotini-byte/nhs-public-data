@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "results-interactive-results",
+  "period": "2025",
+  "url": "https://cms.nhsstaffsurveys.com/app/uploads/2026/03/2025_Local_breakdowns_2of2_v1.zip",
+  "fetched_at": "2026-12-19T00:09:30Z",
+  "sha256": "ec452743ddac3d0f19e0b2a0ad9f22bab4cea477112f199016985f942a7c429e",
+  "bytes": 86071686,
+  "published_sha256": "a6da43eb8a9d329f1044079001aaa6ba3ceed731fd76e4eb4a83834f9416ab34",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 86071686 bytes and stays in the run cache"
+}

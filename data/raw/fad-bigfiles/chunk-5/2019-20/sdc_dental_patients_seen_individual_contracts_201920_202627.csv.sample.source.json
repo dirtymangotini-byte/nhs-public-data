@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dental-official-statistics",
+  "period": "2019-20",
+  "url": "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/10acba59-17ae-4d52-95f4-7b69909356b5/download/sdc_dental_patients_seen_individual_contracts_201920_202627.csv",
+  "fetched_at": "2026-12-18T22:29:46Z",
+  "sha256": "e440736d27a075ed41a5d1dd30dbddb126f2e323f2c7bf193d0f9cc8f33640ad",
+  "bytes": 1030814431,
+  "published_sha256": "3d01766bebb66f1b1d4f8ac9143ee7da8909841a3fd874460bb0e94ac01a70b8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1030814431 bytes and stays in the run cache"
+}

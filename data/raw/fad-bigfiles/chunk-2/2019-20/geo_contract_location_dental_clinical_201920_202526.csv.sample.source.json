@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "dental-official-statistics",
+  "period": "2019-20",
+  "url": "https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/85e6339e-0a83-47b1-8f60-7c64a74b014e/download/geo_contract_location_dental_clinical_201920_202526.csv",
+  "fetched_at": "2026-12-18T23:55:14Z",
+  "sha256": "1031df8826ece04c8dd5ca331da564b8daf1b4486ea286fd77e67deb94afc964",
+  "bytes": 502665580,
+  "published_sha256": "b11160e17a4c27e69b6a39ecb362feacf3322eba1c532e3cdabe91e35cfc8a0d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 502665580 bytes and stays in the run cache"
+}
