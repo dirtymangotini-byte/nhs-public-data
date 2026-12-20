@@ -3,7 +3,7 @@
  "provider": "github_releases",
  "repository": "dirtymangotini-byte/nhs-public-data",
  "download_command": "python -m nhs_public_data.fetch_bigfiles --out-dir data",
- "updated_at": "2026-12-19T18:06:40Z",
+ "updated_at": "2026-12-20T18:15:55Z",
  "policy": {
   "tidy_archive_max_bytes": 1500000000,
   "raw_part_max_bytes": 1800000000,
@@ -311,26 +311,16 @@
   {
    "name": "tidy-fad-bigfiles--en-output-html-000.tar",
    "kind": "tidy_archive",
-   "release_tag": "bigfiles-2026-12-19",
+   "release_tag": "bigfiles-50659793801",
    "repository": "dirtymangotini-byte/nhs-public-data",
-   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-   "size": 143308800,
-   "sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-   "members_count": 207,
-   "bytes": 143139593,
-   "rows": 100684128,
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+   "size": 18462720,
+   "sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+   "members_count": 26,
+   "bytes": 18438486,
+   "rows": 12788873,
    "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "datasets": [
-    "BasicCompanyData-2026-12-18-part1_7",
-    "BasicCompanyData-2026-12-18-part2_7",
-    "BasicCompanyData-2026-12-18-part3_7",
-    "BasicCompanyData-2026-12-18-part4_7",
-    "BasicCompanyData-2026-12-18-part5_7",
-    "BasicCompanyData-2026-12-18-part6_7",
-    "BasicCompanyData-2026-12-18-part7_7",
-    "BasicCompanyDataAsOneFile-2026-12-18"
-   ]
+   "area": "en-output-html"
   },
   {
    "name": "tidy-fad-bigfiles--financial-accounting-and-reporting-nhs-providers-tac-data-publications-000.tar",
@@ -2494,6 +2484,134 @@
    "filename": "Over-25k-Payments-December-24.xlsx",
    "original_sha256": "de603935ac85992fd2f596106a471a095e04422afb6d1496e7df01b05c10b479",
    "original_bytes": 22805151
+  },
+  {
+   "name": "raw-9dde9b58e5f91cf4a9135777-part-000",
+   "kind": "raw_original_part",
+   "release_tag": "bigfiles-50659793801",
+   "repository": "dirtymangotini-byte/nhs-public-data",
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-9dde9b58e5f91cf4a9135777-part-000",
+   "size": 493072681,
+   "sha256": "9dde9b58e5f91cf4a9135777450f4b0ff4a63c728a6fa2301f179b752d57c132",
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-20",
+   "filename": "BasicCompanyDataAsOneFile-2026-12-20.zip",
+   "original_sha256": "9dde9b58e5f91cf4a9135777450f4b0ff4a63c728a6fa2301f179b752d57c132",
+   "original_bytes": 493072681
+  },
+  {
+   "name": "raw-b4c8ad045b99ac756b85523b-part-000",
+   "kind": "raw_original_part",
+   "release_tag": "bigfiles-50659793801",
+   "repository": "dirtymangotini-byte/nhs-public-data",
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-b4c8ad045b99ac756b85523b-part-000",
+   "size": 73764151,
+   "sha256": "b4c8ad045b99ac756b85523b4549dabcfb0dee38c057ba1d6d9dfa7884a88ca3",
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part4_7",
+   "filename": "BasicCompanyData-2026-12-20-part4_7.zip",
+   "original_sha256": "b4c8ad045b99ac756b85523b4549dabcfb0dee38c057ba1d6d9dfa7884a88ca3",
+   "original_bytes": 73764151
+  },
+  {
+   "name": "raw-49e89b0bbde0a56ec9ffa6e7-part-000",
+   "kind": "raw_original_part",
+   "release_tag": "bigfiles-50659793801",
+   "repository": "dirtymangotini-byte/nhs-public-data",
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-49e89b0bbde0a56ec9ffa6e7-part-000",
+   "size": 73732551,
+   "sha256": "49e89b0bbde0a56ec9ffa6e7ee9530594d6ee395c3d8c9c8cbf6cdc0337c83ac",
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part2_7",
+   "filename": "BasicCompanyData-2026-12-20-part2_7.zip",
+   "original_sha256": "49e89b0bbde0a56ec9ffa6e7ee9530594d6ee395c3d8c9c8cbf6cdc0337c83ac",
+   "original_bytes": 73732551
+  },
+  {
+   "name": "raw-d6b270bfd1390a19e3859305-part-000",
+   "kind": "raw_original_part",
+   "release_tag": "bigfiles-50659793801",
+   "repository": "dirtymangotini-byte/nhs-public-data",
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-d6b270bfd1390a19e3859305-part-000",
+   "size": 73605311,
+   "sha256": "d6b270bfd1390a19e3859305372de789dc539a0e03f43cdb2a1c7b387988316b",
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part3_7",
+   "filename": "BasicCompanyData-2026-12-20-part3_7.zip",
+   "original_sha256": "d6b270bfd1390a19e3859305372de789dc539a0e03f43cdb2a1c7b387988316b",
+   "original_bytes": 73605311
+  },
+  {
+   "name": "raw-258444e186b8e0cfb01f1601-part-000",
+   "kind": "raw_original_part",
+   "release_tag": "bigfiles-50659793801",
+   "repository": "dirtymangotini-byte/nhs-public-data",
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-258444e186b8e0cfb01f1601-part-000",
+   "size": 73583472,
+   "sha256": "258444e186b8e0cfb01f1601c8356ddf210e149846c1208aace1334de50cdc40",
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part6_7",
+   "filename": "BasicCompanyData-2026-12-20-part6_7.zip",
+   "original_sha256": "258444e186b8e0cfb01f1601c8356ddf210e149846c1208aace1334de50cdc40",
+   "original_bytes": 73583472
+  },
+  {
+   "name": "raw-4ab567dee7c0c596bf5a23e7-part-000",
+   "kind": "raw_original_part",
+   "release_tag": "bigfiles-50659793801",
+   "repository": "dirtymangotini-byte/nhs-public-data",
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-4ab567dee7c0c596bf5a23e7-part-000",
+   "size": 73501389,
+   "sha256": "4ab567dee7c0c596bf5a23e7f79b72f1795fc893a60aff9c3a2154971d0cc966",
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part5_7",
+   "filename": "BasicCompanyData-2026-12-20-part5_7.zip",
+   "original_sha256": "4ab567dee7c0c596bf5a23e7f79b72f1795fc893a60aff9c3a2154971d0cc966",
+   "original_bytes": 73501389
+  },
+  {
+   "name": "raw-d382023667605abff00bed8c-part-000",
+   "kind": "raw_original_part",
+   "release_tag": "bigfiles-50659793801",
+   "repository": "dirtymangotini-byte/nhs-public-data",
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-d382023667605abff00bed8c-part-000",
+   "size": 73148915,
+   "sha256": "d382023667605abff00bed8ca9546e94b1c63cb2e6c1b651446e1fdab10978e7",
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part1_7",
+   "filename": "BasicCompanyData-2026-12-20-part1_7.zip",
+   "original_sha256": "d382023667605abff00bed8ca9546e94b1c63cb2e6c1b651446e1fdab10978e7",
+   "original_bytes": 73148915
+  },
+  {
+   "name": "raw-e3a13a519428b8b2cc828df2-part-000",
+   "kind": "raw_original_part",
+   "release_tag": "bigfiles-50659793801",
+   "repository": "dirtymangotini-byte/nhs-public-data",
+   "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-e3a13a519428b8b2cc828df2-part-000",
+   "size": 51748038,
+   "sha256": "e3a13a519428b8b2cc828df22ce586d4c18c654df210be310c6d3508f964219c",
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part7_7",
+   "filename": "BasicCompanyData-2026-12-20-part7_7.zip",
+   "original_sha256": "e3a13a519428b8b2cc828df22ce586d4c18c654df210be310c6d3508f964219c",
+   "original_bytes": 51748038
   }
  ],
  "dataset_files": [
@@ -139518,17 +139636,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 688593,
-   "sha256": "c4a343fcd86a0d2103af5e939226c832cb1fc133d92d3884547fb8423cd62b76",
+   "bytes": 703701,
+   "sha256": "06e99109b6016cde588dbad7bc6c3176cd6709a5c4f86bf5d70960b2032ca1d7",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-000.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -139644,17 +139762,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 673948,
-   "sha256": "b156f30db02677787c23a5fe2f281b13304ea460315b39934081ab4c9778ea33",
+   "bytes": 668098,
+   "sha256": "cb55d40057c7c91b6ce9cc76f17935712704eea0665980955215e0abdc82904f",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-001.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -139770,17 +139888,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 688050,
-   "sha256": "f1b0719c914e5162a2e061f11bb6274cffc40e073a071f179ae2d9d97eec1344",
+   "bytes": 712579,
+   "sha256": "7380d67ea1b5ab2fb539e489213f70d731b13630b8087eaa815a31be6244f5ca",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-002.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -139896,17 +140014,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 682521,
-   "sha256": "4e09e886375b1949ef7d0ed3c2557d6a841731fdf3494e3cdbdba4eb3f049cbb",
+   "bytes": 737135,
+   "sha256": "6af20c8add8c4961030f7e2b5f8b12b0a62c89317cc893b57504ce34dc00c64b",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-003.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -140022,17 +140140,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 716915,
-   "sha256": "be1bf2d90c131994c74633bc1dd06ca018adadf127f60899a867dad3c18ff79d",
+   "bytes": 701686,
+   "sha256": "76c5a85a1afe1e693d92cb12227e37609631a6e580bbed684b0951bd7503ec1b",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-004.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -140148,17 +140266,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 693916,
-   "sha256": "104623c184b81651d46e1835f5aa34ac78dc8bbf96fef213642929127b25f3c5",
+   "bytes": 717779,
+   "sha256": "bea96d1d072cab3615c60cc3db7d90d842b8ed28bb66b6d67c2ef84eafa8da47",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-005.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -140274,17 +140392,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 723058,
-   "sha256": "4614dd3609f407015ceadc457d495d5dcd896eba7858dfe8711f9205e30f4e9b",
+   "bytes": 704655,
+   "sha256": "4d91577edc0e85038b889f4649d6cdaccb7acbeb330fc71ef510745af73aa382",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-006.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -140400,17 +140518,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 729285,
-   "sha256": "b029a90e20a28afabd0e64293de2a8c63bdba1e0c78050dc8e901b565a5391ff",
+   "bytes": 727416,
+   "sha256": "4b51e35093ccd42384a0b078fc92f7e0214d7ce1327b2cbfcc44b9154b18518f",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-007.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -140526,17 +140644,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 726165,
-   "sha256": "4b42dfa89d82a5c7b7e46b22c7902443e30198f6d946124a409546ec26826957",
+   "bytes": 716433,
+   "sha256": "5c30c7c9ba0d75b607dd5fd7fafdc9e772be21814e4ac593fed744d272316256",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-008.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -140652,17 +140770,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 696953,
-   "sha256": "db005db9ca9ce8f4777f8141b862c6b48af97984c05c3779afe690d68e099d86",
+   "bytes": 712010,
+   "sha256": "031d9e36c3202ec24109c08e8a96cf17cc943f4336233440070a059a5f472fe6",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-009.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -140778,17 +140896,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 699359,
-   "sha256": "26e7fefe69db5b805b30ad5e4d897a5eeb8dc45b76c3daa44e2d0fe33fd4d59a",
+   "bytes": 720056,
+   "sha256": "9ea7ea5294cbbda33057cac5300dc5b7915c808320acebdbbd1235f2b089b1c0",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-010.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -140904,17 +141022,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 714735,
-   "sha256": "1b61c6b2ef6ca425acca9dadf3d2c36777d913b7a7890ea022f1cd404530fffa",
+   "bytes": 726095,
+   "sha256": "175a41d42ea91b252d79e95d2eecd704d31f183f5e3823244ab5566bfec1621d",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-011.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141030,17 +141148,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 702693,
-   "sha256": "3cbc104bdcc342ef4a0b69717fe8d1c30ebd68cf303eab45d927dec3158a6905",
+   "bytes": 727533,
+   "sha256": "007ad1cd6c11165fbe946230f9bf1d63522329a7d41715fdf263e0709f043621",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-012.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141156,17 +141274,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 718572,
-   "sha256": "19faebd3325754b6ff4b172a453e674ec1fbb294f3b56dc15270b2022f67fa24",
+   "bytes": 725129,
+   "sha256": "4442990b36468843ead8c75c1c2070f4ef4e6da78e1a817e02d0d08ec14b1168",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-013.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141282,17 +141400,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 698736,
-   "sha256": "c11ad721c28572e2f59749e9bbf6232aa9a47f6c8876e5ba6947187e869da8c2",
+   "bytes": 740666,
+   "sha256": "237fadb682dda404b8699822733fa004b7ab50fb345863143091167d62fe289f",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-014.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141407,18 +141525,18 @@
    "path": "data/tidy/source=fad-bigfiles/area=en-output-html/part-015.parquet",
    "source": "fad-bigfiles",
    "area": "en-output-html",
-   "rows": 24246,
-   "bytes": 37299,
-   "sha256": "673c0e13f03f56454d6ea96c6390e5e545909b5f010cc509343c629ac13c0c10",
+   "rows": 500000,
+   "bytes": 735732,
+   "sha256": "95065d4c46919681946142361014f48618dee34b8dce4273aa4b2ae0d15ef604",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-015.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141444,17 +141562,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 734093,
-   "sha256": "d1e7f5ec757afe76e68781a8b6944f545d580442f555cec92b28c3566db85d0a",
+   "bytes": 708798,
+   "sha256": "c91e884c4a827458accf9255ca323ac429d63c28ce62b1defae37e80ccb61dfc",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-016.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141480,17 +141598,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 736180,
-   "sha256": "82a14cfa44e8da9dbb66315d2156f9cc851864c0d5ce8129055e4ef247563576",
+   "bytes": 738266,
+   "sha256": "19e2b67184a6e857a15114530bffe2cc53e86de898bb0938af87b262840ebda8",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-017.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141516,17 +141634,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 726771,
-   "sha256": "9098a24605596013cf6ced551c805bbdb0446f9047bbccea620ae4371e38f801",
+   "bytes": 728221,
+   "sha256": "4f91b70dea85d67df64a00e6591c474ba32eda8413b66e13f288e10af2d92c6f",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-018.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141552,17 +141670,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 728532,
-   "sha256": "b1fb3ef2dfe3fc1f670c2381b5ff374a1270750633b1b9e639ef687a0a5f775b",
+   "bytes": 725885,
+   "sha256": "5a56844254c6c16ea9ea40f9d3734124d8a8ec29c8fce9ca5e99e241e5991524",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-019.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141588,17 +141706,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 732839,
-   "sha256": "d952aee63806ebab65a341a12f52e924aae0b6047ab833d9e7799cf6cdc8d138",
+   "bytes": 731504,
+   "sha256": "3447682040cb5058c4d68063be3a19d1fcdefd78c1cb697215be173ea17e863e",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-020.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141624,17 +141742,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 744914,
-   "sha256": "9aa35d3dc32135e0fe164b35d8bc44557fe8e93173fd674b1f9a6703f197ca8d",
+   "bytes": 734875,
+   "sha256": "488f5d49a38848e5436f711cb50b0b4bb5902147925e44df71197452afb07aac",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-021.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141660,17 +141778,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 726521,
-   "sha256": "15283319a25080d6dc1cc9a5144a3badb93b515725bf4860f548d1be489df2e5",
+   "bytes": 744628,
+   "sha256": "99922ee067358a3d7419eee8dca1fa1a4ff8c4c2f3e0655f8a62a1da31b3d880",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-022.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141696,17 +141814,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 689068,
-   "sha256": "f54fa97790a891c1184e7ab4c43d8e7b758de80b1c06afc198d942d7c77c49f6",
+   "bytes": 740676,
+   "sha256": "b76d2726b17eca4373182abdbd589c2fb8d573aa76a03c72c3768e262d5560a0",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-023.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141732,17 +141850,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 708541,
-   "sha256": "ae4f5acdf3f28e8b8ed7def2256faa45c9950544417babb93db7e7ee7cca7d7c",
+   "bytes": 712745,
+   "sha256": "dd6dc6e1753984831fb3554434c4a8a97db3b9f01b6290d061a194c522b8c8ad",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-024.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141767,18 +141885,18 @@
    "path": "data/tidy/source=fad-bigfiles/area=en-output-html/part-025.parquet",
    "source": "fad-bigfiles",
    "area": "en-output-html",
-   "rows": 500000,
-   "bytes": 705767,
-   "sha256": "4bf73be4cacbab4e798de56afd72535af00b80526d79bdc31ceb45725caf71dc",
+   "rows": 288873,
+   "bytes": 396185,
+   "sha256": "4cc5201e166b8f277d6e081c1049a5112d45012a14c3d9cb0173c6cd674dc691",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-025.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "d7b22c0442b37ed196126d8d1228bcbe2564f616ce672d838e47cc7c99b43f03",
+    "archive_bytes": 18462720
    }
   },
   {
@@ -141786,17 +141904,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 693341,
-   "sha256": "9f153803c1913dd3393f64004ac559659170dd124f49c26e5a3d818419d99ccf",
+   "bytes": 695401,
+   "sha256": "1155f1c7b74949e0d01f9f843faee5ebc761e04f42cc6a2e9907f483ed3bd979",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-026.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141804,17 +141922,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 710571,
-   "sha256": "6c572c567af16a1fe192c5f93be5b6d25fb273402a19cdbd69f96590ecd894c9",
+   "bytes": 715695,
+   "sha256": "19fc0ba308c615696fbc14e8283183fa324f66aefd42208e01c5b0076acc110b",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-027.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141822,17 +141940,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 720248,
-   "sha256": "45111c97279e77dfd12284bfa75589322890166bbc4e3160e213bdbf59e2f4b3",
+   "bytes": 722306,
+   "sha256": "0c30bd9f379d35d97b3332b9df451f552565069c6c0f87dc4c2453d76877d0f4",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-028.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141840,17 +141958,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 729944,
-   "sha256": "c92c7fecc2df0929497bf3810cdcd00a7c2ccb89176832965bf9430b7c7fdc92",
+   "bytes": 728732,
+   "sha256": "9726b4afae1bd11f0a26ec877b65d71c961964b9010f696a1fca998ec21147e2",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-029.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141858,17 +141976,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 744238,
-   "sha256": "3de7715dc8469d848690063a9ce0b559ab0c8d0c33298720793afcb745666868",
+   "bytes": 743030,
+   "sha256": "e5d111c18d24339bb55c54395a9952ec8f9abda654adedeef4e3c82b08456e55",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-030.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141876,17 +141994,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 723502,
-   "sha256": "a41998782a5f3c5fadd00b0a67eb1501f2c0728b8a47718f9caf25333cfcc2db",
+   "bytes": 723959,
+   "sha256": "393f81a67abf593b340559a1240d877d5e7839c5b952c24763bb6508ebeadca3",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-031.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141894,17 +142012,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 720837,
-   "sha256": "9cd14cdb8c754e857688ce365c3a7a69e0b63e98a99c29ae1fc46cb5912da6fa",
+   "bytes": 722296,
+   "sha256": "4c7c4c705721df177f38a4cf70c0d8fecf217effae20759bc1ed7aeafab1e24f",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-032.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141912,17 +142030,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 726043,
-   "sha256": "53e65e1d3db4116be5272dd5dcfed0ec0085ebb093a0bcf576849a645b4fcd5b",
+   "bytes": 726564,
+   "sha256": "cfb70506e682ce4361d200dfcac352adf4042f6706848f47801c87d0bcfe324e",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-033.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141930,17 +142048,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 713574,
-   "sha256": "10165f21842d06ed2b7fcc209854e6f8d61f3f99ab2d76c4b4bf7b31f25d80ca",
+   "bytes": 714276,
+   "sha256": "d2df2e6af9b9e111c352fe61129c908b7e639fafd96957a532ee504e7b04b6f8",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-034.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141948,17 +142066,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 694466,
-   "sha256": "6c440dfb6ac384a4323f00a6b56e17fc8ff33547a3153df9f42d7962bb8c395d",
+   "bytes": 701873,
+   "sha256": "097244cdf9652de90e6c51e05e24529bf34b49a20614de8c57c5cee3791dd224",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-035.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141966,17 +142084,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 721937,
-   "sha256": "4872ae09f04da9ca515a3512b8872dff40b0ff5c03b760f59887eab084b73723",
+   "bytes": 720053,
+   "sha256": "57db2481f50e2a9e5da2bfc253f17273c62319b8da3d5c1e8133c92eebba25ce",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-036.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -141984,17 +142102,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 728530,
-   "sha256": "0082f595b96a8af60c2ebfe80607fe24b398949e0dc38c976e63b242f3b99c3f",
+   "bytes": 725569,
+   "sha256": "1a20cad660b4d24a034f3a439e8797d76ba261a63b75ad5621d7c6206333b33b",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-037.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142002,17 +142120,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 725067,
-   "sha256": "c728740ef601f9f7fbaea64c12be6db8ca00174118c185968a3fa6577993b0af",
+   "bytes": 722550,
+   "sha256": "fdb13c0ab62fd7edba8d043b27de5748d1bcf2c4b861736733f607f932138e35",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-038.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142020,17 +142138,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 730345,
-   "sha256": "93c125df37afd30ec52aaefc24a55ed01762a9595f0baf5b85b488971628bff6",
+   "bytes": 728343,
+   "sha256": "03f7a2b3b0d42507cab8db6f2950854654ba34db721f829b59ec5d5427e37923",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-039.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142038,17 +142156,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 739053,
-   "sha256": "a50407240cc38314a8f65566f0d2f91e832dd50da990c5a858675c62892ac3c9",
+   "bytes": 738631,
+   "sha256": "c26d03e54be14e4b9c9876e89ecec413be75eae4da3f6e9ab8cb955acd293a17",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-040.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142056,17 +142174,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 723270,
-   "sha256": "4e10832934b69c019bcdeea5f89673214e98334c19a3f68edee8d763e86eafac",
+   "bytes": 720438,
+   "sha256": "32dc8ccb4281beab38a501959dcffdd7d5f4ce7b368550fe1b2394f9f3441cf9",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-041.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142074,17 +142192,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 723420,
-   "sha256": "e67a5da2b2f4febc3de4c2cce96f22dac8d74ba51fd352f17049d48efbdc2ad0",
+   "bytes": 725375,
+   "sha256": "b245f05e49d5bad74cf0c1e66419cd099cc45bf7e22cdf92b5fff165341004f1",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-042.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142092,17 +142210,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 736744,
-   "sha256": "a176a511497a99456887d05f1946077def938c568e033fe7a63412d29a4dae96",
+   "bytes": 734092,
+   "sha256": "1d736ec2dca205e53106f9aedee121eb039a5a85ad3eb0d0bffd47878d937b86",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-043.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142110,17 +142228,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 755971,
-   "sha256": "faec258d93ada1c0155d0eb8f9905c87826c8dcf4aed10471ae451cf14a87ccd",
+   "bytes": 758157,
+   "sha256": "0a0e8d46617f839dfafab5ca926f899c92c49a31fdf558b3f166911b61ba504f",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-044.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142128,17 +142246,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 688742,
-   "sha256": "eeac5932800c77b9a7e9e7c52cccc5be4f7d12d2247c48d1eed59c60247faac3",
+   "bytes": 691676,
+   "sha256": "50a8de18e66b59c6794002061df41ad623cc5e100059ab15ce6b9554592da774",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-045.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142146,17 +142264,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 678826,
-   "sha256": "092a76a61e07ca45161d32422558650a748a3644dacfeb5041fcbb8d51ed448d",
+   "bytes": 678032,
+   "sha256": "3b64319f66d48e6712869c6535a61850535acf51d9140be9f040013f990635a8",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-046.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142164,17 +142282,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 684612,
-   "sha256": "0de273470db665ec242b6059b0ceef7525c8de441a8d799ceb4a45919d134d5a",
+   "bytes": 682186,
+   "sha256": "ad877b369b12b69da03571cb7a7883c806a0746a639eeab599c8b0ecdb8a3778",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-047.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142182,17 +142300,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 684342,
-   "sha256": "beae93be9aacd3a47c478359746189d7c73075f1e6cdacf58b88f82c6a84ae84",
+   "bytes": 683725,
+   "sha256": "14bd04f553a83d9492b18cdff9021130dc8872891eb6f7f0f294b068b9155af2",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-048.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142200,17 +142318,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 717657,
-   "sha256": "9cbfcbba95ae13f6c5157f3617dfe315d56dd95635b87cd99b2ff0ed0d751bd0",
+   "bytes": 719594,
+   "sha256": "0a6fa272d855ded92d9f6fcf9a1c4a3a308e7ae09c518c0189f4459e9204db7e",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-049.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142218,17 +142336,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 694287,
-   "sha256": "7365ca64e12523f181d4b6eb30a3a32ff17be27c239bfdcf4df0a87d5065d46c",
+   "bytes": 693188,
+   "sha256": "edaa17dc3c3a41ea4c93085723dab45a86c1d1eb8316fd0f398e5b47d073e837",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-050.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142236,17 +142354,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 724468,
-   "sha256": "0557a4ab833533906639d4063710f87d823b75c15da5740c39e11067a7f9b508",
+   "bytes": 719396,
+   "sha256": "911642d591f2b123f15416d56eef48f370bab3a871d8c30682f7d5aeb7b5dd8c",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-051.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142254,17 +142372,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 730020,
-   "sha256": "01dbfbb154805f7940172c8f914fc3ba0e96f2b0be053c59894a682fb699ac42",
+   "bytes": 727821,
+   "sha256": "6b5274c3410c67fa86e62566ee7480bf967f414845acba95827af5809aad68fa",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-052.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142272,17 +142390,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 727705,
-   "sha256": "67bedad3e501504af7550d2c9de4f3176191ee8b049f0a38fecb3711056852eb",
+   "bytes": 727789,
+   "sha256": "00e406b04072a19edc27371fe0ebb84317e06830d546093133451c1f730ae175",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-053.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142290,17 +142408,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 705763,
-   "sha256": "4dd84f2712fb955b86a43213657c2f4e3e96d039573f989dbc293f0f78380693",
+   "bytes": 704136,
+   "sha256": "59a552c6e15a68d2e074289fc99c1d7da454a69e719d5663b6fabe1c4872266d",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-054.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142308,17 +142426,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 692531,
-   "sha256": "e76d52a3b6594853cdc78a7d0b893eb2691c54a54933b4305f4bf76e92425773",
+   "bytes": 697123,
+   "sha256": "a2dfb2a2e5a4d32ce17d29a738fe7b011eb657115ed003dfe5ce25a61b632f6a",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-055.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142326,17 +142444,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 715390,
-   "sha256": "86c68c4e9f96ec47e43beee69a1a4e763b4ffb02657b63d83ee7a89d88539760",
+   "bytes": 712858,
+   "sha256": "42ed6313c980678fcea73234db1e05a4077a701f030cc14dba217888a7f76230",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-056.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142344,17 +142462,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 704909,
-   "sha256": "ab247b2fa735544890a54017d6e1838bcd218b78ba91318157c7119420b2b27a",
+   "bytes": 698151,
+   "sha256": "211f0aeb62b3d515c242f84a5a3ef4bd0d25757e7921984b45a92b42e5bcc966",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-057.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142362,17 +142480,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 719396,
-   "sha256": "7e3645815f206ec4faf75c51e848934bb58a90551a7a99b1603e40e34b6da12a",
+   "bytes": 721034,
+   "sha256": "811def840ae217aca491070e10bbb4d7f977160dd322523d40144d4176a3dfbd",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-058.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142380,17 +142498,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 696141,
-   "sha256": "b369d0e91b1b442ea4a758a371c1e7fb0ce3e50ac1955bb26199f17c686f91d5",
+   "bytes": 699206,
+   "sha256": "e4d4820344eff97623c2023f1f89102a7c931cc46ce42dc5f5118be08093d9d8",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-059.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142398,17 +142516,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 719015,
-   "sha256": "34e486139205e56224325714632d114d81d5af0180b1cc06c95f6b1f0d30fe38",
+   "bytes": 722636,
+   "sha256": "eb140df94103904cb24b080199942a1203d12b4fb406fba35bc3db249350a6c7",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-060.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142416,17 +142534,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 691775,
-   "sha256": "a2678fdf336f4a5ed1712f16fdb64ee3e212ddf4715e5cc5ed702bfbd9e83454",
+   "bytes": 693623,
+   "sha256": "cb36b179b3339e3bd0c8d944429fc60c0b93d015ce9365be457a5861c1dc11ec",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-061.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142434,17 +142552,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 728808,
-   "sha256": "3519a8eabfac32625f179b198b034a85c183847e8eb28e20d5f2da60977bbce6",
+   "bytes": 722461,
+   "sha256": "34e185be03631ff585d68fbd0ed8123c1b36c00624c8700273d7d5dcbabd98cf",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-062.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142452,17 +142570,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 704663,
-   "sha256": "8e4b92b0cb7ed2634af72358b1fcd2ce2328b4bf64d9dd59d9da682048e0ad6d",
+   "bytes": 709291,
+   "sha256": "a45637382fcea6a8a58f2fa473dfa3dde9150a6428774c3ab6a17f16ce6bfabc",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-063.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142470,17 +142588,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 725256,
-   "sha256": "ff528eb9df7c9609a4f2e53f0ec1c447df87836565ccc6d005f1debc6cfa5afc",
+   "bytes": 727203,
+   "sha256": "afa0aa8f416e899b84cee32f5e3654d63e23f3a9384cef0fcd80996c0ac0368f",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-064.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142488,17 +142606,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 731240,
-   "sha256": "2f91506a36af4eb02ebcd7560a5a5bf9aef6b509cef8251923ae0376c4348d51",
+   "bytes": 730819,
+   "sha256": "1d4abf2e0b0734ad747e869f4a0658b29374f40eb303be8a24a1e0149417b5aa",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-065.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142506,17 +142624,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 733099,
-   "sha256": "1d517827909baf54e0a99f3a51646149da399fbc4e0c3ef880bb1d0db24a5389",
+   "bytes": 735847,
+   "sha256": "2d21468fb3b21047ffa68ed94ed006db70e0b3c7d92e7dd6cdeb272eb2f1d559",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-066.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142524,17 +142642,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 700742,
-   "sha256": "6fbb87789ecd64d46a11b0a2fb20476c9a7e24dc365cc44237ed158831eb717e",
+   "bytes": 704756,
+   "sha256": "0f868e14bd5627d465b620c9fb6cbfe5968e976fd8df47c01e5801a854f52ca0",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-067.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142542,17 +142660,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 731151,
-   "sha256": "aa23ce44bf9c6ab8f0296ba3697745b4fb326843fc75bc66e1067e7c4604506c",
+   "bytes": 729033,
+   "sha256": "934511772cf9776d42e822fe0f888cfc17e5fe622af7e1ccff8fdfa98ab70d62",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-068.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142560,17 +142678,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 716616,
-   "sha256": "313918d01d32756be3883157ba8a14b0c6733aaa1fd9dc4677b2e187914a26b5",
+   "bytes": 717854,
+   "sha256": "99eedf063ea7e53065dbafe15d29197bb830771eef606481e84a402d479da5ba",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-069.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142578,17 +142696,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 730651,
-   "sha256": "6d254b5cf3c32e87a77856edde9204ec542aefb8502dba464b03e967d2a42ed9",
+   "bytes": 731567,
+   "sha256": "633c2f993935cc80099dd2c81b440d47a1b7cb4562a38bb8090ed3014c5c4f06",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-070.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142596,17 +142714,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 736317,
-   "sha256": "4f5471039b1c0b3e6cb4cc14c66def0f51a3bc52f54e6d8d36a17bcaf36acc92",
+   "bytes": 735495,
+   "sha256": "cecb5d2494462e7f88799cd70613af4a9e771ea5fdd2d48e70c13416849cf4e7",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-071.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142614,17 +142732,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 718056,
-   "sha256": "1e738d40f7a61a66a575d1d8436f60d1fa9c9fa8ea12ae39661541898d8c2a34",
+   "bytes": 721169,
+   "sha256": "5827d6c5d4b970aef5ea54d766afc68304cc4f992799af0f3e8d5d0f2748b1b9",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-072.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142632,17 +142750,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 709647,
-   "sha256": "74682bc3e909be751505feab6c273d1e8507924b3f8586e6789f5466f266504c",
+   "bytes": 706690,
+   "sha256": "663fd1e2267e7faefaf73227cff55ba09e33888009a5156df27f10c30e823416",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-073.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142650,17 +142768,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 741430,
-   "sha256": "1430682445da426a16ea2d78421dca55692abf456d15128ea1c3232e75d568b3",
+   "bytes": 739698,
+   "sha256": "6ef4cfcdc477ef1ca07cdf361b722871e0df7a727b00454db774a84f2ac5e8d5",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-074.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142668,17 +142786,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 712580,
-   "sha256": "fe1b8c04050d42c1921b54a13328702065227b8d7988b69ceb164afe1aa4490c",
+   "bytes": 708316,
+   "sha256": "37d117f598eb6b836cbf573bf3493b672288e1d6076497cc6c5e724a262b1764",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-075.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142686,17 +142804,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 711109,
-   "sha256": "3f5f8d92fa714460770869bfb8ad8a8d7ed81e739638068cce00bf0c70ae6a2e",
+   "bytes": 713074,
+   "sha256": "d78a118e19a6cb4f28918a560a5002f3fb520cc9680fbd64d1227f63c7c634e6",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-076.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142704,17 +142822,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 696450,
-   "sha256": "865f15ca3a16011b7e34ef6ad2603833c75849a5195a1ee51b657f37ae91061c",
+   "bytes": 696384,
+   "sha256": "43317461ac428b2da4451692e5f7ea1eb48e0d1c074be83a3ba6ae517fe0275a",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-077.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142722,17 +142840,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 712240,
-   "sha256": "0314470577ef86edbbc937f85f7f445d7477e4ce933d490357b0b6d7f7175781",
+   "bytes": 705304,
+   "sha256": "b8557fec90b3e65b69f553668c453018cc4d541e9c1ebeae9c4ebd93c1aadc5a",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-078.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142740,17 +142858,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 725038,
-   "sha256": "182f2430b28ed923850e2547258bab5f5846dbe2c62b40eb3231cf652c60c4c1",
+   "bytes": 724757,
+   "sha256": "96317578d293f2525a6ba1484616bf32ab842bc6b57315f4ad9881ffba02779e",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-079.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142758,17 +142876,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 705643,
-   "sha256": "328316dfc7e245b5b6b769e11e4ff24486ea50444a3e79d58f11f1c13010fd25",
+   "bytes": 710777,
+   "sha256": "356722a27d31b89ada6fe3f74b8691bb66ae4e593b99cecf47caae539be0278a",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-080.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142776,17 +142894,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 682157,
-   "sha256": "ab8a20c9686c83fbf42b12752473c9ad14ac1026232dd2ded040d6df77ccb322",
+   "bytes": 685572,
+   "sha256": "101b0e8c0949b516d6aaf068462d29699d8dc92df9701dde5297a0a2be1ecd41",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-081.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142794,17 +142912,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 717657,
-   "sha256": "4fdd6051904969d891ca0a5448da8a656d7e641f271c178d8e6efbe4d40b0b83",
+   "bytes": 710374,
+   "sha256": "dfde4fdaf7a59a50c949ce35471cd223642244590dcf00c7a2c3581f6745a1bc",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-082.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142812,17 +142930,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 729303,
-   "sha256": "1e98d474ef64510e1c8ca7afc33c7bbfe15095e0152da9083ab2db50af024b53",
+   "bytes": 730175,
+   "sha256": "f6081eff8b96006382d51f8557c3abde7c0b3d998947b2696351b622ff564f40",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-083.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142830,17 +142948,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 728947,
-   "sha256": "72789cefdcf30f07094613a9ac81ac2c6717761f301ca69d5fbd41656b8f8381",
+   "bytes": 720432,
+   "sha256": "8e22a9efde71e9ce3e2238a7fc7ed8d8778dd6eaf8449efe8e8bf2fc81600988",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-084.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142848,17 +142966,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 722525,
-   "sha256": "97043a20c6b563785937cc5442931e0588b9ddf31e14deb3165014c3950ee234",
+   "bytes": 723782,
+   "sha256": "1543950b976628d0d06f26d9a3578ec2353498c5ecec14e4692b903a8ca2f969",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-085.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142866,17 +142984,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 715743,
-   "sha256": "305cf6257a19c5555f3b749b79e35b1e82c62625039d134aa2415f67ebd1e823",
+   "bytes": 715816,
+   "sha256": "0b3b4a84624c06f2d300ec7865412a37b6b0589ac1b37357456776c4c734b40a",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-086.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142884,17 +143002,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 722747,
-   "sha256": "c7292c088510863780644396198db18ce8a5094b52401eaaa4afd9f7cee80ad0",
+   "bytes": 720769,
+   "sha256": "f3c25bb6e3e141927ab65539a1bf4f0b715cbf216442eb326c2a18e589cc68ea",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-087.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142902,17 +143020,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 751375,
-   "sha256": "35401f19a52f72eb8cdb0d3387661b5d703974eae60bbfa6fe23074da4bdca3c",
+   "bytes": 751173,
+   "sha256": "e551a15a64a52b81c9a830c605710130dac38421f0d5bf2acdb5d8acbd5bb60a",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-088.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142920,17 +143038,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 754993,
-   "sha256": "0afa4227e9e9e94f192ef2d1e72e326a56d809fad4bee04c1b1ef1443db09667",
+   "bytes": 754273,
+   "sha256": "68da45ce2aaab58ad05a1a5d5dfe05ce348fa2b86e70215cc86581c2261a2740",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-089.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142938,17 +143056,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 741575,
-   "sha256": "e28eb9f779787ef4c2b81cd3341bfc7ac45ccb859a09c2b1c875cfaf27c1aeb9",
+   "bytes": 742590,
+   "sha256": "36321a60553a856c51463e2a57776eecb92a4929d91686dc5d869e7318bc1df1",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-090.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142956,17 +143074,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 712453,
-   "sha256": "775c9e8dc6cda0280db2d7af50ae206ca048b3ebdcbd83c2230f1855af9790c0",
+   "bytes": 713191,
+   "sha256": "86dbbb5065f93458064af5f329c8fa28ebdda26bc09f5d8cd14512d5015b09fe",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-091.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142974,17 +143092,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 740995,
-   "sha256": "37daaa84c1d575c5983fda9c47f8c70cd5a424bc62dc24b143e7d92516b70488",
+   "bytes": 736781,
+   "sha256": "e800b86856568397a1f040f15fbbda11154dc8b2292a56c1f1347a360dd3398a",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-092.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -142992,17 +143110,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 723667,
-   "sha256": "eb16cd73d4aae6bcbd791a9bb87fd3e6e09469cb7a98ea05c1800cbb237a8bcd",
+   "bytes": 724328,
+   "sha256": "1de0a79b4e6189c85fd15475fe4610339a2ec2293a31d3b1cb09842c4f1f444f",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-093.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -143010,17 +143128,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 732797,
-   "sha256": "9505452087f6abc4693ae43f892b6270150b4c87b9106ef759b218cfb82aba48",
+   "bytes": 734591,
+   "sha256": "5a6270e0eafb128f8edac785a18a7ed6ec1e69d79b6c79545c37b95d6f745559",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-094.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -143028,17 +143146,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 728678,
-   "sha256": "2ac4a317368b439510c82c78c1cf93934da72bd58861a0a8c4c8161df20ed219",
+   "bytes": 725782,
+   "sha256": "fb5e5c2cce4092d82c1474761e0ea818e35c8324514460f2ba4e54a23494676e",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-095.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -143046,17 +143164,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 729790,
-   "sha256": "6565d2e0cf0ad00e68e328c4a391874b5bd4a2d64e1ab54200e556bc58418ca5",
+   "bytes": 729738,
+   "sha256": "59b4dbb35f44a301d03f33ddbe671356345626f72b384b3fa308186f640069b4",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-096.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -143064,17 +143182,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 741682,
-   "sha256": "4b40c79c61cc49afc42e8c716d72499d210bab2c1a6373f54558d1c15183a084",
+   "bytes": 741691,
+   "sha256": "589268f66c03a6f9fadb72fffd83aa154e738209867b55c2ae9cc6248d7ae0dd",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-097.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -143082,17 +143200,17 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 741328,
-   "sha256": "de7430833daed47de121ba31e7a9f468c3c43285f4c3117f259519bfcea6b891",
+   "bytes": 736560,
+   "sha256": "52a37183cf644aeb473ee9ec85a7df884619a2b515814a09305872a11d5abd87",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-098.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -143100,35 +143218,35 @@
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "rows": 500000,
-   "bytes": 721669,
-   "sha256": "fd18eb7835a82b16c98ab973cb5327b27905a869a4d853587a80f4f7bf8f8f5e",
+   "bytes": 724052,
+   "sha256": "4083c810f87e1b42f4f7c4dbe69778ec12c2c736dbc788548d922a289726c12a",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-099.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
    "path": "data/tidy/source=fad-bigfiles/area=en-output-html/part-100.parquet",
    "source": "fad-bigfiles",
    "area": "en-output-html",
-   "rows": 342064,
-   "bytes": 469256,
-   "sha256": "6f4ff3ea9fb4be9f1717c5eab978640a988c6aa74a7ebfd5e11a00b735c0422d",
+   "rows": 361710,
+   "bytes": 498630,
+   "sha256": "ccea0bd802b8326a29c48d94ed69e14214beb5e8558a7923ff4e97229509ccef",
    "storage": {
     "provider": "github_releases",
     "repository": "dirtymangotini-byte/nhs-public-data",
-    "release_tag": "bigfiles-2026-12-19",
+    "release_tag": "bigfiles-50659793801",
     "asset": "tidy-fad-bigfiles--en-output-html-000.tar",
     "member": "tidy/source=fad-bigfiles/area=en-output-html/part-100.parquet",
-    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/tidy-fad-bigfiles--en-output-html-000.tar",
-    "archive_sha256": "efa0c848d1317ee92cf4e002470dc6181b6d82c320f561cbfa2e719bb8c1f9db",
-    "archive_bytes": 143308800
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/tidy-fad-bigfiles--en-output-html-000.tar",
+    "archive_sha256": "a072d47f424463c25c1fd7be476041e28a28e344f03eb536ca1a83e5752d6f65",
+    "archive_bytes": 72499200
    }
   },
   {
@@ -163520,7 +163638,7 @@
    "filename": "Transparency_files.zip",
    "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5",
    "bytes": 326654991,
-   "fetched_at": "2026-12-19T17:57:39Z",
+   "fetched_at": "2026-12-20T17:59:20Z",
    "path": "data/raw/fad-bigfiles/full/latest/Transparency_files.zip",
    "storage": {
     "provider": "github_releases",
@@ -164030,6 +164148,238 @@
     ],
     "sha256": "de603935ac85992fd2f596106a471a095e04422afb6d1496e7df01b05c10b479",
     "bytes": 22805151
+   }
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-20",
+   "rows": 50361710,
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-20.zip",
+   "filename": "BasicCompanyDataAsOneFile-2026-12-20.zip",
+   "sha256": "9dde9b58e5f91cf4a9135777450f4b0ff4a63c728a6fa2301f179b752d57c132",
+   "bytes": 493072681,
+   "fetched_at": "2026-12-20T17:59:29Z",
+   "path": "data/raw/fad-bigfiles/full/2026-12-20/BasicCompanyDataAsOneFile-2026-12-20.zip",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50659793801",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-9dde9b58e5f91cf4a9135777-part-000",
+    "parts": [
+     {
+      "name": "raw-9dde9b58e5f91cf4a9135777-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-9dde9b58e5f91cf4a9135777-part-000",
+      "bytes": 493072681,
+      "sha256": "9dde9b58e5f91cf4a9135777450f4b0ff4a63c728a6fa2301f179b752d57c132"
+     }
+    ],
+    "sha256": "9dde9b58e5f91cf4a9135777450f4b0ff4a63c728a6fa2301f179b752d57c132",
+    "bytes": 493072681
+   }
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part4_7",
+   "rows": 7524232,
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part4_7.zip",
+   "filename": "BasicCompanyData-2026-12-20-part4_7.zip",
+   "sha256": "b4c8ad045b99ac756b85523b4549dabcfb0dee38c057ba1d6d9dfa7884a88ca3",
+   "bytes": 73764151,
+   "fetched_at": "2026-12-20T17:59:06Z",
+   "path": "data/raw/fad-bigfiles/full/2026-12-20/BasicCompanyData-2026-12-20-part4_7.zip",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50659793801",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-b4c8ad045b99ac756b85523b-part-000",
+    "parts": [
+     {
+      "name": "raw-b4c8ad045b99ac756b85523b-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-b4c8ad045b99ac756b85523b-part-000",
+      "bytes": 73764151,
+      "sha256": "b4c8ad045b99ac756b85523b4549dabcfb0dee38c057ba1d6d9dfa7884a88ca3"
+     }
+    ],
+    "sha256": "b4c8ad045b99ac756b85523b4549dabcfb0dee38c057ba1d6d9dfa7884a88ca3",
+    "bytes": 73764151
+   }
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part2_7",
+   "rows": 7510779,
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part2_7.zip",
+   "filename": "BasicCompanyData-2026-12-20-part2_7.zip",
+   "sha256": "49e89b0bbde0a56ec9ffa6e7ee9530594d6ee395c3d8c9c8cbf6cdc0337c83ac",
+   "bytes": 73732551,
+   "fetched_at": "2026-12-20T17:59:11Z",
+   "path": "data/raw/fad-bigfiles/full/2026-12-20/BasicCompanyData-2026-12-20-part2_7.zip",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50659793801",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-49e89b0bbde0a56ec9ffa6e7-part-000",
+    "parts": [
+     {
+      "name": "raw-49e89b0bbde0a56ec9ffa6e7-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-49e89b0bbde0a56ec9ffa6e7-part-000",
+      "bytes": 73732551,
+      "sha256": "49e89b0bbde0a56ec9ffa6e7ee9530594d6ee395c3d8c9c8cbf6cdc0337c83ac"
+     }
+    ],
+    "sha256": "49e89b0bbde0a56ec9ffa6e7ee9530594d6ee395c3d8c9c8cbf6cdc0337c83ac",
+    "bytes": 73732551
+   }
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part3_7",
+   "rows": 7511057,
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part3_7.zip",
+   "filename": "BasicCompanyData-2026-12-20-part3_7.zip",
+   "sha256": "d6b270bfd1390a19e3859305372de789dc539a0e03f43cdb2a1c7b387988316b",
+   "bytes": 73605311,
+   "fetched_at": "2026-12-20T17:59:42Z",
+   "path": "data/raw/fad-bigfiles/full/2026-12-20/BasicCompanyData-2026-12-20-part3_7.zip",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50659793801",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-d6b270bfd1390a19e3859305-part-000",
+    "parts": [
+     {
+      "name": "raw-d6b270bfd1390a19e3859305-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-d6b270bfd1390a19e3859305-part-000",
+      "bytes": 73605311,
+      "sha256": "d6b270bfd1390a19e3859305372de789dc539a0e03f43cdb2a1c7b387988316b"
+     }
+    ],
+    "sha256": "d6b270bfd1390a19e3859305372de789dc539a0e03f43cdb2a1c7b387988316b",
+    "bytes": 73605311
+   }
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part6_7",
+   "rows": 7504565,
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part6_7.zip",
+   "filename": "BasicCompanyData-2026-12-20-part6_7.zip",
+   "sha256": "258444e186b8e0cfb01f1601c8356ddf210e149846c1208aace1334de50cdc40",
+   "bytes": 73583472,
+   "fetched_at": "2026-12-20T17:59:15Z",
+   "path": "data/raw/fad-bigfiles/full/2026-12-20/BasicCompanyData-2026-12-20-part6_7.zip",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50659793801",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-258444e186b8e0cfb01f1601-part-000",
+    "parts": [
+     {
+      "name": "raw-258444e186b8e0cfb01f1601-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-258444e186b8e0cfb01f1601-part-000",
+      "bytes": 73583472,
+      "sha256": "258444e186b8e0cfb01f1601c8356ddf210e149846c1208aace1334de50cdc40"
+     }
+    ],
+    "sha256": "258444e186b8e0cfb01f1601c8356ddf210e149846c1208aace1334de50cdc40",
+    "bytes": 73583472
+   }
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part5_7",
+   "rows": 7522204,
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part5_7.zip",
+   "filename": "BasicCompanyData-2026-12-20-part5_7.zip",
+   "sha256": "4ab567dee7c0c596bf5a23e7f79b72f1795fc893a60aff9c3a2154971d0cc966",
+   "bytes": 73501389,
+   "fetched_at": "2026-12-20T18:02:34Z",
+   "path": "data/raw/fad-bigfiles/full/2026-12-20/BasicCompanyData-2026-12-20-part5_7.zip",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50659793801",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-4ab567dee7c0c596bf5a23e7-part-000",
+    "parts": [
+     {
+      "name": "raw-4ab567dee7c0c596bf5a23e7-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-4ab567dee7c0c596bf5a23e7-part-000",
+      "bytes": 73501389,
+      "sha256": "4ab567dee7c0c596bf5a23e7f79b72f1795fc893a60aff9c3a2154971d0cc966"
+     }
+    ],
+    "sha256": "4ab567dee7c0c596bf5a23e7f79b72f1795fc893a60aff9c3a2154971d0cc966",
+    "bytes": 73501389
+   }
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part1_7",
+   "rows": 7519106,
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part1_7.zip",
+   "filename": "BasicCompanyData-2026-12-20-part1_7.zip",
+   "sha256": "d382023667605abff00bed8ca9546e94b1c63cb2e6c1b651446e1fdab10978e7",
+   "bytes": 73148915,
+   "fetched_at": "2026-12-20T17:59:31Z",
+   "path": "data/raw/fad-bigfiles/full/2026-12-20/BasicCompanyData-2026-12-20-part1_7.zip",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50659793801",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-d382023667605abff00bed8c-part-000",
+    "parts": [
+     {
+      "name": "raw-d382023667605abff00bed8c-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-d382023667605abff00bed8c-part-000",
+      "bytes": 73148915,
+      "sha256": "d382023667605abff00bed8ca9546e94b1c63cb2e6c1b651446e1fdab10978e7"
+     }
+    ],
+    "sha256": "d382023667605abff00bed8ca9546e94b1c63cb2e6c1b651446e1fdab10978e7",
+    "bytes": 73148915
+   }
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-20",
+   "dataset": "BasicCompanyData-2026-12-20-part7_7",
+   "rows": 5269767,
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part7_7.zip",
+   "filename": "BasicCompanyData-2026-12-20-part7_7.zip",
+   "sha256": "e3a13a519428b8b2cc828df22ce586d4c18c654df210be310c6d3508f964219c",
+   "bytes": 51748038,
+   "fetched_at": "2026-12-20T18:02:25Z",
+   "path": "data/raw/fad-bigfiles/full/2026-12-20/BasicCompanyData-2026-12-20-part7_7.zip",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50659793801",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-e3a13a519428b8b2cc828df2-part-000",
+    "parts": [
+     {
+      "name": "raw-e3a13a519428b8b2cc828df2-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50659793801/raw-e3a13a519428b8b2cc828df2-part-000",
+      "bytes": 51748038,
+      "sha256": "e3a13a519428b8b2cc828df22ce586d4c18c654df210be310c6d3508f964219c"
+     }
+    ],
+    "sha256": "e3a13a519428b8b2cc828df22ce586d4c18c654df210be310c6d3508f964219c",
+    "bytes": 51748038
    }
   }
  ],
