@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "search",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinwales/mid2018sape21dt10j/sape21dt10jmid2018wales.zip",
+  "fetched_at": "2026-12-20T11:19:11Z",
+  "sha256": "1a13fad6804c334be4059b349b6d81b3dfee6cea2d47085bfdda385c7b1925eb",
+  "bytes": 9576166,
+  "published_sha256": "d5ef007210ce483efbc67b33662f7b6b3f1d4603cb76813555bb19cf4c69e838",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 9576166 bytes and stays in the run cache"
+}

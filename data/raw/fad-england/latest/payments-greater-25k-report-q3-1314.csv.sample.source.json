@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "contact-us-pub-scheme-spend",
+  "period": "latest",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2014/11/payments-greater-25k-report-q3-1314.csv",
+  "fetched_at": "2026-12-18T05:23:19Z",
+  "sha256": "22af7af5aa489c40aa2dc5b7bcef4f0920533117bc7757c4d53149a6734a10f8",
+  "bytes": 4890242,
+  "published_sha256": "5c8c08732c1fce261858df93519f966539829321f6ea472d235d12e6c99d5119",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4890242 bytes and stays in the run cache"
+}

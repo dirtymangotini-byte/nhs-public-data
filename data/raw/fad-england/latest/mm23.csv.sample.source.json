@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "economy-inflationandpriceindices-datasets-consumerpriceindices",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceindices/current/mm23.csv",
+  "fetched_at": "2026-12-18T05:21:53Z",
+  "sha256": "f206f77d12f705a7318a8629ec9bd5a305b507324d710a2650142387b83c69b6",
+  "bytes": 23269863,
+  "published_sha256": "f13cb300716619b4d24c1b8eb94789af4ed78f6d54508a7935b884284cb24261",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 23269863 bytes and stays in the run cache"
+}

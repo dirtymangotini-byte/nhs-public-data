@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-lowersuperoutputareamidyearpopulationestimates",
+  "period": "2014",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2014/rft-lsoa-unformatted-table-2014.zip",
+  "fetched_at": "2026-12-18T11:26:42Z",
+  "sha256": "af59d4911402b35540dc48676113f0dc77e570a27a564a44241c0d8b6bd713b6",
+  "bytes": 11196928,
+  "published_sha256": "8eb5475c779a1e3a32217f3e1d5c7529fbd35cd16c7891665d70038027c2e43f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 11196928 bytes and stays in the run cache"
+}

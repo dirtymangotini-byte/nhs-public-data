@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "nhs-workforce-statistics",
+  "period": "2026-09",
+  "url": "https://files.digital.nhs.uk/A7/3B8037/NHS%20HCHS%20Workforce%20Statistics%2C%20Trusts%20and%20core%20organisations%20-%20data%20tables%2C%20September%202026.xlsx",
+  "fetched_at": "2026-12-16T02:43:01Z",
+  "sha256": "2a939a2b7012f7970601defba6415d7b6eaad29b3cb77044c462e3be0710cfd9",
+  "bytes": 8580018,
+  "published_sha256": "a5791b9291515a61746c002e69af855884bda12728cac9b8451b1a90b20127b7",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 8580018 bytes and stays in the run cache"
+}

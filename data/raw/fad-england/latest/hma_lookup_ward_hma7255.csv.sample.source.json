@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "dataset-housing-led-population-projections",
+  "period": "latest",
+  "url": "https://data.london.gov.uk/download/2zp76/nml/hma_lookup_ward_hma7255.csv",
+  "fetched_at": "2026-12-20T10:54:48Z",
+  "sha256": "1f7bca99550640f78ed8418ab25b15b00190a6f449c35b008122b70f1c982375",
+  "bytes": 483951,
+  "published_sha256": "b676c4c22ead3968db481657c15553f03bc02ee12eff02441e45d4b4d90d0397",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 483951 bytes and stays in the run cache"
+}

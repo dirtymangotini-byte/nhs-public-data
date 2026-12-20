@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationprojections-datasets-clinicalcommissioninggroupsinenglandz2",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/clinicalcommissioninggroupsinenglandz2/2012based/rftopenpopulationccg.zip",
+  "fetched_at": "2026-12-18T05:26:50Z",
+  "sha256": "77ed69d8ca27953f54b178d60e26fcef931b1050e1566c666da11e5d2d27b315",
+  "bytes": 6218380,
+  "published_sha256": "f2b3458a7056be6f2c880a79edde16c7a7ad41f55ffd0ff70520eb0d5707079d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 6218380 bytes and stays in the run cache"
+}

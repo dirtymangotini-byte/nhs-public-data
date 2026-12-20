@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "community-services-statistics-for-children-young-people-and-adults",
+  "period": "2026-09",
+  "url": "https://files.digital.nhs.uk/1D/98B480/csds-sep26-exp-hv-data.csv",
+  "fetched_at": "2026-12-16T02:44:31Z",
+  "sha256": "074b7f600c4ad19e8180a4edafb1f983b0180db974d743dbb35a1c5888c190dd",
+  "bytes": 1465725,
+  "published_sha256": "97c995e8a1fa99109ea4e5d1b1b52c8ce9cd92a6618bb6319c128d487cfe6e7b",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1465725 bytes and stays in the run cache"
+}

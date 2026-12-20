@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-lowersuperoutputareamidyearpopulationestimates",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2002tomid2011males/rftlsoaunformattedtablemales.zip",
+  "fetched_at": "2026-12-20T11:14:02Z",
+  "sha256": "e078b5d6709d55ed6990c9ae1e559cc6270af2151b294e1bc4e75724bc90c1b3",
+  "bytes": 39020557,
+  "published_sha256": "a2963ef66b9dcfc128b0f4f580b7ff8cc744b1bbe6b5b6a20f7ffba5dbb65c33",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 39020557 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "dispensing-practices-dispensing-data",
+  "period": "2026-09",
+  "url": "https://opendata.nhsbsa.net/dataset/615dcb92-9099-43cc-9ed4-6389e4f6a9fd/resource/2566732b-1f1c-4c88-962b-c5b9c8d6faaa/download/practice_dispensing_data_202609.csv",
+  "fetched_at": "2026-12-18T09:25:05Z",
+  "sha256": "9d1b69cf66ebc0fbf08c3cace9a3b787b61ca367e27fc3b876b0e1b018871603",
+  "bytes": 153580802,
+  "published_sha256": "8764f52ceb1ebb720cf55917025e2a0fe536377ad6e241e4d380513b20fdf5b0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 153580802 bytes and stays in the run cache"
+}

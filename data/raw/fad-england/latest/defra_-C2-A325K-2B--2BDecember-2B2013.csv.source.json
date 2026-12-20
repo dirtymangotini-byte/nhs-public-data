@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "dataset-91072f06-093a-41a2-b8b5-6f120ceafd62-financial-transactions-data-defra",
+  "period": "latest",
+  "url": "http://data.defra.gov.uk/ops/procurement/defra_%C2%A325K%2B-%2BDecember%2B2013.csv",
+  "fetched_at": "2026-12-20T11:00:36Z",
+  "sha256": "8946639a6f4023be6750c8f208483a934f50c3ce70379b3ecb0e446cb04ad6bb",
+  "bytes": 144677,
+  "published_sha256": "8946639a6f4023be6750c8f208483a934f50c3ce70379b3ecb0e446cb04ad6bb",
+  "published_bytes": 144677,
+  "kind": "original",
+  "note": "full original file"
+}

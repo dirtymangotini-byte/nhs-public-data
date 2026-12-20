@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationprojections-datasets-localauthoritiesinenglandtable2",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandtable2/10yearmigrationvariant/table2.xls",
+  "fetched_at": "2026-12-20T11:01:24Z",
+  "sha256": "716e12e9f5291802b6bd983e578b8c51ded45ca50ad775631d84d58066164fb2",
+  "bytes": 6532096,
+  "published_sha256": "100eafb7725440cb928a0782cf1b9416e8d90d0432c6e970d9a9714b095bcd4e",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 6532096 bytes and stays in the run cache"
+}

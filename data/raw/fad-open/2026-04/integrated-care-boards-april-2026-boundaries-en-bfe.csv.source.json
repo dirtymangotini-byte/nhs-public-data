@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "search",
+  "period": "2026-04",
+  "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/66de583e9f7f42d1a32a633b4df6db12/csv?layers=0",
+  "fetched_at": "2026-12-19T12:10:58Z",
+  "sha256": "9085a5b36c82c647067f37f3f64ee7c00503628f934ba332bbd0c1ce1936ef85",
+  "bytes": 6035,
+  "published_sha256": "9085a5b36c82c647067f37f3f64ee7c00503628f934ba332bbd0c1ce1936ef85",
+  "published_bytes": 6035,
+  "kind": "original",
+  "note": "full original file"
+}

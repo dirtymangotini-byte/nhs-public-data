@@ -1,0 +1,13 @@
+{
+  "source": "ohid-fingertips",
+  "area": "general-practice",
+  "period": "2025",
+  "url": "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=20&group_id=1938132829&area_type_id=221&parent_area_code=E92000001",
+  "fetched_at": "2026-12-20T11:17:16Z",
+  "sha256": "bb8019c50861b6284e6d095acf98b34d5b03f8a2e645d8b43384a7a97826e82f",
+  "bytes": 141466,
+  "published_sha256": "bb8019c50861b6284e6d095acf98b34d5b03f8a2e645d8b43384a7a97826e82f",
+  "published_bytes": 141466,
+  "kind": "original",
+  "note": "full original file"
+}

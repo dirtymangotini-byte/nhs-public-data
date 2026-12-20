@@ -1,0 +1,13 @@
+{
+  "source": "nhs-oversight-framework",
+  "area": "nhs-oversight-framework",
+  "period": "2026-27 Q1",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2026/12/nhs-oversight-framework-q2-26-27-mental-health-and-community-trust-data.csv",
+  "fetched_at": "2026-12-17T23:06:02Z",
+  "sha256": "2b3a69f4c73a4eb905370b8a2768bdb3d26b1998347ba4c734220c661cc0b1cb",
+  "bytes": 1953870,
+  "published_sha256": "d33dd0c2c81388e158d141349442c5edb28b96900e187149671aa733fb7acf12",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1953870 bytes and stays in the run cache"
+}

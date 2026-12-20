@@ -1,0 +1,13 @@
+{
+  "source": "ons",
+  "area": "ons",
+  "period": "2017-2019",
+  "url": "https://download.ons.gov.uk/downloads/datasets/life-expectancy-by-local-authority/editions/time-series/versions/1.csv",
+  "fetched_at": "2026-12-15T22:49:08Z",
+  "sha256": "32d463133a8e9fe6f256c4ceef16951d454e1ff803670af538b583f0482b6647",
+  "bytes": 22660415,
+  "published_sha256": "95bf42eede58d4e6d21ed1e5019404c2bd1f75b40c093be874c012d7a449165c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 22660415 bytes and stays in the run cache"
+}

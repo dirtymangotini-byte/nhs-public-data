@@ -1,0 +1,356 @@
+Provider.Code,Provider.Name,Date,Metric.Name,Metric.Value
+Eng,England,01/11/2025,A&E 12 hour performance,0.102440399
+Eng,England,01/12/2025,A&E 12 hour performance,0.104715167
+Eng,England,01/01/2026,A&E 12 hour performance,0.130971525
+Eng,England,01/02/2026,A&E 12 hour performance,0.113309362
+Eng,England,01/03/2026,A&E 12 hour performance,0.090105958
+Eng,England,01/04/2026,A&E 12 hour performance,0.093015813
+Eng,England,01/05/2026,A&E 12 hour performance,0.096869747
+Eng,England,01/06/2026,A&E 12 hour performance,0.098086158
+Eng,England,01/07/2026,A&E 12 hour performance,0.096065838
+Eng,England,01/08/2026,A&E 12 hour performance,0.096738155
+Eng,England,01/09/2026,A&E 12 hour performance,0.100812294
+Eng,England,01/10/2026,A&E 12 hour performance,0.106960757
+Eng,England,01/11/2026,A&E 12 hour performance,0.108893202
+R0A,Manchester University NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.049507776
+R0A,Manchester University NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.045050299
+R0A,Manchester University NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.064668094
+R0A,Manchester University NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.052714646
+R0A,Manchester University NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.035905379
+R0A,Manchester University NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.03563668
+R0A,Manchester University NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.041283124
+R0A,Manchester University NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.047527736
+R0A,Manchester University NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.038268156
+R0A,Manchester University NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.035822708
+R0A,Manchester University NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.049476295
+R0A,Manchester University NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.055031447
+R0A,Manchester University NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.058242593
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.042367601
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.04494382
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.060956047
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.039359108
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.010194625
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.007920792
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.008461297
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.013410546
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.010003031
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.009345794
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.013069909
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.021428571
+R0B,South Tyneside and Sunderland NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.022413264
+R0D,University Hospitals Dorset NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.075363196
+R0D,University Hospitals Dorset NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.079555175
+R0D,University Hospitals Dorset NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.114147452
+R0D,University Hospitals Dorset NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.095386534
+R0D,University Hospitals Dorset NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.085451595
+R0D,University Hospitals Dorset NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.096929239
+R0D,University Hospitals Dorset NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.083288264
+R0D,University Hospitals Dorset NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.081036384
+R0D,University Hospitals Dorset NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.063551402
+R0D,University Hospitals Dorset NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.045844504
+R0D,University Hospitals Dorset NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.059347181
+R0D,University Hospitals Dorset NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.077669903
+R0D,University Hospitals Dorset NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.114238411
+R1F,Isle of Wight NHS Trust,01/11/2025,A&E 12 hour performance,0.118348624
+R1F,Isle of Wight NHS Trust,01/12/2025,A&E 12 hour performance,0.137236962
+R1F,Isle of Wight NHS Trust,01/01/2026,A&E 12 hour performance,0.175217812
+R1F,Isle of Wight NHS Trust,01/02/2026,A&E 12 hour performance,0.122787611
+R1F,Isle of Wight NHS Trust,01/03/2026,A&E 12 hour performance,0.130671506
+R1F,Isle of Wight NHS Trust,01/04/2026,A&E 12 hour performance,0.144524237
+R1F,Isle of Wight NHS Trust,01/05/2026,A&E 12 hour performance,0.130775937
+R1F,Isle of Wight NHS Trust,01/06/2026,A&E 12 hour performance,0.1472937
+R1F,Isle of Wight NHS Trust,01/07/2026,A&E 12 hour performance,0.112745098
+R1F,Isle of Wight NHS Trust,01/08/2026,A&E 12 hour performance,0.12295082
+R1F,Isle of Wight NHS Trust,01/09/2026,A&E 12 hour performance,0.098374679
+R1F,Isle of Wight NHS Trust,01/10/2026,A&E 12 hour performance,0.113190731
+R1F,Isle of Wight NHS Trust,01/11/2026,A&E 12 hour performance,0.117379436
+R1H,Barts Health NHS Trust,01/11/2025,A&E 12 hour performance,0.141127507
+R1H,Barts Health NHS Trust,01/12/2025,A&E 12 hour performance,0.151474531
+R1H,Barts Health NHS Trust,01/01/2026,A&E 12 hour performance,0.156932931
+R1H,Barts Health NHS Trust,01/02/2026,A&E 12 hour performance,0.148231908
+R1H,Barts Health NHS Trust,01/03/2026,A&E 12 hour performance,0.135449934
+R1H,Barts Health NHS Trust,01/04/2026,A&E 12 hour performance,0.132352941
+R1H,Barts Health NHS Trust,01/05/2026,A&E 12 hour performance,0.137803979
+R1H,Barts Health NHS Trust,01/06/2026,A&E 12 hour performance,0.138630137
+R1H,Barts Health NHS Trust,01/07/2026,A&E 12 hour performance,0.143061773
+R1H,Barts Health NHS Trust,01/08/2026,A&E 12 hour performance,0.155851794
+R1H,Barts Health NHS Trust,01/09/2026,A&E 12 hour performance,0.152807775
+R1H,Barts Health NHS Trust,01/10/2026,A&E 12 hour performance,0.155346693
+R1H,Barts Health NHS Trust,01/11/2026,A&E 12 hour performance,0.150623886
+R1K,London North West University Healthcare NHS Trust,01/11/2025,A&E 12 hour performance,0.14863388
+R1K,London North West University Healthcare NHS Trust,01/12/2025,A&E 12 hour performance,0.146815401
+R1K,London North West University Healthcare NHS Trust,01/01/2026,A&E 12 hour performance,0.188002926
+R1K,London North West University Healthcare NHS Trust,01/02/2026,A&E 12 hour performance,0.149284254
+R1K,London North West University Healthcare NHS Trust,01/03/2026,A&E 12 hour performance,0.106739526
+R1K,London North West University Healthcare NHS Trust,01/04/2026,A&E 12 hour performance,0.132173269
+R1K,London North West University Healthcare NHS Trust,01/05/2026,A&E 12 hour performance,0.143402778
+R1K,London North West University Healthcare NHS Trust,01/06/2026,A&E 12 hour performance,0.12530799
+R1K,London North West University Healthcare NHS Trust,01/07/2026,A&E 12 hour performance,0.141577678
+R1K,London North West University Healthcare NHS Trust,01/08/2026,A&E 12 hour performance,0.145539906
+R1K,London North West University Healthcare NHS Trust,01/09/2026,A&E 12 hour performance,0.153589316
+R1K,London North West University Healthcare NHS Trust,01/10/2026,A&E 12 hour performance,0.157694744
+R1K,London North West University Healthcare NHS Trust,01/11/2026,A&E 12 hour performance,0.163897764
+RA2,Royal Surrey NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.057615894
+RA2,Royal Surrey NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.051841746
+RA2,Royal Surrey NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.092763158
+RA2,Royal Surrey NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.049469965
+RA2,Royal Surrey NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.056486654
+RA2,Royal Surrey NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.054966887
+RA2,Royal Surrey NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.061605476
+RA2,Royal Surrey NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.068564036
+RA2,Royal Surrey NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.044375
+RA2,Royal Surrey NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.065013405
+RA2,Royal Surrey NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.066126014
+RA2,Royal Surrey NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.066180935
+RA2,Royal Surrey NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.079308289
+RA7,Bristol NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.035129424
+RA7,Bristol NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.052976516
+RA7,Bristol NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.075918367
+RA7,Bristol NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.059854897
+RA7,Bristol NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.058596762
+RA7,Bristol NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.043907794
+RA7,Bristol NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.035630076
+RA7,Bristol NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.071883853
+RA7,Bristol NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.057157748
+RA7,Bristol NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.044002971
+RA7,Bristol NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.048432547
+RA7,Bristol NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.042814961
+RA7,Bristol NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.051133543
+RA9,Torbay and South Devon NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.082807018
+RA9,Torbay and South Devon NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.075176194
+RA9,Torbay and South Devon NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.136462094
+RA9,Torbay and South Devon NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.120649652
+RA9,Torbay and South Devon NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.105551748
+RA9,Torbay and South Devon NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.098010317
+RA9,Torbay and South Devon NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.117400419
+RA9,Torbay and South Devon NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.110880111
+RA9,Torbay and South Devon NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.128571429
+RA9,Torbay and South Devon NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.135043889
+RA9,Torbay and South Devon NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.118933698
+RA9,Torbay and South Devon NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.114973262
+RA9,Torbay and South Devon NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.139327385
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.077000503
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.073521851
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.091006424
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.089275362
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.080465855
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.100891862
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.100696304
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.092445853
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.086792453
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.068088597
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.105204253
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.107933081
+RAE,Bradford Teaching Hospitals NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.103187466
+RAJ,Mid and South Essex NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.124259293
+RAJ,Mid and South Essex NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.125765766
+RAJ,Mid and South Essex NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.152930403
+RAJ,Mid and South Essex NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.15738648
+RAJ,Mid and South Essex NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.119272473
+RAJ,Mid and South Essex NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.104420593
+RAJ,Mid and South Essex NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.098011109
+RAJ,Mid and South Essex NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.102836879
+RAJ,Mid and South Essex NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.11840968
+RAJ,Mid and South Essex NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.128581925
+RAJ,Mid and South Essex NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.125458035
+RAJ,Mid and South Essex NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.131674443
+RAJ,Mid and South Essex NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.134416033
+RAL,Royal Free London NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.134954955
+RAL,Royal Free London NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.134886241
+RAL,Royal Free London NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.14653609
+RAL,Royal Free London NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.129350231
+RAL,Royal Free London NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.116518907
+RAL,Royal Free London NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.114167295
+RAL,Royal Free London NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.119867428
+RAL,Royal Free London NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.120255474
+RAL,Royal Free London NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.131376147
+RAL,Royal Free London NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.131887118
+RAL,Royal Free London NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.127156322
+RAL,Royal Free London NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.12395851
+RAL,Royal Free London NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.129442509
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/11/2025,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/12/2025,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/01/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/02/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/03/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/04/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/05/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/06/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/07/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/08/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/09/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/10/2026,A&E 12 hour performance,
+RAN,Royal National Orthopaedic Hospital NHS Trust,01/11/2026,A&E 12 hour performance,
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.109195402
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.096601073
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.107635695
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.080906149
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.06828812
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.065955383
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.075850044
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.091651543
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.079677708
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.040909091
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.070243902
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.069268293
+RAS,The Hillingdon Hospitals NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.095903166
+RAX,Kingston and Richmond NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.154929577
+RAX,Kingston and Richmond NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.150070126
+RAX,Kingston and Richmond NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.183599419
+RAX,Kingston and Richmond NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.156500803
+RAX,Kingston and Richmond NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.137792642
+RAX,Kingston and Richmond NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.14028777
+RAX,Kingston and Richmond NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.137691238
+RAX,Kingston and Richmond NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.167480809
+RAX,Kingston and Richmond NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.162692847
+RAX,Kingston and Richmond NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.157319738
+RAX,Kingston and Richmond NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.187208528
+RAX,Kingston and Richmond NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.180933852
+RAX,Kingston and Richmond NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.185255198
+RBD,Dorset County Hospital NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.099080695
+RBD,Dorset County Hospital NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.115459883
+RBD,Dorset County Hospital NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.155511811
+RBD,Dorset County Hospital NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.159353349
+RBD,Dorset County Hospital NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.120117188
+RBD,Dorset County Hospital NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.112274025
+RBD,Dorset County Hospital NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.151785714
+RBD,Dorset County Hospital NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.154968095
+RBD,Dorset County Hospital NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.112565445
+RBD,Dorset County Hospital NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.090509666
+RBD,Dorset County Hospital NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.125233645
+RBD,Dorset County Hospital NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.110200364
+RBD,Dorset County Hospital NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.114674441
+RBK,Walsall Healthcare NHS Trust,01/11/2025,A&E 12 hour performance,0.099347717
+RBK,Walsall Healthcare NHS Trust,01/12/2025,A&E 12 hour performance,0.112662014
+RBK,Walsall Healthcare NHS Trust,01/01/2026,A&E 12 hour performance,0.141524106
+RBK,Walsall Healthcare NHS Trust,01/02/2026,A&E 12 hour performance,0.086522463
+RBK,Walsall Healthcare NHS Trust,01/03/2026,A&E 12 hour performance,0.034079349
+RBK,Walsall Healthcare NHS Trust,01/04/2026,A&E 12 hour performance,0.035204082
+RBK,Walsall Healthcare NHS Trust,01/05/2026,A&E 12 hour performance,0.053164557
+RBK,Walsall Healthcare NHS Trust,01/06/2026,A&E 12 hour performance,0.031952072
+RBK,Walsall Healthcare NHS Trust,01/07/2026,A&E 12 hour performance,0.057279236
+RBK,Walsall Healthcare NHS Trust,01/08/2026,A&E 12 hour performance,0.05974026
+RBK,Walsall Healthcare NHS Trust,01/09/2026,A&E 12 hour performance,0.079448145
+RBK,Walsall Healthcare NHS Trust,01/10/2026,A&E 12 hour performance,0.067326733
+RBK,Walsall Healthcare NHS Trust,01/11/2026,A&E 12 hour performance,0.084679393
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.216957606
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.232807571
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.249528598
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.218481375
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.192080378
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.197368421
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.206223307
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.192076831
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.192263279
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.177365983
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.207914573
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.201103617
+RBL,Wirral University Teaching Hospital NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.175208582
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/11/2025,A&E 12 hour performance,0.192801339
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/12/2025,A&E 12 hour performance,0.199277376
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/01/2026,A&E 12 hour performance,0.202502844
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/02/2026,A&E 12 hour performance,0.210509755
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/03/2026,A&E 12 hour performance,0.183729184
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/04/2026,A&E 12 hour performance,0.186026697
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/05/2026,A&E 12 hour performance,0.191156276
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/06/2026,A&E 12 hour performance,0.190252008
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/07/2026,A&E 12 hour performance,0.193894389
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/08/2026,A&E 12 hour performance,0.192774566
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/09/2026,A&E 12 hour performance,0.18028247
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/10/2026,A&E 12 hour performance,0.187449933
+RBN,Mersey and West Lancashire Teaching Hospitals NHS Trust,01/11/2026,A&E 12 hour performance,0.191052632
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/11/2025,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/12/2025,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/01/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/02/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/03/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/04/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/05/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/06/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/07/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/08/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/09/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/10/2026,A&E 12 hour performance,
+RBQ,Liverpool Heart and Chest Hospital NHS Foundation Trust,01/11/2026,A&E 12 hour performance,
+RBS,Alder Hey Children's NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.001486989
+RBS,Alder Hey Children's NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.004405286
+RBS,Alder Hey Children's NHS Foundation Trust,01/01/2026,A&E 12 hour performance,
+RBS,Alder Hey Children's NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.002690583
+RBS,Alder Hey Children's NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.001506024
+RBS,Alder Hey Children's NHS Foundation Trust,01/04/2026,A&E 12 hour performance,
+RBS,Alder Hey Children's NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.00155642
+RBS,Alder Hey Children's NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.001628664
+RBS,Alder Hey Children's NHS Foundation Trust,01/07/2026,A&E 12 hour performance,
+RBS,Alder Hey Children's NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.002162162
+RBS,Alder Hey Children's NHS Foundation Trust,01/09/2026,A&E 12 hour performance,
+RBS,Alder Hey Children's NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.002331002
+RBS,Alder Hey Children's NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.003215434
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.149882904
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.156936598
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.151105651
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.178137652
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.180451128
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.189705882
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.197740113
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.200689655
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.154834348
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.162464986
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.180149558
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.159354839
+RBT,Mid Cheshire Hospitals NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.185723728
+RBV,The Christie NHS Foundation Trust,01/11/2025,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/12/2025,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/01/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/02/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/03/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/04/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/05/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/06/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/07/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/08/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/09/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/10/2026,A&E 12 hour performance,
+RBV,The Christie NHS Foundation Trust,01/11/2026,A&E 12 hour performance,
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.046893318
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.042203986
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.061796131
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.050455729
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.027887324
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.041355543
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.052246887
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.064942064
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.041590374
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.045644308
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.049189189
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.063160677
+RC9,Bedfordshire Hospitals NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.056271186
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.123679577
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.166446499
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.216856492
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.140647656
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.094041346
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.060160428
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.134802883
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.109164969
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.140834846
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.146002317
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.139311449
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.157093952
+RCB,York and Scarborough Teaching Hospitals NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.118650955
+RCD,Harrogate and District NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.022727273
+RCD,Harrogate and District NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.023764259
+RCD,Harrogate and District NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.054211036
+RCD,Harrogate and District NHS Foundation Trust,01/02/2026,A&E 12 hour performance,0.018599562
+RCD,Harrogate and District NHS Foundation Trust,01/03/2026,A&E 12 hour performance,0.010396975
+RCD,Harrogate and District NHS Foundation Trust,01/04/2026,A&E 12 hour performance,0.015209125
+RCD,Harrogate and District NHS Foundation Trust,01/05/2026,A&E 12 hour performance,0.032771536
+RCD,Harrogate and District NHS Foundation Trust,01/06/2026,A&E 12 hour performance,0.025408348
+RCD,Harrogate and District NHS Foundation Trust,01/07/2026,A&E 12 hour performance,0.024839006
+RCD,Harrogate and District NHS Foundation Trust,01/08/2026,A&E 12 hour performance,0.012264151
+RCD,Harrogate and District NHS Foundation Trust,01/09/2026,A&E 12 hour performance,0.013953488
+RCD,Harrogate and District NHS Foundation Trust,01/10/2026,A&E 12 hour performance,0.050359712
+RCD,Harrogate and District NHS Foundation Trust,01/11/2026,A&E 12 hour performance,0.059981256
+RCF,Airedale NHS Foundation Trust,01/11/2025,A&E 12 hour performance,0.093868282
+RCF,Airedale NHS Foundation Trust,01/12/2025,A&E 12 hour performance,0.102987421
+RCF,Airedale NHS Foundation Trust,01/01/2026,A&E 12 hour performance,0.115853659
+RCF,Airedale 

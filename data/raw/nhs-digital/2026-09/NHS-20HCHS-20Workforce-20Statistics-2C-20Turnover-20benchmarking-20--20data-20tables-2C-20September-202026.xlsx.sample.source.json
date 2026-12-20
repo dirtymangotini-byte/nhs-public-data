@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "nhs-workforce-statistics",
+  "period": "2026-09",
+  "url": "https://files.digital.nhs.uk/81/D0280B/NHS%20HCHS%20Workforce%20Statistics%2C%20Turnover%20benchmarking%20-%20data%20tables%2C%20September%202026.xlsx",
+  "fetched_at": "2026-12-16T02:39:57Z",
+  "sha256": "2745d4fd35505d49f68ea45fb7ecb75de85631981e98b619eca012199ea622f3",
+  "bytes": 1079530,
+  "published_sha256": "5dfb9d55f46a4dc13e56a38b5675201eda5b2cebfcf56110fbcdff1b636ad00e",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1079530 bytes and stays in the run cache"
+}

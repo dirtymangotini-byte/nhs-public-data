@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "results-local-results",
+  "period": "2021-2025",
+  "url": "https://www.nhsstaffsurveys.com/static/be505cf2e70c080aa35d34279f68e3f2/NSS-Benchmark-report-excel-data-for-2021-2025-v2.xlsx",
+  "fetched_at": "2026-12-18T05:09:22Z",
+  "sha256": "ea21b97040a95cb3790534e7bccb447c5dcb874edf6621d4fbf790759112e1b1",
+  "bytes": 5102278,
+  "published_sha256": "bf7ce13087b953deb6e864e29e13724783533365281653515e322b96fc2cc440",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 5102278 bytes and stays in the run cache"
+}

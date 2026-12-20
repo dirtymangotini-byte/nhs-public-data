@@ -1,0 +1,13 @@
+{
+  "source": "ohid-fingertips",
+  "area": "local-alcohol-profiles",
+  "period": "2024",
+  "url": "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=87&group_id=1938132895&area_type_id=502&parent_area_code=E92000001",
+  "fetched_at": "2026-12-20T11:18:10Z",
+  "sha256": "90843ed1c31b82f5453b0508fa26bd64abc024f3318938962da86c1f016bc5aa",
+  "bytes": 341506,
+  "published_sha256": "90843ed1c31b82f5453b0508fa26bd64abc024f3318938962da86c1f016bc5aa",
+  "published_bytes": 341506,
+  "kind": "original",
+  "note": "full original file"
+}

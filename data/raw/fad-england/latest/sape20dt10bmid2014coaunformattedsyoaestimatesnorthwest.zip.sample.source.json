@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "search",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2014/sape20dt10bmid2014coaunformattedsyoaestimatesnorthwest.zip",
+  "fetched_at": "2026-12-20T11:25:56Z",
+  "sha256": "9a89285ce598cf29cf69bfa4df4f61811449739d42afc8d6e50c2cf729615fa3",
+  "bytes": 22906546,
+  "published_sha256": "88b6dc9b1e67ad01d7a37832ed3c598a00e7d8182bae8aa4da082016e869fcbf",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 22906546 bytes and stays in the run cache"
+}

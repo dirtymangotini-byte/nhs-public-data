@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_contract_geo_breakdown_25_26_v001.xlsx",
+  "fetched_at": "2026-12-20T10:54:18Z",
+  "sha256": "d5af04122b8cb4111b8cae158a6a5e94b917c7e859a704cd7d1a7395fdebde7c",
+  "bytes": 2643624,
+  "published_sha256": "1c05c71906debbcc0eb464853160d5fb462b858eac25864dc63b2b193458c0d7",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2643624 bytes and stays in the run cache"
+}

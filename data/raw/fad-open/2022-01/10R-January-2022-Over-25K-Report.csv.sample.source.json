@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "icb-access-information-expenditure-over-lb25000",
+  "period": "2022-01",
+  "url": "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/02/10R-January-2022-Over-25K-Report.csv",
+  "fetched_at": "2026-12-18T17:13:08Z",
+  "sha256": "7194ec075dd74d04fdae0dfa1434ad463b4c2429462e919e0de086b435f81af2",
+  "bytes": 122257,
+  "published_sha256": "e2715b5f8826690ba17475e053c71147e1644804b6143503a55b483e37b56970",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 122257 bytes and stays in the run cache"
+}

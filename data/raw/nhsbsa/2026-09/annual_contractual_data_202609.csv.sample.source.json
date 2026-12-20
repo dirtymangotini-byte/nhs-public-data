@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "english-contractor-monthly-general-dental-and-orthodontic-contractual-dataset",
+  "period": "2026-09",
+  "url": "https://opendata.nhsbsa.net/dataset/05a34fb8-b726-436c-b18b-5a60f98e7fc4/resource/330d371a-e6ae-4862-9e09-2ad01ccbad2f/download/annual_contractual_data_202609.csv",
+  "fetched_at": "2026-12-15T22:45:39Z",
+  "sha256": "09c06e726334f471e315a4c549c8bb7e0cd6f4946b9714bf51c4430eea5cabc3",
+  "bytes": 5524804,
+  "published_sha256": "862e0dbbeae03736bd4f2c7c3adea2c9e460560c7f29c6acd372e50ec81e8366",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 5524804 bytes and stays in the run cache"
+}

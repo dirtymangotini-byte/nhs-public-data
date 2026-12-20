@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "nhs-dental-statistics",
+  "period": "2022-23",
+  "url": "https://files.digital.nhs.uk/94/E54172/nhs-dent-stats-22-23-workforce.xlsx",
+  "fetched_at": "2026-12-16T02:38:17Z",
+  "sha256": "a03655f5d6701d298decafcaba37b24d773934414745d983c2005b885170b72c",
+  "bytes": 146531,
+  "published_sha256": "a03655f5d6701d298decafcaba37b24d773934414745d983c2005b885170b72c",
+  "published_bytes": 146531,
+  "kind": "original",
+  "note": "full original file"
+}

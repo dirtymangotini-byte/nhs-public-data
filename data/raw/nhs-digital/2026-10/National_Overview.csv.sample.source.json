@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "appointments-in-general-practice",
+  "period": "2026-10",
+  "url": "https://files.digital.nhs.uk/C6/20B72B/National_Overview.csv",
+  "fetched_at": "2026-12-16T02:42:32Z",
+  "sha256": "111e62cbf7e45d15be5195945f04b6dcd2db4688360a8f9b5e36c173b345cb55",
+  "bytes": 6156600,
+  "published_sha256": "12588ccf7195db093aaa02839b1a7b115e469b1341a8c140ad17d0a01d7b88f8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 6156600 bytes and stays in the run cache"
+}

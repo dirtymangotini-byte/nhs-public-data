@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_pat_dental_charges_201920_202425.zip",
+  "fetched_at": "2026-12-20T10:52:26Z",
+  "sha256": "a577b1ef035b42c18a2b705ef4f60cf9ec3364d18cb242fc5a91d5c96ce619a9",
+  "bytes": 2708184,
+  "published_sha256": "115fc6a8c47b4222e075fad5fe6a2c10db1d101b6643ca1b4ade2e56687fb970",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2708184 bytes and stays in the run cache"
+}

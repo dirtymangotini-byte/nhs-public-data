@@ -3,10 +3,10 @@
   "area": "explore-dataset-partnerships-data-information",
   "period": "latest",
   "url": "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/partnerships-data/exports/csv?delimiter=%2C",
-  "fetched_at": "2026-12-18T20:13:42Z",
-  "sha256": "6dc384f9a338d628b2a3ca4db535c9c38a941ae4d58c3136c0521b9c36c0375b",
+  "fetched_at": "2026-12-20T12:06:39Z",
+  "sha256": "9cb7def12e1d032369de85b3388dd4096d6f9dab07c24b2ca1a222a4df6fe8c6",
   "bytes": 48722,
-  "published_sha256": "6dc384f9a338d628b2a3ca4db535c9c38a941ae4d58c3136c0521b9c36c0375b",
+  "published_sha256": "9cb7def12e1d032369de85b3388dd4096d6f9dab07c24b2ca1a222a4df6fe8c6",
   "published_bytes": 48722,
   "kind": "original",
   "note": "full original file"

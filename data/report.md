@@ -1,12 +1,12 @@
 # NHS public data run report
 
-- Run started: 2026-12-18T16:22:44Z
-- Run finished: 2026-12-18T22:05:08Z
-- Duration: 20543.2 seconds
+- Run started: 2026-12-20T10:53:19Z
+- Run finished: 2026-12-20T12:16:26Z
+- Duration: 4987.2 seconds
 - Mode: collection
-- Rows in tidy dataset: 5,307,022,696
-- Raw files recorded: 5,555 (2,078 full, 1,260 samples, 2,217 metadata only)
-- Raw committed bytes: 116,673,750
+- Rows in tidy dataset: 5,310,889,584
+- Raw files recorded: 5,535 (2,525 full, 1,882 samples, 1,128 metadata only)
+- Raw committed bytes: 273,308,720
 
 ## Sources
 
@@ -20,9 +20,9 @@
 | ohid-fingertips | ok | 376 | 114 | 215,656 |  |
 | nhs-digital | ok | 137 | 137 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
-| nof-inputs | ok | 4 | 4 | 339,043 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue. |
-| fad-england | ok | 1320 | 3,030 | 526,154,384 |  |
-| fad-open | ok | 2231 | 2,338 | 156,116,015 |  |
+| nof-inputs | ok | 30 | 32 | 9,411,329 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.; data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped. |
+| fad-england | ok | 229 | 3,030 | 526,154,384 |  |
+| fad-open | ok | 2219 | 2,326 | 150,910,617 |  |
 | fad-bigfiles | ok |  | 110 | 4,385,296,198 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
@@ -31,6 +31,8 @@
 - `nhs-digital`: The direct Cloudflare challenge did not clear; discovery read 42 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs.
 - `nhs-oversight-framework`: 14 older file(s) repeated a quarter already covered by a newer CSV vintage
 - `nof-inputs`: Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.
+- `nof-inputs`: data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped.
+- `nof-inputs`: data-quality-maturity-index-july-2026: browser-only download recorded; plain HTTP skipped.
 
 
 ## NHS England statistical work areas
@@ -148,26 +150,26 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 1,657
-- Failed files: 85
+- Empty or skipped datasets: 1,710
+- Failed files: 140
 - Blocked files: 0
 - Files with no numeric values: 7
 - Files over the size guard: 0
 - Files without a published period: 277
-- Reported gaps (cells left out, not zero): 264,657,780
+- Reported gaps (cells left out, not zero): 267,278,104
 
 | Gap reason | Count |
 | --- | ---: |
-| no period for row | 129,175,303 |
-| blank cell | 80,434,885 |
-| not a number | 18,401,603 |
-| marker '*' in the source | 13,497,966 |
-| marker 'NA' in the source | 8,921,239 |
+| no period for row | 129,181,039 |
+| blank cell | 80,486,945 |
+| not a number | 18,336,085 |
+| marker '*' in the source | 16,291,857 |
+| marker 'NA' in the source | 8,712,500 |
 | marker 'NaN' in the source | 6,585,454 |
 | marker 'UNKNOWN' in the source | 4,071,042 |
 | marker '[c]' in the source | 829,779 |
 | marker 'NONE' in the source | 755,585 |
-| marker '-' in the source | 670,440 |
+| marker '-' in the source | 713,334 |
 | marker '..' in the source | 356,317 |
 | marker '[x]' in the source | 295,242 |
 | marker '.' in the source | 135,823 |
@@ -187,52 +189,12 @@
 
 ## Changes since the previous run
 
-- New datasets: 4665
-- Datasets that disappeared: 53
-- Superseded datasets (same source and area, same or later period): 21
-- Files with a new checksum: 14
-- Datasets with a row-count change: 9
-- Regressions: 30
-  - `fad-england|government-collections-adult-social-care-finance-statistics-england|adult-social-care-finance-report-nce-data-tables-2024-2025|2024-25`: disappeared from the output (previously 21906 rows)
-  - `fad-england|government-collections-civil-justice-statistics-quarterly|accessible-civil-justice-stats-main-tables-Apr-Jun-2026|2026-06`: disappeared from the output (previously 13052 rows)
-  - `fad-england|government-collections-civil-justice-statistics-quarterly|civil-justice-stats-main-tables-Apr-Jun-2026|2026-06`: disappeared from the output (previously 17399 rows)
-  - `fad-england|government-collections-country-and-regional-analysis|CRA_2025_Chapter_A_tables|2025`: disappeared from the output (previously 8196 rows)
-  - `fad-england|government-collections-country-and-regional-analysis|CRA_2025_Chapter_B_tables|2025`: disappeared from the output (previously 4835 rows)
-  - `fad-england|government-collections-dbt-departmental-spending-over-25000|dbt-spending-over-25000-september-2026|2026-09`: disappeared from the output (previously 300 rows)
-  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_-_April_2026|2026-04`: disappeared from the output (previously 24578 rows)
-  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_August_2026|2026-08`: disappeared from the output (previously 23225 rows)
-  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_July_2026|2026-07`: disappeared from the output (previously 34940 rows)
-  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_June_2026|2026-06`: disappeared from the output (previously 21057 rows)
-  - `fad-england|government-collections-dfe-department-and-executive-agency-spend-over-25-000|Department_for_Education_and_executive_agency_spend_May_2026|2026-05`: disappeared from the output (previously 24224 rows)
-  - `fad-england|government-collections-fuel-poverty-statistics|2020_Detailed_Tables__2022_Fuel_Poverty_Statistics_Publication_|2020`: disappeared from the output (previously 4489 rows)
-  - `fad-england|government-collections-fuel-poverty-statistics|2021_Detailed_Tables__2023_Fuel_Poverty_Statistics_Publication_|2021`: disappeared from the output (previously 4365 rows)
-  - `fad-england|government-collections-government-conversion-factors-for-company-reporting|ghg-conversion-factors-2025-flat-format|2025`: disappeared from the output (previously 7033 rows)
-  - `fad-england|government-collections-government-conversion-factors-for-company-reporting|ghg-conversion-factors-2025-full-set|2025`: disappeared from the output (previously 7069 rows)
-  - `fad-england|government-collections-hmrc-spending-over-25000|HMRC_spending_over_25000_for_September_2026|2026-09`: disappeared from the output (previously 1340 rows)
-  - `fad-england|government-collections-offender-management-statistics-quarterly|prison-population-30-Sept-2026|2026-09`: disappeared from the output (previously 10553 rows)
-  - `fad-england|government-collections-prison-population-statistics|prison-pop-august-2026|2026-08`: disappeared from the output (previously 487 rows)
-  - `fad-england|government-collections-prison-population-statistics|prison-pop-july-2026|2026-07`: disappeared from the output (previously 487 rows)
-  - `fad-england|government-collections-prison-population-statistics|prison-pop-june-2026|2026-06`: disappeared from the output (previously 487 rows)
-  - `fad-england|government-collections-prison-population-statistics|prison-pop-nov-2026|2026-11`: disappeared from the output (previously 520 rows)
-  - `fad-england|government-collections-prison-population-statistics|prison-pop-october-2026|2026-10`: disappeared from the output (previously 520 rows)
-  - `fad-england|government-collections-prison-population-statistics|prison-pop-september-2026|2026-09`: disappeared from the output (previously 487 rows)
-  - `fad-england|government-collections-tribunals-statistics|DIA_dataset_2026-27_Q1|2026-27 Q1`: disappeared from the output (previously 1985 rows)
-  - `fad-england|government-collections-tribunals-statistics|Tribunals_Annex_C_Q1_2026_27|2026 Q1`: disappeared from the output (previously 1965 rows)
-  - `fad-england|government-publications-cabinet-office-spend-data|Expenditure_Over_25000_-July_2026__Cabinet_Office_Core|2026-07`: disappeared from the output (previously 1412 rows)
-  - `fad-england|government-publications-cabinet-office-spend-data|Expenditure_Over_25000_-June_2026__Cabinet_Office_Core|2026-06`: disappeared from the output (previously 1478 rows)
-  - `fad-england|government-publications-cabinet-office-spend-data|Expenditure_Over_25000_-May_2026__Cabinet_Office_Core|2026-05`: disappeared from the output (previously 1272 rows)
-  - `fad-england|government-publications-cabinet-office-spend-data|Expenditure_Over_25000_-Sep_2026__Cabinet_Office_Core|2026-09`: disappeared from the output (previously 1244 rows)
-  - `fad-england|government-publications-neet-and-participation-local-authority-figures|2018_NEET_and_participation_tables|2018`: disappeared from the output (previously 29620 rows)
-
-## NHS Oversight Framework derivation
-
-- Status: ok
-- Derived Metric_IDs: OF0001, OF0005
-- Derived rows: 488
-- Compared rows: 488; matched: 488
-- Match rate: 100.0000%
-- Published Metric_IDs: 154 total, 2 derived, 152 unverified/not built
-- Atlas measures: 86 total, 1 derived, 85 unverified/not built
+- New datasets: 4946
+- Datasets that disappeared: 0
+- Superseded datasets (same source and area, same or later period): 0
+- Files with a new checksum: 0
+- Datasets with a row-count change: 0
+- Regressions: 0
 
 ## NHS Oversight Framework reference
 
@@ -245,25 +207,26 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 5,307,022,696
+- Tidy rows: 5,310,889,584
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,242
-  - Collected now: 3
-  - Already held: 2,239
+- Covered England health entries: 2,239
+  - Collected now: 4
+  - Already held: 2,235
 - Still open: 0
-- No data found: 874
-- Too big: 0
+- No data found: 876
+- Too big: 1
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
+- data files queued for the scheduled big-file workflow; see gap_files: 1
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -274,6 +237,8 @@ Out-of-scope reasons:
 - no source URL: vendor-generated GP practice map built from UKHF and Ordnance Survey tables: 1
 - non-England geography: 207
 - source page fetch failed: FetchError: HTTP 202: browser challenge (WAF), not the page, for https://improvement.nhs.uk/resources/national-tariff-1719/: 1
+- source page fetch failed: FetchError: HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/: 2
+- source page fetch failed: FetchError: HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/staging_dashboard/: 1
 - source page fetch failed: FetchError: HTTP 403 for https://commonslibrary.parliament.uk/constituency-data-broadband-coverage-and-speeds/: 3
 - source page fetch failed: FetchError: HTTP 403 for https://commonslibrary.parliament.uk/research-briefings/cbp-10530/: 1
 - source page fetch failed: FetchError: HTTP 403 for https://datahub.nhsbsa.nhs.uk/data-hub/data-products/public-data/prescription-dashboards-and-reports/3b9efb86-6f88-4e3c-b7e8-02f7184d64c7: 1
@@ -297,8 +262,15 @@ Out-of-scope reasons:
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-boundaries-ew-bfe: 2
 - source page fetch failed: TypeError: '<' not supported between instances of 'datetime.date' and 'int': 1
 - source page fetch failed: unknown error: 18
-- source page visited; no downloadable data file or numeric table found: 827
+- source page visited; no downloadable data file or numeric table found: 826
 
-Oversized files listed as gaps: 2
+Oversized files listed as gaps: 9
 - `https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip` (queued for the scheduled big-file workflow)
-- `https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-20.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part7_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part6_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part5_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part4_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part3_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part2_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part1_7.zip` (queued for the scheduled big-file workflow)

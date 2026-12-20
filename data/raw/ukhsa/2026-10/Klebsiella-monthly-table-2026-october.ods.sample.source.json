@@ -1,0 +1,13 @@
+{
+  "source": "ukhsa",
+  "area": "healthcare-associated-infections",
+  "period": "2026-10",
+  "url": "https://assets.publishing.service.gov.uk/media/6b0726bf091d49d03c56c071/Klebsiella-monthly-table-2026-october.ods",
+  "fetched_at": "2026-12-16T00:48:27Z",
+  "sha256": "269fcf645560bfc1f960ce92a895a4fa11ce541453db0c25f0261871cdede442",
+  "bytes": 630661,
+  "published_sha256": "bf3b37553465f6ba4f97fb3b5cee50560b975f963e17227cc338f9032ad64898",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 630661 bytes and stays in the run cache"
+}

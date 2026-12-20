@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "search",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastregionofengland/mid2015sape18dt10h/sape18dt10hmid2015coaunformattedsyoaestimateseast.zip",
+  "fetched_at": "2026-12-20T11:29:32Z",
+  "sha256": "5ac596b8e98877f4b3efe20282550affeeb2364fb71f753b9f103f803b98e452",
+  "bytes": 4390070,
+  "published_sha256": "2593bd198e238b3292f3992f64a6940c9e0da08d30d6d5de31db0ee8e0ded980",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4390070 bytes and stays in the run cache"
+}

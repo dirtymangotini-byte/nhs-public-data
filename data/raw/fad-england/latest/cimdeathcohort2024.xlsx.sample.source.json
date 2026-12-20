@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-deaths-datasets-childmortalitystatisticschildhoodinfantandperinatalchildhoodinfantandperinatalmortalityinenglandandwales",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/childmortalitystatisticschildhoodinfantandperinatalchildhoodinfantandperinatalmortalityinenglandandwales/2024/cimdeathcohort2024.xlsx",
+  "fetched_at": "2026-12-20T10:53:27Z",
+  "sha256": "f66f81a39cbfedb39db152c377a807ad0cdcbda7c600dd6a1054b2083b973c09",
+  "bytes": 1501092,
+  "published_sha256": "2cbac4aa1c5b3f5407060f22973ebf4db14ebbab7e85316b22c956598037fccb",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1501092 bytes and stays in the run cache"
+}

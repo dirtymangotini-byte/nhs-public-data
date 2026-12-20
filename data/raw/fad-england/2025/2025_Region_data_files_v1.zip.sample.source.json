@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "results-interactive-results",
+  "period": "2025",
+  "url": "https://www.nhsstaffsurveys.com/static/66404dec49d27c6c35c3d1094e1b4717/2025_Region_data_files_v1.zip",
+  "fetched_at": "2026-12-18T05:04:23Z",
+  "sha256": "bacc2cc434db5df427771bdd8d20c5efae4dcb93272c0725d6eca3cbd0e997fe",
+  "bytes": 9558037,
+  "published_sha256": "ef9ccbe795795dbe063f1dc6b9a8f981a65ccfceeddc8374f72181ec29a065d1",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 9558037 bytes and stays in the run cache"
+}

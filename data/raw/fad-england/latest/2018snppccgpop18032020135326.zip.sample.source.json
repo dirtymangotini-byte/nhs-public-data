@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationprojections-datasets-clinicalcommissioninggroupsinenglandz2",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/clinicalcommissioninggroupsinenglandz2/2018basedprincipal2019geographies/2018snppccgpop18032020135326.zip",
+  "fetched_at": "2026-12-18T05:26:51Z",
+  "sha256": "d751afe15d06e8cdacca16a493d83a703fddba163f90b652ceffef77c689aa90",
+  "bytes": 5645258,
+  "published_sha256": "454557c82b8082c1a97771abb96beaf6ec5d76a74c52e8d9212d7eb40ae5e8f2",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 5645258 bytes and stays in the run cache"
+}

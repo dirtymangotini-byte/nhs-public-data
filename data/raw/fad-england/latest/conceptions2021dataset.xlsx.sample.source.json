@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-conceptionandfertilityrates-datasets-conceptionstatisticsenglandandwalesreferencetables",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/conceptionandfertilityrates/datasets/conceptionstatisticsenglandandwalesreferencetables/2021/conceptions2021dataset.xlsx",
+  "fetched_at": "2026-12-20T10:56:31Z",
+  "sha256": "a45a9311b6c344c4e619d2162dd549f3cc819f030e952a79b1fec147c6451625",
+  "bytes": 958705,
+  "published_sha256": "c3342d43c6be817ed2aa11ec097d43ddd9fead9cc333910abf98c5ac13b6dbea",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 958705 bytes and stays in the run cache"
+}

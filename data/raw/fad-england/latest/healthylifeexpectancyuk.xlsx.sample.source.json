@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-healthandsocialcare-healthandlifeexpectancies-datasets-healthstatelifeexpectancyallagesuk",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/healthstatelifeexpectancyallagesuk/current/healthylifeexpectancyuk.xlsx",
+  "fetched_at": "2026-12-18T05:13:34Z",
+  "sha256": "63f87d2889802e2f178fc3a0115a0aa2c3cd309ec4597bf9d5afb8eb86b7d5eb",
+  "bytes": 15595526,
+  "published_sha256": "6bfe2dd978d7c1bbe84e7486a87b6e63348e5f7c80d7d3948f19f06f27d6d7fd",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 15595526 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "practice-level-prescribing-data",
+  "period": "2019-12",
+  "url": "https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip",
+  "fetched_at": "2026-12-16T08:32:38Z",
+  "sha256": "95c8a2e8761c5d84596e4260901f117516bc01f3ea33b2dcafb0b1bdb921f567",
+  "bytes": 214337948,
+  "published_sha256": "f4411e706f30c3311e53a0748dc14c6dbfc819bf8721dbdb30db7835ab43eb91",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 214337948 bytes and stays in the run cache"
+}

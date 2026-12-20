@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_national_overview_23_24_v001.xlsx",
+  "fetched_at": "2026-12-20T10:54:08Z",
+  "sha256": "79fa03042ecbf5b82c22513af9c7c09ac20dff07eb73f720f2468d49d8e7a634",
+  "bytes": 148252,
+  "published_sha256": "79fa03042ecbf5b82c22513af9c7c09ac20dff07eb73f720f2468d49d8e7a634",
+  "published_bytes": 148252,
+  "kind": "original",
+  "note": "full original file"
+}
