@@ -576,6 +576,43 @@ def test_month_snapshot_splits_archive_and_release_parts(tmp_path):
         server.server_close()
 
 
+def test_month_snapshot_accounts_for_long_path_tar_headers(tmp_path):
+    from nhs_public_data.month_snapshot import (
+        _partition_snapshot_files,
+        _write_snapshot_archives,
+    )
+
+    source_dir = tmp_path / "sources"
+    source_dir.mkdir()
+    items = []
+    for index in range(6):
+        source = source_dir / f"file-{index}.bin"
+        source.write_bytes(b"x" * 1000)
+        items.append(
+            {
+                "path": "data/" + "long-directory-name/" * 8 + f"part-{index}/file-{index}.bin",
+                "source": source,
+                "bytes": 1000,
+            }
+        )
+    limit = 20000
+    chunks = _partition_snapshot_files(items, limit)
+    assert len(chunks) > 1
+    stage = tmp_path / "stage"
+    stage.mkdir()
+    archives, count = _write_snapshot_archives(
+        tmp_path / "data",
+        "2026-12",
+        items,
+        stage,
+        archive_max_bytes=limit,
+        log=_noop,
+    )
+    assert count == len(items)
+    assert len(archives) == len(chunks)
+    assert all(archive["bytes"] <= limit for archive in archives)
+
+
 def test_month_snapshot_rejects_too_large_small_file(tmp_path):
     fixture = _make_month_inputs(tmp_path)
     server = fixture["server"]
