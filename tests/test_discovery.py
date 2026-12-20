@@ -462,6 +462,57 @@ def test_raw_publisher_full_sample_and_sidecar(tmp_path):
     assert len(index["files"]) == 2
 
 
+def test_raw_publisher_keeps_curated_nof_inputs(tmp_path):
+    import hashlib
+
+    from nhs_public_data.raw import publish_raw
+
+    curated = tmp_path / "data" / "raw" / "nof-inputs" / "batch-test" / "input.csv"
+    curated.parent.mkdir(parents=True)
+    curated.write_bytes(b"curated\n")
+    cache = tmp_path / "cache"
+    cache.mkdir()
+    small = cache / "small.csv"
+    small.write_bytes(b"a,b\n1,2\n")
+    entries = [
+        {
+            "source": "test",
+            "url": "https://example.test/small.csv",
+            "cache_path": str(small),
+            "sha256": hashlib.sha256(small.read_bytes()).hexdigest(),
+            "bytes": small.stat().st_size,
+            "fetched_at": "2026-12-15T00:00:00Z",
+            "area": "area",
+            "period": "2026-01",
+        }
+    ]
+    publish_raw(
+        tmp_path / "data",
+        entries,
+        full_max_bytes=100,
+        total_bytes=100,
+        sample_bytes=4,
+        sample_total_bytes=4,
+    )
+    assert curated.read_bytes() == b"curated\n"
+    assert (tmp_path / "data" / "raw" / "test" / "2026-01" / "small.csv").is_file()
+
+
+def test_merge_runs_keeps_curated_nof_inputs(tmp_path):
+    from nhs_public_data.publish import merge_runs
+
+    out_dir = tmp_path / "data"
+    curated = out_dir / "raw" / "nof-inputs" / "batch-test" / "input.csv"
+    curated.parent.mkdir(parents=True)
+    curated.write_bytes(b"curated\n")
+    main_dir = tmp_path / "run-main"
+    (main_dir / "raw" / "test" / "2026-01").mkdir(parents=True)
+    (main_dir / "raw" / "test" / "2026-01" / "small.csv").write_bytes(b"small\n")
+    merge_runs(out_dir, main_dir, [], existing_dir=out_dir)
+    assert curated.read_bytes() == b"curated\n"
+    assert (out_dir / "raw" / "test" / "2026-01" / "small.csv").is_file()
+
+
 def test_nhs_digital_selects_edition_and_filters_data_links():
     series_url = (
         "https://digital.nhs.uk/data-and-information/publications/statistical/"

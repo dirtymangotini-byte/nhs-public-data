@@ -512,6 +512,11 @@ def merge_runs(
     if raw_tmp.exists():
         shutil.rmtree(raw_tmp)
     raw_tmp.mkdir(parents=True, exist_ok=True)
+    # Curated NOF inputs live under data/raw/nof-inputs and are not part of
+    # the collected run artifacts; preserve them in the merged snapshot.
+    existing_nof_raw = existing_dir / "raw" / "nof-inputs"
+    if existing_nof_raw.exists():
+        shutil.copytree(existing_nof_raw, raw_tmp / "nof-inputs", dirs_exist_ok=True)
     for root in roots:
         _copy_tree_contents(root / "raw", raw_tmp)
     existing_big_raw = existing_dir / "raw" / BIG_SOURCE

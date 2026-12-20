@@ -72,6 +72,11 @@ def publish_raw(
     if tmp_dir.exists():
         shutil.rmtree(tmp_dir)
     tmp_dir.mkdir(parents=True, exist_ok=True)
+    # The NOF input files are curated separately under data/raw/nof-inputs and
+    # are not rebuilt by the collector. Keep them when the raw tree is replaced.
+    existing_nof_inputs = final_dir / "nof-inputs"
+    if existing_nof_inputs.is_dir():
+        shutil.copytree(existing_nof_inputs, tmp_dir / "nof-inputs", dirs_exist_ok=True)
 
     full_budget = max(0, int(total_bytes))
     sample_budget = max(0, int(sample_total_bytes))
