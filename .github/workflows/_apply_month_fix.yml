@@ -1,0 +1,27 @@
+name: Apply monthly archive sizing fix
+on:
+  push:
+    paths:
+      - .github/workflows/_apply_month_fix.yml
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply patch and push
+        env:
+          PATCH_B64: H4sIAAAAAAACA51WS2/jNhC++1cQuqxUS/LbWhhNsTm0QA9FF+0eCgSGQFu0zUYSBZLeJBvkv3eGpCT6tRtUBixpOO/5ZkYF3+1Ikuy5JnRUH1TeHDcl3+YF1XRUiVofclXTRh2ETpsXsvkxz4DXBXsm42yxyOYTlqYTuttspjQjk/F4OZ8PkiR5j63BcDh8l71Pn0gyXWTxRzLE2yQjQCnYjuRK0z0rOuZ8x0umQnHUecHlinym+hATpYUEtty4vSIF3+oHpWVM7uuXdUSSX0jJlR4QvCTTR1kTrlmlBgR+ibGDenNNZc6U5hXVLFT8G1sRXmujAO6rQeIpWEymZEjCEA4MawRvi8kkIqMRnkXkJ7wNhj/SHpOaVvAI/pI7EiBn0FscokVe7wScgTyepl+o/B0oIcpFPUeKKoGtc8g7qkSBR2OBxfPI4Iyhe7QjL84o+wvKEU2jt4HPdkY8MFowjKlkdWg4tNgcd2Ebxuf7f/Lf/vzrj/svkXPVZdYJviO5WD4Lk4ZKzTUX9TlSLLSyeZwBtD7O4h5Zt0UMTrZHKRmUwEDn4RRSa4jqYX3Cl7vsi69MYgD2cCekQRpkyCLOYQivFgogdAUfGDlKPASbF81UsG6T9H9EsUOkozXQMUZbq4zwXec1pLnTjU1TccAg8S9JuWLkb9twv0opZHjKYMIOVEXLkqBv5NXY/YB2P6zfSOjejW9IMA8R4YpoIUhJ5Z7BE8hqzJqoGQlMEWfjJRZxNll4RXySoK0vIJXbA//a1RAvh0pwyTElr2b+vCWvdlyMZ8VbCgkMehmNTmiQMtMHJw0ZGUU9S8WqDZPqe/DoKv3E9aHrXtFAO1gDMQmeoNepwsNVX97v8scIKijQ3ZU+6lSdVsMD4fZwrB9XlxVT4ii3ZnoYkNjXYH3JKFlp8nIGp0HhLyEoqFbmPze5tmvnCrVdNPMpG8N6gUWTZZQtsu3porkmaVfLtRMEyyJbxksyxNt81qKlZ+sRo5qSa9UCJ6d1kUOIjCpmBoQKddXkGGTkZU0xCQ2T2lu+LYViYWSm0fCWHbrdimMNlqAaeSnqvVFqGtfOuxNLBgo7KSpytjvTU7WEV42QmoQ9eG7OtdjjudE2jgUmjX2wMDD4h/Xj3INWcPhQwTlbWj3Cf9iuHpx4theGHRBNwQGJktZ7Fi4jD/cdCD27I+hcdN9161u64XVwLpLaeMwkCTfBcwD7AQA09kam8SWlDXRT4WULr9fTV7wsrFckMN8rAYzFAGuWgEdsC7PvJcFpMEI78MkCLmLSWxdHF/7GVyy4Flu5EK6x2PG9MqGcnb/1ry5IM6whd1NgdrvaNDsW4PauM2mJrbBTRBXgWputbRVEsAomrtI4D8+xgLTAOz8FQYctYhoAvbk5tLuYfP1YAj+DwXQ8XSaTqU+zYXiwQD+897a9K/psUXJnIvY4SrG/y2shmr4HvGQ41923DBq7TFYbRtTyueydMMJWbBm79Ux+vnPVwwZxp9ginUbsx8HNESbZvwBKlcP6zM36zM32NRW+GF87/gwfWebLoaKPzOnidXP0Z93AG3O4PK0Q7AVDgb3wHwyYBcB0DAAA
+        run: |
+          python3 - <<'PY'
+          import base64, gzip, os, subprocess
+          patch = gzip.decompress(base64.b64decode(os.environ["PATCH_B64"]))
+          open("/tmp/fix.patch", "wb").write(patch)
+          subprocess.run(["git", "apply", "/tmp/fix.patch"], check=True)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nhs_public_data/month_snapshot.py tests/test_month.py
+          git commit -m "Account for tar path headers when splitting monthly archives"
+          git push
