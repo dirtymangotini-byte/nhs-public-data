@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "economy-environmentalaccounts",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/economy/environmentalaccounts/datasets/ukenvironmentalaccountsatmosphericemissionsacidrainprecursoremissionsbyeconomicsectorandgasunitedkingdom/current/01airacidrainprecursors.xlsx",
+  "fetched_at": "2026-12-20T10:55:29Z",
+  "sha256": "2ae099c8e47fc6b7e6ffd6316fb13007738dbe0bfa75bb036529d962614a372b",
+  "bytes": 4431015,
+  "published_sha256": "2d27cf8b6b0812a516cb7fa6559b7d55069a61cc4555dd985ce8214fd89329fa",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4431015 bytes and stays in the run cache"
+}

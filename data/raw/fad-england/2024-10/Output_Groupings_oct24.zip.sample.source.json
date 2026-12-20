@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-nice-technology-appraisals",
+  "period": "2024-10",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/innovation_scorecard/Output_Groupings_oct24.zip",
+  "fetched_at": "2026-12-20T11:02:57Z",
+  "sha256": "634f7253396e0543af3ee1ea053eb26076d2cd15895a35d08c6895ab53431851",
+  "bytes": 2857792,
+  "published_sha256": "7d7c48b57fb488bc217b3f6b3b51edb32c821cc60de211d4fa34fec9601e1ef3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2857792 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-lowersuperoutputareamidyearpopulationestimates",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2012/rftlsoaunformattedtable.zip",
+  "fetched_at": "2026-12-20T11:14:04Z",
+  "sha256": "8a09227a11b1ff96ed3cbc43c1d892ab81e26fa07e465a2bec7176008d6466ff",
+  "bytes": 12425807,
+  "published_sha256": "7432043268f2fffc2f55688cc6680c7a320f56f2f7178fd8eb4c84013dba56ac",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 12425807 bytes and stays in the run cache"
+}

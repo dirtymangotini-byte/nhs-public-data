@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "employmentandlabourmarket-peoplenotinwork-economicinactivity-datasets-economicinactivitybyreasonnotseasonallyadjustedinac01nsa-current",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v38/inac01nsanov2018.xls",
+  "fetched_at": "2026-12-20T11:06:55Z",
+  "sha256": "75143d11759243d9253f5ae231ab55b85bbdda7de8501bbd00c1474bae4b8bbe",
+  "bytes": 681472,
+  "published_sha256": "0447e1aad63efceca4121f941e883c43fb5f2714f9797a3391045ff7d2a7daec",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 681472 bytes and stays in the run cache"
+}

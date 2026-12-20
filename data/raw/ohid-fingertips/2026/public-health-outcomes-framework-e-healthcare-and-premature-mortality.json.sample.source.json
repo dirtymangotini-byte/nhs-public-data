@@ -1,0 +1,13 @@
+{
+  "source": "ohid-fingertips",
+  "area": "public-health-outcomes-framework",
+  "period": "2026",
+  "url": "https://fingertips.phe.org.uk/api/latest_data/all_indicators_in_profile_group_for_child_areas?profile_id=19&group_id=1000044&area_type_id=502&parent_area_code=E92000001",
+  "fetched_at": "2026-12-20T11:17:37Z",
+  "sha256": "84eb155fecafcb68137bfeffbf8ecef03f94e6a9b1f909c335fd793ff51a9d66",
+  "bytes": 2499350,
+  "published_sha256": "db031d6168f4d753c3e5b2681317bb2c63a63b1f0d2ff11eec44984bfd5235c3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2499350 bytes and stays in the run cache"
+}

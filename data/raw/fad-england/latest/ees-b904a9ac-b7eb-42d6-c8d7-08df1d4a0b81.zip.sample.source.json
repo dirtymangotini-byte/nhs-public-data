@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "find-statistics-early-years-foundation-stage-profile-results",
+  "period": "latest",
+  "url": "https://content.explore-education-statistics.service.gov.uk/api/all-files/b904a9ac-b7eb-42d6-c8d7-08df1d4a0b81/v1",
+  "fetched_at": "2026-12-20T12:05:31Z",
+  "sha256": "23cf7705ac1f02ee58edbb71b1e9baa5d8b2c96ae70ba369444fc7bd0bc77106",
+  "bytes": 25176606,
+  "published_sha256": "69e4036a2b156bfa6a039ca78ecec2ff42231510a97e98c6347436b65b00b3ee",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 25176606 bytes and stays in the run cache"
+}

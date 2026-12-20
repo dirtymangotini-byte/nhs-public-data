@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-estimatesofthepopulationforenglandandwales",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/estimatesofthepopulationforenglandandwales/mid2011tomid2023detailedtimeserieseditionofthisdataset/myebtablesenglandwales20112023.xlsx",
+  "fetched_at": "2026-12-20T11:08:04Z",
+  "sha256": "1d45ec63fdc09e8e2bdc57bfdd405500dde3171c91adbf34dca6023bcf7c065b",
+  "bytes": 42902676,
+  "published_sha256": "875c3c8071b22d423f9d0ed890a7e61024e97975314ed6364e04449a330028f9",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 42902676 bytes and stays in the run cache"
+}

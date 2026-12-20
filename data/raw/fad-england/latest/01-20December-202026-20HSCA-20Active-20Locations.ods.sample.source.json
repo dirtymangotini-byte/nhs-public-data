@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "publications-surveys",
+  "period": "latest",
+  "url": "https://www.cqc.org.uk/system/files/2026-12/01%20December%202026%20HSCA%20Active%20Locations.ods",
+  "fetched_at": "2026-12-18T10:49:06Z",
+  "sha256": "80fdc6e85c4abdbfad4cf42f5e58d8a813faf87ce5bffdfb33f9c95a5381fb28",
+  "bytes": 24240240,
+  "published_sha256": "511a4833b9519797b4720afa8609da75143ebf4f5254d874f98c98f8ffa23cb8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 24240240 bytes and stays in the run cache"
+}

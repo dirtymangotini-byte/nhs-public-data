@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "nhs-dental-statistics",
+  "period": "2022-23",
+  "url": "https://files.digital.nhs.uk/F0/8E411F/dental_activity_201819_202223.zip",
+  "fetched_at": "2026-12-16T02:44:11Z",
+  "sha256": "cc8a5a5a6873182a624d881261c53236db998feb40ecd936766df5daf8d22b71",
+  "bytes": 38203973,
+  "published_sha256": "f4581e4fe52dc7e391fd59a0e00b6a2c9bce41575ee562596dd4209a9eb84d29",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 38203973 bytes and stays in the run cache"
+}

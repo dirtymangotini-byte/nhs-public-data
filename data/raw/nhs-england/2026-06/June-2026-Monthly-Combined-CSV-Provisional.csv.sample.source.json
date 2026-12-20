@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "cancer-waiting-times",
+  "period": "2026-06",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/June-2026-Monthly-Combined-CSV-Provisional.csv",
+  "fetched_at": "2026-12-18T00:54:50Z",
+  "sha256": "5bd38ea0821a536b3c86c6c4e1f91e170fd78d304b87516902cd45b0ebe2752d",
+  "bytes": 4642771,
+  "published_sha256": "ac60b0f0cc17f21b06236dd714aca054fb58d32b7acdd5504b9215c10f19db1d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4642771 bytes and stays in the run cache"
+}

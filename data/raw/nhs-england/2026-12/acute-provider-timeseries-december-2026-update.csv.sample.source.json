@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "acute-provider-table",
+  "period": "2026-12",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/acute-provider-timeseries-december-2026-update.csv",
+  "fetched_at": "2026-12-20T10:53:23Z",
+  "sha256": "fbb5acb5ba29c46714650d539cb0885e1e8ca617a6ea00ff48e0ac5f07dfb232",
+  "bytes": 1530563,
+  "published_sha256": "2195d47a758b5d9b36dc4cd8d9b786c3c2cc9a84b475761d04020d24937759fc",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1530563 bytes and stays in the run cache"
+}

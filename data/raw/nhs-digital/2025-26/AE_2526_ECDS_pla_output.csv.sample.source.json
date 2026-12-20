@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "hospital-accident--emergency-activity",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/A4/F3A6CF/AE_2526_ECDS_pla_output.csv",
+  "fetched_at": "2026-12-16T08:31:07Z",
+  "sha256": "85cf6c23704f445027be84fc7144d95e09e1f3b0d2a6adf51460150888fd0b76",
+  "bytes": 60846489,
+  "published_sha256": "39a6211934b608eaa4d177b0bb41c29ee37d1f04f6883ad7f588445ffa1bf614",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 60846489 bytes and stays in the run cache"
+}

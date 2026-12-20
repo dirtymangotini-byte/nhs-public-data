@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patient_imd_breakdown_25_26_v001.xlsx",
+  "fetched_at": "2026-12-20T10:53:34Z",
+  "sha256": "b8709029f7ba70e45d9803ca688a2b99980f9beaffb6cde21161c8227f0e6ff3",
+  "bytes": 4554562,
+  "published_sha256": "a806b9dcb7b9d1248d39f3a7739bf664f96908cb91930bb2c24c1e532520b68d",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4554562 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "2024-25",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2025/11/NCCI-2024_25.zip",
+  "fetched_at": "2026-12-20T12:14:56Z",
+  "sha256": "4f1596f2ea52751451b1162387290c54372eb145f2e0e3b25e1fd1372e343dc8",
+  "bytes": 2876336,
+  "published_sha256": "eb6bd1d2954cc865f480119333eb2dff5f5cbc1dd90aa6709002d64a7e1e9ffd",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2876336 bytes and stays in the run cache"
+}

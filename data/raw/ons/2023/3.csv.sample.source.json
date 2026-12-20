@@ -1,0 +1,13 @@
+{
+  "source": "ons",
+  "area": "ons",
+  "period": "2023",
+  "url": "https://download.ons.gov.uk/downloads/datasets/mid-year-pop-est/editions/mid-2022-england-wales/versions/3.csv",
+  "fetched_at": "2026-12-18T01:20:29Z",
+  "sha256": "e2158678dc2f93fbff5a036a012529784b134ece10229bf4b00ec4cf31a0d9f1",
+  "bytes": 68413226,
+  "published_sha256": "2a546f665a7992ddbb34b26db030f0b6016a5b0ff28ce77aee0a3b8b97a894ae",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 68413226 bytes and stays in the run cache"
+}

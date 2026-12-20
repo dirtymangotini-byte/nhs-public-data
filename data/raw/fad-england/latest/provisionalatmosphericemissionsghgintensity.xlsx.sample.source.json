@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "economy-environmentalaccounts",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/economy/environmentalaccounts/datasets/ukenvironmentalaccountsatmosphericemissionsgreenhousegasemissionsintensitybyeconomicsectorunitedkingdom/provisional/provisionalatmosphericemissionsghgintensity.xlsx",
+  "fetched_at": "2026-12-20T10:54:04Z",
+  "sha256": "590a2890c11809c85aad33de88ef6ad0345b92948ae4cf74733e165a7a5dade4",
+  "bytes": 2179742,
+  "published_sha256": "9469887c0772c48fb677736b6c9a327d55550724b3dfdcf2c3052bf6574d874c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2179742 bytes and stays in the run cache"
+}

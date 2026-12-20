@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "employmentandlabourmarket-peopleinwork-earningsandworkinghours-datasets-smallareaincomeestimatesformiddlelayersuperoutputareasenglandandwales",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/smallareaincomeestimatesformiddlelayersuperoutputareasenglandandwales/financialyearending2014/1totalweeklyincome.csv",
+  "fetched_at": "2026-12-20T10:57:35Z",
+  "sha256": "39f1ac53592e0990f3cd87336d7202acc230412fb4eb174afb97f6110b568392",
+  "bytes": 627947,
+  "published_sha256": "419ab1edc8aae4c604022e1e333d09b9b5b71404c85aa37e5b83536bd09ae02c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 627947 bytes and stays in the run cache"
+}

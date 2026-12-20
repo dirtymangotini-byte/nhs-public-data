@@ -1,0 +1,246 @@
+REPORTING_PERIOD_START,REPORTING_PERIOD_END,GROUP_TYPE,ORG_CODE1,ORG_NAME1,ORG_CODE2,ORG_NAME2,MEASURE_ID,MEASURE_NAME,MEASURE_VALUE
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M001,Count_ReferralsReceived,164279
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M031,Count_AccessingServices,102164
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,88.6
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,97.8
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M056,Count_EndedReferrals,155125
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M076,Count_FinishedCourseTreatment,59124
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M1010,Percentage_ReliableDeterioration,5.8
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M186,Percentage_ReliableImprovement,67.8
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M189,Count_ReliableDeterioration,3457
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M192,Percentage_Recovery,49.8
+2025-10-01,2025-10-31,England,all,all SubICBs,all,all Providers,M195,Percentage_ReliableRecovery,47.0
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M001,Count_ReferralsReceived,130
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M031,Count_AccessingServices,65
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,91
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,96
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M056,Count_EndedReferrals,120
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M076,Count_FinishedCourseTreatment,55
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M186,Percentage_ReliableImprovement,60
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M192,Percentage_Recovery,42
+2025-10-01,2025-10-31,CommissioningRegion,InvalidRegionCode,Unknown,all,all Providers,M195,Percentage_ReliableRecovery,42
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,27645
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,15630
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,91
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,98
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,26115
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,9560
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,69
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,580
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,49
+2025-10-01,2025-10-31,CommissioningRegion,Y56,LONDON COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,46
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,13975
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,8610
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,91
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,13430
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,5380
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,68
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,315
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,51
+2025-10-01,2025-10-31,CommissioningRegion,Y58,SOUTH WEST COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,48
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,22245
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,15180
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,93
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,21585
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,9820
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,66
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,605
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,49
+2025-10-01,2025-10-31,CommissioningRegion,Y59,SOUTH EAST COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,47
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,29855
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,18330
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,83
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,96
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,27305
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,11035
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,68
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,630
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,49
+2025-10-01,2025-10-31,CommissioningRegion,Y60,MIDLANDS COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,46
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,19005
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,12445
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,89
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,98
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,17815
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,7025
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,67
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,390
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,51
+2025-10-01,2025-10-31,CommissioningRegion,Y61,EAST OF ENGLAND COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,48
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,27205
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,15295
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,83
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,96
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,25555
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,7460
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,67
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,455
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,48
+2025-10-01,2025-10-31,CommissioningRegion,Y62,NORTH WEST COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,45
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M001,Count_ReferralsReceived,24210
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M031,Count_AccessingServices,16610
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,92
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M056,Count_EndedReferrals,23195
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M076,Count_FinishedCourseTreatment,8780
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M1010,Percentage_ReliableDeterioration,5
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M186,Percentage_ReliableImprovement,69
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M189,Count_ReliableDeterioration,475
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M192,Percentage_Recovery,52
+2025-10-01,2025-10-31,CommissioningRegion,Y63,NORTH EAST AND YORKSHIRE COMMISSIONING REGION,all,all Providers,M195,Percentage_ReliableRecovery,50
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M001,Count_ReferralsReceived,740
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M031,Count_AccessingServices,400
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M056,Count_EndedReferrals,645
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M076,Count_FinishedCourseTreatment,330
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M186,Percentage_ReliableImprovement,70
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M189,Count_ReliableDeterioration,20
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M192,Percentage_Recovery,55
+2025-10-01,2025-10-31,SubICB,00L,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00L,all,all Providers,M195,Percentage_ReliableRecovery,52
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M001,Count_ReferralsReceived,525
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M031,Count_AccessingServices,420
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,97
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M056,Count_EndedReferrals,540
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M076,Count_FinishedCourseTreatment,260
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M1010,Percentage_ReliableDeterioration,3
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M186,Percentage_ReliableImprovement,70
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M192,Percentage_Recovery,50
+2025-10-01,2025-10-31,SubICB,00N,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00N,all,all Providers,M195,Percentage_ReliableRecovery,48
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M001,Count_ReferralsReceived,860
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M031,Count_AccessingServices,610
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,95
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M056,Count_EndedReferrals,730
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M076,Count_FinishedCourseTreatment,225
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M1010,Percentage_ReliableDeterioration,10
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M186,Percentage_ReliableImprovement,64
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M189,Count_ReliableDeterioration,20
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M192,Percentage_Recovery,45
+2025-10-01,2025-10-31,SubICB,00P,NHS NORTH EAST AND NORTH CUMBRIA ICB - 00P,all,all Providers,M195,Percentage_ReliableRecovery,40
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M001,Count_ReferralsReceived,525
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M031,Count_AccessingServices,265
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,94
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M056,Count_EndedReferrals,445
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M076,Count_FinishedCourseTreatment,185
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M1010,Percentage_ReliableDeterioration,6
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M186,Percentage_ReliableImprovement,70
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M192,Percentage_Recovery,38
+2025-10-01,2025-10-31,SubICB,00Q,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00Q,all,all Providers,M195,Percentage_ReliableRecovery,36
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M001,Count_ReferralsReceived,730
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M031,Count_AccessingServices,510
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,95
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M056,Count_EndedReferrals,685
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M076,Count_FinishedCourseTreatment,260
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M1010,Percentage_ReliableDeterioration,7
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M186,Percentage_ReliableImprovement,63
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M189,Count_ReliableDeterioration,20
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M192,Percentage_Recovery,45
+2025-10-01,2025-10-31,SubICB,00R,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00R,all,all Providers,M195,Percentage_ReliableRecovery,42
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M001,Count_ReferralsReceived,1335
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M031,Count_AccessingServices,575
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,67
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,85
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M056,Count_EndedReferrals,1300
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M076,Count_FinishedCourseTreatment,320
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M1010,Percentage_ReliableDeterioration,10
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M186,Percentage_ReliableImprovement,62
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M189,Count_ReliableDeterioration,30
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M192,Percentage_Recovery,48
+2025-10-01,2025-10-31,SubICB,00T,NHS GREATER MANCHESTER ICB - 00T,all,all Providers,M195,Percentage_ReliableRecovery,44
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M001,Count_ReferralsReceived,610
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M031,Count_AccessingServices,305
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,51
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,98
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M056,Count_EndedReferrals,520
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M076,Count_FinishedCourseTreatment,170
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M1010,Percentage_ReliableDeterioration,4
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M186,Percentage_ReliableImprovement,71
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M189,Count_ReliableDeterioration,5
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M192,Percentage_Recovery,48
+2025-10-01,2025-10-31,SubICB,00V,NHS GREATER MANCHESTER ICB - 00V,all,all Providers,M195,Percentage_ReliableRecovery,44
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M001,Count_ReferralsReceived,600
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M031,Count_AccessingServices,345
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,73
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M056,Count_EndedReferrals,545
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M076,Count_FinishedCourseTreatment,190
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M1010,Percentage_ReliableDeterioration,5
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M186,Percentage_ReliableImprovement,73
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M192,Percentage_Recovery,46
+2025-10-01,2025-10-31,SubICB,00X,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 00X,all,all Providers,M195,Percentage_ReliableRecovery,45
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M001,Count_ReferralsReceived,935
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M031,Count_AccessingServices,435
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,78
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M056,Count_EndedReferrals,875
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M076,Count_FinishedCourseTreatment,190
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M1010,Percentage_ReliableDeterioration,9
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M186,Percentage_ReliableImprovement,55
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M189,Count_ReliableDeterioration,20
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M192,Percentage_Recovery,35
+2025-10-01,2025-10-31,SubICB,00Y,NHS GREATER MANCHESTER ICB - 00Y,all,all Providers,M195,Percentage_ReliableRecovery,32
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M001,Count_ReferralsReceived,1195
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M031,Count_AccessingServices,815
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,92
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,97
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M056,Count_EndedReferrals,1215
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M076,Count_FinishedCourseTreatment,500
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M1010,Percentage_ReliableDeterioration,7
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M186,Percentage_ReliableImprovement,67
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M189,Count_ReliableDeterioration,35
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M192,Percentage_Recovery,44
+2025-10-01,2025-10-31,SubICB,01A,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01A,all,all Providers,M195,Percentage_ReliableRecovery,40
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M001,Count_ReferralsReceived,625
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M031,Count_AccessingServices,370
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,60
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,97
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M056,Count_EndedReferrals,630
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M076,Count_FinishedCourseTreatment,130
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M1010,Percentage_ReliableDeterioration,8
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M186,Percentage_ReliableImprovement,63
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M192,Percentage_Recovery,40
+2025-10-01,2025-10-31,SubICB,01D,NHS GREATER MANCHESTER ICB - 01D,all,all Providers,M195,Percentage_ReliableRecovery,39
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M001,Count_ReferralsReceived,650
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M031,Count_AccessingServices,395
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,93
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,100
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M056,Count_EndedReferrals,615
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M076,Count_FinishedCourseTreatment,200
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M1010,Percentage_ReliableDeterioration,5
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M186,Percentage_ReliableImprovement,68
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M189,Count_ReliableDeterioration,10
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M192,Percentage_Recovery,51
+2025-10-01,2025-10-31,SubICB,01E,NHS LANCASHIRE AND SOUTH CUMBRIA ICB - 01E,all,all Providers,M195,Percentage_ReliableRecovery,49
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M001,Count_ReferralsReceived,400
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M031,Count_AccessingServices,295
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M053,Percentage_AccessingServices6WeeksFinishedCourseTreatment,81
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M055,Percentage_AccessingServices18WeeksFinishedCourseTreatment,99
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M056,Count_EndedReferrals,320
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M076,Count_FinishedCourseTreatment,70
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M1010,Percentage_ReliableDeterioration,*
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M186,Percentage_ReliableImprovement,69
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M189,Count_ReliableDeterioration,*
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M192,Percentage_Recovery,53
+2025-10-01,2025-10-31,SubICB,01F,NHS CHESHIRE AND MERSEYSIDE ICB - 01F,all,all Providers,M195,Percentage_ReliableRecovery,50
+2025-10-01,2025-10-31,SubICB,01G,NHS GREATER MANCHESTER ICB - 01G,all,all Providers,M001,Count_ReferralsReceived,1905
+2025-10-01,2025-10-31,SubICB,01G,NHS GREATER MANCHESTER ICB - 01G,all,all Providers,M031,Count_AccessingServices,895
+2025-10-01,2025-10-31,SubICB,01G,NHS GREATER MANCHESTER ICB - 01G,all,all Provid

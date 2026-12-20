@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "search",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthelondonregionofengland/mid2016sape19dt10a/sape19dt10amid2016coaunformattedsyoaestimateslondon.zip",
+  "fetched_at": "2026-12-20T11:29:31Z",
+  "sha256": "788453e59a16c2938719addc3ed75b27bbdbd5ea348af7dbf6bb855ce2c19157",
+  "bytes": 6003817,
+  "published_sha256": "efe99c3f77e6ead05c5459f8546bee88ab68c1ccc41ac4df25dbb1bf1eda1ec0",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 6003817 bytes and stays in the run cache"
+}

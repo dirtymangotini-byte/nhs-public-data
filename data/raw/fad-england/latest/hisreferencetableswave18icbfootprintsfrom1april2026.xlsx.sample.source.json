@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-healthandsocialcare-healthcaresystem-datasets-experiencesofnhshealthcareservicesinengland",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/wave18/hisreferencetableswave18icbfootprintsfrom1april2026.xlsx",
+  "fetched_at": "2026-12-20T11:00:45Z",
+  "sha256": "59967ed75559e2353929ee5c8331c22861a04f95e6d1d63835d5c80d93fb6cba",
+  "bytes": 4471507,
+  "published_sha256": "7eea235c5134ac1b22dd6b2dc6baeeb01f0b04de184362baf541617f76907177",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4471507 bytes and stays in the run cache"
+}

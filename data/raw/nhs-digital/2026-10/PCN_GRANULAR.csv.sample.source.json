@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "appointments-in-general-practice",
+  "period": "2026-10",
+  "url": "https://files.digital.nhs.uk/31/50E15C/PCN_GRANULAR.csv",
+  "fetched_at": "2026-12-16T08:31:29Z",
+  "sha256": "e45471bce6312675e88a4d61e450a8e0730fd0c62832f03e48646a7d48266424",
+  "bytes": 64505577,
+  "published_sha256": "5f511ac3995e29cd910d4efa8aa07adeab595928803dce33e708b737e2d10dc4",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 64505577 bytes and stays in the run cache"
+}

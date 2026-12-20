@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-internalmigrationinenglandandwales",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/internalmigrationinenglandandwales/detailedinternalmigrationestimates20132021and2023localauthorities/detailedestimates2013on2021and2023las.xlsx",
+  "fetched_at": "2026-12-20T11:54:14Z",
+  "sha256": "b6f44ce99dfc6a76dd174669df0ba4c826ff374443624610aa6af761c577c2c8",
+  "bytes": 133908679,
+  "published_sha256": "a767cdc97410c4e3d9f9a0a0b9bc96efab6d8250f3390e304b030955e251d807",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 133908679 bytes and stays in the run cache"
+}

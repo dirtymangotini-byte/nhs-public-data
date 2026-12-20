@@ -1,0 +1,13 @@
+{
+  "source": "ons",
+  "area": "ons",
+  "period": "2023-W52",
+  "url": "https://download.ons.gov.uk/downloads/datasets/weekly-deaths-health-board/editions/2023/versions/50.csv",
+  "fetched_at": "2026-12-15T22:49:23Z",
+  "sha256": "b120c6eda66dc9fda435ae92e68104a02f6b592e1b18f982dd7217e2995bdd8d",
+  "bytes": 1262931,
+  "published_sha256": "042c48e9d50434f2bca7f178b743e6733d70c7c95af4a0126553d641bb0c6015",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1262931 bytes and stays in the run cache"
+}

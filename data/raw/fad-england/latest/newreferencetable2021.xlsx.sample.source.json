@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-birthsdeathsandmarriages-deaths-datasets-excesswintermortalityinenglandandwalesreferencetables",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/excesswintermortalityinenglandandwalesreferencetables/2020to2021provisionaland2019to2020final/newreferencetable2021.xlsx",
+  "fetched_at": "2026-12-18T05:08:38Z",
+  "sha256": "30c54a86ba5ad227326baa364c2e2b045c0254a8c45b3dd56049519355a9a734",
+  "bytes": 1354914,
+  "published_sha256": "35ac3e38473ab57c6fc283f88aea2cfe8527a4a1ef49abd403faae98b94789ad",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1354914 bytes and stays in the run cache"
+}

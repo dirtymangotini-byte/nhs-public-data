@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-healthandsocialcare-healthandlifeexpectancies-datasets-lifeexpectancyforlocalareasinenglandnorthernirelandandwalesbetween2001to2003and2020to2022",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/lifeexpectancyforlocalareasinenglandnorthernirelandandwalesbetween2001to2003and2020to2022/between2001to2003and2020to2022/lifeexpectancylocalareas.xlsx",
+  "fetched_at": "2026-12-18T05:25:49Z",
+  "sha256": "75e64cf94e6a82c346939322f519a847965a1e638aa6ea1f197865142d19cd92",
+  "bytes": 32300783,
+  "published_sha256": "060a53eb8317000ba50976ff8a4080975eb1f7a4742654cbedcc06772bc54f22",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 32300783 bytes and stays in the run cache"
+}

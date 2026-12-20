@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "search",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2020sape23dt10b/sape23dt10bmid2020coaunformattedsyoaestimatesnorthwest.xlsx",
+  "fetched_at": "2026-12-20T11:16:52Z",
+  "sha256": "c001dcbe801f16ba370154392c7c4e51acde31f067645962f51a5115f9e1dd10",
+  "bytes": 26585561,
+  "published_sha256": "0251165101514be038abf63d4da16497523659a731d3c21047878a61800a41fa",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 26585561 bytes and stays in the run cache"
+}

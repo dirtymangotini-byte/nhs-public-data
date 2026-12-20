@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "search",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareapopulationestimatessupportinginformation/mid2024/sapeoa2024.xlsx",
+  "fetched_at": "2026-12-20T11:09:19Z",
+  "sha256": "110f689eaaad3dc80ceca93f8a286dc5e24f925c0e15ec2a2cd004236ca30db4",
+  "bytes": 139941358,
+  "published_sha256": "5c43f59f72975010443216387cf52192e82b6556807ca0a5b981ba57a562bc31",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 139941358 bytes and stays in the run cache"
+}

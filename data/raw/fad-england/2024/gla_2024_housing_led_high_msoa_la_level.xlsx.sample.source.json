@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "dataset-housing-led-population-projections",
+  "period": "2024",
+  "url": "https://data.london.gov.uk/download/2zp76/fdm/gla_2024_housing_led_high_msoa_la_level.xlsx",
+  "fetched_at": "2026-12-18T10:51:58Z",
+  "sha256": "daf7eeee5cba6e89ecb9bfecd920b460599b7c504b2982ab549e64a24150b02e",
+  "bytes": 5810111,
+  "published_sha256": "853ff4d2429ddbb01135c1b3cfb5989d5acb275046420004b0b85fc5c65bcfd1",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 5810111 bytes and stays in the run cache"
+}

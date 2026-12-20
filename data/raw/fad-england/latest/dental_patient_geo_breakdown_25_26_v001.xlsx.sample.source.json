@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_patient_geo_breakdown_25_26_v001.xlsx",
+  "fetched_at": "2026-12-20T10:53:45Z",
+  "sha256": "207720d103ef07ecbb6cb6e054cb24da0c1341a45fccd215b94ba8ddefc99c11",
+  "bytes": 3366823,
+  "published_sha256": "c19c0414cb5fd1f24ec4a185dbb69779af6479a65aad929b07cf9d74957fd809",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 3366823 bytes and stays in the run cache"
+}

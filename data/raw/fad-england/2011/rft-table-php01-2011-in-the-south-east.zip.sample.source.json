@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales",
+  "period": "2011",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales/rft-table-php01-2011-in-the-south-east.zip",
+  "fetched_at": "2026-12-20T10:53:24Z",
+  "sha256": "be1fc64762b02f54a1b12b0c875889b10c2812af9820a65485e561bcf9d915f2",
+  "bytes": 2385050,
+  "published_sha256": "3873f9506c642f15d5dffb5c276f7fabeda4e5e12e0b4145001dd3cd67100b54",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2385050 bytes and stays in the run cache"
+}

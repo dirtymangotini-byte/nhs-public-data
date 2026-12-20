@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationprojections-datasets-localauthoritiesinenglandz1",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandz1/2022basedfiveyearmigrationvariantprojection/2022snpppopulationsyoa5yr.zip",
+  "fetched_at": "2026-12-20T12:11:46Z",
+  "sha256": "171cd05fc753277388352c76abf8cc8b305ca537cd593a6e4467af7e8a8e4b5b",
+  "bytes": 8727902,
+  "published_sha256": "347c3db7a321a62aea79b5983d0790e1184d35af614404110d7edbfaf78bf14a",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 8727902 bytes and stays in the run cache"
+}

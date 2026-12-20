@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales",
+  "period": "2011",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales/rft-table-php01-2011-in-yorkshire-and-the-humber.zip",
+  "fetched_at": "2026-12-20T10:53:03Z",
+  "sha256": "9a48abc67c92be66c37aa7fa5266b44efc82f470db73e17539fad4f9f7bf8370",
+  "bytes": 1521543,
+  "published_sha256": "117ba48f10fe3e33c729e96e8e41918df5e76cee6d19dbca2dece61fe838384b",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1521543 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "explore-dataset-infonihr-award-hrcs-coding-and-apportionment-information",
+  "period": "latest",
+  "url": "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/infonihr-award-hrcs-coding-and-apportionment/exports/csv?delimiter=%2C",
+  "fetched_at": "2026-12-20T12:06:39Z",
+  "sha256": "5de0653e15accdb4f00cf4a433c7ad004f050d824ac2de4a9e089d0ca846cd31",
+  "bytes": 1806039,
+  "published_sha256": "4c2ddd80e3e1cb1feee210fdbe3769db7cec7272a8f74931345c9be2e1fd68bf",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1806039 bytes and stays in the run cache"
+}

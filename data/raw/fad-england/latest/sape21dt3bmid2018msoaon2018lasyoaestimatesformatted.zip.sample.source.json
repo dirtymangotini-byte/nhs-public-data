@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-middlesuperoutputareamidyearpopulationestimates",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2018sape21dt3a/sape21dt3bmid2018msoaon2018lasyoaestimatesformatted.zip",
+  "fetched_at": "2026-12-20T11:03:09Z",
+  "sha256": "08744b4595360bdc420e6b67701af4ae963c711d293f62851090a941b39f72e0",
+  "bytes": 10269634,
+  "published_sha256": "35ca8d65b6503dbcef5ee40ade7bd53721da17741d89abf7c852de5641ebeda6",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 10269634 bytes and stays in the run cache"
+}

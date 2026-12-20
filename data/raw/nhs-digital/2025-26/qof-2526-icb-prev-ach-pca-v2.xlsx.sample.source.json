@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/1D/50473B/qof-2526-icb-prev-ach-pca-v2.xlsx",
+  "fetched_at": "2026-12-16T02:39:16Z",
+  "sha256": "3b20e6a1cd39c0750ac10e61e196852fa72b7070407afd645395bf88294dfb8f",
+  "bytes": 634721,
+  "published_sha256": "f1871b331f5d1c4c5927408a043effb86535387bc98df467e4e6fd1defc5b961",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 634721 bytes and stays in the run cache"
+}

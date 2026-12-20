@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-populationestimatesforukenglandandwalesscotlandandnorthernireland",
+  "period": "2000",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/mid1991tomid2000/mid-1991-to-mid-2000--local-authority-population-studies.zip",
+  "fetched_at": "2026-12-18T11:44:35Z",
+  "sha256": "761fbae1cf26c94f942723870999793fbc53513c10f704cc88b449881b1a59ce",
+  "bytes": 10847217,
+  "published_sha256": "ae3759e99a740738cf81767cc83a03e82737845deaa9e105a170cf46d771ae71",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 10847217 bytes and stays in the run cache"
+}

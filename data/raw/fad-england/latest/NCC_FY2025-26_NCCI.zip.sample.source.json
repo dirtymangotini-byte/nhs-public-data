@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "national-cost-collection",
+  "period": "latest",
+  "url": "https://www.england.nhs.uk/wp-content/uploads/2026/10/NCC_FY2025-26_NCCI.zip",
+  "fetched_at": "2026-12-18T05:05:27Z",
+  "sha256": "1e06827805d3811ed617729d566b4fef2a857467dc3810448f60580d7a5fb28f",
+  "bytes": 2872842,
+  "published_sha256": "db52fa2b56be03e6ae742a9d1227b3de9299b52bf3e511e500b020a763717d7e",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 2872842 bytes and stays in the run cache"
+}

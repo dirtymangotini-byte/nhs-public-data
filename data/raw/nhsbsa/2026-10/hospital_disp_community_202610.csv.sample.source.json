@@ -1,0 +1,13 @@
+{
+  "source": "nhsbsa",
+  "area": "hospital-prescribing-dispensed-in-the-community",
+  "period": "2026-10",
+  "url": "https://opendata.nhsbsa.net/dataset/a436f2d3-e6c8-46bd-b730-4f4d7af7ca56/resource/77ab50a7-68a8-42bd-8e83-adf29ebaeb89/download/hospital_disp_community_202610.csv",
+  "fetched_at": "2026-12-17T14:00:52Z",
+  "sha256": "9ca929614c01b3118004a217100985d8ce8b21f29947a03a64cf6214bd275503",
+  "bytes": 26910654,
+  "published_sha256": "31a3dd58620250d3734d3f19011893afa758c8c4ee857348e0495b1272035c19",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 26910654 bytes and stays in the run cache"
+}

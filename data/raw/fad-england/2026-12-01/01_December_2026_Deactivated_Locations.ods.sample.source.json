@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "publications-surveys",
+  "period": "2026-12-01",
+  "url": "https://www.cqc.org.uk/system/files/2026-12/01_December_2026_Deactivated_Locations.ods",
+  "fetched_at": "2026-12-18T10:48:03Z",
+  "sha256": "91585280ee2ab47fd2034e8f85bb4736473be8d1933bc42f36161e3c51d918a5",
+  "bytes": 27747852,
+  "published_sha256": "5cd94696c6977883fbcee3c888a54444c9af82ce67734bbac8348cd5d5f78150",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 27747852 bytes and stays in the run cache"
+}

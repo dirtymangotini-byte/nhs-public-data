@@ -1,0 +1,13 @@
+{
+  "source": "nof-inputs",
+  "area": "nof-inputs",
+  "period": "2025-06",
+  "url": "https://files.digital.nhs.uk/93/EBC202/NHS%20Sickness%20Absence%20rates%20CSV%2C%20June%202025.csv",
+  "fetched_at": "2026-12-20T12:16:18Z",
+  "sha256": "33f66e72921eb94a900bb857a14391d785447740e7ef160ba173fe9c4917884d",
+  "bytes": 40850,
+  "published_sha256": "33f66e72921eb94a900bb857a14391d785447740e7ef160ba173fe9c4917884d",
+  "published_bytes": 40850,
+  "kind": "original",
+  "note": "full original file"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-dental-england",
+  "period": "latest",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_activity_imd_patient_location_201920_202526.zip",
+  "fetched_at": "2026-12-20T10:54:27Z",
+  "sha256": "8a77024f5edec341e0c4e2aab37503a4919b3287ab5f39a1586a3c3ff9fd205e",
+  "bytes": 9744941,
+  "published_sha256": "93490250f371ea31eae46619c28ffe28004f3c062cb9f3322dda6863aa3daf88",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 9744941 bytes and stays in the run cache"
+}

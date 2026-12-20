@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "peoplepopulationandcommunity-populationandmigration-populationestimates-datasets-2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales",
+  "period": "2011",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales/rft-table-pp06-2011-in-the-west-midlands.zip",
+  "fetched_at": "2026-12-20T10:51:27Z",
+  "sha256": "bc6a14f4919c084a884ab27ebd14b4cc31ec44217d188085a9ea1742764eda67",
+  "bytes": 1525931,
+  "published_sha256": "daf8a66df0e8fc75066e853b1b2e332ca2b1402d977c1537c47fce4e3e25113c",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1525931 bytes and stays in the run cache"
+}

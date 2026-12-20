@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "statistical-collections-medicines-used-mental-health-england",
+  "period": "2026-09",
+  "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/mumh/mumh_bnf0403_sep_26_v001.xlsx",
+  "fetched_at": "2026-12-18T05:03:02Z",
+  "sha256": "e525b55e09f9bf10455cac99886575f08bd8b6688962b564fc65b5c1d0f12d72",
+  "bytes": 5414908,
+  "published_sha256": "8d61ba1bf5fad84ca97c38af51a4b702a811ba098f71e09070e81e439f6673aa",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 5414908 bytes and stays in the run cache"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "dental-workforce",
+  "period": "2024-12",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/07/Dental-Workforce-Publication-December-2024.xlsx",
+  "fetched_at": "2026-12-15T22:37:39Z",
+  "sha256": "20f8c098c1a24fd4ac7d8fe98c3ef73d67f343b35924fbc618e800853d442d1d",
+  "bytes": 1045171,
+  "published_sha256": "e7bcbb9ff9230ba0bb020a1f4dc44a92603c7221f1af56789fa434e264a42655",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1045171 bytes and stays in the run cache"
+}

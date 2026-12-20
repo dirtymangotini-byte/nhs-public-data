@@ -1,0 +1,13 @@
+{
+  "source": "nhs-digital",
+  "area": "quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data",
+  "period": "2025-26",
+  "url": "https://files.digital.nhs.uk/18/EE1C09/qof-2526-prac-prev-ach-pca-gyn.xlsx",
+  "fetched_at": "2026-12-16T02:40:11Z",
+  "sha256": "aea540420dac6f7bc02c8a9fe92a46e14a688b37a4fda994989dfb2bee303d2c",
+  "bytes": 1484773,
+  "published_sha256": "c9e68171f3d3dcaaada3a392602de863e8c5e7f3096d848636ae80c82aea6b2f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 1484773 bytes and stays in the run cache"
+}
