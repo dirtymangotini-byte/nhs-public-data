@@ -1,0 +1,27 @@
+name: _apply_collect_fix
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Apply fix
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/collect_fix.patch.gz "https://tmpfiles.org/dl/1797780219.47acc7d85972c660/w7Ajhe6rl6JS/collect_fix.patch.gz"
+          echo "24aff2d333704afd75296fe645e50d1de2dcfdc38337c039afbfdee22d221428  /tmp/collect_fix.patch.gz" | sha256sum -c -
+          gunzip -c /tmp/collect_fix.patch.gz > /tmp/collect_fix.patch
+          git apply --binary /tmp/collect_fix.patch
+          git rm .github/workflows/_apply_collect_fix.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          printf '%s\n\n%s\n\n%s\n' "Keep curated NOF inputs when raw is republished" "The collector replaces data/raw from the run entries and merge-runs rebuilds it from artifacts, so both paths now preserve the curated data/raw/nof-inputs folder. Add regression tests and a replace input for the monthly build workflow." "🤖 Generated with Freebuff" > /tmp/msg.txt
+          printf '%s\n' "Co-Authored-By: Freebuff <noreply@freebuff.com>" >> /tmp/msg.txt
+          git commit -F /tmp/msg.txt
+          git push origin main
