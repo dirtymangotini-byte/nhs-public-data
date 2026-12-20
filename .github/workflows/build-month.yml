@@ -12,6 +12,11 @@ on:
         description: "Month to build (YYYY-MM); defaults to the current UTC month"
         required: false
         default: ""
+      replace:
+        description: "Rebuild the month release even if it already exists"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,7 +50,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Build monthly snapshot release if missing
+      - name: Build monthly snapshot release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -53,8 +58,10 @@ jobs:
           if [ -z "$month" ]; then
             month="$(date -u +%Y-%m)"
           fi
-          python -m nhs_public_data.storage_cli build-month \
-            --out-dir data \
-            --month "$month" \
-            --repository "${{ github.repository }}" \
-            --if-missing
+          args=(--out-dir data --month "$month" --repository "${{ github.repository }}")
+          if [ "${{ inputs.replace }}" = "true" ]; then
+            args+=(--replace)
+          else
+            args+=(--if-missing)
+          fi
+          python -m nhs_public_data.storage_cli build-month "${args[@]}"
