@@ -257,8 +257,17 @@ def _staged_snapshot_files(out_dir: Path, storage_index: dict[str, Any]) -> list
     return items
 
 
-def _file_tar_estimate(size: int) -> int:
-    return 512 + ((int(size) + 511) // 512) * 512
+def _file_tar_estimate(size: int, name: str = "file") -> int:
+    info = tarfile.TarInfo(name)
+    info.size = int(size)
+    info.mode = 0o644
+    info.mtime = 0
+    info.uid = 0
+    info.gid = 0
+    info.uname = ""
+    info.gname = ""
+    header = len(info.tobuf(tarfile.PAX_FORMAT))
+    return header + ((int(size) + 511) // 512) * 512
 
 
 def _partition_snapshot_files(
@@ -274,7 +283,7 @@ def _partition_snapshot_files(
     current: list[dict[str, Any]] = []
     current_size = overhead
     for item in items:
-        estimate = _file_tar_estimate(int(item["bytes"]))
+        estimate = _file_tar_estimate(int(item["bytes"]), str(item["path"]))
         if overhead + estimate > limit:
             raise StorageError(
                 f"small file {item['path']} ({item['bytes']} bytes) is too large to fit in one "
@@ -306,7 +315,7 @@ def _write_snapshot_archives(
         name = f"snapshot-{month}-{index:03d}.tar"
         target = stage_dir / name
         members: list[dict[str, Any]] = []
-        with tarfile.open(target, "w") as tar:
+        with tarfile.open(target, "w", format=tarfile.PAX_FORMAT) as tar:
             for item in chunk:
                 source = item["source"]
                 rel = str(item["path"])
