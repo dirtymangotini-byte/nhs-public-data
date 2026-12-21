@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-us-how-we-are-run-publications-2",
+  "period": "2026-05",
+  "url": "https://www.shropshiretelfordandwrekin.nhs.uk/wp-content/uploads/May-26-25K-Spend-Report-1.xlsx",
+  "fetched_at": "2026-12-18T17:16:41Z",
+  "sha256": "3b3d06bc48b67dc145c6b21a610306667a3c101c2ede3429b267db84691a8111",
+  "bytes": 133442,
+  "published_sha256": "2eb69faf967b7403233079927e10358a4152cb4386470617200eb25458167cd5",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 133442 bytes and stays in the run cache"
+}

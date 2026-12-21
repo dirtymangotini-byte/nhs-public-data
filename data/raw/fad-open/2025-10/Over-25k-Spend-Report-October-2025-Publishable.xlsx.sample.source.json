@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "governance-expenditure",
+  "period": "2025-10",
+  "url": "https://humberandnorthyorkshire.icb.nhs.uk/wp-content/uploads/2026/03/Over-25k-Spend-Report-October-2025-Publishable.xlsx",
+  "fetched_at": "2026-12-18T17:14:07Z",
+  "sha256": "ed593dc0e64dfab19f299d189810eb774616a05574711ad4c126d92d5654a453",
+  "bytes": 132821,
+  "published_sha256": "189d92ec388f4c0b72cf3275a891bc26ef567ab194108dafb83b3025e05d759f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 132821 bytes and stays in the run cache"
+}

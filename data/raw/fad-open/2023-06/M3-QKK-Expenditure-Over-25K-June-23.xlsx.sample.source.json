@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "icb-about-us-governance-publications-scheme-what-we-spend-and-how-we-spend-it",
+  "period": "2023-06",
+  "url": "https://www.selondonics.org/wp-content/uploads/M3-QKK-Expenditure-Over-25K-June-23.xlsx",
+  "fetched_at": "2026-12-18T17:18:15Z",
+  "sha256": "0b3fd06b5c4e40926b23e4cd240fdfe5277c652e65cdf78e33c284aba62488d4",
+  "bytes": 139832,
+  "published_sha256": "e2fded7b5424f6b6fd8917f3ebe5d37bc3ec6f5b7a9857c6e6cbebbccfbd7e26",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 139832 bytes and stays in the run cache"
+}
