@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "our-trust-reports-and-accounts",
+  "period": "latest",
+  "url": "https://www.bradfordhospitals.nhs.uk/wp-content/uploads/2021/01/Dec.xls",
+  "fetched_at": "2026-12-18T17:22:05Z",
+  "sha256": "3549b537206ce8b82b7c92f00c9da35cb6c71c0befe7919e46abe224a8749fb9",
+  "bytes": 134144,
+  "published_sha256": "2f1cd84560c714a4fbcf924ede9419d276c2ecff2908602cf752b3499455eb33",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 134144 bytes and stays in the run cache"
+}
