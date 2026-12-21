@@ -4,18 +4,17 @@
   "active_entries": 6475,
   "discontinued_entries": 2018,
   "england_health_entries": 3359,
-  "covered_entries": 2240,
-  "covered_active": 2240,
-  "collected_now": 5,
-  "already_held": 2235,
+  "covered_entries": 2241,
+  "covered_active": 2241,
+  "collected_now": 4,
+  "already_held": 2237,
   "no_data_found": 875,
-  "too_big": 1,
+  "too_big": 0,
   "open": 0,
   "cannot_collect": 3359,
   "out_of_scope_reasons": {
    "NHS Data Dictionary entry (definition, not data)": 2909,
    "NHS Digital terminology/standards release (TRUD), not a statistical dataset": 191,
-   "data files queued for the scheduled big-file workflow; see gap_files": 1,
    "definition or vendor internal table, no public dataset": 41,
    "discontinued table": 2018,
    "legacy HSCIC URL (now NHS Digital); no live source page": 5,
@@ -56,7 +55,7 @@
   "covered_by": {
    "source_url": 2203,
    "name": 25,
-   "bigfile": 12
+   "bigfile": 13
   },
   "gap_files": [
    {
@@ -72,65 +71,9 @@
     "size": "362293696",
     "reason": "queued for the scheduled big-file workflow",
     "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-21.zip",
-    "file_name": "BasicCompanyDataAsOneFile-2026-12-21.zip",
-    "size": "493099323",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part7_7.zip",
-    "file_name": "BasicCompanyData-2026-12-21-part7_7.zip",
-    "size": "51776009",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part6_7.zip",
-    "file_name": "BasicCompanyData-2026-12-21-part6_7.zip",
-    "size": "73582296",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part5_7.zip",
-    "file_name": "BasicCompanyData-2026-12-21-part5_7.zip",
-    "size": "73500277",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part4_7.zip",
-    "file_name": "BasicCompanyData-2026-12-21-part4_7.zip",
-    "size": "73764667",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part3_7.zip",
-    "file_name": "BasicCompanyData-2026-12-21-part3_7.zip",
-    "size": "73604446",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part2_7.zip",
-    "file_name": "BasicCompanyData-2026-12-21-part2_7.zip",
-    "size": "73732023",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part1_7.zip",
-    "file_name": "BasicCompanyData-2026-12-21-part1_7.zip",
-    "size": "73149471",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
    }
   ],
-  "rows_added_new_datasets": 5468292
+  "rows_added_new_datasets": 404160
  },
  "entries": [
   {
@@ -3663,21 +3606,11 @@
    "source_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
    "domain": "nhsd-ndrs.shinyapps.io",
    "discontinued": false,
-   "status": "collected_now",
+   "status": "already_held",
    "reason": "",
    "matched_by": "source_url",
-   "datasets_added": [
-    "Tumour_resection_statistics_England",
-    "Tumour_resection_statistics_All_geographies",
-    "Treatment_statistics_England",
-    "Treatment_statistics_All_geographies",
-    "Incidence_statistics_England",
-    "Incidence_statistics_All_geographies",
-    "Incidence_annual_data_England",
-    "Incidence_annual_data_All_geographies",
-    "Early_stage_statistics_England"
-   ],
-   "rows_added": 5064132,
+   "datasets_added": [],
+   "rows_added": 0,
    "datasets_held": [
     "Tumour_resection_statistics_England",
     "Tumour_resection_statistics_All_geographies",
@@ -3696,21 +3629,11 @@
    "source_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
    "domain": "nhsd-ndrs.shinyapps.io",
    "discontinued": false,
-   "status": "collected_now",
+   "status": "already_held",
    "reason": "",
    "matched_by": "source_url",
-   "datasets_added": [
-    "Tumour_resection_statistics_England",
-    "Tumour_resection_statistics_All_geographies",
-    "Treatment_statistics_England",
-    "Treatment_statistics_All_geographies",
-    "Incidence_statistics_England",
-    "Incidence_statistics_All_geographies",
-    "Incidence_annual_data_England",
-    "Incidence_annual_data_All_geographies",
-    "Early_stage_statistics_England"
-   ],
-   "rows_added": 5064132,
+   "datasets_added": [],
+   "rows_added": 0,
    "datasets_held": [
     "Tumour_resection_statistics_England",
     "Tumour_resection_statistics_All_geographies",
@@ -9684,9 +9607,9 @@
    "source_url": "https://download.companieshouse.gov.uk/en_output.html",
    "domain": "download.companieshouse.gov.uk",
    "discontinued": false,
-   "status": "too_big",
-   "reason": "data files queued for the scheduled big-file workflow; see gap_files",
-   "matched_by": "",
+   "status": "collected_now",
+   "reason": "",
+   "matched_by": "bigfile",
    "datasets_added": [],
    "rows_added": 0,
    "datasets_held": [],

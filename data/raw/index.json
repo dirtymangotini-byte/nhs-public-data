@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T15:16:20Z",
+ "generated_at": "2026-12-21T22:07:47Z",
  "summary": {
   "raw_path": "data/raw",
   "raw_index_path": "data/raw/index.json",
-  "raw_files_total": 5502,
+  "raw_files_total": 5511,
   "raw_originals": 2515,
-  "raw_samples": 1891,
+  "raw_samples": 1900,
   "raw_metadata_only": 1096,
-  "raw_committed_bytes": 273616426,
-  "raw_sha256": "368eeb84b814114d32396c981a39cfa3e28ffeb4770b511c062cc2a5df82907d",
+  "raw_committed_bytes": 273911338,
+  "raw_sha256": "549d5552eedf78a250b94bb54b986228faa19887ac389527b2ba3457b3bca71c",
   "policy": {
    "full_file_max_bytes": 1048576,
    "full_file_total_bytes": 25165824,
@@ -16,8 +16,8 @@
    "sample_total_bytes": 12582912,
    "description": "Original files up to the full-file cap are committed unchanged. Larger files are committed as a prefix sample. Every raw file's source URL, fetch date and SHA-256 are in the manifest; the full copy stays in the run cache."
   },
-  "stored_originals": 115,
-  "stored_original_bytes": 41584586934,
+  "stored_originals": 123,
+  "stored_original_bytes": 42570795446,
   "storage_index_path": "data/bigfiles_storage.json"
  },
  "files": [
@@ -90418,6 +90418,329 @@
    "full_original_available": true,
    "dataset": "BasicCompanyData-2026-12-20-part7_7",
    "dataset_rows": 5269767
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-21",
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-21.zip",
+   "filename": "BasicCompanyDataAsOneFile-2026-12-21.zip",
+   "sha256": "bae11c4d07e10662798a91c9a345317426531d59c3c8246b94d5cc0af5c9bcd9",
+   "bytes": 493099323,
+   "fetched_at": "2026-12-21T21:54:27Z",
+   "raw_path": "big-out/raw/fad-bigfiles/2026-12-21/BasicCompanyDataAsOneFile-2026-12-21.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-0-r3/2026-12-21/BasicCompanyDataAsOneFile-2026-12-21.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "0742b3c055459b5567f22b6672a626e250f9bbfa797a6ea2e30bfc4e878cb602",
+   "note": "size-capped sample of the first 32768 bytes; full original is 493099323 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50907670705",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-bae11c4d07e10662798a91c9-part-000",
+    "parts": [
+     {
+      "name": "raw-bae11c4d07e10662798a91c9-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-bae11c4d07e10662798a91c9-part-000",
+      "bytes": 493099323,
+      "sha256": "bae11c4d07e10662798a91c9a345317426531d59c3c8246b94d5cc0af5c9bcd9"
+     }
+    ],
+    "sha256": "bae11c4d07e10662798a91c9a345317426531d59c3c8246b94d5cc0af5c9bcd9",
+    "bytes": 493099323
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-21/BasicCompanyDataAsOneFile-2026-12-21.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-21",
+   "dataset_rows": 50364600
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "government-collections-criminal-court-statistics",
+   "period": "latest",
+   "url": "https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip",
+   "filename": "Transparency_files.zip",
+   "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5",
+   "bytes": 326654991,
+   "fetched_at": "2026-12-21T21:55:15Z",
+   "raw_path": "big-out/raw/fad-bigfiles/latest/Transparency_files.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-2-r2/latest/Transparency_files.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "0d867c2c6eba8f9b954e2ae6e2485c5e10d809676ed981271f42b45602799de0",
+   "note": "size-capped sample of the first 32768 bytes; full original is 326654991 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-2026-12-19",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d23df6cbf545da4eafff0ed5-part-000",
+    "parts": [
+     {
+      "name": "raw-d23df6cbf545da4eafff0ed5-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-2026-12-19/raw-d23df6cbf545da4eafff0ed5-part-000",
+      "bytes": 326654991,
+      "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5"
+     }
+    ],
+    "sha256": "d23df6cbf545da4eafff0ed51f5d4abde7e2fd67de8bdd325038bec0b7735fd5",
+    "bytes": 326654991
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/latest/Transparency_files.zip",
+   "full_original_available": true,
+   "dataset": "Transparency_files"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-21",
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part4_7.zip",
+   "filename": "BasicCompanyData-2026-12-21-part4_7.zip",
+   "sha256": "f646b68a75aa2615916d621dcee0086a7847a531c5162a1385dc5176add08bb5",
+   "bytes": 73764667,
+   "fetched_at": "2026-12-21T21:56:39Z",
+   "raw_path": "big-out/raw/fad-bigfiles/2026-12-21/BasicCompanyData-2026-12-21-part4_7.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-3-r2/2026-12-21/BasicCompanyData-2026-12-21-part4_7.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "4470dfdc8023a7c2e1f9a7c8fa774b62edad5b4a0ab5cabc38e398f763034521",
+   "note": "size-capped sample of the first 32768 bytes; full original is 73764667 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50907670705",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-f646b68a75aa2615916d621d-part-000",
+    "parts": [
+     {
+      "name": "raw-f646b68a75aa2615916d621d-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-f646b68a75aa2615916d621d-part-000",
+      "bytes": 73764667,
+      "sha256": "f646b68a75aa2615916d621dcee0086a7847a531c5162a1385dc5176add08bb5"
+     }
+    ],
+    "sha256": "f646b68a75aa2615916d621dcee0086a7847a531c5162a1385dc5176add08bb5",
+    "bytes": 73764667
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-21/BasicCompanyData-2026-12-21-part4_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-21-part4_7",
+   "dataset_rows": 7524238
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-21",
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part2_7.zip",
+   "filename": "BasicCompanyData-2026-12-21-part2_7.zip",
+   "sha256": "06c11f342488b49515753b7345c4af15918923b1e15533aeda3ffdafa34ee21d",
+   "bytes": 73732023,
+   "fetched_at": "2026-12-21T21:54:49Z",
+   "raw_path": "big-out/raw/fad-bigfiles/2026-12-21/BasicCompanyData-2026-12-21-part2_7.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-4-r2/2026-12-21/BasicCompanyData-2026-12-21-part2_7.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "298f5a399d5c3d4003ff34c49fd791dae4fd4a4cf160b2e29a0dc874e0e86270",
+   "note": "size-capped sample of the first 32768 bytes; full original is 73732023 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50907670705",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-06c11f342488b49515753b73-part-000",
+    "parts": [
+     {
+      "name": "raw-06c11f342488b49515753b73-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-06c11f342488b49515753b73-part-000",
+      "bytes": 73732023,
+      "sha256": "06c11f342488b49515753b7345c4af15918923b1e15533aeda3ffdafa34ee21d"
+     }
+    ],
+    "sha256": "06c11f342488b49515753b7345c4af15918923b1e15533aeda3ffdafa34ee21d",
+    "bytes": 73732023
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-21/BasicCompanyData-2026-12-21-part2_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-21-part2_7",
+   "dataset_rows": 7510777
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-21",
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part3_7.zip",
+   "filename": "BasicCompanyData-2026-12-21-part3_7.zip",
+   "sha256": "6386988cff2f94f01659c88dbb6a1f8e321e7587143f54fe952e50282d9ea450",
+   "bytes": 73604446,
+   "fetched_at": "2026-12-21T21:59:19Z",
+   "raw_path": "big-out/raw/fad-bigfiles/2026-12-21/BasicCompanyData-2026-12-21-part3_7.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-5-r2/2026-12-21/BasicCompanyData-2026-12-21-part3_7.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "ef5bd1a3afe2c19cd61914ae04e9ebf9071d7b3aedac949db7bafe559657fad8",
+   "note": "size-capped sample of the first 32768 bytes; full original is 73604446 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50907670705",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-6386988cff2f94f01659c88d-part-000",
+    "parts": [
+     {
+      "name": "raw-6386988cff2f94f01659c88d-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-6386988cff2f94f01659c88d-part-000",
+      "bytes": 73604446,
+      "sha256": "6386988cff2f94f01659c88dbb6a1f8e321e7587143f54fe952e50282d9ea450"
+     }
+    ],
+    "sha256": "6386988cff2f94f01659c88dbb6a1f8e321e7587143f54fe952e50282d9ea450",
+    "bytes": 73604446
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-21/BasicCompanyData-2026-12-21-part3_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-21-part3_7",
+   "dataset_rows": 7511056
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-21",
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part6_7.zip",
+   "filename": "BasicCompanyData-2026-12-21-part6_7.zip",
+   "sha256": "5cc37b7f0a8640a6e35420167cd036d785d3ef835e3abfb55c0f57a80b10ee9c",
+   "bytes": 73582296,
+   "fetched_at": "2026-12-21T21:54:47Z",
+   "raw_path": "big-out/raw/fad-bigfiles/2026-12-21/BasicCompanyData-2026-12-21-part6_7.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-6-r2/2026-12-21/BasicCompanyData-2026-12-21-part6_7.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "8d7c97ff8b52961c066980ef9ba8f67311b092cc7aadfb354e9dbe7f16fd28d0",
+   "note": "size-capped sample of the first 32768 bytes; full original is 73582296 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50907670705",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-5cc37b7f0a8640a6e3542016-part-000",
+    "parts": [
+     {
+      "name": "raw-5cc37b7f0a8640a6e3542016-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-5cc37b7f0a8640a6e3542016-part-000",
+      "bytes": 73582296,
+      "sha256": "5cc37b7f0a8640a6e35420167cd036d785d3ef835e3abfb55c0f57a80b10ee9c"
+     }
+    ],
+    "sha256": "5cc37b7f0a8640a6e35420167cd036d785d3ef835e3abfb55c0f57a80b10ee9c",
+    "bytes": 73582296
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-21/BasicCompanyData-2026-12-21-part6_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-21-part6_7",
+   "dataset_rows": 7504605
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-21",
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part7_7.zip",
+   "filename": "BasicCompanyData-2026-12-21-part7_7.zip",
+   "sha256": "46db1ed4011c94dd680255fb10679e4bbd58554189133af9a8adbaf5b8c5c706",
+   "bytes": 51776009,
+   "fetched_at": "2026-12-21T21:57:03Z",
+   "raw_path": "big-out/raw/fad-bigfiles/2026-12-21/BasicCompanyData-2026-12-21-part7_7.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-6-r2/2026-12-21/BasicCompanyData-2026-12-21-part7_7.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "f17ad01b4ca92c4859d54a4162ae28e65003f543775dbc1ce9a3bd3cd605c82f",
+   "note": "size-capped sample of the first 32768 bytes; full original is 51776009 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50907670705",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-46db1ed4011c94dd680255fb-part-000",
+    "parts": [
+     {
+      "name": "raw-46db1ed4011c94dd680255fb-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-46db1ed4011c94dd680255fb-part-000",
+      "bytes": 51776009,
+      "sha256": "46db1ed4011c94dd680255fb10679e4bbd58554189133af9a8adbaf5b8c5c706"
+     }
+    ],
+    "sha256": "46db1ed4011c94dd680255fb10679e4bbd58554189133af9a8adbaf5b8c5c706",
+    "bytes": 51776009
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-21/BasicCompanyData-2026-12-21-part7_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-21-part7_7",
+   "dataset_rows": 5272579
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-21",
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part1_7.zip",
+   "filename": "BasicCompanyData-2026-12-21-part1_7.zip",
+   "sha256": "f4c13c9fb7191c9e7fece5a80913e5f224fedfe0f3fe8c9ae01283e00e91938a",
+   "bytes": 73149471,
+   "fetched_at": "2026-12-21T21:57:56Z",
+   "raw_path": "big-out/raw/fad-bigfiles/2026-12-21/BasicCompanyData-2026-12-21-part1_7.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-7-r2/2026-12-21/BasicCompanyData-2026-12-21-part1_7.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "dfdedefc4fb297269db1013af18a4504c3bd66d932de5742acfcc315692fb11b",
+   "note": "size-capped sample of the first 32768 bytes; full original is 73149471 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50907670705",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-f4c13c9fb7191c9e7fece5a8-part-000",
+    "parts": [
+     {
+      "name": "raw-f4c13c9fb7191c9e7fece5a8-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-f4c13c9fb7191c9e7fece5a8-part-000",
+      "bytes": 73149471,
+      "sha256": "f4c13c9fb7191c9e7fece5a80913e5f224fedfe0f3fe8c9ae01283e00e91938a"
+     }
+    ],
+    "sha256": "f4c13c9fb7191c9e7fece5a80913e5f224fedfe0f3fe8c9ae01283e00e91938a",
+    "bytes": 73149471
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-21/BasicCompanyData-2026-12-21-part1_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-21-part1_7",
+   "dataset_rows": 7519114
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "period": "2026-12-21",
+   "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part5_7.zip",
+   "filename": "BasicCompanyData-2026-12-21-part5_7.zip",
+   "sha256": "764986fb7d4369dda2fd09436368ca11f2c1b4c7ec9f7faddeb8d1b08e273717",
+   "bytes": 73500277,
+   "fetched_at": "2026-12-21T21:55:02Z",
+   "raw_path": "big-out/raw/fad-bigfiles/2026-12-21/BasicCompanyData-2026-12-21-part5_7.zip.sample",
+   "metadata_path": "data/raw/fad-bigfiles/chunk-7-r2/2026-12-21/BasicCompanyData-2026-12-21-part5_7.zip.sample.source.json",
+   "kind": "sample",
+   "published_bytes": 32768,
+   "published_sha256": "0511a9829c8e760fb3f527c33a8438812f43c8039531d2dce571fc34ebe4e835",
+   "note": "size-capped sample of the first 32768 bytes; full original is 73500277 bytes and stays in the run cache; full original is stored in GitHub Releases (see data/bigfiles_storage.json)",
+   "storage": {
+    "provider": "github_releases",
+    "repository": "dirtymangotini-byte/nhs-public-data",
+    "release_tag": "bigfiles-50907670705",
+    "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-764986fb7d4369dda2fd0943-part-000",
+    "parts": [
+     {
+      "name": "raw-764986fb7d4369dda2fd0943-part-000",
+      "url": "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-50907670705/raw-764986fb7d4369dda2fd0943-part-000",
+      "bytes": 73500277,
+      "sha256": "764986fb7d4369dda2fd09436368ca11f2c1b4c7ec9f7faddeb8d1b08e273717"
+     }
+    ],
+    "sha256": "764986fb7d4369dda2fd09436368ca11f2c1b4c7ec9f7faddeb8d1b08e273717",
+    "bytes": 73500277
+   },
+   "full_original_path": "data/raw/fad-bigfiles/full/2026-12-21/BasicCompanyData-2026-12-21-part5_7.zip",
+   "full_original_available": true,
+   "dataset": "BasicCompanyData-2026-12-21-part5_7",
+   "dataset_rows": 7522231
   }
  ]
 }
