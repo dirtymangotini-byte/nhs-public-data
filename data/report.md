@@ -1,12 +1,12 @@
 # NHS public data run report
 
-- Run started: 2026-12-21T13:03:13Z
-- Run finished: 2026-12-21T14:31:52Z
-- Duration: 5318.7 seconds
+- Run started: 2026-12-22T12:46:56Z
+- Run finished: 2026-12-22T15:10:23Z
+- Duration: 8607.2 seconds
 - Mode: collection
-- Rows in tidy dataset: 5,517,128,621
-- Raw files recorded: 5,511 (2,515 full, 1,900 samples, 1,096 metadata only)
-- Raw committed bytes: 273,911,338
+- Rows in tidy dataset: 5,517,385,208
+- Raw files recorded: 5,620 (2,528 full, 1,900 samples, 1,192 metadata only)
+- Raw committed bytes: 273,935,423
 
 ## Sources
 
@@ -21,8 +21,8 @@
 | nhs-digital | ok | 137 | 137 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
 | nof-inputs | ok | 30 | 32 | 9,411,329 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.; data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped. |
-| fad-england | ok | 229 | 3,030 | 525,992,826 |  |
-| fad-open | ok | 2174 | 2,282 | 155,858,592 |  |
+| fad-england | ok | 229 | 3,030 | 525,992,842 |  |
+| fad-open | ok | 2229 | 2,338 | 156,115,163 |  |
 | fad-bigfiles | ok |  | 130 | 4,586,748,818 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
@@ -111,7 +111,7 @@
 - Access method: playwright-chromium
 - Licence: Open Government Licence v3.0 (OGL)
 - Update rhythm: varies by series (monthly, quarterly and annual)
-- Browser requests: 184
+- Browser requests: 186
 - Series: 19 with rows, 1 empty, 0 failed; blocked files: 0
 - No row cap; file-size guard: 1024.0 MB
 
@@ -150,19 +150,19 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 1,715
-- Failed files: 141
+- Empty or skipped datasets: 1,661
+- Failed files: 87
 - Blocked files: 0
 - Files with no numeric values: 7
 - Files over the size guard: 0
 - Files without a published period: 277
-- Reported gaps (cells left out, not zero): 271,052,764
+- Reported gaps (cells left out, not zero): 271,135,666
 
 | Gap reason | Count |
 | --- | ---: |
-| no period for row | 129,181,054 |
-| blank cell | 81,733,734 |
-| not a number | 20,659,442 |
+| no period for row | 129,181,535 |
+| blank cell | 81,736,886 |
+| not a number | 20,738,711 |
 | marker '*' in the source | 16,291,856 |
 | marker 'NA' in the source | 8,921,239 |
 | marker 'NaN' in the source | 6,585,454 |
@@ -189,7 +189,7 @@
 
 ## Changes since the previous run
 
-- New datasets: 4875
+- New datasets: 4930
 - Datasets that disappeared: 0
 - Superseded datasets (same source and area, same or later period): 0
 - Files with a new checksum: 0
@@ -207,25 +207,26 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 5,517,128,621
+- Tidy rows: 5,517,385,208
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,241
-  - Collected now: 4
+- Covered England health entries: 2,242
+  - Collected now: 5
   - Already held: 2,237
 - Still open: 0
-- No data found: 875
-- Too big: 0
+- No data found: 873
+- Too big: 1
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
+- data files queued for the scheduled big-file workflow; see gap_files: 1
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -258,11 +259,18 @@ Out-of-scope reasons:
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-boundaries-ew-bfe: 1
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-population-weighted-centroids: 1
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-boundaries-ew-bfe: 2
-- source page fetch failed: FetchError: https://www.nnuh.nhs.uk/about-us/publication-scheme/expenditure/: HTTPSConnectionPool(host='www.nnuh.nhs.uk', port=443): Max retries exceeded with url: /about-us/publication-scheme/expenditure/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nnuh.nhs.uk', port=443) at 0x7f716d8fac90>, 'Connection to www.nnuh.nhs.uk timed out. (connect timeout=60)')): 1
 - source page fetch failed: TypeError: '<' not supported between instances of 'datetime.date' and 'int': 1
-- source page fetch failed: unknown error: 18
+- source page fetch failed: unknown error: 17
 - source page visited; no downloadable data file or numeric table found: 826
 
-Oversized files listed as gaps: 2
+Oversized files listed as gaps: 10
 - `https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip` (queued for the scheduled big-file workflow)
 - `https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-22.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part7_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part6_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part5_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part4_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part3_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part2_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part1_7.zip` (queued for the scheduled big-file workflow)
