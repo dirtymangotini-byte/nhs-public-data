@@ -3,19 +3,18 @@
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,242
-  - Collected now: 5
-  - Already held: 2,237
+- Covered England health entries: 2,243
+  - Collected now: 4
+  - Already held: 2,239
 - Still open: 0
 - No data found: 873
-- Too big: 1
+- Too big: 0
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
-- data files queued for the scheduled big-file workflow; see gap_files: 1
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -52,14 +51,6 @@ Out-of-scope reasons:
 - source page fetch failed: unknown error: 17
 - source page visited; no downloadable data file or numeric table found: 826
 
-Oversized files listed as gaps: 10
+Oversized files listed as gaps: 2
 - `https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip` (queued for the scheduled big-file workflow)
 - `https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-22.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part7_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part6_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part5_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part4_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part3_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part2_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part1_7.zip` (queued for the scheduled big-file workflow)
