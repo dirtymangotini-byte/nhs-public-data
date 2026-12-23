@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-us-finance-expenditure-over-25k-reports",
+  "period": "latest",
+  "url": "https://nhssomerset.nhs.uk/wp-content/uploads/sites/2/M03-JUN-NHS-Live-HMT-Expenditure-Over-Threshold-Analysis.xlsx",
+  "fetched_at": "2026-12-18T17:17:29Z",
+  "sha256": "75dbda551e8a3ec1572bffe48d40809e3abf5d2f4f0192e74b679b168989283d",
+  "bytes": 125445,
+  "published_sha256": "2c2924a968f760dd8446db5dea768eaee37228c506c1c4082ebb0462bb6d1b1f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 125445 bytes and stays in the run cache"
+}
