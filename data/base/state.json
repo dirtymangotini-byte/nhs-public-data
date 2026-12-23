@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T15:10:23Z",
+ "updated_at": "2026-12-23T14:02:18Z",
  "sources": {
   "nhs-england": {
    "status": "ok",
@@ -49,13 +49,13 @@
   },
   "fad-england": {
    "status": "ok",
-   "rows": 525992842,
-   "datasets": 2701
+   "rows": 525783419,
+   "datasets": 2700
   },
   "fad-open": {
    "status": "ok",
-   "rows": 156115163,
-   "datasets": 2229
+   "rows": 155980972,
+   "datasets": 2232
   }
  },
  "datasets": {
@@ -19925,13 +19925,13 @@
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/infonihr-hrcs-taxonomies/exports/csv?delimiter=%2C": "9b4695c55ac1e3848989b1f209fc3a3fb57888ecf6b5ecc356290cb775a1c14e"
+    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/infonihr-hrcs-taxonomies/exports/csv?delimiter=%2C": "4b4ea615976ef9ce7d886bed466781118f201f710eb6ae3aba022682d04f0c2e"
    },
    "source_urls": [
     "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/infonihr-hrcs-taxonomies/exports/csv?delimiter=%2C"
    ],
    "file_sha256": [
-    "9b4695c55ac1e3848989b1f209fc3a3fb57888ecf6b5ecc356290cb775a1c14e"
+    "4b4ea615976ef9ce7d886bed466781118f201f710eb6ae3aba022682d04f0c2e"
    ],
    "note": "csv: no numeric metric columns"
   },
@@ -25997,13 +25997,13 @@
    "rows": 0,
    "rows_in": 787,
    "files": {
-    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/rare-diseases-research-landscape-project/exports/csv?delimiter=%2C": "16ad7b908cc6606e7b9541411ac30aae19abb618595c4af97e33ae1fc6138631"
+    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/rare-diseases-research-landscape-project/exports/csv?delimiter=%2C": "ad869ff227ed5bcfdbd08092450751e74dad62139ac62cbf3a6173a1d13e8f09"
    },
    "source_urls": [
     "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/rare-diseases-research-landscape-project/exports/csv?delimiter=%2C"
    ],
    "file_sha256": [
-    "16ad7b908cc6606e7b9541411ac30aae19abb618595c4af97e33ae1fc6138631"
+    "ad869ff227ed5bcfdbd08092450751e74dad62139ac62cbf3a6173a1d13e8f09"
    ],
    "note": "no numeric metric rows"
   },
@@ -36269,13 +36269,13 @@
    "rows": 1080438,
    "rows_in": 199764,
    "files": {
-    "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/Trended-data-download-2016-17-to-2025-26.xlsx": "14592e6b79249e34ba33f6c7008cf086064208190ef95068adc94526ddcbe3f6"
+    "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/Trended-data-download-2016-17-to-2025-26.xlsx": "3f6ba11585abd3bca3d6a9d0f309c7b7e1bbafb44178c64df35ebd4c297d67fa"
    },
    "source_urls": [
     "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Our-data/Trended-data-download-2016-17-to-2025-26.xlsx"
    ],
    "file_sha256": [
-    "14592e6b79249e34ba33f6c7008cf086064208190ef95068adc94526ddcbe3f6"
+    "3f6ba11585abd3bca3d6a9d0f309c7b7e1bbafb44178c64df35ebd4c297d67fa"
    ],
    "note": " : no numeric metric columns; Information: no numeric metric columns; Glossary: no numeric metric columns"
   },
@@ -66698,6 +66698,25 @@
    ],
    "note": ""
   },
+  "fad-england|search-all|CSP_quarterly_data_Dec_2016|2016-12": {
+   "source": "fad-england",
+   "area": "search-all",
+   "dataset": "CSP_quarterly_data_Dec_2016",
+   "period": "2016-12",
+   "status": "ok",
+   "rows": 149153,
+   "rows_in": 16480,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/5dea815b40f0b60880ff9146/CSP_quarterly_data_Dec_2016.xlsx": "5d6dab9d5ab6eb37254b5229a3671525d7cc191c9d9684c6735ade3bf5add1f6"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/5dea815b40f0b60880ff9146/CSP_quarterly_data_Dec_2016.xlsx"
+   ],
+   "file_sha256": [
+    "5d6dab9d5ab6eb37254b5229a3671525d7cc191c9d9684c6735ade3bf5add1f6"
+   ],
+   "note": "Key for CCG table: no numeric metric columns"
+  },
   "fad-england|search-all|Cervical_Screening_Coverage_Report_CCG_GP_Mar2022_v1.0|2022-03": {
    "source": "fad-england",
    "area": "search-all",
@@ -66793,25 +66812,6 @@
    ],
    "note": "Contents: no numeric metric columns; Information: no header row found; Summary: no header row found; Controls: no numeric metric columns"
   },
-  "fad-england|search-all|Cervical_coverage_CCG_GPpracticeV2b_Mar2020|2020-03": {
-   "source": "fad-england",
-   "area": "search-all",
-   "dataset": "Cervical_coverage_CCG_GPpracticeV2b_Mar2020",
-   "period": "2020-03",
-   "status": "ok",
-   "rows": 180476,
-   "rows_in": 14895,
-   "files": {
-    "https://assets.publishing.service.gov.uk/media/5f15528dd3bf7f5badfe3d95/Cervical_coverage_CCG_GPpracticeV2b_Mar2020.xlsx": "bbd65e4f36ddaf02f60d0c354f28672a85f490a49041984aafcb13caef3bc800"
-   },
-   "source_urls": [
-    "https://assets.publishing.service.gov.uk/media/5f15528dd3bf7f5badfe3d95/Cervical_coverage_CCG_GPpracticeV2b_Mar2020.xlsx"
-   ],
-   "file_sha256": [
-    "bbd65e4f36ddaf02f60d0c354f28672a85f490a49041984aafcb13caef3bc800"
-   ],
-   "note": "Key for CCG table: no numeric metric columns"
-  },
   "fad-england|search-all|Cervical_coverage_CCG_GPpractice_December2021|2021-12": {
    "source": "fad-england",
    "area": "search-all",
@@ -66849,25 +66849,6 @@
     "653a0715537af575122936ff1287f4a97bb494f01a087d658adcd10f36c35846"
    ],
    "note": "Cover_Sheet: no header row found; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#Defaults: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#Validations: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#Other_Checks: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#Financial_Statements: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#SoCNE: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#SoFP: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#SoCF: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#SoCTE: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#1_Acc_Pols: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#2_Segments: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#3_Staff_costs: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#4_Expenditure: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#4_2_Non-cash: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#5_1_Income: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#5_2_IFRS_15_app: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#6_PPE: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#6_1_Investment_Property: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#7_IA: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#8_Impairments: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#9_1_Capital_Commitments: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#9_2_1_Operating_Leases: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#9_2_3_Finance_Leases: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#9_3_PFI_and_LIFT: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#9_4_Other_Fin_Comm: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#10_FinInsts_(IFRS9): empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#10_Fin_Instruments_(IAS39): empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#11_Investments: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#11_1_AssHeldForSale: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#12_Inventories: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#13_1_Cash: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#13_2_FinActivity: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#14_Receivables: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#15_Payables: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#16a_Provisions: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#16b_Provisions: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#16a_DHSC_Prov_(Alt): empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#16b_Group_Prov_(Alt): empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#16_1_Pensions: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#17_Contingent_Assets_&_Liab: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#18_Related_Party: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#19_Charities: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#20_Events_after_reporting_prd: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#21_Entities_within_boundary: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#22_Third_Party_Assets: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#Tbl22_Off_Payroll: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#Tbl21_TempAgency: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_Staff_numbers: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_Exit_packages: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_Other_departures: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_SoPS: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_SoPS1_1: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_SoPS1_2: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_SoPS2: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_SoPS3: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_SoPS4_1: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_SoPS4_2: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_Parl_Acc_Disc: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_LSP: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_Fees_and_Charges: empty table; 'https://healthsharedservice-my.sharepoint.com/DH%20Accounting/Annual%20Report/2018-19/Year-end/Smartview/Q4%20Master%20Smartview.xlsx'#AR_Remote_liabilities: empty table"
-  },
-  "fad-england|search-all|OPENCervical_coverage_CCG_GPpracticeV2b_Mar2020|2020-03": {
-   "source": "fad-england",
-   "area": "search-all",
-   "dataset": "OPENCervical_coverage_CCG_GPpracticeV2b_Mar2020",
-   "period": "2020-03",
-   "status": "ok",
-   "rows": 178100,
-   "rows_in": 14870,
-   "files": {
-    "https://assets.publishing.service.gov.uk/media/5f15527f3a6f405c00b44548/OPENCervical_coverage_CCG_GPpracticeV2b_Mar2020.ods": "094bfed6f63b73517c61fc77c7c9991083cd75256a8cd7baca255884095a5f8e"
-   },
-   "source_urls": [
-    "https://assets.publishing.service.gov.uk/media/5f15527f3a6f405c00b44548/OPENCervical_coverage_CCG_GPpracticeV2b_Mar2020.ods"
-   ],
-   "file_sha256": [
-    "094bfed6f63b73517c61fc77c7c9991083cd75256a8cd7baca255884095a5f8e"
-   ],
-   "note": "Key_for_CCG_table: no numeric metric columns"
   },
   "fad-england|search-all|OPENCervical_coverage_CCG_GPpractice_December2021|2021-12": {
    "source": "fad-england",
@@ -80236,1045 +80217,825 @@
    "area": "about-what-we-spend",
    "dataset": "April2026",
    "period": "2026-04",
-   "status": "ok",
-   "rows": 3534,
-   "rows_in": 1686,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/April2026.xlsx": "58ea42b696deace54c4997790f2a59f7eb18f87e6dcd6630218af1c858ff1f81"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/April2026.xlsx"
    ],
-   "file_sha256": [
-    "58ea42b696deace54c4997790f2a59f7eb18f87e6dcd6630218af1c858ff1f81"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/April2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/April2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|August2026|2026-08": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "August2026",
    "period": "2026-08",
-   "status": "ok",
-   "rows": 3173,
-   "rows_in": 1533,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/August2026.xlsx": "d2f7cbdbd357f2eba2402421b01f89416486dee4fa8e4b6199dd8cb9ebc0ac34"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/August2026.xlsx"
    ],
-   "file_sha256": [
-    "d2f7cbdbd357f2eba2402421b01f89416486dee4fa8e4b6199dd8cb9ebc0ac34"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/August2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/August2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|CIOSICBContractsRegister|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "CIOSICBContractsRegister",
    "period": "latest",
-   "status": "empty",
+   "status": "failed",
    "rows": 0,
-   "rows_in": 466,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/CIOSICBContractsRegister.xlsx": "f5ef84696b9424ab8c53a775448a870a9afe6e2b8691866b19207fa073fe455d"
-   },
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/CIOSICBContractsRegister.xlsx"
    ],
-   "file_sha256": [
-    "f5ef84696b9424ab8c53a775448a870a9afe6e2b8691866b19207fa073fe455d"
-   ],
-   "note": "no numeric metric rows"
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/CIOSICBContractsRegister.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/CIOSICBContractsRegister.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|December2025|2025-12": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "December2025",
    "period": "2025-12",
-   "status": "ok",
-   "rows": 3211,
-   "rows_in": 1549,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/December2025.xlsx": "dab86be408242ff98e3ee77a04a24c39666c4e00b9081ed0daf926f5693ae6e8"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/December2025.xlsx"
    ],
-   "file_sha256": [
-    "dab86be408242ff98e3ee77a04a24c39666c4e00b9081ed0daf926f5693ae6e8"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/December2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/December2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForApril2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForApril2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2129,
-   "rows_in": 1001,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForApril2023.xlsx": "623a9bfa41a3dbd8b6bc2123abb3ffc0a2e72ff360e2ac470b0b80efd0995e8c"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForApril2023.xlsx"
    ],
-   "file_sha256": [
-    "623a9bfa41a3dbd8b6bc2123abb3ffc0a2e72ff360e2ac470b0b80efd0995e8c"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForApril2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForApril2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForAugust2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForAugust2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2205,
-   "rows_in": 1032,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForAugust2023.xlsx": "b095c4edd47f1a588b1d7ac39ee45009b06e7aee4711699823d4ba47a761a57e"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForAugust2023.xlsx"
    ],
-   "file_sha256": [
-    "b095c4edd47f1a588b1d7ac39ee45009b06e7aee4711699823d4ba47a761a57e"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForAugust2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForAugust2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForDecember2022|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForDecember2022",
    "period": "latest",
-   "status": "ok",
-   "rows": 2018,
-   "rows_in": 968,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForDecember2022.xlsx": "ba83f6ba41a060c43daaefb7eb7352f94d77c2bf1b0f132ee57fcb6df8fbb825"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForDecember2022.xlsx"
    ],
-   "file_sha256": [
-    "ba83f6ba41a060c43daaefb7eb7352f94d77c2bf1b0f132ee57fcb6df8fbb825"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForDecember2022.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForDecember2022.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForDecember2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForDecember2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2158,
-   "rows_in": 1025,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForDecember2023.xlsx": "f137127c53b75129c3d6284be6df610164289fc065ac69ac37ebf3dd0821efb6"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForDecember2023.xlsx"
    ],
-   "file_sha256": [
-    "f137127c53b75129c3d6284be6df610164289fc065ac69ac37ebf3dd0821efb6"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForDecember2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForDecember2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForFebruary2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForFebruary2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 1889,
-   "rows_in": 885,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForFebruary2023.xlsx": "db93daf55b95f6bf27c752b3f3863a8c75fc6ac3b8da6a061e1e3c6e6ee6b458"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForFebruary2023.xlsx"
    ],
-   "file_sha256": [
-    "db93daf55b95f6bf27c752b3f3863a8c75fc6ac3b8da6a061e1e3c6e6ee6b458"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForFebruary2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForFebruary2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForFebruary2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForFebruary2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 2420,
-   "rows_in": 1155,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForFebruary2024.xlsx": "76cff2357800ed03617182273dafb6a6bf3eae58ff234e0099bf61d6b80cd31c"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForFebruary2024.xlsx"
    ],
-   "file_sha256": [
-    "76cff2357800ed03617182273dafb6a6bf3eae58ff234e0099bf61d6b80cd31c"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForFebruary2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForFebruary2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForJanuary2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForJanuary2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2005,
-   "rows_in": 943,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForJanuary2023.xlsx": "0d1528dd00d1277d7fc39c9c75d708c560dcc1331ab1561022984eb272227b36"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForJanuary2023.xlsx"
    ],
-   "file_sha256": [
-    "0d1528dd00d1277d7fc39c9c75d708c560dcc1331ab1561022984eb272227b36"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForJanuary2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForJanuary2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForJanuary2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForJanuary2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 2330,
-   "rows_in": 1086,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJanuary2024.xlsx": "a31e3b6359a9e121031a9d2dd8291187bc21818f628feebba98a72d11040c8dd"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJanuary2024.xlsx"
    ],
-   "file_sha256": [
-    "a31e3b6359a9e121031a9d2dd8291187bc21818f628feebba98a72d11040c8dd"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJanuary2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJanuary2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForJuly2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForJuly2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2254,
-   "rows_in": 1076,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJuly2023.xlsx": "855216a3c7dffb4fe0d7824ce062ffc088edcbeac7ac7548516650c09f8d3723"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJuly2023.xlsx"
    ],
-   "file_sha256": [
-    "855216a3c7dffb4fe0d7824ce062ffc088edcbeac7ac7548516650c09f8d3723"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJuly2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJuly2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForJune2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForJune2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2529,
-   "rows_in": 1192,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJune2023.xlsx": "c8be3bebb5bb722cef6f075ff6f58c0aedf27cd159852b0f48b16291027c32bc"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJune2023.xlsx"
    ],
-   "file_sha256": [
-    "c8be3bebb5bb722cef6f075ff6f58c0aedf27cd159852b0f48b16291027c32bc"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJune2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForJune2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForMarch2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForMarch2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2800,
-   "rows_in": 1251,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForMarch2023.xlsx": "1dbb4a2b1a84772b0ee37507bef6a79ee79acbeb882b0063275f0e77c75032a9"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForMarch2023.xlsx"
    ],
-   "file_sha256": [
-    "1dbb4a2b1a84772b0ee37507bef6a79ee79acbeb882b0063275f0e77c75032a9"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForMarch2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForMarch2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForMarch2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForMarch2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 2513,
-   "rows_in": 1195,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForMarch2024.xlsx": "4e7bae3235f4fac1b0488d116bc412d0f04cc41662521d9141cc96ec4533914a"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForMarch2024.xlsx"
    ],
-   "file_sha256": [
-    "4e7bae3235f4fac1b0488d116bc412d0f04cc41662521d9141cc96ec4533914a"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForMarch2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForMarch2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForMay2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForMay2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2662,
-   "rows_in": 1254,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForMay2023.xlsx": "3616dfea298c1542f02a4e2c3b93cd033b689b152c21f020662ef1e8927c91f2"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForMay2023.xlsx"
    ],
-   "file_sha256": [
-    "3616dfea298c1542f02a4e2c3b93cd033b689b152c21f020662ef1e8927c91f2"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForMay2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForMay2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForNovember2022|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForNovember2022",
    "period": "latest",
-   "status": "ok",
-   "rows": 1918,
-   "rows_in": 894,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForNovember2022.xlsx": "d62754577fb588f163ced0c5c38115a159d1e1bf62b00ac13f4f9573adbbf0b9"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForNovember2022.xlsx"
    ],
-   "file_sha256": [
-    "d62754577fb588f163ced0c5c38115a159d1e1bf62b00ac13f4f9573adbbf0b9"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForNovember2022.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForNovember2022.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForNovember2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForNovember2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 3049,
-   "rows_in": 1445,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForNovember2023.xlsx": "a60005785bafbcdb973b7fdbc2fd72735eb84184dd0d9d69ad60c5418079db36"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForNovember2023.xlsx"
    ],
-   "file_sha256": [
-    "a60005785bafbcdb973b7fdbc2fd72735eb84184dd0d9d69ad60c5418079db36"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForNovember2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForNovember2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForOctober2022|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForOctober2022",
    "period": "latest",
-   "status": "ok",
-   "rows": 1799,
-   "rows_in": 823,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForOctober2022.xlsx": "c77fa4a4e559c3ddc27351a2b4739f2121f49d4f3719916c455e73c721bea1fc"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForOctober2022.xlsx"
    ],
-   "file_sha256": [
-    "c77fa4a4e559c3ddc27351a2b4739f2121f49d4f3719916c455e73c721bea1fc"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForOctober2022.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForOctober2022.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForOctober2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForOctober2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2243,
-   "rows_in": 1048,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForOctober2023.xlsx": "8624a4939697d482e1eb543e56871b6811a103bad9461f18420e1b5e7d729b1d"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForOctober2023.xlsx"
    ],
-   "file_sha256": [
-    "8624a4939697d482e1eb543e56871b6811a103bad9461f18420e1b5e7d729b1d"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForOctober2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForOctober2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForSeptember2022|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForSeptember2022",
    "period": "latest",
-   "status": "ok",
-   "rows": 1860,
-   "rows_in": 869,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForSeptember2022.xlsx": "4658f685b10dbc6a4fa003b86d1fc5cc390d0802e2e3bdb19fd573556f6d0e1c"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForSeptember2022.xlsx"
    ],
-   "file_sha256": [
-    "4658f685b10dbc6a4fa003b86d1fc5cc390d0802e2e3bdb19fd573556f6d0e1c"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForSeptember2022.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/ExpenditureOverThresholdReportForSeptember2022.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportForSeptember2023|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportForSeptember2023",
    "period": "latest",
-   "status": "ok",
-   "rows": 2281,
-   "rows_in": 1068,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForSeptember2023.xlsx": "3dd86f9d294a119c50cd16085eb682245357e6dff0bc50cbfe7ead6f6c33782f"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForSeptember2023.xlsx"
    ],
-   "file_sha256": [
-    "3dd86f9d294a119c50cd16085eb682245357e6dff0bc50cbfe7ead6f6c33782f"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForSeptember2023.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2324/ExpenditureOverThresholdReportForSeptember2023.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToApril2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToApril2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 2804,
-   "rows_in": 1318,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToApril2024.xlsx": "aa01879d883a215d79a6426e71a2c3c64b9b2ca6eb66c94b9c7ee6780805a1b7"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToApril2024.xlsx"
    ],
-   "file_sha256": [
-    "aa01879d883a215d79a6426e71a2c3c64b9b2ca6eb66c94b9c7ee6780805a1b7"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToApril2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToApril2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToApril2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToApril2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 2401,
-   "rows_in": 1149,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToApril2025.xlsx": "9dee3e3455e23c20b9ff10c8ede310bc7b978f9f5db941df7e4d825f0f0465d4"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToApril2025.xlsx"
    ],
-   "file_sha256": [
-    "9dee3e3455e23c20b9ff10c8ede310bc7b978f9f5db941df7e4d825f0f0465d4"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToApril2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToApril2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToAugust2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToAugust2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 1589,
-   "rows_in": 1477,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToAugust2024.xlsx": "5571b1ce71a3d51f35cebfa44c82f8e59feec59a316d1da70a63773363d8f993"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToAugust2024.xlsx"
    ],
-   "file_sha256": [
-    "5571b1ce71a3d51f35cebfa44c82f8e59feec59a316d1da70a63773363d8f993"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToAugust2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToAugust2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToAugust2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToAugust2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 3501,
-   "rows_in": 1694,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToAugust2025.xlsx": "b3f18cc075fe5361733809eb21836a196a111df6c198160bfa1806d76940e9fa"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToAugust2025.xlsx"
    ],
-   "file_sha256": [
-    "b3f18cc075fe5361733809eb21836a196a111df6c198160bfa1806d76940e9fa"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToAugust2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToAugust2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToDecember2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToDecember2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 3289,
-   "rows_in": 1590,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToDecember2024.xlsx": "d1ef7c1dc289427c1c803ae7f66440ec59f5582c283cf846907ca06377d72eea"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToDecember2024.xlsx"
    ],
-   "file_sha256": [
-    "d1ef7c1dc289427c1c803ae7f66440ec59f5582c283cf846907ca06377d72eea"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToDecember2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToDecember2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToFebruary2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToFebruary2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 2960,
-   "rows_in": 1430,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToFebruary2025.xlsx": "d3cc0d54980c1b17cc1941764e5fc731419eb2d199d1520597988618ae648619"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToFebruary2025.xlsx"
    ],
-   "file_sha256": [
-    "d3cc0d54980c1b17cc1941764e5fc731419eb2d199d1520597988618ae648619"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToFebruary2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToFebruary2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToJanuary2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToJanuary2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 3111,
-   "rows_in": 1479,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJanuary2025.xlsx": "6fb8533740ec7d96de61b320ba3feeff7fd5ee9774ceeda059cea971d18d95f4"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJanuary2025.xlsx"
    ],
-   "file_sha256": [
-    "6fb8533740ec7d96de61b320ba3feeff7fd5ee9774ceeda059cea971d18d95f4"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJanuary2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJanuary2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToJuly2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToJuly2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 1657,
-   "rows_in": 1514,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJuly2024.xlsx": "0da413f29c3f3507451e5b7ec10ea633a39cb52f30454a878c37bc396b253d5d"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJuly2024.xlsx"
    ],
-   "file_sha256": [
-    "0da413f29c3f3507451e5b7ec10ea633a39cb52f30454a878c37bc396b253d5d"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJuly2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJuly2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToJuly2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToJuly2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 3217,
-   "rows_in": 1546,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToJuly2025.xlsx": "fd24a2aa988d67d99e2e1f213bfcfd9064a569934a10f41e40346edd24ecb448"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToJuly2025.xlsx"
    ],
-   "file_sha256": [
-    "fd24a2aa988d67d99e2e1f213bfcfd9064a569934a10f41e40346edd24ecb448"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToJuly2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToJuly2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToJune2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToJune2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 1581,
-   "rows_in": 1450,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJune2024.xlsx": "d950efc1d9b4acb6218109d70e5a2510f0dc383ec90979cd0ce8656723cdc691"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJune2024.xlsx"
    ],
-   "file_sha256": [
-    "d950efc1d9b4acb6218109d70e5a2510f0dc383ec90979cd0ce8656723cdc691"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJune2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToJune2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToJune2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToJune2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 3226,
-   "rows_in": 1556,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToJune2025.xlsx": "6bea138e6700d32fb5a29fb0863043d473eedde321be64ae5dca93259ba1590c"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToJune2025.xlsx"
    ],
-   "file_sha256": [
-    "6bea138e6700d32fb5a29fb0863043d473eedde321be64ae5dca93259ba1590c"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToJune2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToJune2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToMarch2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToMarch2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 3447,
-   "rows_in": 1653,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToMarch2025.xlsx": "b9b356bfa1cc25501c714280ceaddb1b3d1363cbec7f07dc8f09b92d7832f134"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToMarch2025.xlsx"
    ],
-   "file_sha256": [
-    "b9b356bfa1cc25501c714280ceaddb1b3d1363cbec7f07dc8f09b92d7832f134"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToMarch2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToMarch2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToMay2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToMay2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 3419,
-   "rows_in": 1633,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToMay2024.xlsx": "cf857b243efbd1f364c3bd8b0faa28bf2f7d1fc236064367e7d8d34b119a145b"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToMay2024.xlsx"
    ],
-   "file_sha256": [
-    "cf857b243efbd1f364c3bd8b0faa28bf2f7d1fc236064367e7d8d34b119a145b"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToMay2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToMay2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToMay2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToMay2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 3928,
-   "rows_in": 1902,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToMay2025.xlsx": "82850316ce1cb6a7ff5cbf5fe2749710c47ebf8368244fd740092ca772e4f1c4"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToMay2025.xlsx"
    ],
-   "file_sha256": [
-    "82850316ce1cb6a7ff5cbf5fe2749710c47ebf8368244fd740092ca772e4f1c4"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToMay2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdReportToMay2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToNovember2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToNovember2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 1692,
-   "rows_in": 1556,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToNovember2024.xlsx": "09dcdca6158f9d8f6f05740cc26191370500d3d49ab200a5a4eab0197cb4d7e7"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToNovember2024.xlsx"
    ],
-   "file_sha256": [
-    "09dcdca6158f9d8f6f05740cc26191370500d3d49ab200a5a4eab0197cb4d7e7"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToNovember2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToNovember2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToOctober2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToOctober2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 1589,
-   "rows_in": 1456,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToOctober2024.xlsx": "91e980ada868d037bb0a731d388db9be757bcf10b19b19356c918f6433ff290a"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToOctober2024.xlsx"
    ],
-   "file_sha256": [
-    "91e980ada868d037bb0a731d388db9be757bcf10b19b19356c918f6433ff290a"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToOctober2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToOctober2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdReportToSeptember2024|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdReportToSeptember2024",
    "period": "latest",
-   "status": "ok",
-   "rows": 1672,
-   "rows_in": 1539,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToSeptember2024.xlsx": "34e9f9e76ebf4f85bf5213580e3a48a322e4b497ce74a6c2852c73da2bfe5528"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToSeptember2024.xlsx"
    ],
-   "file_sha256": [
-    "34e9f9e76ebf4f85bf5213580e3a48a322e4b497ce74a6c2852c73da2bfe5528"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToSeptember2024.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2425/ExpenditureOverThresholdReportToSeptember2024.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|ExpenditureOverThresholdSeptember2025|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "ExpenditureOverThresholdSeptember2025",
    "period": "latest",
-   "status": "ok",
-   "rows": 3209,
-   "rows_in": 1535,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdSeptember2025.xlsx": "8a4ca946b7fd2c4036230a69826c80f46defed3abce6e52b028013f8c69ff137"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdSeptember2025.xlsx"
    ],
-   "file_sha256": [
-    "8a4ca946b7fd2c4036230a69826c80f46defed3abce6e52b028013f8c69ff137"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdSeptember2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/ExpenditureOverThresholdSeptember2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|February2026|2026-02": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "February2026",
    "period": "2026-02",
-   "status": "ok",
-   "rows": 3742,
-   "rows_in": 1804,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/February2026.xlsx": "dfc5957aa5cd8b66748acc5c7d317d1b4edf0523c393a1c74960cc1f6d03b421"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/February2026.xlsx"
    ],
-   "file_sha256": [
-    "dfc5957aa5cd8b66748acc5c7d317d1b4edf0523c393a1c74960cc1f6d03b421"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/February2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/February2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|January2026|2026-01": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "January2026",
    "period": "2026-01",
-   "status": "ok",
-   "rows": 3317,
-   "rows_in": 1580,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/January2026.xlsx": "ee9fa0cfc0d0532cbbf92967c1d0045b0a7fb68d9fd56ceb2b6ee43432fd1dfe"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/January2026.xlsx"
    ],
-   "file_sha256": [
-    "ee9fa0cfc0d0532cbbf92967c1d0045b0a7fb68d9fd56ceb2b6ee43432fd1dfe"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/January2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/January2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|July2026|2026-07": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "July2026",
    "period": "2026-07",
-   "status": "ok",
-   "rows": 3454,
-   "rows_in": 1656,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/July2026.xlsx": "eb2e66ae6845b4cc6cd3a018841d4155f4d9ac06b32f780846963c7236c8ea7a"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/July2026.xlsx"
    ],
-   "file_sha256": [
-    "eb2e66ae6845b4cc6cd3a018841d4155f4d9ac06b32f780846963c7236c8ea7a"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/July2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/July2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|June2026|2026-06": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "June2026",
    "period": "2026-06",
-   "status": "ok",
-   "rows": 3477,
-   "rows_in": 1676,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/June2026.xlsx": "25608fff40da8c39a68cd5c274591d4f413dbce1395fbc45ab72200d5ddeba55"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/June2026.xlsx"
    ],
-   "file_sha256": [
-    "25608fff40da8c39a68cd5c274591d4f413dbce1395fbc45ab72200d5ddeba55"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/June2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/June2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|March2026|2026-03": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "March2026",
    "period": "2026-03",
-   "status": "ok",
-   "rows": 3851,
-   "rows_in": 1827,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/March2026.xlsx": "e3c3f2d7b7ce3e36e8e7d208467f987be0b91d637ec6225a3b6cce123bc07e7b"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/March2026.xlsx"
    ],
-   "file_sha256": [
-    "e3c3f2d7b7ce3e36e8e7d208467f987be0b91d637ec6225a3b6cce123bc07e7b"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/March2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/March2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|May2026|2026-05": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "May2026",
    "period": "2026-05",
-   "status": "ok",
-   "rows": 3565,
-   "rows_in": 1736,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/May2026.xlsx": "05fa4b639f834699f15472c5bedbcd4faa62f0eaab2bd241a51a4c952d2eccf4"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/May2026.xlsx"
    ],
-   "file_sha256": [
-    "05fa4b639f834699f15472c5bedbcd4faa62f0eaab2bd241a51a4c952d2eccf4"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/May2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/May2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|NHSCornwallAugust2022ExpenditureOverThresholdReport|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "NHSCornwallAugust2022ExpenditureOverThresholdReport",
    "period": "latest",
-   "status": "ok",
-   "rows": 2290,
-   "rows_in": 1083,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSCornwallAugust2022ExpenditureOverThresholdReport.xlsx": "0cefa2ef4a26277ea5d46ecbc2640bc1960cac29479c4360f8388ef44cd122d1"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSCornwallAugust2022ExpenditureOverThresholdReport.xlsx"
    ],
-   "file_sha256": [
-    "0cefa2ef4a26277ea5d46ecbc2640bc1960cac29479c4360f8388ef44cd122d1"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSCornwallAugust2022ExpenditureOverThresholdReport.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSCornwallAugust2022ExpenditureOverThresholdReport.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|NHSCornwallJuly2022ExpenditureOverThresholdReport|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "NHSCornwallJuly2022ExpenditureOverThresholdReport",
    "period": "latest",
-   "status": "ok",
-   "rows": 1008,
-   "rows_in": 904,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSCornwallJuly2022ExpenditureOverThresholdReport.xlsx": "1a137c00b2613d3dd1383e17dc167958473b49fc6cfaff31c09f7f2577b97704"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSCornwallJuly2022ExpenditureOverThresholdReport.xlsx"
    ],
-   "file_sha256": [
-    "1a137c00b2613d3dd1383e17dc167958473b49fc6cfaff31c09f7f2577b97704"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSCornwallJuly2022ExpenditureOverThresholdReport.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSCornwallJuly2022ExpenditureOverThresholdReport.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|NHSKernowApril2022ExpenditureOverThreshold|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "NHSKernowApril2022ExpenditureOverThreshold",
    "period": "latest",
-   "status": "ok",
-   "rows": 2063,
-   "rows_in": 979,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowApril2022ExpenditureOverThreshold.xlsx": "a50cf51ccb78291aa8b01a306c4d9b7b902220722365ed1d04e3fe762c70dc0d"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowApril2022ExpenditureOverThreshold.xlsx"
    ],
-   "file_sha256": [
-    "a50cf51ccb78291aa8b01a306c4d9b7b902220722365ed1d04e3fe762c70dc0d"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowApril2022ExpenditureOverThreshold.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowApril2022ExpenditureOverThreshold.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|NHSKernowJune2022ExpenditureOverThresholdReport|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "NHSKernowJune2022ExpenditureOverThresholdReport",
    "period": "latest",
-   "status": "ok",
-   "rows": 1312,
-   "rows_in": 1173,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowJune2022ExpenditureOverThresholdReport.xlsx": "0cd90c95b5c901f5c85c64f06bc56c53cbdd1043120680fb29e66de6332ff7f8"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowJune2022ExpenditureOverThresholdReport.xlsx"
    ],
-   "file_sha256": [
-    "0cd90c95b5c901f5c85c64f06bc56c53cbdd1043120680fb29e66de6332ff7f8"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowJune2022ExpenditureOverThresholdReport.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowJune2022ExpenditureOverThresholdReport.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|NHSKernowMay2022ExpenditureOverThresholdReport|latest": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "NHSKernowMay2022ExpenditureOverThresholdReport",
    "period": "latest",
-   "status": "ok",
-   "rows": 2009,
-   "rows_in": 949,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowMay2022ExpenditureOverThresholdReport.xlsx": "92082709b88798c96e581d0371c3b6cd1c04537e132bddfc4deae4eb40a5e40c"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowMay2022ExpenditureOverThresholdReport.xlsx"
    ],
-   "file_sha256": [
-    "92082709b88798c96e581d0371c3b6cd1c04537e132bddfc4deae4eb40a5e40c"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowMay2022ExpenditureOverThresholdReport.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2223/NHSKernowMay2022ExpenditureOverThresholdReport.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|November2025|2025-11": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "November2025",
    "period": "2025-11",
-   "status": "ok",
-   "rows": 3310,
-   "rows_in": 1606,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/November2025.xlsx": "9e9745e5fb6159cd59d38d789ce28465672787b06df6696de6fc1eba4c9d3e83"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/November2025.xlsx"
    ],
-   "file_sha256": [
-    "9e9745e5fb6159cd59d38d789ce28465672787b06df6696de6fc1eba4c9d3e83"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/November2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/November2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|October2025|2025-10": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "October2025",
    "period": "2025-10",
-   "status": "ok",
-   "rows": 2987,
-   "rows_in": 1463,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/October2025.xlsx": "f126116484c4804af7d2e0bda22b06149679f1e970ed7c28d4773f22ac55301d"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/October2025.xlsx"
    ],
-   "file_sha256": [
-    "f126116484c4804af7d2e0bda22b06149679f1e970ed7c28d4773f22ac55301d"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/October2025.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2526/October2025.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|about-what-we-spend|September2026|2026-09": {
    "source": "fad-open",
    "area": "about-what-we-spend",
    "dataset": "September2026",
    "period": "2026-09",
-   "status": "ok",
-   "rows": 3315,
-   "rows_in": 1595,
-   "files": {
-    "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/September2026.xlsx": "dcfedb7c0a1e826dac4e592e1cb95e45aab82481e3b179c6d852bd3e47e9fc6f"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/September2026.xlsx"
    ],
-   "file_sha256": [
-    "dcfedb7c0a1e826dac4e592e1cb95e45aab82481e3b179c6d852bd3e47e9fc6f"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "https://docs.cios.icb.nhs.uk/DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/September2026.xlsx: HTTPSConnectionPool(host='docs.cios.icb.nhs.uk', port=443): Max retries exceeded with url: /DocumentsLibrary/NHSCornwallAndIslesOfScilly/Finances/TransparencyInPublicExpenditure/2627/September2026.xlsx (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.cios.icb.nhs.uk'. (_ssl.c:1011)\")))"
   },
   "fad-open|data-and-information-areas-of-interest-workforce-national-workforce-reporting-service-nwrs-content|gp-practice-nwrs-dq-data---21-december-2026|2026-12": {
    "source": "fad-open",
@@ -82977,19 +82738,15 @@
    "area": "datasets",
    "dataset": "usgs-watershed-boundary-dataset-wbd-huc12-california-vicinity",
    "period": "latest",
-   "status": "empty",
+   "status": "failed",
    "rows": 0,
-   "rows_in": 5065,
-   "files": {
-    "https://hub.arcgis.com/api/download/v1/items/3643e345bab14efca299d633d653dc86/csv?layers=0": "4365120c4f21c7c5bcd89a397e3d38b43ea73e4fef0159ff26030bca23c48413"
-   },
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://hub.arcgis.com/api/download/v1/items/3643e345bab14efca299d633d653dc86/csv?layers=0"
    ],
-   "file_sha256": [
-    "4365120c4f21c7c5bcd89a397e3d38b43ea73e4fef0159ff26030bca23c48413"
-   ],
-   "note": "no numeric metric rows"
+   "file_sha256": [],
+   "note": "HTTP 202: browser challenge (WAF), not the page, for https://hub.arcgis.com/api/download/v1/items/3643e345bab14efca299d633d653dc86/csv?layers=0"
   },
   "fad-open|datasets|usgs-watershed-boundary-dataset-wbd-huc4-california-vicinity|latest": {
    "source": "fad-open",
@@ -89353,6 +89110,25 @@
    ],
    "file_sha256": [
     "3c4cd4ac4108c0dbc40e53f03d804190df6236bde9115e562a57d50646922d54"
+   ],
+   "note": ""
+  },
+  "fad-open|governance-expenditure|Humber-and-North-Yorkshire-ICB-Over-25k-Spend-Report-November-2026|2026-11": {
+   "source": "fad-open",
+   "area": "governance-expenditure",
+   "dataset": "Humber-and-North-Yorkshire-ICB-Over-25k-Spend-Report-November-2026",
+   "period": "2026-11",
+   "status": "ok",
+   "rows": 5402,
+   "rows_in": 2701,
+   "files": {
+    "https://humberandnorthyorkshire.icb.nhs.uk/wp-content/uploads/2026/12/Humber-and-North-Yorkshire-ICB-Over-25k-Spend-Report-November-2026.xlsx": "94bdbdf9263b5f7095828cf51038871c1ddb0a2a531107cc91f9aaa4f4564f02"
+   },
+   "source_urls": [
+    "https://humberandnorthyorkshire.icb.nhs.uk/wp-content/uploads/2026/12/Humber-and-North-Yorkshire-ICB-Over-25k-Spend-Report-November-2026.xlsx"
+   ],
+   "file_sha256": [
+    "94bdbdf9263b5f7095828cf51038871c1ddb0a2a531107cc91f9aaa4f4564f02"
    ],
    "note": ""
   },
@@ -99356,9 +99132,9 @@
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 17754,
+   "rows_in": 17761,
    "files": {
-    "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx": "56d4d5f3f7581fb17c9cb795459558aa269d3df789d1615b30de917777aa6a3f",
+    "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx": "ce97251ac00a3c95d8c9723ad2a7a8b6d45dd4288a7ad583e3c892227f2c50ba",
     "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv": "d2fda7ccbc887c96bc17b8e6f85b6a95acd87af8c2e0a3778ea9f4b7ed15a38e"
    },
    "source_urls": [
@@ -99366,7 +99142,7 @@
     "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv"
    ],
    "file_sha256": [
-    "56d4d5f3f7581fb17c9cb795459558aa269d3df789d1615b30de917777aa6a3f",
+    "ce97251ac00a3c95d8c9723ad2a7a8b6d45dd4288a7ad583e3c892227f2c50ba",
     "d2fda7ccbc887c96bc17b8e6f85b6a95acd87af8c2e0a3778ea9f4b7ed15a38e"
    ],
    "note": "no numeric metric rows"
@@ -103684,6 +103460,21 @@
    ],
    "note": ""
   },
+  "fad-open|rcrd|Treatment_combinations_All_geographies|latest": {
+   "source": "fad-open",
+   "area": "rcrd",
+   "dataset": "Treatment_combinations_All_geographies",
+   "period": "latest",
+   "status": "skipped_oversize",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
+   "source_urls": [
+    "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv"
+   ],
+   "file_sha256": [],
+   "note": "over the 300 MB file guard; listed as a gap"
+  },
   "fad-open|rcrd|Treatment_statistics_All_geographies|latest": {
    "source": "fad-open",
    "area": "rcrd",
@@ -105105,6 +104896,21 @@
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/ea61b189750f4d0f8fb870e4ad5efe67/csv?layers=0"
   },
+  "fad-open|search|code-history-database-december-2018-for-the-uk|2018-12": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "code-history-database-december-2018-for-the-uk",
+   "period": "2018-12",
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/313771f3d393438eb3b9cacc9acb4a16/csv?layers=0"
+   ],
+   "file_sha256": [],
+   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/313771f3d393438eb3b9cacc9acb4a16/csv?layers=0"
+  },
   "fad-open|search|code-history-database-december-2021-for-the-uk|2021-12": {
    "source": "fad-open",
    "area": "search",
@@ -105119,21 +104925,6 @@
    ],
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/adb8830e23294ecc82a727c6eea330ce/csv?layers=0"
-  },
-  "fad-open|search|code-history-database-january-2017-for-the-uk|2017-01": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "code-history-database-january-2017-for-the-uk",
-   "period": "2017-01",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/087ba801e346404a9c9acaba4e8657dd/csv?layers=0"
-   ],
-   "file_sha256": [],
-   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/087ba801e346404a9c9acaba4e8657dd/csv?layers=0"
   },
   "fad-open|search|code-history-database-june-2019-for-the-uk|2019-06": {
    "source": "fad-open",
@@ -105208,15 +104999,19 @@
    "area": "search",
    "dataset": "integrated-care-boards-april-2026-boundaries-en-bgc",
    "period": "2026",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
+   "status": "ok",
+   "rows": 216,
+   "rows_in": 36,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0": "8ab46a2741f9b1c01572accc172b272d9120e6f79bf1ac4f367539ee1cdd59f8"
+   },
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0"
+   "file_sha256": [
+    "8ab46a2741f9b1c01572accc172b272d9120e6f79bf1ac4f367539ee1cdd59f8"
+   ],
+   "note": ""
   },
   "fad-open|search|integrated-care-boards-april-2026-boundaries-en-bsc|2026": {
    "source": "fad-open",
@@ -105527,19 +105322,15 @@
    "area": "search",
    "dataset": "lsoa-2011-to-electoral-ward-2019-to-lad-2019-best-fit-lookup-in-ew",
    "period": "2011",
-   "status": "empty",
+   "status": "failed",
    "rows": 0,
    "rows_in": 0,
-   "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/1ecbc02d7e304f4c964c26475c804e1b/csv?layers=0": "fe2b1d2945f080f18701f50e78870017ece572ac2f78f0dc2c323a5f1d6cf523"
-   },
+   "files": {},
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/1ecbc02d7e304f4c964c26475c804e1b/csv?layers=0"
    ],
-   "file_sha256": [
-    "fe2b1d2945f080f18701f50e78870017ece572ac2f78f0dc2c323a5f1d6cf523"
-   ],
-   "note": "csv: no numeric metric columns"
+   "file_sha256": [],
+   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/1ecbc02d7e304f4c964c26475c804e1b/csv?layers=0"
   },
   "fad-open|search|lsoa-2011-to-electoral-ward-2020-to-lad-2020-best-fit-lookup-in-ew-v2|2011": {
    "source": "fad-open",
@@ -105585,8 +105376,8 @@
    "dataset": "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
    "period": "2022-07",
    "status": "ok",
-   "rows": 65686,
-   "rows_in": 65686,
+   "rows": 32843,
+   "rows_in": 32843,
    "files": {
     "https://geoportal.statistics.gov.uk/api/download/v1/items/423c8069710c4d488d5ff99475688101/csv?layers=0": "491582d12aec1be0101708247b164c2e885b8a015e15fd47060255679ff41fbd"
    },
@@ -105731,6 +105522,25 @@
    ],
    "note": ""
   },
+  "fad-open|search|lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en|2026-04": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
+   "period": "2026-04",
+   "status": "ok",
+   "rows": 33754,
+   "rows_in": 33754,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/2088c47331d3416e8048a6bf43bf0df9/csv?layers=0": "d1ba6826b0f79b87ae4ab4959edb9c0ef7dae86890c59a117ad817d76c9520a0"
+   },
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/2088c47331d3416e8048a6bf43bf0df9/csv?layers=0"
+   ],
+   "file_sha256": [
+    "d1ba6826b0f79b87ae4ab4959edb9c0ef7dae86890c59a117ad817d76c9520a0"
+   ],
+   "note": ""
+  },
   "fad-open|search|lsoa-2021-to-sicbl-to-icb-to-lad-april-2023-lookup-in-en|2023-04": {
    "source": "fad-open",
    "area": "search",
@@ -105769,6 +105579,21 @@
    ],
    "note": ""
   },
+  "fad-open|search|national-statistics-uprn-lookup-april-2023|2023-04": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "national-statistics-uprn-lookup-april-2023",
+   "period": "2023-04",
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/784ebefe22db442f8e434252147560d4/csv?layers=0"
+   ],
+   "file_sha256": [],
+   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/784ebefe22db442f8e434252147560d4/csv?layers=0"
+  },
   "fad-open|search|national-statistics-uprn-lookup-december-2025-epoch-123|2025-12": {
    "source": "fad-open",
    "area": "search",
@@ -105798,21 +105623,6 @@
    ],
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/7d7e47f9e5ce4f58861c960edc98f529/csv?layers=0"
-  },
-  "fad-open|search|national-statistics-uprn-lookup-july-2023|2023-07": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "national-statistics-uprn-lookup-july-2023",
-   "period": "2023-07",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/c81e10b5ba4e41938e018c418fd12ef9/csv?layers=0"
-   ],
-   "file_sha256": [],
-   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/c81e10b5ba4e41938e018c418fd12ef9/csv?layers=0"
   },
   "fad-open|search|national-statistics-uprn-lookup-may-2025-epoch-118|2025-05": {
    "source": "fad-open",
@@ -105919,22 +105729,22 @@
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/99dfd9bf55b648918047cb12af23a5d7/csv?layers=0"
   },
-  "fad-open|search|oa-2011-to-lad-to-lsoa-to-msoa-to-lepop-april-2020-best-fit-lookup-in-en|2020-04": {
+  "fad-open|search|oa-2011-to-lad-to-lsoa-to-msoa-to-lepop-april-2021-best-fit-lookup-in-en|2021-04": {
    "source": "fad-open",
    "area": "search",
-   "dataset": "oa-2011-to-lad-to-lsoa-to-msoa-to-lepop-april-2020-best-fit-lookup-in-en",
-   "period": "2020-04",
+   "dataset": "oa-2011-to-lad-to-lsoa-to-msoa-to-lepop-april-2021-best-fit-lookup-in-en",
+   "period": "2021-04",
    "status": "empty",
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/b24793eea272493b821a17a646ea5e39/csv?layers=0": "d108e2376aed1c69e97a1d35c5107128a70683e8f6b9148ef267fd10eda5e2d2"
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/619b7833579147228d5d24f2f9803c44/csv?layers=0": "e441f3c24194550866f90d323f9d19caacacd0c02096c0f421ee261af39254ad"
    },
    "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/b24793eea272493b821a17a646ea5e39/csv?layers=0"
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/619b7833579147228d5d24f2f9803c44/csv?layers=0"
    ],
    "file_sha256": [
-    "d108e2376aed1c69e97a1d35c5107128a70683e8f6b9148ef267fd10eda5e2d2"
+    "e441f3c24194550866f90d323f9d19caacacd0c02096c0f421ee261af39254ad"
    ],
    "note": "csv: no numeric metric columns"
   },
@@ -106252,15 +106062,19 @@
    "area": "search",
    "dataset": "sustainability-and-transformation-partnerships-april-2021-boundaries-en-buc-v2",
    "period": "2021-04",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
+   "status": "ok",
+   "rows": 252,
+   "rows_in": 42,
+   "files": {
+    "https://hub.arcgis.com/api/download/v1/items/fc5d07874dad4d6897caa7948b1b89f1/csv?layers=0": "4a1c8c42efb38c03d1edba6fbe6e40e5d03f6a891ed7a3ebae0e77ee3236e179"
+   },
    "source_urls": [
     "https://hub.arcgis.com/api/download/v1/items/fc5d07874dad4d6897caa7948b1b89f1/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://hub.arcgis.com/api/download/v1/items/fc5d07874dad4d6897caa7948b1b89f1/csv?layers=0"
+   "file_sha256": [
+    "4a1c8c42efb38c03d1edba6fbe6e40e5d03f6a891ed7a3ebae0e77ee3236e179"
+   ],
+   "note": ""
   },
   "fad-open|search|unitary-authority-to-local-health-board-april-2019-lookup-in-wa|2019-04": {
    "source": "fad-open",
@@ -106419,15 +106233,19 @@
    "area": "search",
    "dataset": "ward-to-registration-district-to-lad-december-2019-lookup-in-ew",
    "period": "2019-12",
-   "status": "failed",
+   "status": "empty",
    "rows": 0,
    "rows_in": 0,
-   "files": {},
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/a16549dda98f4aa1bc1c65052dd8d2ee/csv?layers=0": "c0f74b13dbf0a7605b43263152b038ea0ca0b96a728e633ea493ab1750f213f5"
+   },
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/a16549dda98f4aa1bc1c65052dd8d2ee/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/a16549dda98f4aa1bc1c65052dd8d2ee/csv?layers=0"
+   "file_sha256": [
+    "c0f74b13dbf0a7605b43263152b038ea0ca0b96a728e633ea493ab1750f213f5"
+   ],
+   "note": "csv: no numeric metric columns"
   },
   "fad-open|search|ward-to-registration-district-to-lad-december-2025-lookup-in-ew|2025-12": {
    "source": "fad-open",
