@@ -21,6 +21,20 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Fix helper script quoting
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          path = Path(".github/apply_month_refresh.py")
+          text = path.read_text(encoding="utf-8")
+          backslash = chr(92)
+          for token in ("manifest.json", "/releases/assets/", "2026-12-19T17:00:00Z", "restored-replace"):
+              text = text.replace(token + '""""', token + backslash + '""""')
+          path.write_text(text, encoding="utf-8")
+          compile(path.read_text(encoding="utf-8"), str(path), "exec")
+          print("Fixed helper script quoting")
+          PY
+
       - name: Apply updates
         run: python .github/apply_month_refresh.py
 
