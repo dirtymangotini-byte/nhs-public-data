@@ -2,10 +2,11 @@ name: Build monthly snapshot
 
 on:
   schedule:
-    # Daily, independent of the collection workflow. The first successful run
-    # each month builds that month; later runs skip because monthly_index.json
-    # already exists.
-    - cron: "17 19 * * *"
+    # Once a month, after the 20th day's daily collect (05:17 UTC) and big-file
+    # collect (13:43 UTC). Scheduled runs refresh that month's release in place
+    # with --replace; the first build of a missing month still comes from
+    # collect.yml's month job.
+    - cron: "17 23 20 * *"
   workflow_dispatch:
     inputs:
       month:
@@ -50,7 +51,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Build monthly snapshot release
+      - name: Build or refresh monthly snapshot release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -59,7 +60,7 @@ jobs:
             month="$(date -u +%Y-%m)"
           fi
           args=(--out-dir data --month "$month" --repository "${{ github.repository }}")
-          if [ "${{ inputs.replace }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.replace }}" = "true" ]; then
             args+=(--replace)
           else
             args+=(--if-missing)
