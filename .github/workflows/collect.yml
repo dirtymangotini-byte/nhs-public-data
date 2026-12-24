@@ -5,6 +5,25 @@ on:
     # 05:17 UTC every day (early morning UK time, after the previous day's
     # NHS England / CQC / NHSBSA / ONS / UKHSA / OHID / NHS Digital publications).
     - cron: "17 5 * * *"
+  workflow_call:
+    # Also called by build-month.yml when the daily source check finds new
+    # files that the committed snapshot does not hold yet.
+    inputs:
+      max_file_mb:
+        description: "Routing guard (MB) for the main run; larger files go to the big-file workflow"
+        required: false
+        type: string
+        default: "300"
+      sources:
+        description: "Optional comma-separated subset for a test run (not committed)"
+        required: false
+        type: string
+        default: ""
+      dry_run:
+        description: "Discover only, write no dataset or raw files (not committed)"
+        required: false
+        type: boolean
+        default: false
   workflow_dispatch:
     inputs:
       max_file_mb:
@@ -25,7 +44,9 @@ permissions:
   contents: write
 
 concurrency:
-  group: nhs-public-data-collect
+  # A called run gets its own group so it cannot contend with a scheduled
+  # collect and deadlock through the caller's month concurrency group.
+  group: ${{ github.event_name == 'workflow_call' && format('nhs-public-data-collect-called-{0}', github.run_id) || 'nhs-public-data-collect' }}
   cancel-in-progress: false
 
 jobs:
@@ -111,7 +132,7 @@ jobs:
           retention-days: 3
 
   open:
-    if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_call' || (inputs.sources == '' && inputs.dry_run != true)
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
@@ -171,7 +192,7 @@ jobs:
           retention-days: 3
 
   govuk:
-    if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_call' || (inputs.sources == '' && inputs.dry_run != true)
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
@@ -223,7 +244,7 @@ jobs:
           retention-days: 3
 
   fad_shards:
-    if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_call' || (inputs.sources == '' && inputs.dry_run != true)
     runs-on: ubuntu-latest
     timeout-minutes: 360
     strategy:
@@ -323,7 +344,7 @@ jobs:
           python -m nhs_public_data merge-runs "${args[@]}"
 
       - name: Store large tidy parts in GitHub Releases
-        if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_call' || (inputs.sources == '' && inputs.dry_run != true)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -333,7 +354,7 @@ jobs:
             --threshold-mb 50
 
       - name: Attach storage index to manifest and report
-        if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_call' || (inputs.sources == '' && inputs.dry_run != true)
         run: |
           python -m nhs_public_data.storage_cli apply --out-dir data
 
@@ -341,7 +362,7 @@ jobs:
         run: python -m pytest -q
 
       - name: Commit updated outputs when they change
-        if: github.event_name == 'schedule' || (inputs.sources == '' && inputs.dry_run != true)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_call' || (inputs.sources == '' && inputs.dry_run != true)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -391,9 +412,12 @@ jobs:
     # so a slow or failed collection cannot skip the monthly release.
     if: >-
       github.event_name == 'schedule' ||
+      github.event_name == 'workflow_call' ||
       (inputs.sources == '' && inputs.dry_run != true)
     concurrency:
-      group: nhs-public-data-month
+      # When called by build-month.yml the caller already holds
+      # nhs-public-data-month, so use a unique group to avoid waiting on itself.
+      group: ${{ github.event_name == 'workflow_call' && format('nhs-public-data-month-called-{0}', github.run_id) || 'nhs-public-data-month' }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 360
