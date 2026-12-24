@@ -95,19 +95,21 @@ def month_download_command(month: str) -> str:
     return f"python -m nhs_public_data.fetch_month --month {validate_month(month)} --out-dir data"
 
 
-def _release_title(month: str, part: int) -> str:
+def _release_title(month: str, part: int, updated_at: str | None = None) -> str:
     suffix = "" if part <= 1 else f" (part {part})"
-    return f"NHS public data monthly snapshot {month}{suffix}"
+    stamp = f" - updated {updated_at[:10]}" if updated_at else ""
+    return f"NHS public data monthly snapshot {month}{suffix}{stamp}"
 
 
-def _release_body(month: str, part: int) -> str:
+def _release_body(month: str, part: int, updated_at: str | None = None) -> str:
+    stamp = f" Last refreshed: {updated_at}." if updated_at else ""
     if part <= 1:
         return (
-            f"Complete snapshot for {month}. Download everything and rebuild the local layout with: "
+            f"Complete snapshot for {month}.{stamp} Download everything and rebuild the local layout with: "
             f"{month_download_command(month)}. See {MONTH_INDEX_NAME} for asset sizes, release parts and SHA-256 checksums."
         )
     return (
-        f"Overflow assets (part {part}) for the {month} monthly snapshot. "
+        f"Overflow assets (part {part}) for the {month} monthly snapshot.{stamp} "
         f"The primary release {month_release_tag(month)} holds {MONTH_INDEX_NAME}; download the month with "
         f"{month_download_command(month)}."
     )
@@ -466,6 +468,7 @@ def build_month_snapshot(
                 "or --if-missing to skip it"
             )
         old_tags = _discover_month_tags(active_client, month, existing) if replace else set()
+        built_at = utc_now()
 
         manifest_path = out_dir / "manifest.json"
         report_path = out_dir / "report.json"
@@ -574,15 +577,18 @@ def build_month_snapshot(
                 descriptor["target"] = info["target"]
                 descriptor["kind"] = info["kind"]
 
-            # Ensure all needed month releases exist.
+            # Ensure all needed month releases exist and carry the refresh date.
             releases: dict[str, dict[str, Any]] = {}
             for index, tag in enumerate(release_tags):
                 part = index + 1
-                release = active_client.ensure_release(
-                    tag,
-                    title=_release_title(month, part),
-                    body=_release_body(month, part),
-                )
+                title = _release_title(month, part, built_at)
+                body = _release_body(month, part, built_at)
+                release = active_client.ensure_release(tag, title=title, body=body)
+                if str(release.get("name") or "") != title or str(release.get("body") or "") != body:
+                    release = active_client.update_release(
+                        int(release["id"]), title=title, body=body
+                    )
+                    log(f"Updated release {tag} date to {built_at[:10]}")
                 releases[tag] = release
             existing_assets_by_tag: dict[str, dict[str, dict[str, Any]]] = {}
             for tag, release in releases.items():
@@ -654,7 +660,8 @@ def build_month_snapshot(
                 "release_tag": primary_tag,
                 "release_tags": release_tags,
                 "repository": repository,
-                "created_at": utc_now(),
+                "created_at": built_at,
+                "updated_at": built_at,
                 "download_command": month_download_command(month),
                 "limits": {
                     "max_asset_bytes": MONTH_MAX_ASSET_BYTES,
