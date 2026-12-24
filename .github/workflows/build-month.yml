@@ -2,11 +2,11 @@ name: Build monthly snapshot
 
 on:
   schedule:
-    # Once a month, after the 20th day's daily collect (05:17 UTC) and big-file
-    # collect (13:43 UTC). Scheduled runs refresh that month's release in place
-    # with --replace; the first build of a missing month still comes from
-    # collect.yml's month job.
-    - cron: "17 23 20 * *"
+    # Every day at 23:17 UTC, after the daily collect (05:17 UTC) and the
+    # big-file collect (13:43 UTC). The check reads source listings only and
+    # skips everything when there is no new data. When new data exists it
+    # refreshes the current UTC month release in place with --replace.
+    - cron: "17 23 * * *"
   workflow_dispatch:
     inputs:
       month:
@@ -14,7 +14,7 @@ on:
         required: false
         default: ""
       replace:
-        description: "Rebuild the month release even if it already exists"
+        description: "Rebuild the month release even if it already exists (manual build)"
         required: false
         type: boolean
         default: false
@@ -27,7 +27,199 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  month:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    outputs:
+      manual: ${{ steps.mode.outputs.manual }}
+      run_refresh: ${{ steps.decide.outputs.run_refresh }}
+      needs_collect: ${{ steps.decide.outputs.needs_collect }}
+      action: ${{ steps.decide.outputs.action }}
+      month: ${{ steps.decide.outputs.month }}
+    steps:
+      - name: Checkout snapshot data
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /nhs_public_data/
+            /requirements.txt
+            /pyproject.toml
+            /data/
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Cache Playwright Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            playwright-chromium-${{ runner.os }}-
+
+      - name: Install Playwright Chromium
+        run: python -m playwright install --with-deps chromium
+
+      - name: Decide manual build or daily check
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && { [ -n "${{ inputs.month }}" ] || [ "${{ inputs.replace }}" = "true" ]; }; then
+            echo "manual=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "manual=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check source listings without downloading data
+        id: check
+        if: steps.mode.outputs.manual != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          month="$(date -u +%Y-%m)"
+          python -m nhs_public_data.source_check \
+            --out-dir data \
+            --month "$month" \
+            --repository "${{ github.repository }}" \
+            --no-publish \
+            --save-listings source-check-probe.json \
+            --json-out source-check-result.json
+
+      - name: Decide whether the refresh must run
+        id: decide
+        if: steps.mode.outputs.manual != 'true'
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          result = json.loads(pathlib.Path("source-check-result.json").read_text(encoding="utf-8"))
+          action = str(result.get("action") or "no_change")
+          run_refresh = action in ("baseline", "publish", "wait_for_collect")
+          print(f"action={action}")
+          print(f"run_refresh={'true' if run_refresh else 'false'}")
+          print(f"needs_collect={'true' if result.get('needs_collect') else 'false'}")
+          print(f"month={result.get('month') or ''}")
+          PY
+
+      - name: Upload source check result
+        if: steps.mode.outputs.manual != 'true' && steps.decide.outputs.run_refresh == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-check
+          path: |
+            source-check-probe.json
+            source-check-result.json
+          retention-days: 3
+
+  collect:
+    needs: check
+    if: >-
+      needs.check.result == 'success' &&
+      needs.check.outputs.manual != 'true' &&
+      needs.check.outputs.needs_collect == 'true'
+    uses: ./.github/workflows/collect.yml
+    secrets: inherit
+
+  refresh:
+    needs: [check, collect]
+    if: >-
+      always() &&
+      !cancelled() &&
+      needs.check.result == 'success' &&
+      needs.check.outputs.manual != 'true' &&
+      needs.check.outputs.run_refresh == 'true' &&
+      (needs.collect.result == 'success' || needs.collect.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout latest snapshot data
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /nhs_public_data/
+            /requirements.txt
+            /pyproject.toml
+            /data/
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download source check result
+        uses: actions/download-artifact@v4
+        with:
+          name: source-check
+          path: check-artifact
+
+      - name: Publish month release only if there is new data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          month="${{ needs.check.outputs.month }}"
+          if [ -z "$month" ]; then
+            month="$(date -u +%Y-%m)"
+          fi
+          python -m nhs_public_data.source_check \
+            --out-dir data \
+            --month "$month" \
+            --repository "${{ github.repository }}" \
+            --apply check-artifact/source-check-probe.json \
+            --json-out source-check-result.json
+
+      - name: Commit updated source check manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f data/source_check.json ]; then
+            git add data/source_check.json
+          fi
+          if git diff --cached --quiet; then
+            echo "No source check manifest change to commit."
+            exit 0
+          fi
+          git commit -m "Update source check manifest ($(date -u +%Y-%m-%d))"
+          pushed=0
+          for attempt in 1 2; do
+            echo "Push attempt $attempt"
+            git fetch origin main
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort || true
+              echo "Rebase failed on attempt $attempt"
+              sleep 10
+              continue
+            fi
+            if git push origin HEAD:main; then
+              pushed=1
+              break
+            fi
+            echo "Push rejected on attempt $attempt; fetching latest main and retrying"
+            sleep 10
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "Could not push source check manifest after retry" >&2
+            exit 1
+          fi
+
+  manual:
+    needs: check
+    if: >-
+      always() &&
+      !cancelled() &&
+      needs.check.result == 'success' &&
+      needs.check.outputs.manual == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
@@ -60,7 +252,7 @@ jobs:
             month="$(date -u +%Y-%m)"
           fi
           args=(--out-dir data --month "$month" --repository "${{ github.repository }}")
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.replace }}" = "true" ]; then
+          if [ "${{ inputs.replace }}" = "true" ]; then
             args+=(--replace)
           else
             args+=(--if-missing)
