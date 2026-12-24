@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "covid-19-vaccinations",
+  "period": "2026-12-24",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/COVID-19-weekly-vaccinations-24-December-2026.xlsx",
+  "fetched_at": "2026-12-24T12:35:02Z",
+  "sha256": "c2a97e0b249cf3c5643f908d826552320aef366acc82a5642890e54730ba52d9",
+  "bytes": 216758,
+  "published_sha256": "c2a97e0b249cf3c5643f908d826552320aef366acc82a5642890e54730ba52d9",
+  "published_bytes": 216758,
+  "kind": "original",
+  "note": "full original file"
+}

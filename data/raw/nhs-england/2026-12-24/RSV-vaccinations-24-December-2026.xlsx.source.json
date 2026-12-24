@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "vaccinations-rsv",
+  "period": "2026-12-24",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/RSV-vaccinations-24-December-2026.xlsx",
+  "fetched_at": "2026-12-24T12:46:54Z",
+  "sha256": "da076d9bd897a9cdf0715db97f3a18d92ba7402ba97edfeb2d09f213beb195ed",
+  "bytes": 214043,
+  "published_sha256": "da076d9bd897a9cdf0715db97f3a18d92ba7402ba97edfeb2d09f213beb195ed",
+  "published_bytes": 214043,
+  "kind": "original",
+  "note": "full original file"
+}
