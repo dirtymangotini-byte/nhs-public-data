@@ -1090,6 +1090,7 @@ def collect(
                 "work_area": item["work_area"],
                 "dataset": item["dataset"],
                 "link_text": item["title"],
+                "size_hint": item.get("size_hint"),
                 "sha256": "",
                 "bytes": 0,
                 "from_cache": False,

@@ -91,19 +91,9 @@ def _period_key(url: str) -> tuple[int, int, int, str]:
 
 def _head_size(collector: Collector, url: str) -> int | None:
     """Return Content-Length before downloading a file, when the server gives it."""
-    try:
-        response = collector.fetcher.session.head(
-            url,
-            headers={"User-Agent": USER_AGENT},
-            timeout=min(collector.options.timeout, 30),
-            allow_redirects=True,
-        )
-        if response.status_code >= 400:
-            return None
-        length = response.headers.get("Content-Length")
-        return int(length) if length is not None else None
-    except (requests.RequestException, ValueError):
-        return None
+    info = collector.head_info(url)
+    size = info.get("bytes")
+    return int(size) if isinstance(size, (int, float)) else None
 
 
 def _item(

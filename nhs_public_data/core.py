@@ -14,7 +14,9 @@ from pathlib import Path
 from typing import Callable
 from urllib.parse import urlparse
 
-from .http import CachedFile, FetchError, Fetcher, FileCache, FileTooLarge, FetchPolicy, url_filename, utc_now
+import requests
+
+from .http import CachedFile, FetchError, Fetcher, FileCache, FileTooLarge, FetchPolicy, USER_AGENT, url_filename, utc_now
 from .normalize import SCHEMA_COLUMNS, FileResult, RowContext, process_file
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -289,6 +291,36 @@ class Collector:
         self.rows_by_source: Counter[str] = Counter()
         self.capped_rows: Counter[str] = Counter()
         self.raw_files: dict[str, dict[str, object]] = {}
+        self.head_cache: dict[str, dict[str, object]] = {}
+
+    def head_info(self, url: str, *, timeout: float | None = None) -> dict[str, object]:
+        """Return HEAD metadata (size, ETag, Last-Modified) without the body."""
+        if url in self.head_cache:
+            return self.head_cache[url]
+        info: dict[str, object] = {"bytes": None, "etag": None, "last_modified": None}
+        try:
+            self.fetcher._pause()
+            self.fetcher.requests_made += 1
+            wait = min(float(timeout or self.options.timeout), 30.0)
+            response = self.fetcher.session.head(
+                url,
+                headers={"User-Agent": USER_AGENT},
+                timeout=wait,
+                allow_redirects=True,
+            )
+            if response.status_code < 400:
+                length = response.headers.get("Content-Length")
+                try:
+                    info["bytes"] = int(length) if length is not None else None
+                except (TypeError, ValueError):
+                    info["bytes"] = None
+                info["etag"] = response.headers.get("ETag")
+                info["last_modified"] = response.headers.get("Last-Modified")
+            response.close()
+        except (requests.RequestException, ValueError, OSError):
+            pass
+        self.head_cache[url] = info
+        return info
 
     def emit(self, row: dict[str, object]) -> bool:
         source = str(row.get("source") or "")
