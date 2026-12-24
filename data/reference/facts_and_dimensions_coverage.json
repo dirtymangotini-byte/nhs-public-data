@@ -4,18 +4,17 @@
   "active_entries": 6475,
   "discontinued_entries": 2018,
   "england_health_entries": 3359,
-  "covered_entries": 2239,
-  "covered_active": 2239,
-  "collected_now": 3,
+  "covered_entries": 2240,
+  "covered_active": 2240,
+  "collected_now": 4,
   "already_held": 2236,
   "no_data_found": 876,
-  "too_big": 1,
+  "too_big": 0,
   "open": 0,
   "cannot_collect": 3359,
   "out_of_scope_reasons": {
    "NHS Data Dictionary entry (definition, not data)": 2909,
    "NHS Digital terminology/standards release (TRUD), not a statistical dataset": 191,
-   "data files queued for the scheduled big-file workflow; see gap_files": 1,
    "definition or vendor internal table, no public dataset": 41,
    "discontinued table": 2018,
    "legacy HSCIC URL (now NHS Digital); no live source page": 5,
@@ -56,7 +55,7 @@
   "covered_by": {
    "source_url": 2202,
    "name": 25,
-   "bigfile": 12
+   "bigfile": 13
   },
   "gap_files": [
    {
@@ -65,62 +64,6 @@
     "size": "326654991",
     "reason": "queued for the scheduled big-file workflow",
     "source": "fad-england"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-24.zip",
-    "file_name": "BasicCompanyDataAsOneFile-2026-12-24.zip",
-    "size": "492702414",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part7_7.zip",
-    "file_name": "BasicCompanyData-2026-12-24-part7_7.zip",
-    "size": "51364726",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part6_7.zip",
-    "file_name": "BasicCompanyData-2026-12-24-part6_7.zip",
-    "size": "73581679",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part5_7.zip",
-    "file_name": "BasicCompanyData-2026-12-24-part5_7.zip",
-    "size": "73505142",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part4_7.zip",
-    "file_name": "BasicCompanyData-2026-12-24-part4_7.zip",
-    "size": "73771583",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part3_7.zip",
-    "file_name": "BasicCompanyData-2026-12-24-part3_7.zip",
-    "size": "73607021",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part2_7.zip",
-    "file_name": "BasicCompanyData-2026-12-24-part2_7.zip",
-    "size": "73728658",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
-   },
-   {
-    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part1_7.zip",
-    "file_name": "BasicCompanyData-2026-12-24-part1_7.zip",
-    "size": "73153976",
-    "reason": "queued for the scheduled big-file workflow",
-    "source": "fad-open"
    }
   ],
   "rows_added_new_datasets": 404160
@@ -9636,9 +9579,9 @@
    "source_url": "https://download.companieshouse.gov.uk/en_output.html",
    "domain": "download.companieshouse.gov.uk",
    "discontinued": false,
-   "status": "too_big",
-   "reason": "data files queued for the scheduled big-file workflow; see gap_files",
-   "matched_by": "",
+   "status": "collected_now",
+   "reason": "",
+   "matched_by": "bigfile",
    "datasets_added": [],
    "rows_added": 0,
    "datasets_held": [],
