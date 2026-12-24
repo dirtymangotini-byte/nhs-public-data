@@ -77,6 +77,83 @@ SNAPSHOT_MEMBER_EXCLUDES = {
 _MONTH_RE = re.compile(r"^\d{4}-(0[1-9]|1[0-2])$")
 
 
+def snapshot_data_fingerprint(out_dir: Path | str) -> str:
+    """Stable fingerprint of the data content packaged in a month release.
+
+    It ignores run dates and rewritten storage URLs, so a repeat check with no
+    new data gives the same value, while a new tidy part, raw file or big asset
+    changes it.
+    """
+    root = Path(out_dir)
+    manifest: dict[str, Any] = {}
+    manifest_path = root / "manifest.json"
+    if manifest_path.is_file():
+        try:
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            manifest = {}
+    storage_index: dict[str, Any] = {}
+    index_path = root / STORAGE_INDEX_NAME
+    if index_path.is_file():
+        try:
+            loaded = load_storage_index(index_path)
+            storage_index = loaded if isinstance(loaded, dict) else {}
+        except (StorageError, OSError):
+            storage_index = {}
+    dataset_files = sorted(
+        (
+            str(item.get("path") or ""),
+            str(item.get("source") or ""),
+            str(item.get("area") or ""),
+            int(item.get("rows") or 0),
+            int(item.get("bytes") or 0),
+            str(item.get("sha256") or ""),
+        )
+        for item in manifest.get("dataset_files") or []
+        if isinstance(item, dict)
+    )
+    raw_files = sorted(
+        (
+            str(item.get("raw_path") or item.get("path") or ""),
+            str(item.get("url") or ""),
+            str(item.get("sha256") or ""),
+            int(item.get("bytes") or 0),
+            str(item.get("kind") or ""),
+        )
+        for item in manifest.get("raw_files") or []
+        if isinstance(item, dict)
+    )
+    assets = sorted(
+        (
+            str(item.get("name") or ""),
+            int(item.get("size") or 0),
+            str(item.get("sha256") or ""),
+        )
+        for item in storage_index.get("assets") or []
+        if isinstance(item, dict)
+    )
+    raw_originals = sorted(
+        (
+            str(item.get("path") or ""),
+            str(item.get("url") or ""),
+            str(item.get("sha256") or ""),
+            int(item.get("bytes") or 0),
+            str(item.get("filename") or ""),
+        )
+        for item in storage_index.get("raw_originals") or []
+        if isinstance(item, dict)
+    )
+    payload = {
+        "dataset_sha256": str(manifest.get("dataset_sha256") or ""),
+        "dataset_files": dataset_files,
+        "raw_files": raw_files,
+        "assets": assets,
+        "raw_originals": raw_originals,
+    }
+    encoded = json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
+
+
 def validate_month(month: str) -> str:
     text = str(month or "").strip()
     if not _MONTH_RE.match(text):
@@ -469,6 +546,7 @@ def build_month_snapshot(
             )
         old_tags = _discover_month_tags(active_client, month, existing) if replace else set()
         built_at = utc_now()
+        data_fingerprint = snapshot_data_fingerprint(out_dir)
 
         manifest_path = out_dir / "manifest.json"
         report_path = out_dir / "report.json"
@@ -662,6 +740,7 @@ def build_month_snapshot(
                 "repository": repository,
                 "created_at": built_at,
                 "updated_at": built_at,
+                "snapshot_fingerprint": data_fingerprint,
                 "download_command": month_download_command(month),
                 "limits": {
                     "max_asset_bytes": MONTH_MAX_ASSET_BYTES,
@@ -752,6 +831,8 @@ def build_month_snapshot(
                 "big_copied": big_copy_summary["copied"],
                 "big_already_present": big_copy_summary["already_present"],
                 "skipped": False,
+                "updated_at": built_at,
+                "snapshot_fingerprint": data_fingerprint,
             }
             log(
                 f"Month snapshot {month} ready: {summary['assets']} assets, "
