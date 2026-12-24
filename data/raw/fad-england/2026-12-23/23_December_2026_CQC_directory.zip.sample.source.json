@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "publications-surveys",
+  "period": "2026-12-23",
+  "url": "https://www.cqc.org.uk/system/files/2026-12/23_December_2026_CQC_directory.zip",
+  "fetched_at": "2026-12-24T12:30:20Z",
+  "sha256": "776bb9179f0efd809b69ada3a3a50bc5f3a3401c81f9821df8026cf29b898d63",
+  "bytes": 4438063,
+  "published_sha256": "9ac4647cf1f6449d694555cde9872b1c02894318f667cd3be3f1e4c603b57a0b",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4438063 bytes and stays in the run cache"
+}

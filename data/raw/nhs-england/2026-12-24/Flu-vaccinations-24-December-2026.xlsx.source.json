@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "flu-vaccinations",
+  "period": "2026-12-24",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Flu-vaccinations-24-December-2026.xlsx",
+  "fetched_at": "2026-12-24T12:35:52Z",
+  "sha256": "f191e3be702ce018940dec7454dde553899860705841c3046a816776533de73d",
+  "bytes": 126004,
+  "published_sha256": "f191e3be702ce018940dec7454dde553899860705841c3046a816776533de73d",
+  "published_bytes": 126004,
+  "kind": "original",
+  "note": "full original file"
+}

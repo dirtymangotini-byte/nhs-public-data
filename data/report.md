@@ -1,19 +1,19 @@
 # NHS public data run report
 
-- Run started: 2026-12-23T12:24:32Z
-- Run finished: 2026-12-23T14:02:18Z
-- Duration: 5865.9 seconds
+- Run started: 2026-12-24T12:31:15Z
+- Run finished: 2026-12-24T14:32:31Z
+- Duration: 7276.5 seconds
 - Mode: collection
-- Rows in tidy dataset: 5,718,642,088
-- Raw files recorded: 5,585 (2,529 full, 1,918 samples, 1,138 metadata only)
-- Raw committed bytes: 274,485,453
+- Rows in tidy dataset: 5,713,864,855
+- Raw files recorded: 5,577 (2,527 full, 1,919 samples, 1,131 metadata only)
+- Raw committed bytes: 274,549,092
 
 ## Sources
 
 | Source | Status | Datasets | Files | Rows | Notes |
 | --- | --- | ---: | ---: | ---: | --- |
-| nhs-england | ok | 143 | 143 | 51,464,613 |  |
-| cqc | ok | 2 | 2 | 396,190 |  |
+| nhs-england | ok | 144 | 144 | 51,543,251 |  |
+| cqc | ok | 2 | 2 | 396,203 |  |
 | nhsbsa | ok | 63 | 63 | 18,783,577 |  |
 | ons | ok | 17 | 17 | 767,448 |  |
 | ukhsa | ok | 10 | 23 | 260,000 |  |
@@ -21,13 +21,14 @@
 | nhs-digital | ok | 137 | 137 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
 | nof-inputs | ok | 30 | 32 | 9,411,329 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.; data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped. |
-| fad-england | ok | 229 | 3,029 | 525,783,419 |  |
-| fad-open | ok | 2232 | 2,339 | 155,980,972 |  |
+| fad-england | ok | 229 | 3,030 | 525,992,842 |  |
+| fad-open | ok | 2221 | 2,329 | 150,915,665 |  |
 | fad-bigfiles | ok |  | 150 | 4,788,349,312 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
 - `nhs-digital`: No source row cap and no per-file row cap.
+- `nhs-digital`: 7 file(s) were downloaded through the plain HTTP streaming fallback after the browser download failed; see fallback_downloads.
 - `nhs-digital`: The direct Cloudflare challenge did not clear; discovery read 42 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs.
 - `nhs-oversight-framework`: 14 older file(s) repeated a quarter already covered by a newer CSV vintage
 - `nof-inputs`: Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.
@@ -57,7 +58,7 @@
 | `covid-19-deaths` | ok | 2023-03-30 | 314,898 | 2 | 956 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: COVID-19-total-announced-deaths-21-May-weekly-tables.xlsx; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
 | `covid-19-hospital-activity` | ok | 2026-11-01 | 8,460 | 1 | 32 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `covid-19-post-covid-assessment-service` | ok | 2024-02-01 | 353 | 1 | 33 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
-| `covid-19-vaccinations` | ok | 2026-12-17 | 673 | 1 | 33 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: COVID-19-Vaccinations-of-NHS-Trust-Health-Care-Workers.xlsx, Older-Adult-Care-homes-vaccinating-80-of-staff-and-90-of-residents-1.xlsx; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
+| `covid-19-vaccinations` | ok | 2026-12-24 | 677 | 1 | 34 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: COVID-19-Vaccinations-of-NHS-Trust-Health-Care-Workers.xlsx, Older-Adult-Care-homes-vaccinating-80-of-staff-and-90-of-residents-1.xlsx; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `covid-19-vaccinations-archive-publications` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `covid-therapeutics-antivirals-and-neutralising-monoclonal-antibodies` | ok | 2023-07 | 3,931 | 1 | 1 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `critical-care-capacity` | ok | 2020-02 | 1,380 | 1 | 46 file(s) from an older period were skipped. |
@@ -69,12 +70,12 @@
 | `diagnostic-imaging-dataset` | ok | 2026-12-17 | 9,929 | 2 | 45 file(s) from an older period were skipped.; 5 file(s) have no stated or page period and were skipped: Annex-1-DID_lookup_group.xls, Annex-1-Exam-LookUp-Table-v8.xlsx, Annex-5-DID-Interventional-procedures-version-1.xlsx, Annex-5-DID-Interventional-procedures-version-2-XLSX-438KB-2.xlsx; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
 | `diagnostics-waiting-times-and-activity` | ok | 2026-06-11 | 139 | 1 | 23 file(s) from an older period were skipped.; 17 file(s) have no stated or page period and were skipped: DM01_Revision-Request-Form.xlsx, KH12-CSV1.csv, dh_129322.xls, dh_113804.xls; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `direct-access-audiology` | ok | 2020-02 | 176,997 | 4 | 252 file(s) from an older period were skipped.; 120 file(s) have no stated or page period and were skipped: Download-Completed-Pathways-Provider-View-–-1011-March-XLS-263K.xls, Download-Incomplete-Pathways-Provider-View-–-1011-March-XLS-107K.xls, Download-Completed-Pathways-Commissioner-View-–-1011-March-XLS-357K.xls, Download-Incomplete-Pathways-Commissioner-View-–-1011-March-XLS-116K.xls |
-| `discharge-delays` | ok | 2026-11 | 45,177 | 1 | 156 file(s) from an older period were skipped.; 4 file(s) have no stated or page period and were skipped: Daily-discharge-sitrep-monthly-data-webfile-March2026v1.xlsx, Daily-discharge-sitrep-monthly-data-webfile-1-CSV-apr25v2.csv, Daily-discharge-sitrep-monthly-data-CSV-webfile-June2025v3.csv, Daily-discharge-sitrep-monthly-data-webfile-08-CSV-nov26v2.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
+| `discharge-delays` | ok | 2026-11 | 87,267 | 2 | 156 file(s) from an older period were skipped.; 3 file(s) have no stated or page period and were skipped: Daily-discharge-sitrep-monthly-data-webfile-March2026v1.xlsx, Daily-discharge-sitrep-monthly-data-webfile-1-CSV-apr25v2.csv, Daily-discharge-sitrep-monthly-data-CSV-webfile-June2025v3.csv |
 | `discharge-delays-acute-data` | ok | 2024-10 | 25,921 | 1 | 52 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: Daily-discharge-sitrep-monthly-data-webfile-May2024revised.csv, Discharge-Ready-Date-monthly-data.zip; 1 non-CSV duplicate file(s) skipped in favour of CSV. |
 | `discharge-delays-community-data` | ok | 2024-07 | 23,843 | 1 | 14 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `eip-waiting-times` | ok | 2019-09 | 6,018 | 3 | 46 file(s) from an older period were skipped. |
 | `extended-access-general-practice` | ok | 2018-09 | 38,276 | 2 | 8 file(s) from an older period were skipped. |
-| `flu-vaccinations` | ok | 2026-12-17 | 741 | 2 | 127 file(s) from an older period were skipped.; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
+| `flu-vaccinations` | ok | 2026-12-24 | 743 | 2 | 129 file(s) from an older period were skipped.; XLSX-only area: 2 XLSX file(s), no CSV for this period. |
 | `genomic-testing-activity` | ok | 2026-27 Q2 | 559 | 1 | 4 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `health-visitors` | ok | 2015-09 | 355 | 1 | 2 file(s) from an older period were skipped.; 2 file(s) have no stated or page period and were skipped: Total-established-workforce4.csv, Starters-and-leavers13.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `hospital-activity` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
@@ -98,10 +99,10 @@
 | `screening` | empty |  | 0 | 0 | No CSV, XLSX, XLS, ODS or ZIP file is linked from the area pages. |
 | `serious-mental-illness-smi` | ok | 2023-24 Q4 | 2,287 | 1 | 21 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: Physical-Health-Checks-SMI.csv; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `supplementary-information` | ok | 2026-09 | 3,659 | 1 | 108 file(s) from an older period were skipped.; 60 file(s) have no stated or page period and were skipped: 20261016-Median-Waits-for-Breast-and-Surgery.xlsx, 20260512CommunityWaitingListMedianWaits.xlsx, T1-AE-Department-Published-revised-200426.xlsx, 20260410-Recent-change-in-RTT-performance-for-selected-providers.xlsx; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
-| `uec-sitrep` | ok | 2026-27 | 175,705 | 4 | 5 file(s) from an older period were skipped.; XLSX-only area: 4 XLSX file(s), no CSV for this period. |
+| `uec-sitrep` | ok | 2026-27 | 212,238 | 4 | 5 file(s) from an older period were skipped.; XLSX-only area: 4 XLSX file(s), no CSV for this period. |
 | `vaccinations-for-mpox` | ok | 2023-09-28 | 8 | 1 | 53 file(s) from an older period were skipped.; 1 file(s) have no stated or page period and were skipped: MVA-vaccinations-by-Region-Dose-and-Year.xlsx; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `vaccinations-menb` | ok | 2026-12-10 | 155 | 1 | 4 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
-| `vaccinations-rsv` | ok | 2026-12-17 | 875 | 1 | 112 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
+| `vaccinations-rsv` | ok | 2026-12-24 | 884 | 1 | 113 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `virtual-ward` | ok | 2026-04-01/2027-03-31 | 32 | 1 | 44 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
 | `vte` | ok | 2026-08-13 | 2,538 | 1 | 3 file(s) from an older period were skipped. |
 | `winter-daily-sitreps` | ok | 2020-02-24 | 21,370 | 1 | 29 file(s) from an older period were skipped.; XLSX-only area: 1 XLSX file(s), no CSV for this period. |
@@ -111,7 +112,7 @@
 - Access method: playwright-chromium
 - Licence: Open Government Licence v3.0 (OGL)
 - Update rhythm: varies by series (monthly, quarterly and annual)
-- Browser requests: 184
+- Browser requests: 353
 - Series: 19 with rows, 1 empty, 0 failed; blocked files: 0
 - No row cap; file-size guard: 1024.0 MB
 
@@ -148,28 +149,38 @@
 | `quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data` | quality-outcomes | Quality and Outcomes Framework, 2025-26 | 2025-26 | ok | 7,302,138 | 14 | selected first edition link outside Upcoming publications |
 | `nhs-outcomes-framework` | quality-outcomes | NHS Outcomes Framework Indicators, February 2025 release | 2025-02 | ok | 4,249,370 | 3 | selected first edition link outside Upcoming publications |
 
+### NHS Digital plain HTTP download fallback
+
+- `practice-level-prescribing-data` https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip: browser download failed (browser download body failed for https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip: APIResponse.body: Response has been disposed); plain HTTP streaming fallback worked
+- `practice-level-prescribing-data` https://files.digital.nhs.uk/82/4A18B0/T201912PDPI%20BNFT.csv: browser download failed (browser request failed for https://files.digital.nhs.uk/82/4A18B0/T201912PDPI%20BNFT.csv: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/5B/94EA24/csds-sep26-exp-core-data.zip: browser download failed (browser request failed for https://files.digital.nhs.uk/5B/94EA24/csds-sep26-exp-core-data.zip: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/1D/98B480/csds-sep26-exp-hv-data.csv: browser download failed (browser request failed for https://files.digital.nhs.uk/1D/98B480/csds-sep26-exp-hv-data.csv: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/76/4B97AB/csds-sep26-exp-dq.csv: browser download failed (browser request failed for https://files.digital.nhs.uk/76/4B97AB/csds-sep26-exp-dq.csv: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/0C/7E779B/csds-exp-metadata-v3-2.xlsx: browser download failed (browser request failed for https://files.digital.nhs.uk/0C/7E779B/csds-exp-metadata-v3-2.xlsx: Playwright connection closed); plain HTTP streaming fallback worked
+- `community-services-statistics-for-children-young-people-and-adults` https://files.digital.nhs.uk/38/BA0840/csds-oct26-exp-prov-data.zip: browser download failed (browser request failed for https://files.digital.nhs.uk/38/BA0840/csds-oct26-exp-prov-data.zip: Playwright connection closed); plain HTTP streaming fallback worked
+
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 1,718
+- Empty or skipped datasets: 1,719
 - Failed files: 145
 - Blocked files: 0
 - Files with no numeric values: 7
 - Files over the size guard: 0
-- Files without a published period: 277
-- Reported gaps (cells left out, not zero): 274,651,179
+- Files without a published period: 276
+- Reported gaps (cells left out, not zero): 274,456,206
 
 | Gap reason | Count |
 | --- | ---: |
-| no period for row | 129,176,011 |
-| blank cell | 82,989,510 |
-| not a number | 23,011,087 |
-| marker '*' in the source | 16,290,821 |
-| marker 'NA' in the source | 8,921,239 |
+| no period for row | 129,181,089 |
+| blank cell | 82,993,577 |
+| not a number | 23,011,464 |
+| marker '*' in the source | 16,291,856 |
+| marker 'NA' in the source | 8,712,500 |
 | marker 'NaN' in the source | 6,585,454 |
 | marker 'UNKNOWN' in the source | 4,071,042 |
 | marker '[c]' in the source | 829,779 |
 | marker 'NONE' in the source | 755,585 |
-| marker '-' in the source | 711,797 |
+| marker '-' in the source | 712,078 |
 | marker '..' in the source | 353,468 |
 | marker '[x]' in the source | 295,228 |
 | marker '.' in the source | 135,823 |
@@ -189,9 +200,9 @@
 
 ## Changes since the previous run
 
-- New datasets: 4932
-- Datasets that disappeared: 0
-- Superseded datasets (same source and area, same or later period): 0
+- New datasets: 4933
+- Datasets that disappeared: 10
+- Superseded datasets (same source and area, same or later period): 10
 - Files with a new checksum: 0
 - Datasets with a row-count change: 0
 - Regressions: 0
@@ -207,25 +218,26 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 5,718,642,088
+- Tidy rows: 5,713,864,855
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,242
-  - Collected now: 4
-  - Already held: 2,238
+- Covered England health entries: 2,239
+  - Collected now: 3
+  - Already held: 2,236
 - Still open: 0
-- No data found: 874
-- Too big: 0
+- No data found: 876
+- Too big: 1
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
+- data files queued for the scheduled big-file workflow; see gap_files: 1
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -236,6 +248,7 @@ Out-of-scope reasons:
 - no source URL: vendor-generated GP practice map built from UKHF and Ordnance Survey tables: 1
 - non-England geography: 207
 - source page fetch failed: FetchError: HTTP 202: browser challenge (WAF), not the page, for https://improvement.nhs.uk/resources/national-tariff-1719/: 1
+- source page fetch failed: FetchError: HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/: 2
 - source page fetch failed: FetchError: HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/staging_dashboard/: 1
 - source page fetch failed: FetchError: HTTP 403 for https://commonslibrary.parliament.uk/constituency-data-broadband-coverage-and-speeds/: 3
 - source page fetch failed: FetchError: HTTP 403 for https://commonslibrary.parliament.uk/research-briefings/cbp-10530/: 1
@@ -259,9 +272,16 @@ Out-of-scope reasons:
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-population-weighted-centroids: 1
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-boundaries-ew-bfe: 2
 - source page fetch failed: TypeError: '<' not supported between instances of 'datetime.date' and 'int': 1
-- source page fetch failed: unknown error: 19
-- source page visited; no downloadable data file or numeric table found: 825
+- source page fetch failed: unknown error: 18
+- source page visited; no downloadable data file or numeric table found: 826
 
-Oversized files listed as gaps: 2
+Oversized files listed as gaps: 9
 - `https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip` (queued for the scheduled big-file workflow)
-- `https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-24.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part7_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part6_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part5_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part4_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part3_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part2_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part1_7.zip` (queued for the scheduled big-file workflow)
