@@ -162,6 +162,26 @@ def _make_fake(tmp_path: Path):
                 return
             self.send_error(404)
 
+        def do_PATCH(self):
+            parsed = urlparse(self.path)
+            path = unquote(parsed.path)
+            body = self.rfile.read(int(self.headers.get("Content-Length") or 0))
+            prefix = "/repos/owner/repo/releases/"
+            if path.startswith(prefix):
+                release_id = int(path[len(prefix):])
+                release = next((item for item in fake.releases.values() if item["id"] == release_id), None)
+                if release is None:
+                    self._json(404, {"message": "Not Found"})
+                    return
+                payload = json.loads(body.decode("utf-8"))
+                if "name" in payload:
+                    release["name"] = payload["name"]
+                if "body" in payload:
+                    release["body"] = payload["body"]
+                self._json(200, fake.release_payload(release))
+                return
+            self.send_error(404)
+
         def do_DELETE(self):
             parsed = urlparse(self.path)
             path = unquote(parsed.path)
@@ -632,10 +652,12 @@ def test_month_snapshot_rejects_too_large_small_file(tmp_path):
         server.server_close()
 
 
-def test_month_snapshot_if_missing_and_replace(tmp_path):
+def test_month_snapshot_if_missing_and_replace(tmp_path, monkeypatch):
     fixture = _make_month_inputs(tmp_path)
     server = fixture["server"]
     base = fixture["base"]
+    stamps = iter(["2026-12-19T17:00:00Z", "2026-12-20T19:17:00Z"])
+    monkeypatch.setattr("nhs_public_data.month_snapshot.utc_now", lambda: next(stamps))
     try:
         first = build_month_snapshot(
             fixture["out_dir"],
@@ -646,6 +668,13 @@ def test_month_snapshot_if_missing_and_replace(tmp_path):
             log=_noop,
         )
         assert not first["skipped"]
+        release = fixture["fake"].releases["month-2026-12"]
+        assert "2026-12-19" in release["name"]
+        assert "Last refreshed: 2026-12-19T17:00:00Z" in release["body"]
+        primary_dir = fixture["server_root"] / "assets" / "month-2026-12"
+        first_index = json.loads((primary_dir / MONTH_INDEX_NAME).read_text(encoding="utf-8"))
+        assert first_index["created_at"] == "2026-12-19T17:00:00Z"
+        assert first_index["updated_at"] == "2026-12-19T17:00:00Z"
         second = build_month_snapshot(
             fixture["out_dir"],
             "2026-12",
@@ -676,6 +705,10 @@ def test_month_snapshot_if_missing_and_replace(tmp_path):
         )
         assert replaced["skipped"] is False
         assert replaced["assets"] == first["assets"]
+        assert "2026-12-20" in release["name"]
+        assert "Last refreshed: 2026-12-20T19:17:00Z" in release["body"]
+        replaced_index = json.loads((primary_dir / MONTH_INDEX_NAME).read_text(encoding="utf-8"))
+        assert replaced_index["updated_at"] == "2026-12-20T19:17:00Z"
         restored = tmp_path / "restored-replace"
         fetch_month(
             "2026-12",

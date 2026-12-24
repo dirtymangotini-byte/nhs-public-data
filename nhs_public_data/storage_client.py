@@ -126,6 +126,32 @@ class GitHubReleaseClient:
             raise StorageError(f"could not create release {tag}: HTTP {status}: {detail}")
         raise StorageError(f"could not create or read release {tag}")
 
+    def update_release(
+        self,
+        release_id: int,
+        *,
+        title: str | None = None,
+        body: str | None = None,
+    ) -> dict[str, Any]:
+        payload: dict[str, Any] = {}
+        if title is not None:
+            payload["name"] = title
+        if body is not None:
+            payload["body"] = body
+        if not payload:
+            raise StorageError("no release fields to update")
+        response = self._request(
+            "PATCH",
+            f"{self.api_url}/repos/{self.repository}/releases/{release_id}",
+            json=payload,
+        )
+        if response.status_code == 200:
+            return response.json()
+        detail = response.text[:300]
+        status = response.status_code
+        response.close()
+        raise StorageError(f"could not update release {release_id}: HTTP {status}: {detail}")
+
     def list_assets(self, release_id: int) -> list[dict[str, Any]]:
         assets: list[dict[str, Any]] = []
         page = 1

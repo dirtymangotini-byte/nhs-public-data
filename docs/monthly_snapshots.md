@@ -44,7 +44,9 @@ All month releases are kept by default; nothing is pruned automatically. Each mo
 
 ### Build or update a month release
 
-After a successful scheduled collect and publish in each UTC month, `.github/workflows/collect.yml` runs a `month` job that builds `month-YYYY-MM` if it does not exist yet. The first successful run in a month creates the release; later daily collects in that same month skip it. This does not change the daily collection schedule or any source.
+After a successful scheduled collect and publish in each UTC month, `.github/workflows/collect.yml` runs a `month` job that builds `month-YYYY-MM` if it does not exist yet. The first successful run in a month creates the release; later daily collects in that same month skip it.
+
+`.github/workflows/build-month.yml` also has a monthly schedule: the 20th at 23:17 UTC, after that day's main collect (05:17 UTC) and big-file collect (13:43 UTC). Scheduled runs refresh the current UTC month release with `--replace`. They rebuild `month-YYYY-MM` from the latest committed `data/` snapshot, replace changed assets in place, remove stale assets, update the release title and body with the refresh date, and update `monthly_index.json` (`created_at` and `updated_at`). Manual `workflow_dispatch` runs keep the `month` and `replace` inputs. The two schedules stay separate on purpose: if a collect is slow or fails, the monthly refresh still runs from the last committed snapshot and does not wait for collect. Older months are never touched or deleted. GitHub sets a release's original publish timestamp when the release is first created and does not change it on an in-place refresh; the current refresh date is in the release title and body and in `monthly_index.json`.
 
 To build or rebuild a month manually (needs a token with `contents: write` in `GITHUB_TOKEN` or `GH_TOKEN`):
 
@@ -58,7 +60,7 @@ The build reads the local `data/` snapshot and `data/bigfiles_storage.json`, sta
 
 ### Source update rhythms and the monthly run
 
-Collection stays daily at **05:17 UTC** (plus the big-file workflow at **13:43 UTC**); sources and schedules are unchanged. The monthly release is a complete package of the latest collected state at the first successful publish in that UTC month, not a separate collection. How each source's rhythm maps to it:
+Collection stays daily at **05:17 UTC** (plus the big-file workflow at **13:43 UTC**); sources and schedules are unchanged. The monthly release is a complete package of the latest collected state, first built on the first successful publish in that UTC month and refreshed automatically on the 20th; it is not a separate collection. How each source's rhythm maps to it:
 
 | Source | Update rhythm | How the monthly run maps to it |
 | --- | --- | --- |
@@ -75,5 +77,5 @@ Collection stays daily at **05:17 UTC** (plus the big-file workflow at **13:43 U
 | NOF inputs (`nof-inputs`) | Quarterly, refreshed from original publishers during daily collection | Daily collect updates the curated inputs; the month snapshot includes the latest collected input files. |
 | `fad-bigfiles` big files | Monthly and annual files from original NHSBSA/ONS/F&D sources, plus any file added by the daily big-file workflow | Daily big-file collection (13:43 UTC) streams new big files into Releases; the month snapshot copies the current `bigfiles_storage.json` assets into the month release. |
 
-Because the month release is frozen after its first successful build, a source that updates later in the same month appears in the next day's git snapshot and in the following month's release; use `build-month --replace` to refresh the current month manually if needed.
+The month release refreshes automatically once a month on the 20th. A source that updates later in the month appears in the next day's git snapshot and in the next monthly refresh or the next month's release; use `build-month --replace` to refresh the current month manually at any time.
 
