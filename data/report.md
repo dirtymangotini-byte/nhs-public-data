@@ -1,12 +1,12 @@
 # NHS public data run report
 
-- Run started: 2026-12-24T12:31:15Z
-- Run finished: 2026-12-24T14:32:31Z
-- Duration: 7276.5 seconds
+- Run started: 2026-12-25T12:19:02Z
+- Run finished: 2026-12-25T14:39:31Z
+- Duration: 8428.8 seconds
 - Mode: collection
-- Rows in tidy dataset: 5,814,508,407
-- Raw files recorded: 5,586 (2,527 full, 1,928 samples, 1,131 metadata only)
-- Raw committed bytes: 274,844,004
+- Rows in tidy dataset: 5,811,168,054
+- Raw files recorded: 5,512 (2,508 full, 1,919 samples, 1,085 metadata only)
+- Raw committed bytes: 274,464,278
 
 ## Sources
 
@@ -18,18 +18,19 @@
 | ons | ok | 17 | 17 | 767,448 |  |
 | ukhsa | ok | 10 | 23 | 260,000 |  |
 | ohid-fingertips | ok | 376 | 114 | 215,656 |  |
-| nhs-digital | ok | 137 | 137 | 167,050,768 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
+| nhs-digital | ok | 123 | 123 | 164,036,865 | Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.; Data is published under the Open Government Licence v3.0 (OGL). |
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
 | nof-inputs | ok | 30 | 32 | 9,411,329 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.; data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped. |
-| fad-england | ok | 229 | 3,030 | 525,992,842 |  |
-| fad-open | ok | 2221 | 2,329 | 150,915,665 |  |
+| fad-england | ok | 229 | 3,029 | 525,783,419 |  |
+| fad-open | ok | 2165 | 2,273 | 150,798,638 |  |
 | fad-bigfiles | ok |  | 160 | 4,888,992,864 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
 - `nhs-digital`: No source row cap and no per-file row cap.
 - `nhs-digital`: 7 file(s) were downloaded through the plain HTTP streaming fallback after the browser download failed; see fallback_downloads.
-- `nhs-digital`: The direct Cloudflare challenge did not clear; discovery read 42 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs.
+- `nhs-digital`: The direct Cloudflare challenge did not clear; discovery read 40 page(s) through the public NHSD mirror https://nhsd-proxy.openprescribing.net in the same Chromium session. Recorded source URLs remain digital.nhs.uk URLs.
+- `nhs-digital`: 1 blocked item(s) recorded; see blocked list and docs/sources.md.
 - `nhs-oversight-framework`: 14 older file(s) repeated a quarter already covered by a newer CSV vintage
 - `nof-inputs`: Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.
 - `nof-inputs`: data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped.
@@ -112,13 +113,13 @@
 - Access method: playwright-chromium
 - Licence: Open Government Licence v3.0 (OGL)
 - Update rhythm: varies by series (monthly, quarterly and annual)
-- Browser requests: 353
-- Series: 19 with rows, 1 empty, 0 failed; blocked files: 0
+- Browser requests: 340
+- Series: 18 with rows, 1 empty, 1 failed; blocked files: 0
 - No row cap; file-size guard: 1024.0 MB
 
 | Work area | Series | With rows | Datasets/files | Rows |
 | --- | ---: | ---: | ---: | ---: |
-| `hospital-activity` | 4 | 3 | 38 | 4,390,213 |
+| `hospital-activity` | 4 | 2 | 24 | 1,376,310 |
 | `mental-health` | 3 | 3 | 18 | 2,381,663 |
 | `community-primary-care` | 5 | 5 | 35 | 56,663,453 |
 | `prescribing-medicines` | 3 | 3 | 6 | 74,850,831 |
@@ -128,7 +129,10 @@
 
 | Series | Work area | Latest edition | Period | Status | Rows | Files | Notes |
 | --- | --- | --- | --- | --- | ---: | ---: | --- |
-| `hospital-admitted-patient-care-activity` | hospital-activity | Hospital Admitted Patient Care Activity, 2025-26 | 2025-26 | ok | 3,013,903 | 14 | selected first edition link outside Upcoming publications |
+| `hospital-admitted-patient-care-activity` | hospital-activity |  |  | failed | 0 | 0 | Cloudflare/WAF browser challenge did not clear for https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity (HTTP 403, title 'Just a moment...'); mirror fallback failed: browser navigation failed for https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/hospital-admitted-patient-care-activity: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/hospital-admitted-patient-care-activity", waiting until "domcontentloaded"
+ |
 | `hospital-outpatient-activity` | hospital-activity | Hospital Outpatient Activity 2025-26 | 2025-26 | ok | 237,608 | 15 | selected first edition link outside Upcoming publications |
 | `hospital-accident--emergency-activity` | hospital-activity | Hospital Accident & Emergency Activity, 2025-26 | 2025-26 | ok | 1,138,702 | 9 | selected first edition link outside Upcoming publications |
 | `nhse-ae-attendances-and-emergency-admissions` | hospital-activity | A&E attendances and emergency admissions for February 2026 | 2026-02 | empty | 0 | 0 | selected first edition link outside Upcoming publications; NHS England publishes this monthly series at https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ ; it is collected by the nhs-england source as area ae-waiting-times-and-activity. The NHS Digital edition page has no CSV/XLSX/XLS/ODS/ZIP data files. |
@@ -149,6 +153,13 @@
 | `quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data` | quality-outcomes | Quality and Outcomes Framework, 2025-26 | 2025-26 | ok | 7,302,138 | 14 | selected first edition link outside Upcoming publications |
 | `nhs-outcomes-framework` | quality-outcomes | NHS Outcomes Framework Indicators, February 2025 release | 2025-02 | ok | 4,249,370 | 3 | selected first edition link outside Upcoming publications |
 
+### Blocked NHS Digital items
+
+- `series` hospital-admitted-patient-care-activity https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity: Cloudflare/WAF browser challenge did not clear for https://digital.nhs.uk/data-and-information/publications/statistical/hospital-admitted-patient-care-activity (HTTP 403, title 'Just a moment...'); mirror fallback failed: browser navigation failed for https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/hospital-admitted-patient-care-activity: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/hospital-admitted-patient-care-activity", waiting until "domcontentloaded"
+
+
 ### NHS Digital plain HTTP download fallback
 
 - `practice-level-prescribing-data` https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip: browser download failed (browser download body failed for https://files.digital.nhs.uk/5A/CA6C2E/2019_12_Dec.zip: APIResponse.body: Response has been disposed); plain HTTP streaming fallback worked
@@ -161,20 +172,20 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 1,721
-- Failed files: 147
+- Empty or skipped datasets: 1,723
+- Failed files: 150
 - Blocked files: 0
 - Files with no numeric values: 7
 - Files over the size guard: 0
 - Files without a published period: 276
-- Reported gaps (cells left out, not zero): 276,254,164
+- Reported gaps (cells left out, not zero): 276,201,419
 
 | Gap reason | Count |
 | --- | ---: |
-| no period for row | 129,181,089 |
-| blank cell | 83,622,033 |
-| not a number | 24,180,966 |
-| marker '*' in the source | 16,291,856 |
+| no period for row | 129,181,096 |
+| blank cell | 83,597,905 |
+| not a number | 24,166,343 |
+| marker '*' in the source | 16,281,173 |
 | marker 'NA' in the source | 8,712,500 |
 | marker 'NaN' in the source | 6,585,454 |
 | marker 'UNKNOWN' in the source | 4,071,042 |
@@ -200,12 +211,26 @@
 
 ## Changes since the previous run
 
-- New datasets: 4933
-- Datasets that disappeared: 10
-- Superseded datasets (same source and area, same or later period): 10
+- New datasets: 4865
+- Datasets that disappeared: 14
+- Superseded datasets (same source and area, same or later period): 0
 - Files with a new checksum: 0
 - Datasets with a row-count change: 0
-- Regressions: 0
+- Regressions: 14
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-acc-2025-26-tab|2025-26`: disappeared from the output (previously 2587 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-demog-2025-26-tab|2025-26`: disappeared from the output (previously 1290 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-diag-2025-26|2025-26`: disappeared from the output (previously 509037 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-diag-imd-2025-26-tab|2025-26`: disappeared from the output (previously 1106132 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-ext-cause-2025-26-tab|2025-26`: disappeared from the output (previously 15836 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-hosp-prov-2025-26-tab|2025-26`: disappeared from the output (previously 23635 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-icb-2025-26-tab|2025-26`: disappeared from the output (previously 6946 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-metadata-2025-26|2025-26`: disappeared from the output (previously 88 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-oth-2025-26|2025-26`: disappeared from the output (previously 31590 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-pla-2025-26|2025-26`: disappeared from the output (previously 199349 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-proc-2025-26-tab|2025-26`: disappeared from the output (previously 738515 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-proc-2025-26|2025-26`: disappeared from the output (previously 367088 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-spec-2025-26-tab|2025-26`: disappeared from the output (previously 11470 rows)
+  - `nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-summary-tabs-2025-26|2025-26`: disappeared from the output (previously 340 rows)
 
 ## NHS Oversight Framework reference
 
@@ -218,25 +243,26 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 5,814,508,407
+- Tidy rows: 5,811,168,054
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,240
-  - Collected now: 4
-  - Already held: 2,236
+- Covered England health entries: 2,238
+  - Collected now: 3
+  - Already held: 2,235
 - Still open: 0
-- No data found: 876
-- Too big: 0
+- No data found: 877
+- Too big: 1
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
+- data files queued for the scheduled big-file workflow; see gap_files: 1
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -270,9 +296,18 @@ Out-of-scope reasons:
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-boundaries-ew-bfe: 1
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-population-weighted-centroids: 1
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-boundaries-ew-bfe: 2
+- source page fetch failed: FetchError: https://www.nnuh.nhs.uk/about-us/publication-scheme/expenditure/: HTTPSConnectionPool(host='www.nnuh.nhs.uk', port=443): Max retries exceeded with url: /about-us/publication-scheme/expenditure/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nnuh.nhs.uk', port=443) at 0x7f02896a97c0>, 'Connection to www.nnuh.nhs.uk timed out. (connect timeout=60)')): 1
 - source page fetch failed: TypeError: '<' not supported between instances of 'datetime.date' and 'int': 1
 - source page fetch failed: unknown error: 18
 - source page visited; no downloadable data file or numeric table found: 826
 
-Oversized files listed as gaps: 1
+Oversized files listed as gaps: 9
 - `https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-25.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part7_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part6_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part5_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part4_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part3_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part2_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part1_7.zip` (queued for the scheduled big-file workflow)
