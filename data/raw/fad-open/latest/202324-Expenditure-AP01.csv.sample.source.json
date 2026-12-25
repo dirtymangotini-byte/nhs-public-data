@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "foi-expenditure-over-25000",
+  "period": "latest",
+  "url": "https://www.ashfordstpeters.info/images/expenditure/202324-Expenditure-AP01.csv",
+  "fetched_at": "2026-12-25T14:04:22Z",
+  "sha256": "d3b75447b094ee5431b4ca14baad24997071093069b7f9613fd092fb0ea04519",
+  "bytes": 138894,
+  "published_sha256": "5e07dfcde6b8adc9c69572b224155651349168a7d864063ee8cb9f487d83caf8",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 138894 bytes and stays in the run cache"
+}

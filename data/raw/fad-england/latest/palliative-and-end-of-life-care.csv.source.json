@@ -3,10 +3,10 @@
   "area": "explore-dataset-palliative-and-end-of-life-care-information",
   "period": "latest",
   "url": "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/palliative-and-end-of-life-care/exports/csv?delimiter=%2C",
-  "fetched_at": "2026-12-24T12:41:44Z",
-  "sha256": "8ee1aaaa32b344e7871e24ebcccfeca2c304e2b9eefc5ead39b56d9b5239cf27",
+  "fetched_at": "2026-12-25T12:28:01Z",
+  "sha256": "a5990677c35ed44a6a0983f4b807ef97048ea61cadabbe98374a503e0ea3a6c2",
   "bytes": 944241,
-  "published_sha256": "8ee1aaaa32b344e7871e24ebcccfeca2c304e2b9eefc5ead39b56d9b5239cf27",
+  "published_sha256": "a5990677c35ed44a6a0983f4b807ef97048ea61cadabbe98374a503e0ea3a6c2",
   "published_bytes": 944241,
   "kind": "original",
   "note": "full original file"
