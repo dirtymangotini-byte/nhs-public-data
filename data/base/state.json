@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T14:39:31Z",
+ "updated_at": "2026-12-26T13:34:19Z",
  "sources": {
   "nhs-england": {
    "status": "ok",
@@ -34,8 +34,8 @@
   },
   "nhs-digital": {
    "status": "ok",
-   "rows": 164036865,
-   "datasets": 123
+   "rows": 167050768,
+   "datasets": 137
   },
   "nhs-oversight-framework": {
    "status": "ok",
@@ -49,13 +49,13 @@
   },
   "fad-england": {
    "status": "ok",
-   "rows": 525783419,
-   "datasets": 2700
+   "rows": 525731445,
+   "datasets": 2699
   },
   "fad-open": {
    "status": "ok",
-   "rows": 150798638,
-   "datasets": 2165
+   "rows": 150916834,
+   "datasets": 2222
   }
  },
  "datasets": {
@@ -742,6 +742,272 @@
     "d31fefee9549f3275ce45b23d524eb2bf676e36f0d3e5e5db512f7a995842dcf"
    ],
    "note": "Title sheet: no header row found"
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-acc-2025-26-tab|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-acc-2025-26-tab",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 2587,
+   "rows_in": 413,
+   "files": {
+    "https://files.digital.nhs.uk/76/9F1338/hosp-epis-stat-admi-acc-2025-26-tab.xlsx": "ca79df900efbe8ba37cb9fe1a3c5c7f2944b28a159ab54dab0e75fc1cc230ae8"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/76/9F1338/hosp-epis-stat-admi-acc-2025-26-tab.xlsx"
+   ],
+   "file_sha256": [
+    "ca79df900efbe8ba37cb9fe1a3c5c7f2944b28a159ab54dab0e75fc1cc230ae8"
+   ],
+   "note": "Title Sheet: no header row found; Contents: no header row found"
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-demog-2025-26-tab|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-demog-2025-26-tab",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 1290,
+   "rows_in": 32,
+   "files": {
+    "https://files.digital.nhs.uk/FE/D3D518/hosp-epis-stat-admi-demog-2025-26-tab.xlsx": "5ef2731e8dc30177f4de4d8c17bfd4c23b7afae2fb8fefd05d1c68e45c5a52b4"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/FE/D3D518/hosp-epis-stat-admi-demog-2025-26-tab.xlsx"
+   ],
+   "file_sha256": [
+    "5ef2731e8dc30177f4de4d8c17bfd4c23b7afae2fb8fefd05d1c68e45c5a52b4"
+   ],
+   "note": "Demographic Introduction: no numeric metric columns"
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-diag-2025-26|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-diag-2025-26",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 509037,
+   "rows_in": 509621,
+   "files": {
+    "https://files.digital.nhs.uk/8B/C76110/hosp-epis-stat-admi-diag-2025-26.csv": "18d993d31a99205c7642087964d19641379ec6879d6e5f609a7286e5e9e7426a"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/8B/C76110/hosp-epis-stat-admi-diag-2025-26.csv"
+   ],
+   "file_sha256": [
+    "18d993d31a99205c7642087964d19641379ec6879d6e5f609a7286e5e9e7426a"
+   ],
+   "note": ""
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-diag-imd-2025-26-tab|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-diag-imd-2025-26-tab",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 1106132,
+   "rows_in": 23339,
+   "files": {
+    "https://files.digital.nhs.uk/93/0AF1FC/hosp-epis-stat-admi-diag-imd-2025-26-tab.xlsx": "bac11bdad87fc3f229c3eecfe1cbf49d66ec84a64d6fa3386377f38396836812"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/93/0AF1FC/hosp-epis-stat-admi-diag-imd-2025-26-tab.xlsx"
+   ],
+   "file_sha256": [
+    "bac11bdad87fc3f229c3eecfe1cbf49d66ec84a64d6fa3386377f38396836812"
+   ],
+   "note": "Diagnosis Introduction: no numeric metric columns"
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-ext-cause-2025-26-tab|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-ext-cause-2025-26-tab",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 15836,
+   "rows_in": 373,
+   "files": {
+    "https://files.digital.nhs.uk/7C/C66AF4/hosp-epis-stat-admi-ext-cause-2025-26-tab.xlsx": "03a3fb888b919c3c15fe35b26de94ed34a91e491e7e86a37192850ebfd731a98"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/7C/C66AF4/hosp-epis-stat-admi-ext-cause-2025-26-tab.xlsx"
+   ],
+   "file_sha256": [
+    "03a3fb888b919c3c15fe35b26de94ed34a91e491e7e86a37192850ebfd731a98"
+   ],
+   "note": ""
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-hosp-prov-2025-26-tab|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-hosp-prov-2025-26-tab",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 23635,
+   "rows_in": 618,
+   "files": {
+    "https://files.digital.nhs.uk/65/079AF5/hosp-epis-stat-admi-hosp-prov-2025-26-tab.xlsx": "3ba8ced56333d992ab2278ac2de04da0cca33923a8c70abab792e95fb4956671"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/65/079AF5/hosp-epis-stat-admi-hosp-prov-2025-26-tab.xlsx"
+   ],
+   "file_sha256": [
+    "3ba8ced56333d992ab2278ac2de04da0cca33923a8c70abab792e95fb4956671"
+   ],
+   "note": ""
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-icb-2025-26-tab|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-icb-2025-26-tab",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 6946,
+   "rows_in": 86,
+   "files": {
+    "https://files.digital.nhs.uk/F6/E2DEA4/hosp-epis-stat-admi-icb-2025-26-tab.xlsx": "21391ba73c6e9ad1f5ac3569cb7e67bcd394f0a20cab399b4a6546a3d227c0ad"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/F6/E2DEA4/hosp-epis-stat-admi-icb-2025-26-tab.xlsx"
+   ],
+   "file_sha256": [
+    "21391ba73c6e9ad1f5ac3569cb7e67bcd394f0a20cab399b4a6546a3d227c0ad"
+   ],
+   "note": ""
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-metadata-2025-26|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-metadata-2025-26",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 88,
+   "rows_in": 182,
+   "files": {
+    "https://files.digital.nhs.uk/75/F4E659/hosp-epis-stat-admi-metadata-2025-26.xlsx": "7b9c356a02483e1ea378d026705c1f77b4e0b99dd75a918e46942bbdd3b2b056"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/75/F4E659/hosp-epis-stat-admi-metadata-2025-26.xlsx"
+   ],
+   "file_sha256": [
+    "7b9c356a02483e1ea378d026705c1f77b4e0b99dd75a918e46942bbdd3b2b056"
+   ],
+   "note": "Front Sheet: no header row found; Table Descriptions: no numeric metric columns; Column Descriptions: no numeric metric columns; Column Descriptions-csv: no numeric metric columns"
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-oth-2025-26|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-oth-2025-26",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 31590,
+   "rows_in": 31820,
+   "files": {
+    "https://files.digital.nhs.uk/23/3E51F8/hosp-epis-stat-admi-oth-2025-26.csv": "5f801195e62ecc7dc13112624a627eaa54db887d55c1c1fa229094666e547a74"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/23/3E51F8/hosp-epis-stat-admi-oth-2025-26.csv"
+   ],
+   "file_sha256": [
+    "5f801195e62ecc7dc13112624a627eaa54db887d55c1c1fa229094666e547a74"
+   ],
+   "note": ""
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-pla-2025-26|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-pla-2025-26",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 199349,
+   "rows_in": 68294,
+   "files": {
+    "https://files.digital.nhs.uk/59/6F78FA/hosp-epis-stat-admi-pla-2025-26.csv": "4ce17f22159058d6226a740546b60c677c6f354325802c7a8252e9663b26f466"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/59/6F78FA/hosp-epis-stat-admi-pla-2025-26.csv"
+   ],
+   "file_sha256": [
+    "4ce17f22159058d6226a740546b60c677c6f354325802c7a8252e9663b26f466"
+   ],
+   "note": ""
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-proc-2025-26-tab|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-proc-2025-26-tab",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 738515,
+   "rows_in": 19577,
+   "files": {
+    "https://files.digital.nhs.uk/42/F2F800/hosp-epis-stat-admi-proc-2025-26-tab.xlsx": "f277f947067f88ab06efec5a20ce22e468568b895c8ccb3b981e5ec5b2be2f32"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/42/F2F800/hosp-epis-stat-admi-proc-2025-26-tab.xlsx"
+   ],
+   "file_sha256": [
+    "f277f947067f88ab06efec5a20ce22e468568b895c8ccb3b981e5ec5b2be2f32"
+   ],
+   "note": "Procedure Introduction: no numeric metric columns"
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-proc-2025-26|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-proc-2025-26",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 367088,
+   "rows_in": 367255,
+   "files": {
+    "https://files.digital.nhs.uk/F8/2E9779/hosp-epis-stat-admi-proc-2025-26.csv": "1e6e0206cdad85635f5ebcdaf34e792784df4e4ba323c31b83972e5f450ec03b"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/F8/2E9779/hosp-epis-stat-admi-proc-2025-26.csv"
+   ],
+   "file_sha256": [
+    "1e6e0206cdad85635f5ebcdaf34e792784df4e4ba323c31b83972e5f450ec03b"
+   ],
+   "note": ""
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-spec-2025-26-tab|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-spec-2025-26-tab",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 11470,
+   "rows_in": 264,
+   "files": {
+    "https://files.digital.nhs.uk/5A/DD47E9/hosp-epis-stat-admi-spec-2025-26-tab.xlsx": "d9db0c879a09dc1439f28be687e80cdc3ecea8b40fe66f1e15f52934dc95609e"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/5A/DD47E9/hosp-epis-stat-admi-spec-2025-26-tab.xlsx"
+   ],
+   "file_sha256": [
+    "d9db0c879a09dc1439f28be687e80cdc3ecea8b40fe66f1e15f52934dc95609e"
+   ],
+   "note": "Specialty Introduction: no numeric metric columns"
+  },
+  "nhs-digital|hospital-admitted-patient-care-activity|hosp-epis-stat-admi-summary-tabs-2025-26|2025-26": {
+   "source": "nhs-digital",
+   "area": "hospital-admitted-patient-care-activity",
+   "dataset": "hosp-epis-stat-admi-summary-tabs-2025-26",
+   "period": "2025-26",
+   "status": "ok",
+   "rows": 340,
+   "rows_in": 116,
+   "files": {
+    "https://files.digital.nhs.uk/94/B80261/hosp-epis-stat-admi-summary-tabs-2025-26.xlsx": "8e1c131d37df0e5463c2c2836425b8d18a7b6ab2a23c1c599239b5144f255c8f"
+   },
+   "source_urls": [
+    "https://files.digital.nhs.uk/94/B80261/hosp-epis-stat-admi-summary-tabs-2025-26.xlsx"
+   ],
+   "file_sha256": [
+    "8e1c131d37df0e5463c2c2836425b8d18a7b6ab2a23c1c599239b5144f255c8f"
+   ],
+   "note": "Title sheet: no header row found; Contents: no numeric metric columns"
   },
   "nhs-digital|hospital-outpatient-activity|hosp-epis-stat-outp-all-atte-2025-26-tab|2025-26": {
    "source": "nhs-digital",
@@ -66622,6 +66888,25 @@
    ],
    "note": "Key_for_CCG_table: no numeric metric columns"
   },
+  "fad-england|search-all|dh_125152|latest": {
+   "source": "fad-england",
+   "area": "search-all",
+   "dataset": "dh_125152",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 173,
+   "files": {
+    "https://assets.publishing.service.gov.uk/media/5a7bfd8fed915d01ba1ca70e/dh_125152.xls": "d8d012b1d9ae8345df166dc4a3f119a9b98fbff01f32c1773b0ca416f0e78dfa"
+   },
+   "source_urls": [
+    "https://assets.publishing.service.gov.uk/media/5a7bfd8fed915d01ba1ca70e/dh_125152.xls"
+   ],
+   "file_sha256": [
+    "d8d012b1d9ae8345df166dc4a3f119a9b98fbff01f32c1773b0ca416f0e78dfa"
+   ],
+   "note": "Introduction: no header row found; Guidance Note: empty table; Technical Guidance: empty table; Introduction: no header row found; Guidance Note: empty table; Technical Guidance: empty table;  Tool User Details: no numeric metric columns; Glossary: no numeric metric columns; Sheet2: empty table"
+  },
   "fad-england|search-all|dhsc-common-core-data-tables-2025-to-2026|2025": {
    "source": "fad-england",
    "area": "search-all",
@@ -66640,44 +66925,6 @@
     "66bf9fc055a608f0f293ccb2d8a952b5d41802a6d8002ea6f963277e48317758"
    ],
    "note": "Cover: no header row found; Contents: no numeric metric columns; Notes: no numeric metric columns"
-  },
-  "fad-england|search-all|safeguarding-adults-england-2025-to-2026-data-tables-corrected-7-december-2026|2026-12": {
-   "source": "fad-england",
-   "area": "search-all",
-   "dataset": "safeguarding-adults-england-2025-to-2026-data-tables-corrected-7-december-2026",
-   "period": "2026-12",
-   "status": "ok",
-   "rows": 12188,
-   "rows_in": 2522,
-   "files": {
-    "https://assets.publishing.service.gov.uk/media/6b16d31650b5854d96d52f6c/safeguarding-adults-england-2025-to-2026-data-tables-corrected-7-december-2026.ods": "7b0cd440a0fbfd8859badc694d95e2dbf8d21eebb550847189bda251eb502585"
-   },
-   "source_urls": [
-    "https://assets.publishing.service.gov.uk/media/6b16d31650b5854d96d52f6c/safeguarding-adults-england-2025-to-2026-data-tables-corrected-7-december-2026.ods"
-   ],
-   "file_sha256": [
-    "7b0cd440a0fbfd8859badc694d95e2dbf8d21eebb550847189bda251eb502585"
-   ],
-   "note": "Contents: no numeric metric columns; Information: no header row found; Definitions: no header row found; Table_9: no numeric metric columns; Data_integrity_checks: no numeric metric columns"
-  },
-  "fad-england|search-all|safeguarding-adults-england-2025-to-2026-data|2025": {
-   "source": "fad-england",
-   "area": "search-all",
-   "dataset": "safeguarding-adults-england-2025-to-2026-data",
-   "period": "2025",
-   "status": "ok",
-   "rows": 39786,
-   "rows_in": 113568,
-   "files": {
-    "https://assets.publishing.service.gov.uk/media/6afc4c981ac98ad124e088cc/safeguarding-adults-england-2025-to-2026-data.csv": "1080ad0ad7842a691e265a05d47c277722007b7afff348dff4f66da23ff11b35"
-   },
-   "source_urls": [
-    "https://assets.publishing.service.gov.uk/media/6afc4c981ac98ad124e088cc/safeguarding-adults-england-2025-to-2026-data.csv"
-   ],
-   "file_sha256": [
-    "1080ad0ad7842a691e265a05d47c277722007b7afff348dff4f66da23ff11b35"
-   ],
-   "note": ""
   },
   "fad-open|about-corporate-information-freedom-of-information-publication-scheme-publication-of-spend|M1-2023-24-over-25k-Final|2023-24": {
    "source": "fad-open",
@@ -75269,6 +75516,1070 @@
    ],
    "file_sha256": [
     "75d0f76249dc7be6c3f4c3162a96f7fa05faacc7a2aba2110b8bbee77150c47b"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|01.-Exp-over-25k-April-2026|2026-04": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "01.-Exp-over-25k-April-2026",
+   "period": "2026-04",
+   "status": "ok",
+   "rows": 1301,
+   "rows_in": 444,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/05/01.-Exp-over-25k-April-2026.xlsx": "f7c1b043d902c2ecd8c4b09da0692f6db7143d094633ef2d9bc102d519a69c44"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/05/01.-Exp-over-25k-April-2026.xlsx"
+   ],
+   "file_sha256": [
+    "f7c1b043d902c2ecd8c4b09da0692f6db7143d094633ef2d9bc102d519a69c44"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|02.-Exp-over-25k-May-2026|2026-05": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "02.-Exp-over-25k-May-2026",
+   "period": "2026-05",
+   "status": "ok",
+   "rows": 1331,
+   "rows_in": 416,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/08/02.-Exp-over-25k-May-2026.xlsx": "71b88edacf62a8b81f95ffe8249d944e69cda20df587e26472929ddb737188c9"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/08/02.-Exp-over-25k-May-2026.xlsx"
+   ],
+   "file_sha256": [
+    "71b88edacf62a8b81f95ffe8249d944e69cda20df587e26472929ddb737188c9"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|03.-Exp-over-25k-June-2026|2026-06": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "03.-Exp-over-25k-June-2026",
+   "period": "2026-06",
+   "status": "ok",
+   "rows": 1415,
+   "rows_in": 443,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/07/03.-Exp-over-25k-June-2026.xlsx": "57b7229c3298e610b408784629e41fe4c1dec5dc037e468d887ca003ffc9371c"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/07/03.-Exp-over-25k-June-2026.xlsx"
+   ],
+   "file_sha256": [
+    "57b7229c3298e610b408784629e41fe4c1dec5dc037e468d887ca003ffc9371c"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|04.-Exp-over-25k-July-2026-v2|2026-07": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "04.-Exp-over-25k-July-2026-v2",
+   "period": "2026-07",
+   "status": "ok",
+   "rows": 1157,
+   "rows_in": 455,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/11/04.-Exp-over-25k-July-2026-v2.xlsx": "b67ce9af31052b758d6e9258dd7df8365d1068ce53520fdad8ce0dd79d9b6213"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/11/04.-Exp-over-25k-July-2026-v2.xlsx"
+   ],
+   "file_sha256": [
+    "b67ce9af31052b758d6e9258dd7df8365d1068ce53520fdad8ce0dd79d9b6213"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|05.-Exp-over-25k-August-2026|2026-08": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "05.-Exp-over-25k-August-2026",
+   "period": "2026-08",
+   "status": "ok",
+   "rows": 1399,
+   "rows_in": 430,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/09/05.-Exp-over-25k-August-2026.xlsx": "12508fe3d3e610af93eefdee09fb23256888a1dd413f5eb3e1c33e63601a02d1"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/09/05.-Exp-over-25k-August-2026.xlsx"
+   ],
+   "file_sha256": [
+    "12508fe3d3e610af93eefdee09fb23256888a1dd413f5eb3e1c33e63601a02d1"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|06.-Exp-over-25k-September-2026|2026-09": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "06.-Exp-over-25k-September-2026",
+   "period": "2026-09",
+   "status": "ok",
+   "rows": 1257,
+   "rows_in": 403,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/10/06.-Exp-over-25k-September-2026.xlsx": "947dc835f39fa57591287133133a65e2d8639e42ceb1d6cb2496c5dfb70821f2"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/10/06.-Exp-over-25k-September-2026.xlsx"
+   ],
+   "file_sha256": [
+    "947dc835f39fa57591287133133a65e2d8639e42ceb1d6cb2496c5dfb70821f2"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|07.-Exp-over-25k-October-2026|2026-10": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "07.-Exp-over-25k-October-2026",
+   "period": "2026-10",
+   "status": "ok",
+   "rows": 1229,
+   "rows_in": 470,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/11/07.-Exp-over-25k-October-2026.xlsx": "8cea1b6dac23c3698d89feeda259fe8a6c927da1c288fa56209de5773b2342ea"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/11/07.-Exp-over-25k-October-2026.xlsx"
+   ],
+   "file_sha256": [
+    "8cea1b6dac23c3698d89feeda259fe8a6c927da1c288fa56209de5773b2342ea"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|08.-Exp-over-25k-November-2026|2026-11": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "08.-Exp-over-25k-November-2026",
+   "period": "2026-11",
+   "status": "ok",
+   "rows": 1073,
+   "rows_in": 420,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/12/08.-Exp-over-25k-November-2026.xlsx": "66c363a795af46b8dde5a14d3bc7221f8bef4003f5433566d62529195d22e973"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/12/08.-Exp-over-25k-November-2026.xlsx"
+   ],
+   "file_sha256": [
+    "66c363a795af46b8dde5a14d3bc7221f8bef4003f5433566d62529195d22e973"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|1.-Exp-over-25k-Apr-2023|2023-04": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "1.-Exp-over-25k-Apr-2023",
+   "period": "2023-04",
+   "status": "ok",
+   "rows": 1171,
+   "rows_in": 344,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/05/1.-Exp-over-25k-Apr-2023.xlsx": "c817ea9e360aeb563e3bf6ecfb78ef889d4f2a269e9c51663cf5a17d1a894c81"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/05/1.-Exp-over-25k-Apr-2023.xlsx"
+   ],
+   "file_sha256": [
+    "c817ea9e360aeb563e3bf6ecfb78ef889d4f2a269e9c51663cf5a17d1a894c81"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|1.-Exp-over-25k-Apr-2025|2025-04": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "1.-Exp-over-25k-Apr-2025",
+   "period": "2025-04",
+   "status": "ok",
+   "rows": 1195,
+   "rows_in": 380,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/05/1.-Exp-over-25k-Apr-2025.xlsx": "e1cb309acc5acb6a9ee1e144be7c0ed81ee2ba58c34d7a85199a167a8af5d331"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/05/1.-Exp-over-25k-Apr-2025.xlsx"
+   ],
+   "file_sha256": [
+    "e1cb309acc5acb6a9ee1e144be7c0ed81ee2ba58c34d7a85199a167a8af5d331"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|10.-Exp-over-25k-Jan-2023|2023-01": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "10.-Exp-over-25k-Jan-2023",
+   "period": "2023-01",
+   "status": "ok",
+   "rows": 989,
+   "rows_in": 293,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/02/10.-Exp-over-25k-Jan-2023.xlsx": "0b0cbfaac2200580a43a7c5ebf01627c872a2d042c231ff525b674855d0bca87"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/02/10.-Exp-over-25k-Jan-2023.xlsx"
+   ],
+   "file_sha256": [
+    "0b0cbfaac2200580a43a7c5ebf01627c872a2d042c231ff525b674855d0bca87"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|10.-Exp-over-25k-Jan-2025|2025-01": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "10.-Exp-over-25k-Jan-2025",
+   "period": "2025-01",
+   "status": "ok",
+   "rows": 1716,
+   "rows_in": 591,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/02/10.-Exp-over-25k-Jan-2025.xlsx": "a9f32f75c6dd8f23fabe1f8a2d52ca17e792d5b010dae8737f554a29c2e60361"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/02/10.-Exp-over-25k-Jan-2025.xlsx"
+   ],
+   "file_sha256": [
+    "a9f32f75c6dd8f23fabe1f8a2d52ca17e792d5b010dae8737f554a29c2e60361"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|10.-Exp-over-25k-January-2024|2024-01": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "10.-Exp-over-25k-January-2024",
+   "period": "2024-01",
+   "status": "ok",
+   "rows": 1232,
+   "rows_in": 397,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/02/10.-Exp-over-25k-January-2024.xlsx": "7bed5d72bfcb570602a99fb69bfa0749dd80c22ab1ce1b85c8c2424b0b4f884d"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/02/10.-Exp-over-25k-January-2024.xlsx"
+   ],
+   "file_sha256": [
+    "7bed5d72bfcb570602a99fb69bfa0749dd80c22ab1ce1b85c8c2424b0b4f884d"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|10.-Exp-over-25k-January-2026|2026-01": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "10.-Exp-over-25k-January-2026",
+   "period": "2026-01",
+   "status": "ok",
+   "rows": 1487,
+   "rows_in": 461,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/03/10.-Exp-over-25k-January-2026.xlsx": "5f9973419548c524ca827cc089ba0094187c333acec32b2f61c3b7dca55feceb"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/03/10.-Exp-over-25k-January-2026.xlsx"
+   ],
+   "file_sha256": [
+    "5f9973419548c524ca827cc089ba0094187c333acec32b2f61c3b7dca55feceb"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|11.-Exp-over-25k-Feb-2025|2025-02": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "11.-Exp-over-25k-Feb-2025",
+   "period": "2025-02",
+   "status": "ok",
+   "rows": 1619,
+   "rows_in": 497,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/03/11.-Exp-over-25k-Feb-2025.xlsx": "f7290f08578c7f25a4d5d03dcc850da242f24b93a4c15fad3d36a8dbf215c5c5"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/03/11.-Exp-over-25k-Feb-2025.xlsx"
+   ],
+   "file_sha256": [
+    "f7290f08578c7f25a4d5d03dcc850da242f24b93a4c15fad3d36a8dbf215c5c5"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|11.-Exp-over-25k-February-2024|2024-02": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "11.-Exp-over-25k-February-2024",
+   "period": "2024-02",
+   "status": "ok",
+   "rows": 1355,
+   "rows_in": 442,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/03/11.-Exp-over-25k-February-2024.xlsx": "c0c24bb9e54186bde027653e9b2fd859fd24e97553207920286d3634eaef33b5"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/03/11.-Exp-over-25k-February-2024.xlsx"
+   ],
+   "file_sha256": [
+    "c0c24bb9e54186bde027653e9b2fd859fd24e97553207920286d3634eaef33b5"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|11.-Exp-over-25k-February-2026|2026-02": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "11.-Exp-over-25k-February-2026",
+   "period": "2026-02",
+   "status": "ok",
+   "rows": 1668,
+   "rows_in": 519,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/03/11.-Exp-over-25k-February-2026.xlsx": "10a836c6248aea70e1a5041262a445f15dbda69673fea16b794579fc621087b5"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/03/11.-Exp-over-25k-February-2026.xlsx"
+   ],
+   "file_sha256": [
+    "10a836c6248aea70e1a5041262a445f15dbda69673fea16b794579fc621087b5"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|12.-Exp-over-25k-Mar-2023|2023-03": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "12.-Exp-over-25k-Mar-2023",
+   "period": "2023-03",
+   "status": "ok",
+   "rows": 1724,
+   "rows_in": 505,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/05/12.-Exp-over-25k-Mar-2023.xlsx": "97fba1976f206022fb6c8caac59c21614d297a2cb85569038f1b0c26c2adbdcb"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/05/12.-Exp-over-25k-Mar-2023.xlsx"
+   ],
+   "file_sha256": [
+    "97fba1976f206022fb6c8caac59c21614d297a2cb85569038f1b0c26c2adbdcb"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|12.-Exp-over-25k-Mar-2025|2025-03": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "12.-Exp-over-25k-Mar-2025",
+   "period": "2025-03",
+   "status": "ok",
+   "rows": 1816,
+   "rows_in": 553,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/04/12.-Exp-over-25k-Mar-2025.xlsx": "132c77cc9cb0e32df81cde1c7c2b54c84bc4545f8a4f804dbab790bf7b9aad01"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/04/12.-Exp-over-25k-Mar-2025.xlsx"
+   ],
+   "file_sha256": [
+    "132c77cc9cb0e32df81cde1c7c2b54c84bc4545f8a4f804dbab790bf7b9aad01"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|12.-Exp-over-25k-March-2024|2024-03": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "12.-Exp-over-25k-March-2024",
+   "period": "2024-03",
+   "status": "ok",
+   "rows": 2128,
+   "rows_in": 677,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/04/12.-Exp-over-25k-March-2024.xlsx": "44a4889481277320f3c7ddba24090666e4a5e87ab3d41384636c569cb86255c9"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/04/12.-Exp-over-25k-March-2024.xlsx"
+   ],
+   "file_sha256": [
+    "44a4889481277320f3c7ddba24090666e4a5e87ab3d41384636c569cb86255c9"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|12.-Exp-over-25k-March-2026|2026-03": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "12.-Exp-over-25k-March-2026",
+   "period": "2026-03",
+   "status": "ok",
+   "rows": 1570,
+   "rows_in": 487,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/04/12.-Exp-over-25k-March-2026.xlsx": "4d2e49f3c20a6d2db786f43b8444fb681cb0e9f67a8955e63563ea6f739c3f21"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/04/12.-Exp-over-25k-March-2026.xlsx"
+   ],
+   "file_sha256": [
+    "4d2e49f3c20a6d2db786f43b8444fb681cb0e9f67a8955e63563ea6f739c3f21"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|2.-Exp-over-25k-May-2023|2023-05": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "2.-Exp-over-25k-May-2023",
+   "period": "2023-05",
+   "status": "ok",
+   "rows": 1207,
+   "rows_in": 365,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/08/2.-Exp-over-25k-May-2023.xlsx": "8e44bdb884bd4078aa0d85f8dde6f6653f6a6d68bddb8fe78b3c90545d43fe72"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/08/2.-Exp-over-25k-May-2023.xlsx"
+   ],
+   "file_sha256": [
+    "8e44bdb884bd4078aa0d85f8dde6f6653f6a6d68bddb8fe78b3c90545d43fe72"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|2.-Exp-over-25k-May-2025|2025-05": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "2.-Exp-over-25k-May-2025",
+   "period": "2025-05",
+   "status": "ok",
+   "rows": 1232,
+   "rows_in": 375,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/06/2.-Exp-over-25k-May-2025.xlsx": "badcf03299e5ed5e9244560ff4f4ebb28779b6b2e3af2848f5a422b97dd64134"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/06/2.-Exp-over-25k-May-2025.xlsx"
+   ],
+   "file_sha256": [
+    "badcf03299e5ed5e9244560ff4f4ebb28779b6b2e3af2848f5a422b97dd64134"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|3.-Exp-over-25k-June-2023|2023-06": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "3.-Exp-over-25k-June-2023",
+   "period": "2023-06",
+   "status": "ok",
+   "rows": 1106,
+   "rows_in": 337,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/08/3.-Exp-over-25k-June-2023.xlsx": "e8589bce1fcce7782004fe8c0cdb11cf7017a6a9650ec07b5c5e673e5753e616"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/08/3.-Exp-over-25k-June-2023.xlsx"
+   ],
+   "file_sha256": [
+    "e8589bce1fcce7782004fe8c0cdb11cf7017a6a9650ec07b5c5e673e5753e616"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|3.-Exp-over-25k-June-2025|2025-06": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "3.-Exp-over-25k-June-2025",
+   "period": "2025-06",
+   "status": "ok",
+   "rows": 1183,
+   "rows_in": 412,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/07/3.-Exp-over-25k-June-2025.xlsx": "8d9e39322966339f6dc8607afe28a04734deb0bec71a060f1bce0eff5b1a7a20"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/07/3.-Exp-over-25k-June-2025.xlsx"
+   ],
+   "file_sha256": [
+    "8d9e39322966339f6dc8607afe28a04734deb0bec71a060f1bce0eff5b1a7a20"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|4.-Exp-over-25k-July-2024|2024-07": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "4.-Exp-over-25k-July-2024",
+   "period": "2024-07",
+   "status": "ok",
+   "rows": 1303,
+   "rows_in": 425,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/08/4.-Exp-over-25k-July-2024.xlsx": "cd199a6eef17d54353e690637714d55188a66f15d1fd5f028ac7399508149785"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/08/4.-Exp-over-25k-July-2024.xlsx"
+   ],
+   "file_sha256": [
+    "cd199a6eef17d54353e690637714d55188a66f15d1fd5f028ac7399508149785"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|4.-Exp-over-25k-July-2025|2025-07": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "4.-Exp-over-25k-July-2025",
+   "period": "2025-07",
+   "status": "ok",
+   "rows": 1269,
+   "rows_in": 392,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/08/4.-Exp-over-25k-July-2025.xlsx": "1a63c826c1cc7e8bb81284cee2ab0a16a6c9039c0f3a47b258b0d92166464af1"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/08/4.-Exp-over-25k-July-2025.xlsx"
+   ],
+   "file_sha256": [
+    "1a63c826c1cc7e8bb81284cee2ab0a16a6c9039c0f3a47b258b0d92166464af1"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|5.-Exp-over-25k-August-2023|2023-08": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "5.-Exp-over-25k-August-2023",
+   "period": "2023-08",
+   "status": "ok",
+   "rows": 1091,
+   "rows_in": 340,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/09/5.-Exp-over-25k-August-2023.xlsx": "2417358d3387f0c202688933cff11f976a33177071e01746dff48fc09d69eef9"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/09/5.-Exp-over-25k-August-2023.xlsx"
+   ],
+   "file_sha256": [
+    "2417358d3387f0c202688933cff11f976a33177071e01746dff48fc09d69eef9"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|5.-Exp-over-25k-August-2025|2025-08": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "5.-Exp-over-25k-August-2025",
+   "period": "2025-08",
+   "status": "ok",
+   "rows": 1640,
+   "rows_in": 542,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/09/5.-Exp-over-25k-August-2025.xlsx": "3d0a975b1ecb848678a2ff74276f248d444e2e1029fea197e205cc26f8f35827"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/09/5.-Exp-over-25k-August-2025.xlsx"
+   ],
+   "file_sha256": [
+    "3d0a975b1ecb848678a2ff74276f248d444e2e1029fea197e205cc26f8f35827"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|6.-Exp-over-25k-September-2023|2023-09": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "6.-Exp-over-25k-September-2023",
+   "period": "2023-09",
+   "status": "ok",
+   "rows": 1066,
+   "rows_in": 340,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/10/6.-Exp-over-25k-September-2023.xlsx": "da4b92ad4120f320e25809e0c0d5c6123888d02582a99184695aee72092cfb40"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/10/6.-Exp-over-25k-September-2023.xlsx"
+   ],
+   "file_sha256": [
+    "da4b92ad4120f320e25809e0c0d5c6123888d02582a99184695aee72092cfb40"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|6.-Exp-over-25k-September-2025|2025-09": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "6.-Exp-over-25k-September-2025",
+   "period": "2025-09",
+   "status": "ok",
+   "rows": 1269,
+   "rows_in": 410,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/10/6.-Exp-over-25k-September-2025.xlsx": "feec0f356283647798e05d0751f7d4f84131f3a074e5e05ed406098cb591bef3"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/10/6.-Exp-over-25k-September-2025.xlsx"
+   ],
+   "file_sha256": [
+    "feec0f356283647798e05d0751f7d4f84131f3a074e5e05ed406098cb591bef3"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|7.-Exp-over-25k-Oct-2022|2022-10": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "7.-Exp-over-25k-Oct-2022",
+   "period": "2022-10",
+   "status": "ok",
+   "rows": 882,
+   "rows_in": 275,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/11/7.-Exp-over-25k-Oct-2022.xlsx": "4f9a4d56fecdf5467b9ba1725d23be58debd587c8f02110b6028c82d43a6248f"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/11/7.-Exp-over-25k-Oct-2022.xlsx"
+   ],
+   "file_sha256": [
+    "4f9a4d56fecdf5467b9ba1725d23be58debd587c8f02110b6028c82d43a6248f"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|7.-Exp-over-25k-Oct-2024|2024-10": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "7.-Exp-over-25k-Oct-2024",
+   "period": "2024-10",
+   "status": "ok",
+   "rows": 1551,
+   "rows_in": 500,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/11/7.-Exp-over-25k-Oct-2024.xlsx": "78b9d1e7c2508920d97a5bfe9aa7492980a3bdd2c0126a8a1ba16fec0bb91c45"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/11/7.-Exp-over-25k-Oct-2024.xlsx"
+   ],
+   "file_sha256": [
+    "78b9d1e7c2508920d97a5bfe9aa7492980a3bdd2c0126a8a1ba16fec0bb91c45"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|8.-Exp-over-25k-Nov-2022|2022-11": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "8.-Exp-over-25k-Nov-2022",
+   "period": "2022-11",
+   "status": "ok",
+   "rows": 1116,
+   "rows_in": 350,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/02/8.-Exp-over-25k-Nov-2022.xlsx": "e4d64edc00d9c667edc7bf95cd8652c9327931b2a8eeced4dad3d5d6c2af89a0"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/02/8.-Exp-over-25k-Nov-2022.xlsx"
+   ],
+   "file_sha256": [
+    "e4d64edc00d9c667edc7bf95cd8652c9327931b2a8eeced4dad3d5d6c2af89a0"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|8.-Exp-over-25k-Nov-2024|2024-11": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "8.-Exp-over-25k-Nov-2024",
+   "period": "2024-11",
+   "status": "ok",
+   "rows": 990,
+   "rows_in": 303,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/12/8.-Exp-over-25k-Nov-2024.xlsx": "8c4ad8a598340db512d2f1d70228dc09c485b660a31223216a09d8ac7a60f9f6"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/12/8.-Exp-over-25k-Nov-2024.xlsx"
+   ],
+   "file_sha256": [
+    "8c4ad8a598340db512d2f1d70228dc09c485b660a31223216a09d8ac7a60f9f6"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|8.-Exp-over-25k-November-2025|2025-11": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "8.-Exp-over-25k-November-2025",
+   "period": "2025-11",
+   "status": "ok",
+   "rows": 924,
+   "rows_in": 296,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/12/8.-Exp-over-25k-November-2025.xlsx": "6367a305474943ed9cace2f125f000db0b8beea63920b97a8e11483f631ea8be"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/12/8.-Exp-over-25k-November-2025.xlsx"
+   ],
+   "file_sha256": [
+    "6367a305474943ed9cace2f125f000db0b8beea63920b97a8e11483f631ea8be"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|9.-Exp-over-25k-Dec-2024|2024-12": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "9.-Exp-over-25k-Dec-2024",
+   "period": "2024-12",
+   "status": "ok",
+   "rows": 1209,
+   "rows_in": 380,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/01/9.-Exp-over-25k-Dec-2024.xlsx": "fedc4fc4703deef613041c5417d96d77540ad7843e4af662b4f39c2f96c3ca79"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/01/9.-Exp-over-25k-Dec-2024.xlsx"
+   ],
+   "file_sha256": [
+    "fedc4fc4703deef613041c5417d96d77540ad7843e4af662b4f39c2f96c3ca79"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|9.-Exp-over-25k-December-2023|2023-12": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "9.-Exp-over-25k-December-2023",
+   "period": "2023-12",
+   "status": "ok",
+   "rows": 1569,
+   "rows_in": 479,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/01/9.-Exp-over-25k-December-2023.xlsx": "1f4ebb9b3988e769374481d14ef699ebd531645acbfdd46a6b5b9d3c976a415d"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/01/9.-Exp-over-25k-December-2023.xlsx"
+   ],
+   "file_sha256": [
+    "1f4ebb9b3988e769374481d14ef699ebd531645acbfdd46a6b5b9d3c976a415d"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|9.-Exp-over-25k-December-2025|2025-12": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "9.-Exp-over-25k-December-2025",
+   "period": "2025-12",
+   "status": "ok",
+   "rows": 1526,
+   "rows_in": 479,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/01/9.-Exp-over-25k-December-2025.xlsx": "063fd27783c89c92362c545ee1a856075b7ab3cf503fc8ccc69395e5a6055e40"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2026/01/9.-Exp-over-25k-December-2025.xlsx"
+   ],
+   "file_sha256": [
+    "063fd27783c89c92362c545ee1a856075b7ab3cf503fc8ccc69395e5a6055e40"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-1.-Exp-over-25k-Apr-2024|2024-04": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-1.-Exp-over-25k-Apr-2024",
+   "period": "2024-04",
+   "status": "ok",
+   "rows": 1736,
+   "rows_in": 571,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/07/Copy-of-1.-Exp-over-25k-Apr-2024.xlsx": "09f7cc6e8686a001ef2a72d658991f9da5e4c0e6adbedbca9f9d8671496132ee"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/07/Copy-of-1.-Exp-over-25k-Apr-2024.xlsx"
+   ],
+   "file_sha256": [
+    "09f7cc6e8686a001ef2a72d658991f9da5e4c0e6adbedbca9f9d8671496132ee"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-11.-Exp-over-25k-Feb-2023|2023-02": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-11.-Exp-over-25k-Feb-2023",
+   "period": "2023-02",
+   "status": "ok",
+   "rows": 1080,
+   "rows_in": 323,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/04/Copy-of-11.-Exp-over-25k-Feb-2023.xlsx": "28923961d4e5655315c2124931e24a5cb4a99f36f90b647ef35ff300f1c9d3ec"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/04/Copy-of-11.-Exp-over-25k-Feb-2023.xlsx"
+   ],
+   "file_sha256": [
+    "28923961d4e5655315c2124931e24a5cb4a99f36f90b647ef35ff300f1c9d3ec"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-2.-Exp-over-25k-May-2024|2024-05": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-2.-Exp-over-25k-May-2024",
+   "period": "2024-05",
+   "status": "ok",
+   "rows": 1437,
+   "rows_in": 466,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/07/Copy-of-2.-Exp-over-25k-May-2024.xlsx": "2b598a581df56a71296fd32924641405192db108940d789982295fa033ca53c3"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/07/Copy-of-2.-Exp-over-25k-May-2024.xlsx"
+   ],
+   "file_sha256": [
+    "2b598a581df56a71296fd32924641405192db108940d789982295fa033ca53c3"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-3.-Exp-over-25k-June-2024|2024-06": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-3.-Exp-over-25k-June-2024",
+   "period": "2024-06",
+   "status": "ok",
+   "rows": 1589,
+   "rows_in": 460,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/07/Copy-of-3.-Exp-over-25k-June-2024.xlsx": "66f0616d696d87255796983da7e528908d1e3d14fcecb2734552d63ee2fc1d88"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/07/Copy-of-3.-Exp-over-25k-June-2024.xlsx"
+   ],
+   "file_sha256": [
+    "66f0616d696d87255796983da7e528908d1e3d14fcecb2734552d63ee2fc1d88"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-4.-Exp-over-25k-July-2023-V2|2023-07": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-4.-Exp-over-25k-July-2023-V2",
+   "period": "2023-07",
+   "status": "ok",
+   "rows": 1552,
+   "rows_in": 463,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/08/Copy-of-4.-Exp-over-25k-July-2023-V2.xlsx": "9a17dcd8ad984d21857b462fa28fe6423b5cbd256c2078c19a5dd6f45a30d47f"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/08/Copy-of-4.-Exp-over-25k-July-2023-V2.xlsx"
+   ],
+   "file_sha256": [
+    "9a17dcd8ad984d21857b462fa28fe6423b5cbd256c2078c19a5dd6f45a30d47f"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-5.-Exp-over-25k-Aug-2024|2024-08": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-5.-Exp-over-25k-Aug-2024",
+   "period": "2024-08",
+   "status": "ok",
+   "rows": 1113,
+   "rows_in": 322,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/09/Copy-of-5.-Exp-over-25k-Aug-2024.xlsx": "90fa218c22d2239248bf840b7e8afb4e28110bb1b32ae39668cf0c952776ba48"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/09/Copy-of-5.-Exp-over-25k-Aug-2024.xlsx"
+   ],
+   "file_sha256": [
+    "90fa218c22d2239248bf840b7e8afb4e28110bb1b32ae39668cf0c952776ba48"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-6.-Exp-over-25k-Sep-2024|2024-09": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-6.-Exp-over-25k-Sep-2024",
+   "period": "2024-09",
+   "status": "ok",
+   "rows": 1004,
+   "rows_in": 319,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/10/Copy-of-6.-Exp-over-25k-Sep-2024.xlsx": "47da4bb5974deceeba229bb0c4629d0eeecff0a4b514cd8956adac79c1a630cd"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2024/10/Copy-of-6.-Exp-over-25k-Sep-2024.xlsx"
+   ],
+   "file_sha256": [
+    "47da4bb5974deceeba229bb0c4629d0eeecff0a4b514cd8956adac79c1a630cd"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-7.-Exp-over-25k-October-2023|2023-10": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-7.-Exp-over-25k-October-2023",
+   "period": "2023-10",
+   "status": "ok",
+   "rows": 864,
+   "rows_in": 268,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/11/Copy-of-7.-Exp-over-25k-October-2023.xlsx": "a6b48be16caf4d3ddf411e4d52fc04b41771a318b308cb0ac3879a28eb92b590"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/11/Copy-of-7.-Exp-over-25k-October-2023.xlsx"
+   ],
+   "file_sha256": [
+    "a6b48be16caf4d3ddf411e4d52fc04b41771a318b308cb0ac3879a28eb92b590"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-7.-Exp-over-25k-October-2025|2025-10": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-7.-Exp-over-25k-October-2025",
+   "period": "2025-10",
+   "status": "ok",
+   "rows": 1109,
+   "rows_in": 347,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/11/Copy-of-7.-Exp-over-25k-October-2025.xlsx": "bb20b2b23157ed5fdb64c47b214ca183f1031491bc360b9d001b67615cca28e1"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2025/11/Copy-of-7.-Exp-over-25k-October-2025.xlsx"
+   ],
+   "file_sha256": [
+    "bb20b2b23157ed5fdb64c47b214ca183f1031491bc360b9d001b67615cca28e1"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-8.-Exp-over-25k-November-2023|2023-11": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-8.-Exp-over-25k-November-2023",
+   "period": "2023-11",
+   "status": "ok",
+   "rows": 1333,
+   "rows_in": 416,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/12/Copy-of-8.-Exp-over-25k-November-2023.xlsx": "0d79b756dabd0c4d850307d4ac74caa2d8475b4e97dd06a0a02cb167b65312b1"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/12/Copy-of-8.-Exp-over-25k-November-2023.xlsx"
+   ],
+   "file_sha256": [
+    "0d79b756dabd0c4d850307d4ac74caa2d8475b4e97dd06a0a02cb167b65312b1"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Copy-of-9.-Exp-over-25k-Dec-2022|2022-12": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Copy-of-9.-Exp-over-25k-Dec-2022",
+   "period": "2022-12",
+   "status": "ok",
+   "rows": 993,
+   "rows_in": 312,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/02/Copy-of-9.-Exp-over-25k-Dec-2022.xlsx": "ba6696623f9f1e340f5d42cb6f424f4055dd5d427cd4771c1fb48bd81bd67621"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2023/02/Copy-of-9.-Exp-over-25k-Dec-2022.xlsx"
+   ],
+   "file_sha256": [
+    "ba6696623f9f1e340f5d42cb6f424f4055dd5d427cd4771c1fb48bd81bd67621"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Exp-over-25k-Apr-2022|2022-04": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Exp-over-25k-Apr-2022",
+   "period": "2022-04",
+   "status": "ok",
+   "rows": 531,
+   "rows_in": 154,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-Apr-2022.csv": "9cebb6862cea476365a35a89a0905bb0348dc7c9dcc6a2418ea79f238959df21"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-Apr-2022.csv"
+   ],
+   "file_sha256": [
+    "9cebb6862cea476365a35a89a0905bb0348dc7c9dcc6a2418ea79f238959df21"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Exp-over-25k-August-2022|2022-08": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Exp-over-25k-August-2022",
+   "period": "2022-08",
+   "status": "ok",
+   "rows": 76,
+   "rows_in": 23,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-August-2022.csv": "2e47741c3768873f544333281861408e00ee59821c81e02bceac0d1a92ad2783"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-August-2022.csv"
+   ],
+   "file_sha256": [
+    "2e47741c3768873f544333281861408e00ee59821c81e02bceac0d1a92ad2783"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Exp-over-25k-July-2022|2022-07": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Exp-over-25k-July-2022",
+   "period": "2022-07",
+   "status": "ok",
+   "rows": 610,
+   "rows_in": 175,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-July-2022.csv": "282f4dabee955dfb59c5c33a57b5d8bd15ea4429de6bc3f2aab92dc56ec6ea27"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-July-2022.csv"
+   ],
+   "file_sha256": [
+    "282f4dabee955dfb59c5c33a57b5d8bd15ea4429de6bc3f2aab92dc56ec6ea27"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Exp-over-25k-June-2022|2022-06": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Exp-over-25k-June-2022",
+   "period": "2022-06",
+   "status": "ok",
+   "rows": 518,
+   "rows_in": 153,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-June-2022.csv": "4f0bee2b03527371ec645332fc9a8b5e8b9564ccf5c3b62ed943ea3291110ab4"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-June-2022.csv"
+   ],
+   "file_sha256": [
+    "4f0bee2b03527371ec645332fc9a8b5e8b9564ccf5c3b62ed943ea3291110ab4"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Exp-over-25k-May-2022|2022-05": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Exp-over-25k-May-2022",
+   "period": "2022-05",
+   "status": "ok",
+   "rows": 598,
+   "rows_in": 175,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-May-2022.csv": "b68af779ac2f2e4e4a8f0d07f5d678b27512a7e4ae83278aa8bc3a423c66edaf"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/09/Exp-over-25k-May-2022.csv"
+   ],
+   "file_sha256": [
+    "b68af779ac2f2e4e4a8f0d07f5d678b27512a7e4ae83278aa8bc3a423c66edaf"
+   ],
+   "note": ""
+  },
+  "fad-open|about-us-publication-scheme-expenditure|Exp-over-25k-Sept-2022|2022-09": {
+   "source": "fad-open",
+   "area": "about-us-publication-scheme-expenditure",
+   "dataset": "Exp-over-25k-Sept-2022",
+   "period": "2022-09",
+   "status": "ok",
+   "rows": 48211,
+   "rows_in": 23897,
+   "files": {
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/10/Exp-over-25k-Sept-2022.xlsx": "1f8f1f09236ff566170b5aaeb7ccbe7e31df446c753d40675abc8f7235404db0"
+   },
+   "source_urls": [
+    "https://www.nnuh.nhs.uk/wp-content/uploads/2022/10/Exp-over-25k-Sept-2022.xlsx"
+   ],
+   "file_sha256": [
+    "1f8f1f09236ff566170b5aaeb7ccbe7e31df446c753d40675abc8f7235404db0"
    ],
    "note": ""
   },
@@ -89183,13 +90494,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/05/10R-April-2021-Over-25K-Report.csv": "086e86cafe085afee8411db0dfad7b440d2068771f03b301f661ca004cd3e247"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/05/10R-April-2021-Over-25K-Report.csv": "46540c28bd401b9e6207b6a6c29fdd05d58c639957568c278774d3fe342e6572"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/05/10R-April-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "086e86cafe085afee8411db0dfad7b440d2068771f03b301f661ca004cd3e247"
+    "46540c28bd401b9e6207b6a6c29fdd05d58c639957568c278774d3fe342e6572"
    ],
    "note": ""
   },
@@ -89202,13 +90513,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/05/10R-April-2022-Over-25K-Report.csv": "e28e9257f7eda52a2e2a1b799ffa55b8bbbe5e94e261fbb75ea4677110f8f4d3"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/05/10R-April-2022-Over-25K-Report.csv": "5a80a4b4d13eb060f740fd5b2d39688ff3551e711c3551d16651dcd37bbdbf17"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/05/10R-April-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "e28e9257f7eda52a2e2a1b799ffa55b8bbbe5e94e261fbb75ea4677110f8f4d3"
+    "5a80a4b4d13eb060f740fd5b2d39688ff3551e711c3551d16651dcd37bbdbf17"
    ],
    "note": ""
   },
@@ -89221,13 +90532,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/09/10R-August-2021-Over-25K-Report.csv": "bb496ae41b38e4e7d7378f5b6c6e6f1ddcd354fa38d60257b67a2e31b1c564e4"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/09/10R-August-2021-Over-25K-Report.csv": "a1b7a4fe74f6be00755816d627a147c2bf4a34afbcdb912ac0ed43ece38fc7b5"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/09/10R-August-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "bb496ae41b38e4e7d7378f5b6c6e6f1ddcd354fa38d60257b67a2e31b1c564e4"
+    "a1b7a4fe74f6be00755816d627a147c2bf4a34afbcdb912ac0ed43ece38fc7b5"
    ],
    "note": ""
   },
@@ -89240,13 +90551,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/01/10R-December-2021-Over-25K-Report.csv": "6e2855d0341a02082df2adbb41ffea74dd904374d6e33643c4ec972b76b0258c"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/01/10R-December-2021-Over-25K-Report.csv": "9720fec42024660df5b21d3082b3d9895d4a15381e64fd15d145a36c4c00ec12"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/01/10R-December-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "6e2855d0341a02082df2adbb41ffea74dd904374d6e33643c4ec972b76b0258c"
+    "9720fec42024660df5b21d3082b3d9895d4a15381e64fd15d145a36c4c00ec12"
    ],
    "note": ""
   },
@@ -89259,13 +90570,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/03/10R-February-2022-Over-25K-Report.csv": "04b36c3e20a54cfbe30ed62f358a98015d9b9216a9a0db88bf8883048176b728"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/03/10R-February-2022-Over-25K-Report.csv": "abadc96f8bf4fa5221b1bb679a3ac9fd16149f7b6705979d73c80f319d1ee664"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/03/10R-February-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "04b36c3e20a54cfbe30ed62f358a98015d9b9216a9a0db88bf8883048176b728"
+    "abadc96f8bf4fa5221b1bb679a3ac9fd16149f7b6705979d73c80f319d1ee664"
    ],
    "note": ""
   },
@@ -89278,13 +90589,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/02/10R-January-2022-Over-25K-Report.csv": "71203e00c2e27bf6199a7e6950aaa9bafaae3b5ae47cee45c7611415a8f9e56e"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/02/10R-January-2022-Over-25K-Report.csv": "2754d0c02248ca6219672a65dca3d609eb3643e9e285a32004dfbf8698215e46"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/02/10R-January-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "71203e00c2e27bf6199a7e6950aaa9bafaae3b5ae47cee45c7611415a8f9e56e"
+    "2754d0c02248ca6219672a65dca3d609eb3643e9e285a32004dfbf8698215e46"
    ],
    "note": ""
   },
@@ -89297,13 +90608,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/08/10R-July-2021-Over-25K-Report.csv": "107a30b91f11cc9dbe313a34b12311b9ad382ed407352b07f68f01933e2ce913"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/08/10R-July-2021-Over-25K-Report.csv": "927a1fd2624918acbbecda4ea693c34acc514ded3614c95e59ddde904aae2541"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/08/10R-July-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "107a30b91f11cc9dbe313a34b12311b9ad382ed407352b07f68f01933e2ce913"
+    "927a1fd2624918acbbecda4ea693c34acc514ded3614c95e59ddde904aae2541"
    ],
    "note": ""
   },
@@ -89316,13 +90627,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/07/10R-June-2021-Over-25K-Report.csv": "29469acc9bba9e7c9daa9727e57cd61d271f64c0377a6682005ddcdba37443ca"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/07/10R-June-2021-Over-25K-Report.csv": "009aa876621583406002d3faaba7e0dbaecc63e9cc2760760a6c978ded9aef4c"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/07/10R-June-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "29469acc9bba9e7c9daa9727e57cd61d271f64c0377a6682005ddcdba37443ca"
+    "009aa876621583406002d3faaba7e0dbaecc63e9cc2760760a6c978ded9aef4c"
    ],
    "note": ""
   },
@@ -89335,13 +90646,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/04/10R-March-2022-Over-25K-Report.csv": "6e604d0779251ed2395cde9517df580b531a2f56c4cbcbb7d4aebb840fd9d5b3"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/04/10R-March-2022-Over-25K-Report.csv": "1e6b681542a59cea6a5193b39fb48f38cf4e7fcdcf566de01f65ebb3708af025"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/04/10R-March-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "6e604d0779251ed2395cde9517df580b531a2f56c4cbcbb7d4aebb840fd9d5b3"
+    "1e6b681542a59cea6a5193b39fb48f38cf4e7fcdcf566de01f65ebb3708af025"
    ],
    "note": ""
   },
@@ -89354,13 +90665,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/06/10R-May-2021-Over-25K-Report.csv": "4efc0f7b879cc44f2fd6abd22863a3f9bd5f7b2b3b72cc8717440d02c7636646"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/06/10R-May-2021-Over-25K-Report.csv": "919a8b420390d472f2ff293e5a8f68d9e3820760a4e38b5c03c84c58cc26fd58"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/06/10R-May-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "4efc0f7b879cc44f2fd6abd22863a3f9bd5f7b2b3b72cc8717440d02c7636646"
+    "919a8b420390d472f2ff293e5a8f68d9e3820760a4e38b5c03c84c58cc26fd58"
    ],
    "note": ""
   },
@@ -89373,13 +90684,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/06/10R-May-2022-Over-25K-Report.csv": "337cd79f14c3c865abf8929ed32e41fe4a3a9e5d11605b03233a55aa6c8b6ee6"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/06/10R-May-2022-Over-25K-Report.csv": "20debf233132ffe4024ce76bf08f02188b1a75fb05b3a5c9b9c6449a83fc245b"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/06/10R-May-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "337cd79f14c3c865abf8929ed32e41fe4a3a9e5d11605b03233a55aa6c8b6ee6"
+    "20debf233132ffe4024ce76bf08f02188b1a75fb05b3a5c9b9c6449a83fc245b"
    ],
    "note": ""
   },
@@ -89392,13 +90703,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/12/10R-November-2021-Over-25K-Report.csv": "3501a5e630030e434c10eb036337cb51fd418a93d32e3ee0465a60bded20ada1"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/12/10R-November-2021-Over-25K-Report.csv": "2a23f87a8f1b5a9f0c0ffa9ef0e6a411ea8fa2c78c1fd04dbce9c67a60161e69"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/12/10R-November-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "3501a5e630030e434c10eb036337cb51fd418a93d32e3ee0465a60bded20ada1"
+    "2a23f87a8f1b5a9f0c0ffa9ef0e6a411ea8fa2c78c1fd04dbce9c67a60161e69"
    ],
    "note": ""
   },
@@ -89411,13 +90722,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/11/10R-October-2021-Over-25K-Report.csv": "03cc0c171a1472fa4340d4ddb18f036a40ac77dab18377cbf507123cff5c679b"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/11/10R-October-2021-Over-25K-Report.csv": "d5a5eda8ef00121009668f7299163a9a02aa87a607b07cd864f8c28216076ac7"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/11/10R-October-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "03cc0c171a1472fa4340d4ddb18f036a40ac77dab18377cbf507123cff5c679b"
+    "d5a5eda8ef00121009668f7299163a9a02aa87a607b07cd864f8c28216076ac7"
    ],
    "note": ""
   },
@@ -89430,13 +90741,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/10/10R-September-2021-Over-25K-Report.csv": "0bd15965d96220226cbb17d1b6269f992ed9eaf1c377f3b17416c218fe26d1e5"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/10/10R-September-2021-Over-25K-Report.csv": "a4dcac57a5096f5c4c7ddf22b4d78d097d5d31fcaa50e406a9c465caed41bbc3"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/10/10R-September-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "0bd15965d96220226cbb17d1b6269f992ed9eaf1c377f3b17416c218fe26d1e5"
+    "a4dcac57a5096f5c4c7ddf22b4d78d097d5d31fcaa50e406a9c465caed41bbc3"
    ],
    "note": ""
   },
@@ -97827,7 +99138,7 @@
    "rows": 0,
    "rows_in": 17774,
    "files": {
-    "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx": "b330d31919d62fd2bfda0b852545e69ae01e8d2a1d743394b793b13dfdec59a3",
+    "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx": "7878f73cc417416b5a3cbf02547c09adf2d8fdcabddd453ba4f3b842cab13095",
     "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv": "bba60b17a1d68b4ddb248ec6389596a46d1e1f96713f9f5ea7df8fb82f366381"
    },
    "source_urls": [
@@ -97835,7 +99146,7 @@
     "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv"
    ],
    "file_sha256": [
-    "b330d31919d62fd2bfda0b852545e69ae01e8d2a1d743394b793b13dfdec59a3",
+    "7878f73cc417416b5a3cbf02547c09adf2d8fdcabddd453ba4f3b842cab13095",
     "bba60b17a1d68b4ddb248ec6389596a46d1e1f96713f9f5ea7df8fb82f366381"
    ],
    "note": "no numeric metric rows"
@@ -103506,15 +104817,19 @@
    "area": "search",
    "dataset": "integrated-care-boards-april-2026-boundaries-en-bgc",
    "period": "2026",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
+   "status": "ok",
+   "rows": 216,
+   "rows_in": 36,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0": "8ab46a2741f9b1c01572accc172b272d9120e6f79bf1ac4f367539ee1cdd59f8"
+   },
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0"
+   "file_sha256": [
+    "8ab46a2741f9b1c01572accc172b272d9120e6f79bf1ac4f367539ee1cdd59f8"
+   ],
+   "note": ""
   },
   "fad-open|search|integrated-care-boards-april-2026-boundaries-en-bsc|2026": {
    "source": "fad-open",
@@ -103787,15 +105102,19 @@
    "area": "search",
    "dataset": "lsoa-2011-to-clinical-commissioning-group-to-lad-april-2019-lookup-in-en",
    "period": "2019-04",
-   "status": "failed",
+   "status": "empty",
    "rows": 0,
    "rows_in": 0,
-   "files": {},
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/953f5ad37f7a49bea5719c4413749c72/csv?layers=0": "42f578f10cfd67121f9baa20219d930ecf95b374db8bf91d5070a683291fd5fc"
+   },
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/953f5ad37f7a49bea5719c4413749c72/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/953f5ad37f7a49bea5719c4413749c72/csv?layers=0"
+   "file_sha256": [
+    "42f578f10cfd67121f9baa20219d930ecf95b374db8bf91d5070a683291fd5fc"
+   ],
+   "note": "csv: no numeric metric columns"
   },
   "fad-open|search|lsoa-2011-to-clinical-commissioning-group-to-lad-april-2021-lookup-in-en|2021-04": {
    "source": "fad-open",
@@ -103879,8 +105198,8 @@
    "dataset": "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
    "period": "2022-07",
    "status": "ok",
-   "rows": 65686,
-   "rows_in": 65686,
+   "rows": 32843,
+   "rows_in": 32843,
    "files": {
     "https://geoportal.statistics.gov.uk/api/download/v1/items/423c8069710c4d488d5ff99475688101/csv?layers=0": "491582d12aec1be0101708247b164c2e885b8a015e15fd47060255679ff41fbd"
    },
@@ -104025,6 +105344,25 @@
    ],
    "note": ""
   },
+  "fad-open|search|lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en|2026-04": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
+   "period": "2026-04",
+   "status": "ok",
+   "rows": 33754,
+   "rows_in": 33754,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/2088c47331d3416e8048a6bf43bf0df9/csv?layers=0": "d1ba6826b0f79b87ae4ab4959edb9c0ef7dae86890c59a117ad817d76c9520a0"
+   },
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/2088c47331d3416e8048a6bf43bf0df9/csv?layers=0"
+   ],
+   "file_sha256": [
+    "d1ba6826b0f79b87ae4ab4959edb9c0ef7dae86890c59a117ad817d76c9520a0"
+   ],
+   "note": ""
+  },
   "fad-open|search|lsoa-2021-to-sicbl-to-icb-to-lad-april-2023-lookup-in-en|2023-04": {
    "source": "fad-open",
    "area": "search",
@@ -104063,6 +105401,21 @@
    ],
    "note": ""
   },
+  "fad-open|search|national-statistics-uprn-lookup-april-2023|2023-04": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "national-statistics-uprn-lookup-april-2023",
+   "period": "2023-04",
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/784ebefe22db442f8e434252147560d4/csv?layers=0"
+   ],
+   "file_sha256": [],
+   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/784ebefe22db442f8e434252147560d4/csv?layers=0"
+  },
   "fad-open|search|national-statistics-uprn-lookup-december-2025-epoch-123|2025-12": {
    "source": "fad-open",
    "area": "search",
@@ -104092,21 +105445,6 @@
    ],
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/7d7e47f9e5ce4f58861c960edc98f529/csv?layers=0"
-  },
-  "fad-open|search|national-statistics-uprn-lookup-july-2023|2023-07": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "national-statistics-uprn-lookup-july-2023",
-   "period": "2023-07",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/c81e10b5ba4e41938e018c418fd12ef9/csv?layers=0"
-   ],
-   "file_sha256": [],
-   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/c81e10b5ba4e41938e018c418fd12ef9/csv?layers=0"
   },
   "fad-open|search|national-statistics-uprn-lookup-may-2025-epoch-118|2025-05": {
    "source": "fad-open",
@@ -104470,30 +105808,38 @@
    "area": "search",
    "dataset": "sustainability-and-transformation-partnerships-april-2018-boundaries-en-bfe",
    "period": "2018-04",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
+   "status": "ok",
+   "rows": 252,
+   "rows_in": 42,
+   "files": {
+    "https://hub.arcgis.com/api/download/v1/items/39da2928c1b7447a90a43b2363adff8d/csv?layers=0": "114035fd217a597afe1e903ee990a963290937fdc04dd328b1dd4f98ff034b10"
+   },
    "source_urls": [
     "https://hub.arcgis.com/api/download/v1/items/39da2928c1b7447a90a43b2363adff8d/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://hub.arcgis.com/api/download/v1/items/39da2928c1b7447a90a43b2363adff8d/csv?layers=0"
+   "file_sha256": [
+    "114035fd217a597afe1e903ee990a963290937fdc04dd328b1dd4f98ff034b10"
+   ],
+   "note": ""
   },
   "fad-open|search|sustainability-and-transformation-partnerships-april-2021-boundaries-en-bfc|2021-04": {
    "source": "fad-open",
    "area": "search",
    "dataset": "sustainability-and-transformation-partnerships-april-2021-boundaries-en-bfc",
    "period": "2021-04",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
+   "status": "ok",
+   "rows": 252,
+   "rows_in": 42,
+   "files": {
+    "https://hub.arcgis.com/api/download/v1/items/d7c1bdb82ac2462a8bb7d922c59955fd/csv?layers=0": "167e50a94643ae2176195bd3aca85c849bfc8de8a01ad8016a4a5afd05a516b4"
+   },
    "source_urls": [
     "https://hub.arcgis.com/api/download/v1/items/d7c1bdb82ac2462a8bb7d922c59955fd/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://hub.arcgis.com/api/download/v1/items/d7c1bdb82ac2462a8bb7d922c59955fd/csv?layers=0"
+   "file_sha256": [
+    "167e50a94643ae2176195bd3aca85c849bfc8de8a01ad8016a4a5afd05a516b4"
+   ],
+   "note": ""
   },
   "fad-open|search|sustainability-and-transformation-partnerships-april-2021-boundaries-en-bfe|2021-04": {
    "source": "fad-open",
@@ -104519,15 +105865,19 @@
    "area": "search",
    "dataset": "sustainability-and-transformation-partnerships-april-2021-boundaries-en-bgc",
    "period": "2021-04",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
+   "status": "ok",
+   "rows": 252,
+   "rows_in": 42,
+   "files": {
+    "https://hub.arcgis.com/api/download/v1/items/ee0258bcb88d476f803917fce012f8d1/csv?layers=0": "72870a601333a0ddca5807ac94a2890149eb97c652cdbf696780684cafd8c6fd"
+   },
    "source_urls": [
     "https://hub.arcgis.com/api/download/v1/items/ee0258bcb88d476f803917fce012f8d1/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://hub.arcgis.com/api/download/v1/items/ee0258bcb88d476f803917fce012f8d1/csv?layers=0"
+   "file_sha256": [
+    "72870a601333a0ddca5807ac94a2890149eb97c652cdbf696780684cafd8c6fd"
+   ],
+   "note": ""
   },
   "fad-open|search|sustainability-and-transformation-partnerships-april-2021-boundaries-en-buc-v2|2021-04": {
    "source": "fad-open",
@@ -104564,25 +105914,6 @@
    ],
    "file_sha256": [
     "744cdfbaf7e4a3e65cb3ff0604c9c676e89ee88a87be2ed06ca1674979f5064b"
-   ],
-   "note": ""
-  },
-  "fad-open|search|unitary-authority-to-local-health-board-august-2016-lookup-in-wa|2016-08": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "unitary-authority-to-local-health-board-august-2016-lookup-in-wa",
-   "period": "2016-08",
-   "status": "ok",
-   "rows": 12,
-   "rows_in": 12,
-   "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/516eca27e5f644a5bd24e64090058003/csv?layers=0": "3c4ff3a4e541e22b02447005f63d0534ad0c01a263fb5d77e90198ff215eed22"
-   },
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/516eca27e5f644a5bd24e64090058003/csv?layers=0"
-   ],
-   "file_sha256": [
-    "3c4ff3a4e541e22b02447005f63d0534ad0c01a263fb5d77e90198ff215eed22"
    ],
    "note": ""
   },
@@ -104640,6 +105971,25 @@
    ],
    "file_sha256": [
     "0582ef4755085953d49ca5fcbad6acb10873465b5c2961e2bcc6306077326ddb"
+   ],
+   "note": ""
+  },
+  "fad-open|search|unitary-authority-to-local-health-board-december-2025-lookup-in-wa|2025-12": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "unitary-authority-to-local-health-board-december-2025-lookup-in-wa",
+   "period": "2025-12",
+   "status": "ok",
+   "rows": 6,
+   "rows_in": 6,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/a2dec282bc174045a25ba05a29252d7c/csv?layers=0": "87b11bfc8da79643fc55a8542051c37ea7c0fd06f14a40165fb02dd101780d57"
+   },
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/a2dec282bc174045a25ba05a29252d7c/csv?layers=0"
+   ],
+   "file_sha256": [
+    "87b11bfc8da79643fc55a8542051c37ea7c0fd06f14a40165fb02dd101780d57"
    ],
    "note": ""
   },
