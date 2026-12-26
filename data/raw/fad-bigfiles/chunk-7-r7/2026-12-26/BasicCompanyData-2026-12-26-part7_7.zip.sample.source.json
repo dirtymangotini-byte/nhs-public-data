@@ -1,0 +1,13 @@
+{
+  "source": "fad-bigfiles",
+  "area": "en-output-html",
+  "period": "2026-12-26",
+  "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part7_7.zip",
+  "fetched_at": "2026-12-26T18:31:24Z",
+  "sha256": "31e4790420f86f8fc4d61c7ac88552095a9dfc75fc1be09609aa9a796291b901",
+  "bytes": 51403062,
+  "published_sha256": "758151a2d67618bb98ea4679140f065c66240ec97d7d6b37d465704cfb3d1635",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 51403062 bytes and stays in the run cache"
+}
