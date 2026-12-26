@@ -14,7 +14,7 @@ concurrency:
 jobs:
   repair:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 30
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
@@ -36,7 +36,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install "pyarrow==27.0.0" -r requirements.txt
+        run: pip install -r requirements.txt
 
       - name: Fix patch header and apply code fix
         run: |
@@ -60,106 +60,49 @@ jobs:
       - name: Run focused tests
         run: python -m pytest -q tests/test_storage.py tests/test_month.py
 
-      - name: Download stored raw source file
-        run: |
-          mkdir -p work
-          curl -L --fail --retry 3 \
-            -o work/BasicCompanyDataAsOneFile-2026-12-25.zip \
-            "https://github.com/dirtymangotini-byte/nhs-public-data/releases/download/bigfiles-51836458774/raw-20f7624aa7fee99002a4f3f9-part-000"
-          test "$(sha256sum work/BasicCompanyDataAsOneFile-2026-12-25.zip | cut -d' ' -f1)" = "20f7624aa7fee99002a4f3f95db4c1200cb496dcb26c462bd215d8143159bdc2"
-
-      - name: Rebuild chunk 0 tidy parts
+      - name: Load chunk 0 metadata from original artifact
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PY'
-          import json, os
+          import json, os, zipfile, requests
           from pathlib import Path
-          from nhs_public_data.http import FileCache
-          queue = json.loads(Path("data/bigfiles_queue.json").read_text(encoding="utf-8"))
-          files = queue["files"] if isinstance(queue, dict) else queue
-          item = next(x for x in files if x.get("file_name") == "BasicCompanyDataAsOneFile-2026-12-25.zip")
+          repo = "dirtymangotini-byte/nhs-public-data"
+          token = os.environ["GITHUB_TOKEN"]
+          headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "User-Agent": "nhs-public-data-repair"}
+          artifact_id = 17869086229
+          resp = requests.get(f"https://api.github.com/repos/{repo}/actions/artifacts/{artifact_id}/zip", headers=headers, timeout=120)
+          resp.raise_for_status()
           Path("work").mkdir(exist_ok=True)
-          Path("work/onefile.json").write_text(json.dumps({"version": 1, "files": [item]}, indent=1), encoding="utf-8")
-          url = item["url"]
-          cache = FileCache(Path("work/cache"))
-          target = cache.path_for("fad-bigfiles", url)
-          target.parent.mkdir(parents=True, exist_ok=True)
-          src = Path("work/BasicCompanyDataAsOneFile-2026-12-25.zip")
-          if target.exists():
-              target.unlink()
-          os.link(src, target)
-          meta = {
-              "url": url,
-              "sha256": "20f7624aa7fee99002a4f3f95db4c1200cb496dcb26c462bd215d8143159bdc2",
-              "bytes": 492709241,
-              "fetched_at": "2026-12-25T19:30:33Z",
-              "checked_at": "2026-12-25T19:30:33Z",
-              "source": "fad-bigfiles",
-          }
-          target.with_name(target.name + ".meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
-          PY
-          mv data/bigfiles_bundle.json work/bigfiles_bundle.json
-          trap 'mv work/bigfiles_bundle.json data/bigfiles_bundle.json' EXIT
-          python -m nhs_public_data bigfiles --out-dir work/out --cache-dir work/cache --queue work/onefile.json --chunk-index 0 --chunk-total 1 --max-file-mb 0
-
-      - name: Build and verify tidy archive
-        run: |
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          from nhs_public_data.storage_archive import write_tidy_tar_local
-          chunk = json.loads(Path("work/out/chunk.json").read_text(encoding="utf-8"))
-          entries = []
-          for item in chunk["dataset_files"]:
-              path = str(item["path"])
-              if not path.startswith("data/"):
-                  path = "data/" + path.lstrip("/")
-              entries.append({**item, "path": path})
+          zip_path = Path("work/chunk0.zip")
+          zip_path.write_bytes(resp.content)
+          with zipfile.ZipFile(zip_path) as archive:
+              chunk = json.loads(archive.read("chunk.json"))
+          entries = chunk["dataset_files"]
           assert len(entries) == 101, len(entries)
-          target = Path("work/tidy-fad-bigfiles--en-output-html-000-chunk-0.tar")
-          sha, size = write_tidy_tar_local(entries, Path("work/out"), target)
-          print("archive", sha, size)
-          assert sha == "4145e2fc06ec93c794f68b3e513658808679785cc782e76f54e02504b857769c", sha
-          assert size == 72273920, size
+          assert all(str(x["path"]).startswith("data/") for x in entries)
+          assert sum(int(x["rows"]) for x in entries) == 50325510
+          assert sum(int(x["bytes"]) for x in entries) == 72188114
           Path("work/chunk0.json").write_text(json.dumps({"dataset_files": entries}, indent=1), encoding="utf-8")
+          print("artifact chunk 0 entries", len(entries))
           PY
 
-      - name: Upload corrected archive to bigfiles release
+      - name: Verify corrected archive in release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PY'
           import os, requests
-          from pathlib import Path
           repo = "dirtymangotini-byte/nhs-public-data"
-          release_id = 497654026
           name = "tidy-fad-bigfiles--en-output-html-000-chunk-0.tar"
-          path = Path("work") / name
           token = os.environ["GITHUB_TOKEN"]
-          headers = {
-              "Authorization": f"Bearer {token}",
-              "Accept": "application/vnd.github+json",
-              "User-Agent": "nhs-public-data-repair",
-          }
-          base = f"https://api.github.com/repos/{repo}"
-          resp = requests.get(f"{base}/releases/{release_id}/assets?per_page=100", headers=headers, timeout=60)
+          headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "User-Agent": "nhs-public-data-repair"}
+          resp = requests.get(f"https://api.github.com/repos/{repo}/releases/tags/bigfiles-51836458774", headers=headers, timeout=60)
           resp.raise_for_status()
-          existing = next((a for a in resp.json() if a.get("name") == name), None)
-          if existing:
-              expected = "sha256:4145e2fc06ec93c794f68b3e513658808679785cc782e76f54e02504b857769c"
-              if existing.get("size") != path.stat().st_size or existing.get("digest") not in (expected, None):
-                  raise SystemExit(f"existing asset {name} does not match: {existing}")
-              print("asset already present", existing["browser_download_url"])
-          else:
-              release = requests.get(f"{base}/releases/{release_id}", headers=headers, timeout=60)
-              release.raise_for_status()
-              upload_url = release.json()["upload_url"].split("{")[0]
-              with path.open("rb") as fh:
-                  up = requests.post(upload_url, params={"name": name}, headers={**headers, "Content-Type": "application/x-tar"}, data=fh, timeout=600)
-              if up.status_code != 201:
-                  raise SystemExit(f"upload failed HTTP {up.status_code}: {up.text[:500]}")
-              asset = up.json()
-              print("uploaded", asset.get("browser_download_url"), asset.get("size"), asset.get("digest"))
-              assert asset.get("size") == path.stat().st_size
+          asset = next(a for a in resp.json()["assets"] if a.get("name") == name)
+          assert asset["size"] == 72273920, asset
+          assert asset["digest"] == "sha256:4145e2fc06ec93c794f68b3e513658808679785cc782e76f54e02504b857769c", asset
+          print("verified release asset", name, asset["size"], asset["digest"])
           PY
 
       - name: Repair storage index
@@ -250,7 +193,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add nhs_public_data tests data/bigfiles_storage.json
-          git rm --ignore-unmatch .repair.patch
+          git rm -f .repair.patch
           git status --short
           if git diff --cached --quiet; then
             echo "nothing to commit"
