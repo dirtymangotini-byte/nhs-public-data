@@ -57,6 +57,7 @@ def build_parser() -> argparse.ArgumentParser:
     store_chunk.add_argument("--cache-dir", default=".cache/bigdownloads")
     store_chunk.add_argument("--release-tag", required=True)
     store_chunk.add_argument("--storage-index", default=None)
+    store_chunk.add_argument("--chunk-index", type=int, default=None)
 
     build_month = subparsers.add_parser(
         "build-month",

@@ -251,6 +251,9 @@ def _make_month_inputs(tmp_path: Path):
     part_two = raw_payload[9:]
     (server_root / "source" / "raw-test-part-000").write_bytes(part_one)
     (server_root / "source" / "raw-test-part-001").write_bytes(part_two)
+    source_release = fake.create_release({"tag_name": "bigfiles-test"})
+    for name in (tidy_archive.name, "raw-test-part-000", "raw-test-part-001"):
+        fake.store_asset(source_release, name, (server_root / "source" / name).read_bytes())
     raw_path = "data/raw/fad-bigfiles/full/2026/file.csv"
 
     index = storage.default_storage_index("owner/repo")
@@ -647,6 +650,33 @@ def test_month_snapshot_rejects_too_large_small_file(tmp_path):
                 log=_noop,
                 archive_max_bytes=11500,
             )
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def test_month_snapshot_preflight_rejects_mismatched_source_asset(tmp_path):
+    fixture = _make_month_inputs(tmp_path)
+    server = fixture["server"]
+    try:
+        source_release = fixture["fake"].releases["bigfiles-test"]
+        asset = next(
+            item
+            for item in fixture["fake"].assets.values()
+            if item["release_id"] == source_release["id"]
+            and item["name"] == fixture["tidy_archive_name"]
+        )
+        asset["size"] += 1
+        with pytest.raises(storage.StorageError, match="source release assets do not match"):
+            build_month_snapshot(
+                fixture["out_dir"],
+                "2026-12",
+                repository="owner/repo",
+                token="test-token",
+                api_url=fixture["base"],
+                log=_noop,
+            )
+        assert "month-2026-12" not in fixture["fake"].releases
     finally:
         server.shutdown()
         server.server_close()

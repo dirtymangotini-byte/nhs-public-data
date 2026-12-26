@@ -60,6 +60,7 @@ def store_chunk_outputs(
     *,
     repository: str | None = None,
     token: str | None = None,
+    chunk_index: int | None = None,
     log: Callable[[str], None] = print,
 ) -> dict[str, Any]:
     """Upload one big-file chunk's tidy parts and raw originals to Releases.
@@ -90,6 +91,12 @@ def store_chunk_outputs(
             and local_path_for(out_dir, str(entry["path"])).exists()
         ]
         specs = tidy_archive_specs(candidates)
+        if chunk_index is not None:
+            if chunk_index < 0:
+                raise ValueError("chunk_index must be zero or greater")
+            for spec in specs:
+                archive_path = Path(str(spec["name"]))
+                spec["name"] = f"{archive_path.stem}-chunk-{chunk_index}{archive_path.suffix}"
         log(f"Tidy files to store: {len(candidates)} in {len(specs)} archive(s)")
         for spec in specs:
             if release is None:

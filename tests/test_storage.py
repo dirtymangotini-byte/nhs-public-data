@@ -37,6 +37,60 @@ def test_tidy_archive_specs_split_by_area_and_size():
     assert specs[1]["rows"] == 1
 
 
+def test_store_chunk_outputs_uses_unique_archive_names(tmp_path, monkeypatch):
+    out_dir = tmp_path / "big-out"
+    part = out_dir / "tidy" / "source=fad-bigfiles" / "area=a" / "part-000.parquet"
+    part.parent.mkdir(parents=True)
+    part.write_bytes(b"chunk-payload")
+    chunk = {
+        "dataset_files": [
+            {
+                "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                "source": "fad-bigfiles",
+                "area": "a",
+                "rows": 1,
+                "bytes": part.stat().st_size,
+                "sha256": sha256_file(part),
+            }
+        ],
+        "raw_files": [],
+        "source_report": {"files": []},
+    }
+    (out_dir / "chunk.json").write_text(json.dumps(chunk), encoding="utf-8")
+    uploaded = []
+
+    class FakeClient:
+        def __init__(self, *_args, **_kwargs):
+            pass
+
+        def ensure_release(self, tag):
+            return {"id": 1, "tag_name": tag}
+
+        def upload_asset(self, _release, path, *, name, sha256=None, content_type=None):
+            uploaded.append((name, Path(path).read_bytes(), sha256, content_type))
+            return {"browser_download_url": f"https://example.test/{name}"}
+
+        def close(self):
+            pass
+
+    monkeypatch.setattr("nhs_public_data.storage_chunk.GitHubReleaseClient", FakeClient)
+    storage.store_chunk_outputs(
+        out_dir,
+        tmp_path / "cache",
+        "bigfiles-test",
+        repository="owner/repo",
+        token="test-token",
+        chunk_index=3,
+        log=lambda _message: None,
+    )
+    assert len(uploaded) == 1
+    assert uploaded[0][0] == "tidy-fad-bigfiles--a-000-chunk-3.tar"
+    rewritten = json.loads((out_dir / "chunk.json").read_text(encoding="utf-8"))
+    assert rewritten["dataset_files"][0]["storage"]["asset"] == uploaded[0][0]
+    partial = json.loads((out_dir / "storage_chunk.json").read_text(encoding="utf-8"))
+    assert partial["assets"][0]["name"] == uploaded[0][0]
+
+
 def test_write_and_read_tidy_tar_local(tmp_path):
     out_dir = tmp_path / "data"
     part = out_dir / "tidy" / "source=fad-bigfiles" / "area=a" / "part-000.parquet"
