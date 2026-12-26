@@ -496,6 +496,57 @@ def _discover_month_tags(
     return tags
 
 
+def _preflight_big_sources(
+    client: GitHubReleaseClient,
+    big_descriptors: list[dict[str, Any]],
+    *,
+    log: Callable[[str], None],
+) -> None:
+    """Check source release asset metadata before changing the month release."""
+    if not big_descriptors:
+        return
+    assets_by_tag: dict[str, dict[str, dict[str, Any]]] = {}
+    for tag in sorted({str(item.get("source_release_tag") or "") for item in big_descriptors}):
+        if not tag:
+            raise StorageError("big asset descriptor has no source release tag")
+        release = client.find_release(tag)
+        if release is None:
+            raise StorageError(f"source release {tag} was not found")
+        assets_by_tag[tag] = {
+            str(asset.get("name") or ""): asset
+            for asset in client.list_assets(int(release["id"]))
+            if isinstance(asset, dict)
+        }
+    problems: list[str] = []
+    for descriptor in big_descriptors:
+        name = str(descriptor.get("name") or "")
+        tag = str(descriptor.get("source_release_tag") or "")
+        asset = assets_by_tag.get(tag, {}).get(name)
+        if asset is None:
+            problems.append(f"{tag}/{name} is missing")
+            continue
+        expected_bytes = int(descriptor.get("bytes") or 0)
+        actual_bytes = int(asset.get("size") or -1)
+        if expected_bytes and actual_bytes != expected_bytes:
+            problems.append(
+                f"{tag}/{name} size {actual_bytes} != {expected_bytes} from {STORAGE_INDEX_NAME}"
+            )
+        expected_sha = str(descriptor.get("sha256") or "")
+        digest = str(asset.get("digest") or "")
+        if expected_sha and digest and digest != f"sha256:{expected_sha}":
+            problems.append(
+                f"{tag}/{name} sha256 {digest} != sha256:{expected_sha} from {STORAGE_INDEX_NAME}"
+            )
+    if problems:
+        extra = f" (+{len(problems) - 8} more)" if len(problems) > 8 else ""
+        raise StorageError(
+            "source release assets do not match storage index before month update: "
+            + "; ".join(problems[:8])
+            + extra
+        )
+    log(f"Verified {len(big_descriptors)} big asset source(s) against {STORAGE_INDEX_NAME}")
+
+
 def build_month_snapshot(
     out_dir: Path | str,
     month: str | None = None,
@@ -596,6 +647,7 @@ def build_month_snapshot(
                         "bytes": int(asset.get("size") or 0),
                     }
                 )
+            _preflight_big_sources(active_client, big_descriptors, log=log)
             metadata_placeholders = [
                 {"name": name, "kind": kind, "sha256": "", "bytes": 0}
                 for name, kind, _ in metadata_inputs

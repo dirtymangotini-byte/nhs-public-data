@@ -75,6 +75,7 @@ def run_command(args: argparse.Namespace) -> int:
             Path(args.storage_index) if args.storage_index else None,
             repository=args.repository,
             token=args.token,
+            chunk_index=args.chunk_index,
         )
         return 0
     if args.command == "build-month":
