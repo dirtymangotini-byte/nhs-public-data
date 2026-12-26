@@ -97,6 +97,8 @@ jobs:
           }
           target.with_name(target.name + ".meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
           PY
+          mv data/bigfiles_bundle.json work/bigfiles_bundle.json
+          trap 'mv work/bigfiles_bundle.json data/bigfiles_bundle.json' EXIT
           python -m nhs_public_data bigfiles --out-dir work/out --cache-dir work/cache --queue work/onefile.json --chunk-index 0 --chunk-total 1 --max-file-mb 0
 
       - name: Build and verify tidy archive
