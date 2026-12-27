@@ -1,12 +1,12 @@
 # NHS public data run report
 
-- Run started: 2026-12-26T11:49:36Z
-- Run finished: 2026-12-26T13:34:19Z
-- Duration: 6283.2 seconds
+- Run started: 2026-12-27T11:52:36Z
+- Run finished: 2026-12-27T14:11:55Z
+- Duration: 8358.9 seconds
 - Mode: collection
-- Rows in tidy dataset: 5,361,338,261
-- Raw files recorded: 5,605 (2,529 full, 1,946 samples, 1,130 metadata only)
-- Raw committed bytes: 275,441,847
+- Rows in tidy dataset: 5,361,337,098
+- Raw files recorded: 5,603 (2,528 full, 1,947 samples, 1,128 metadata only)
+- Raw committed bytes: 275,468,225
 
 ## Sources
 
@@ -22,7 +22,7 @@
 | nhs-oversight-framework | ok | 34 | 36 | 178,804 | 14 older file(s) repeated a quarter already covered by a newer CSV vintage |
 | nof-inputs | ok | 30 | 32 | 9,411,329 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.; data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped. |
 | fad-england | ok | 229 | 3,028 | 525,731,445 |  |
-| fad-open | ok | 2222 | 2,329 | 150,916,834 |  |
+| fad-open | ok | 2221 | 2,329 | 150,915,671 |  |
 | fad-bigfiles | ok |  | 180 | 4,436,082,946 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
@@ -111,7 +111,7 @@
 - Access method: playwright-chromium
 - Licence: Open Government Licence v3.0 (OGL)
 - Update rhythm: varies by series (monthly, quarterly and annual)
-- Browser requests: 195
+- Browser requests: 152
 - Series: 19 with rows, 1 empty, 0 failed; blocked files: 0
 - No row cap; file-size guard: 1024.0 MB
 
@@ -127,40 +127,40 @@
 
 | Series | Work area | Latest edition | Period | Status | Rows | Files | Notes |
 | --- | --- | --- | --- | --- | ---: | ---: | --- |
-| `hospital-admitted-patient-care-activity` | hospital-activity | Hospital Admitted Patient Care Activity, 2025-26 | 2025-26 | ok | 3,013,903 | 14 | selected first edition link outside Upcoming publications |
-| `hospital-outpatient-activity` | hospital-activity | Hospital Outpatient Activity 2025-26 | 2025-26 | ok | 237,608 | 15 | selected first edition link outside Upcoming publications |
-| `hospital-accident--emergency-activity` | hospital-activity | Hospital Accident & Emergency Activity, 2025-26 | 2025-26 | ok | 1,138,702 | 9 | selected first edition link outside Upcoming publications |
-| `nhse-ae-attendances-and-emergency-admissions` | hospital-activity | A&E attendances and emergency admissions for February 2026 | 2026-02 | empty | 0 | 0 | selected first edition link outside Upcoming publications; NHS England publishes this monthly series at https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ ; it is collected by the nhs-england source as area ae-waiting-times-and-activity. The NHS Digital edition page has no CSV/XLSX/XLS/ODS/ZIP data files. |
-| `mental-health-services-monthly-statistics` | mental-health | Mental Health Services Monthly Statistics, Performance October 2026 | 2026-10 | ok | 2,037,539 | 11 | selected first edition link outside Upcoming publications |
-| `nhs-talking-therapies-monthly-statistics-including-employment-advisors` | mental-health | NHS Talking Therapies Monthly Statistics Including Employment Advisors, Performance October 2026 | 2026-10 | ok | 210,299 | 5 | selected first edition link outside Upcoming publications |
-| `out-of-area-placements-in-mental-health-services` | mental-health | Out of Area Placements in Mental Health Services, March 2024 | 2024-03 | ok | 133,825 | 2 | selected first edition link outside Upcoming publications |
-| `general-and-personal-medical-services` | community-primary-care | General Practice Workforce, 30 November 2026 | 2026-11-30 | ok | 2,693,221 | 3 | selected first edition link outside Upcoming publications |
-| `appointments-in-general-practice` | community-primary-care | Appointments in General Practice, October 2026 | 2026-10 | ok | 18,878,100 | 11 | selected first edition link outside Upcoming publications |
-| `nhs-dental-statistics` | community-primary-care | NHS Dental Statistics for England, 2022-23, Annual Report | 2022-23 | ok | 32,332,907 | 15 | selected first edition link outside Upcoming publications |
-| `general-ophthalmic-services-activity-statistics` | community-primary-care | General Ophthalmic Services Activity Statistics England, year ending 31 March 2020 | 2020-03-31 | ok | 696 | 1 | selected first edition link outside Upcoming publications |
-| `community-services-statistics-for-children-young-people-and-adults` | community-primary-care | Community Services Statistics, September 2026 | 2026-09 | ok | 2,758,529 | 5 | selected first edition link outside Upcoming publications |
-| `prescribing-costs-in-hospitals-and-the-community` | prescribing-medicines | Prescribing Costs in Hospitals and the Community 2019-2020 | 2019-20 | ok | 141 | 1 | selected first edition link outside Upcoming publications |
-| `prescriptions-dispensed-in-the-community` | prescribing-medicines | Prescriptions Dispensed in the Community - Statistics for England, 2007-2017 | 2007-2017 | ok | 2,588 | 1 | selected first edition link outside Upcoming publications |
-| `practice-level-prescribing-data` | prescribing-medicines | Practice Level Prescribing December 2019 | 2019-12 | ok | 74,848,102 | 4 | selected first edition link outside Upcoming publications |
-| `nhs-workforce-statistics` | workforce-earnings | NHS Workforce Statistics - September 2026 | 2026-09 | ok | 6,582,476 | 10 | selected first edition link outside Upcoming publications |
-| `nhs-staff-earnings-estimates` | workforce-earnings | NHS Staff Earnings Estimates, September 2026 | 2026-09 | ok | 777,654 | 8 | selected first edition link outside Upcoming publications |
-| `adult-social-care-activity-and-finance-report` | adult-social-care | Adult Social Care Activity and Finance Report, England, 2023-24 | 2023-24 | ok | 9,852,970 | 5 | selected first edition link outside Upcoming publications |
-| `quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data` | quality-outcomes | Quality and Outcomes Framework, 2025-26 | 2025-26 | ok | 7,302,138 | 14 | selected first edition link outside Upcoming publications |
-| `nhs-outcomes-framework` | quality-outcomes | NHS Outcomes Framework Indicators, February 2025 release | 2025-02 | ok | 4,249,370 | 3 | selected first edition link outside Upcoming publications |
+| `hospital-admitted-patient-care-activity` | hospital-activity | Hospital Admitted Patient Care Activity, 2025-26 | 2025-26 | ok | 3,013,903 | 14 | selected from Latest statistics |
+| `hospital-outpatient-activity` | hospital-activity | Hospital Outpatient Activity 2025-26 | 2025-26 | ok | 237,608 | 15 | selected from Latest statistics |
+| `hospital-accident--emergency-activity` | hospital-activity | Hospital Accident & Emergency Activity, 2025-26 | 2025-26 | ok | 1,138,702 | 9 | selected from Latest statistics |
+| `nhse-ae-attendances-and-emergency-admissions` | hospital-activity | A&E attendances and emergency admissions for February 2026 | 2026-02 | empty | 0 | 0 | no Latest statistics section; selected first Past publications edition; NHS England publishes this monthly series at https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ ; it is collected by the nhs-england source as area ae-waiting-times-and-activity. The NHS Digital edition page has no CSV/XLSX/XLS/ODS/ZIP data files. |
+| `mental-health-services-monthly-statistics` | mental-health | Mental Health Services Monthly Statistics, Performance October 2026 | 2026-10 | ok | 2,037,539 | 11 | selected from Latest statistics |
+| `nhs-talking-therapies-monthly-statistics-including-employment-advisors` | mental-health | NHS Talking Therapies Monthly Statistics Including Employment Advisors, Performance October 2026 | 2026-10 | ok | 210,299 | 5 | selected from Latest statistics |
+| `out-of-area-placements-in-mental-health-services` | mental-health | Out of Area Placements in Mental Health Services, March 2024 | 2024-03 | ok | 133,825 | 2 | selected from Latest statistics |
+| `general-and-personal-medical-services` | community-primary-care | General Practice Workforce, 30 November 2026 | 2026-11-30 | ok | 2,693,221 | 3 | selected from Latest statistics |
+| `appointments-in-general-practice` | community-primary-care | Appointments in General Practice, October 2026 | 2026-10 | ok | 18,878,100 | 11 | selected from Latest statistics |
+| `nhs-dental-statistics` | community-primary-care | NHS Dental Statistics for England, 2022-23, Annual Report | 2022-23 | ok | 32,332,907 | 15 | selected from Latest statistics |
+| `general-ophthalmic-services-activity-statistics` | community-primary-care | General Ophthalmic Services Activity Statistics England, year ending 31 March 2020 | 2020-03-31 | ok | 696 | 1 | selected from Latest statistics |
+| `community-services-statistics-for-children-young-people-and-adults` | community-primary-care | Community Services Statistics, September 2026 | 2026-09 | ok | 2,758,529 | 5 | selected from Latest statistics |
+| `prescribing-costs-in-hospitals-and-the-community` | prescribing-medicines | Prescribing Costs in Hospitals and the Community 2019-2020 | 2019-20 | ok | 141 | 1 | selected from Latest statistics |
+| `prescriptions-dispensed-in-the-community` | prescribing-medicines | Prescriptions Dispensed in the Community - Statistics for England, 2007-2017 | 2007-2017 | ok | 2,588 | 1 | selected from Latest statistics |
+| `practice-level-prescribing-data` | prescribing-medicines | Practice Level Prescribing December 2019 | 2019-12 | ok | 74,848,102 | 4 | selected from Latest statistics |
+| `nhs-workforce-statistics` | workforce-earnings | NHS Workforce Statistics - September 2026 | 2026-09 | ok | 6,582,476 | 10 | selected from Latest statistics |
+| `nhs-staff-earnings-estimates` | workforce-earnings | NHS Staff Earnings Estimates, September 2026 | 2026-09 | ok | 777,654 | 8 | selected from Latest statistics |
+| `adult-social-care-activity-and-finance-report` | adult-social-care | Adult Social Care Activity and Finance Report, England, 2023-24 | 2023-24 | ok | 9,852,970 | 5 | no Latest statistics section; selected first Past publications edition |
+| `quality-and-outcomes-framework-achievement-prevalence-and-exceptions-data` | quality-outcomes | Quality and Outcomes Framework, 2025-26 | 2025-26 | ok | 7,302,138 | 14 | selected from Latest statistics |
+| `nhs-outcomes-framework` | quality-outcomes | NHS Outcomes Framework Indicators, February 2025 release | 2025-02 | ok | 4,249,370 | 3 | selected from Latest statistics |
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 1,725
-- Failed files: 149
+- Empty or skipped datasets: 1,727
+- Failed files: 151
 - Blocked files: 0
 - Files with no numeric values: 7
 - Files over the size guard: 0
 - Files without a published period: 276
-- Reported gaps (cells left out, not zero): 279,763,896
+- Reported gaps (cells left out, not zero): 291,433,064
 
 | Gap reason | Count |
 | --- | ---: |
-| no period for row | 129,181,239 |
+| no period for row | 140,850,407 |
 | blank cell | 84,875,041 |
 | not a number | 26,517,125 |
 | marker '*' in the source | 16,290,821 |
@@ -189,7 +189,7 @@
 
 ## Changes since the previous run
 
-- New datasets: 4935
+- New datasets: 4921
 - Datasets that disappeared: 0
 - Superseded datasets (same source and area, same or later period): 0
 - Files with a new checksum: 0
@@ -207,25 +207,26 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 5,361,338,261
+- Tidy rows: 5,361,337,098
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,240
+- Covered England health entries: 2,239
   - Collected now: 3
-  - Already held: 2,237
+  - Already held: 2,236
 - Still open: 0
 - No data found: 876
-- Too big: 0
+- Too big: 1
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
+- data files queued for the scheduled big-file workflow; see gap_files: 1
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -260,8 +261,16 @@ Out-of-scope reasons:
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-population-weighted-centroids: 1
 - source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-boundaries-ew-bfe: 2
 - source page fetch failed: TypeError: '<' not supported between instances of 'datetime.date' and 'int': 1
-- source page fetch failed: unknown error: 18
-- source page visited; no downloadable data file or numeric table found: 826
+- source page fetch failed: unknown error: 19
+- source page visited; no downloadable data file or numeric table found: 825
 
-Oversized files listed as gaps: 1
+Oversized files listed as gaps: 9
 - `https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-27.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part7_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part6_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part5_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part4_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part3_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part2_7.zip` (queued for the scheduled big-file workflow)
+- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part1_7.zip` (queued for the scheduled big-file workflow)

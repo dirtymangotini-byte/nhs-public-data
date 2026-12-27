@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T13:34:19Z",
+ "updated_at": "2026-12-27T14:11:55Z",
  "sources": {
   "nhs-england": {
    "status": "ok",
@@ -50,12 +50,12 @@
   "fad-england": {
    "status": "ok",
    "rows": 525731445,
-   "datasets": 2699
+   "datasets": 2700
   },
   "fad-open": {
    "status": "ok",
-   "rows": 150916834,
-   "datasets": 2222
+   "rows": 150915671,
+   "datasets": 2221
   }
  },
  "datasets": {
@@ -29188,6 +29188,25 @@
    ],
    "note": "no numeric metric rows"
   },
+  "fad-england|statistical-collections-dental-england|dental_pat_seen_pat_201920_202526|latest": {
+   "source": "fad-england",
+   "area": "statistical-collections-dental-england",
+   "dataset": "dental_pat_seen_pat_201920_202526",
+   "period": "latest",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 11678773,
+   "files": {
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_pat_seen_pat_201920_202526.zip": "65be931c8f4bdf26387ac3c2e6276181c1691eabce651529d1d16a3e631a0121"
+   },
+   "source_urls": [
+    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_pat_seen_pat_201920_202526.zip"
+   ],
+   "file_sha256": [
+    "65be931c8f4bdf26387ac3c2e6276181c1691eabce651529d1d16a3e631a0121"
+   ],
+   "note": "no numeric metric rows"
+  },
   "fad-england|statistical-collections-dental-england|dental_patient_geo_breakdown_24_25_v001|latest": {
    "source": "fad-england",
    "area": "statistical-collections-dental-england",
@@ -30408,15 +30427,15 @@
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 170,
+   "rows_in": 163,
    "files": {
-    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/palliative-and-end-of-life-care/exports/csv?delimiter=%2C": "a5990677c35ed44a6a0983f4b807ef97048ea61cadabbe98374a503e0ea3a6c2"
+    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/palliative-and-end-of-life-care/exports/csv?delimiter=%2C": "8ee1aaaa32b344e7871e24ebcccfeca2c304e2b9eefc5ead39b56d9b5239cf27"
    },
    "source_urls": [
     "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/palliative-and-end-of-life-care/exports/csv?delimiter=%2C"
    ],
    "file_sha256": [
-    "a5990677c35ed44a6a0983f4b807ef97048ea61cadabbe98374a503e0ea3a6c2"
+    "8ee1aaaa32b344e7871e24ebcccfeca2c304e2b9eefc5ead39b56d9b5239cf27"
    ],
    "note": "no numeric metric rows"
   },
@@ -34298,13 +34317,13 @@
    "rows": 0,
    "rows_in": 11375,
    "files": {
-    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/nihr-summary-view/exports/csv?delimiter=%2C": "fd73de314dbbad3c4eaf248458d2e0749d86704becba5794edf72edf62316d24"
+    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/nihr-summary-view/exports/csv?delimiter=%2C": "5794452ba59480acd55d6dc5fd139e4efad4be1b0f8fd9d22d9f32972d280b15"
    },
    "source_urls": [
     "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/nihr-summary-view/exports/csv?delimiter=%2C"
    ],
    "file_sha256": [
-    "fd73de314dbbad3c4eaf248458d2e0749d86704becba5794edf72edf62316d24"
+    "5794452ba59480acd55d6dc5fd139e4efad4be1b0f8fd9d22d9f32972d280b15"
    ],
    "note": "no numeric metric rows"
   },
@@ -82700,19 +82719,15 @@
    "area": "datasets",
    "dataset": "national-watershed-boundary-dataset-wbd-hydrologic-unit-code-4-digit-basins-of-washington-state",
    "period": "latest",
-   "status": "empty",
+   "status": "failed",
    "rows": 0,
-   "rows_in": 9598,
-   "files": {
-    "https://hub.arcgis.com/api/download/v1/items/2d35fc53e5e649dc8867091d1dec2573/csv?layers=0": "723f57666a5967c6cadd74c94ac9de7b4e28e8ca75ffb61585201611504953f9"
-   },
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://hub.arcgis.com/api/download/v1/items/2d35fc53e5e649dc8867091d1dec2573/csv?layers=0"
    ],
-   "file_sha256": [
-    "723f57666a5967c6cadd74c94ac9de7b4e28e8ca75ffb61585201611504953f9"
-   ],
-   "note": "no numeric metric rows"
+   "file_sha256": [],
+   "note": "HTTP 202: browser challenge (WAF), not the page, for https://hub.arcgis.com/api/download/v1/items/2d35fc53e5e649dc8867091d1dec2573/csv?layers=0"
   },
   "fad-open|datasets|usgs-watershed-boundary-dataset-wbd-huc10-california-vicinity|latest": {
    "source": "fad-open",
@@ -90494,13 +90509,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/05/10R-April-2021-Over-25K-Report.csv": "46540c28bd401b9e6207b6a6c29fdd05d58c639957568c278774d3fe342e6572"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/05/10R-April-2021-Over-25K-Report.csv": "d6bde46f475bbab03bb8fb75c07b4d958355337cbfba8cdbf1c2410b11568319"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/05/10R-April-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "46540c28bd401b9e6207b6a6c29fdd05d58c639957568c278774d3fe342e6572"
+    "d6bde46f475bbab03bb8fb75c07b4d958355337cbfba8cdbf1c2410b11568319"
    ],
    "note": ""
   },
@@ -90513,13 +90528,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/05/10R-April-2022-Over-25K-Report.csv": "5a80a4b4d13eb060f740fd5b2d39688ff3551e711c3551d16651dcd37bbdbf17"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/05/10R-April-2022-Over-25K-Report.csv": "b02c974031219ed57f6aa3b260693ffbaa31ba126f58393f54aea55986921770"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/05/10R-April-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "5a80a4b4d13eb060f740fd5b2d39688ff3551e711c3551d16651dcd37bbdbf17"
+    "b02c974031219ed57f6aa3b260693ffbaa31ba126f58393f54aea55986921770"
    ],
    "note": ""
   },
@@ -90532,13 +90547,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/09/10R-August-2021-Over-25K-Report.csv": "a1b7a4fe74f6be00755816d627a147c2bf4a34afbcdb912ac0ed43ece38fc7b5"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/09/10R-August-2021-Over-25K-Report.csv": "c5f979e7cc5b15af2b0a0a7fd3610ad22d6754b0d382f4da5105c686a98164dc"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/09/10R-August-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "a1b7a4fe74f6be00755816d627a147c2bf4a34afbcdb912ac0ed43ece38fc7b5"
+    "c5f979e7cc5b15af2b0a0a7fd3610ad22d6754b0d382f4da5105c686a98164dc"
    ],
    "note": ""
   },
@@ -90551,13 +90566,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/01/10R-December-2021-Over-25K-Report.csv": "9720fec42024660df5b21d3082b3d9895d4a15381e64fd15d145a36c4c00ec12"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/01/10R-December-2021-Over-25K-Report.csv": "ef4a940b57ffd23990801c7c24a4721be6d1ab5777674d9682a391b35e1d391c"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/01/10R-December-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "9720fec42024660df5b21d3082b3d9895d4a15381e64fd15d145a36c4c00ec12"
+    "ef4a940b57ffd23990801c7c24a4721be6d1ab5777674d9682a391b35e1d391c"
    ],
    "note": ""
   },
@@ -90570,13 +90585,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/03/10R-February-2022-Over-25K-Report.csv": "abadc96f8bf4fa5221b1bb679a3ac9fd16149f7b6705979d73c80f319d1ee664"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/03/10R-February-2022-Over-25K-Report.csv": "5804c15556fdb82a86c3acdbd46af207324b1074c9e1684bc2b422320aacbdd6"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/03/10R-February-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "abadc96f8bf4fa5221b1bb679a3ac9fd16149f7b6705979d73c80f319d1ee664"
+    "5804c15556fdb82a86c3acdbd46af207324b1074c9e1684bc2b422320aacbdd6"
    ],
    "note": ""
   },
@@ -90589,13 +90604,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/02/10R-January-2022-Over-25K-Report.csv": "2754d0c02248ca6219672a65dca3d609eb3643e9e285a32004dfbf8698215e46"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/02/10R-January-2022-Over-25K-Report.csv": "56bcea87a25d3aa56139f483f1205833b9cebddf15862b75e89b4a3c30d44641"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/02/10R-January-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "2754d0c02248ca6219672a65dca3d609eb3643e9e285a32004dfbf8698215e46"
+    "56bcea87a25d3aa56139f483f1205833b9cebddf15862b75e89b4a3c30d44641"
    ],
    "note": ""
   },
@@ -90608,13 +90623,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/08/10R-July-2021-Over-25K-Report.csv": "927a1fd2624918acbbecda4ea693c34acc514ded3614c95e59ddde904aae2541"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/08/10R-July-2021-Over-25K-Report.csv": "27a66abaad4d7face7f796a69d998cd3dc1a484a08cdb91a9547249b0ca33c89"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/08/10R-July-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "927a1fd2624918acbbecda4ea693c34acc514ded3614c95e59ddde904aae2541"
+    "27a66abaad4d7face7f796a69d998cd3dc1a484a08cdb91a9547249b0ca33c89"
    ],
    "note": ""
   },
@@ -90627,13 +90642,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/07/10R-June-2021-Over-25K-Report.csv": "009aa876621583406002d3faaba7e0dbaecc63e9cc2760760a6c978ded9aef4c"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/07/10R-June-2021-Over-25K-Report.csv": "46cb45ab0c4b438bc930cacd102d27ed1df077690d19a65e0200d2eb2cd6b5ab"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/07/10R-June-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "009aa876621583406002d3faaba7e0dbaecc63e9cc2760760a6c978ded9aef4c"
+    "46cb45ab0c4b438bc930cacd102d27ed1df077690d19a65e0200d2eb2cd6b5ab"
    ],
    "note": ""
   },
@@ -90646,13 +90661,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/04/10R-March-2022-Over-25K-Report.csv": "1e6b681542a59cea6a5193b39fb48f38cf4e7fcdcf566de01f65ebb3708af025"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/04/10R-March-2022-Over-25K-Report.csv": "c5f1278836f20ca4bc4d88d064883681f01ec2b2cda4bb61f7031efa702a68e5"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/04/10R-March-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "1e6b681542a59cea6a5193b39fb48f38cf4e7fcdcf566de01f65ebb3708af025"
+    "c5f1278836f20ca4bc4d88d064883681f01ec2b2cda4bb61f7031efa702a68e5"
    ],
    "note": ""
   },
@@ -90665,13 +90680,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/06/10R-May-2021-Over-25K-Report.csv": "919a8b420390d472f2ff293e5a8f68d9e3820760a4e38b5c03c84c58cc26fd58"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/06/10R-May-2021-Over-25K-Report.csv": "dbbaf316f9210a017c3bb111f26bbebd2f57da59bcea5142f57c0580a1214779"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/06/10R-May-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "919a8b420390d472f2ff293e5a8f68d9e3820760a4e38b5c03c84c58cc26fd58"
+    "dbbaf316f9210a017c3bb111f26bbebd2f57da59bcea5142f57c0580a1214779"
    ],
    "note": ""
   },
@@ -90684,13 +90699,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/06/10R-May-2022-Over-25K-Report.csv": "20debf233132ffe4024ce76bf08f02188b1a75fb05b3a5c9b9c6449a83fc245b"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/06/10R-May-2022-Over-25K-Report.csv": "f19270dfaa9b089157a060f3d5296b6796e49d840c49cdcc1bd9e7b97a9885b3"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2022/06/10R-May-2022-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "20debf233132ffe4024ce76bf08f02188b1a75fb05b3a5c9b9c6449a83fc245b"
+    "f19270dfaa9b089157a060f3d5296b6796e49d840c49cdcc1bd9e7b97a9885b3"
    ],
    "note": ""
   },
@@ -90703,13 +90718,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/12/10R-November-2021-Over-25K-Report.csv": "2a23f87a8f1b5a9f0c0ffa9ef0e6a411ea8fa2c78c1fd04dbce9c67a60161e69"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/12/10R-November-2021-Over-25K-Report.csv": "9aae9daaf7a90a40d30240bbb8cb4a7de3d5133225a2e12cac67c5a9c03df15a"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/12/10R-November-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "2a23f87a8f1b5a9f0c0ffa9ef0e6a411ea8fa2c78c1fd04dbce9c67a60161e69"
+    "9aae9daaf7a90a40d30240bbb8cb4a7de3d5133225a2e12cac67c5a9c03df15a"
    ],
    "note": ""
   },
@@ -90722,13 +90737,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/11/10R-October-2021-Over-25K-Report.csv": "d5a5eda8ef00121009668f7299163a9a02aa87a607b07cd864f8c28216076ac7"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/11/10R-October-2021-Over-25K-Report.csv": "a388a26290b7771e34f0cb266429a5e34479706cbac3a31b3cb4527d6efb634a"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/11/10R-October-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "d5a5eda8ef00121009668f7299163a9a02aa87a607b07cd864f8c28216076ac7"
+    "a388a26290b7771e34f0cb266429a5e34479706cbac3a31b3cb4527d6efb634a"
    ],
    "note": ""
   },
@@ -90741,13 +90756,13 @@
    "rows": 53,
    "rows_in": 720,
    "files": {
-    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/10/10R-September-2021-Over-25K-Report.csv": "a4dcac57a5096f5c4c7ddf22b4d78d097d5d31fcaa50e406a9c465caed41bbc3"
+    "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/10/10R-September-2021-Over-25K-Report.csv": "72dbbd654c52ad95438f3939da9a49edcd9becfb32a479a5f5c0fdb5c241e50b"
    },
    "source_urls": [
     "https://www.portsmouthccg.nhs.uk/wp-content/uploads/2021/10/10R-September-2021-Over-25K-Report.csv"
    ],
    "file_sha256": [
-    "a4dcac57a5096f5c4c7ddf22b4d78d097d5d31fcaa50e406a9c465caed41bbc3"
+    "72dbbd654c52ad95438f3939da9a49edcd9becfb32a479a5f5c0fdb5c241e50b"
    ],
    "note": ""
   },
@@ -99138,7 +99153,7 @@
    "rows": 0,
    "rows_in": 17774,
    "files": {
-    "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx": "7878f73cc417416b5a3cbf02547c09adf2d8fdcabddd453ba4f3b842cab13095",
+    "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx": "28f7e659b8ff5703bef2d5b36e185f88f7308e4d1ceca2a13ffc933a2f95f01d",
     "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv": "bba60b17a1d68b4ddb248ec6389596a46d1e1f96713f9f5ea7df8fb82f366381"
    },
    "source_urls": [
@@ -99146,7 +99161,7 @@
     "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv"
    ],
    "file_sha256": [
-    "7878f73cc417416b5a3cbf02547c09adf2d8fdcabddd453ba4f3b842cab13095",
+    "28f7e659b8ff5703bef2d5b36e185f88f7308e4d1ceca2a13ffc933a2f95f01d",
     "bba60b17a1d68b4ddb248ec6389596a46d1e1f96713f9f5ea7df8fb82f366381"
    ],
    "note": "no numeric metric rows"
@@ -104714,21 +104729,6 @@
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/ea61b189750f4d0f8fb870e4ad5efe67/csv?layers=0"
   },
-  "fad-open|search|code-history-database-december-2018-for-the-uk|2018-12": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "code-history-database-december-2018-for-the-uk",
-   "period": "2018-12",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/313771f3d393438eb3b9cacc9acb4a16/csv?layers=0"
-   ],
-   "file_sha256": [],
-   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/313771f3d393438eb3b9cacc9acb4a16/csv?layers=0"
-  },
   "fad-open|search|code-history-database-december-2021-for-the-uk|2021-12": {
    "source": "fad-open",
    "area": "search",
@@ -104743,6 +104743,21 @@
    ],
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/adb8830e23294ecc82a727c6eea330ce/csv?layers=0"
+  },
+  "fad-open|search|code-history-database-january-2017-for-the-uk|2017-01": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "code-history-database-january-2017-for-the-uk",
+   "period": "2017-01",
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/087ba801e346404a9c9acaba4e8657dd/csv?layers=0"
+   ],
+   "file_sha256": [],
+   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/087ba801e346404a9c9acaba4e8657dd/csv?layers=0"
   },
   "fad-open|search|code-history-database-june-2019-for-the-uk|2019-06": {
    "source": "fad-open",
@@ -105135,6 +105150,25 @@
    ],
    "note": "csv: no numeric metric columns"
   },
+  "fad-open|search|lsoa-2011-to-electoral-ward-2018-to-lad-2018-best-fit-lookup-in-ew-v3|2011": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "lsoa-2011-to-electoral-ward-2018-to-lad-2018-best-fit-lookup-in-ew-v3",
+   "period": "2011",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/66f13c36580348b3a14f707f2037c351/csv?layers=0": "23369c6aed34c34e0d0d0991a0b44f761d38e9e82be81ff3a54131a3ef114137"
+   },
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/66f13c36580348b3a14f707f2037c351/csv?layers=0"
+   ],
+   "file_sha256": [
+    "23369c6aed34c34e0d0d0991a0b44f761d38e9e82be81ff3a54131a3ef114137"
+   ],
+   "note": "csv: no numeric metric columns"
+  },
   "fad-open|search|lsoa-2011-to-electoral-ward-2019-to-lad-2019-best-fit-lookup-in-ew|2011": {
    "source": "fad-open",
    "area": "search",
@@ -105198,8 +105232,8 @@
    "dataset": "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
    "period": "2022-07",
    "status": "ok",
-   "rows": 32843,
-   "rows_in": 32843,
+   "rows": 65686,
+   "rows_in": 65686,
    "files": {
     "https://geoportal.statistics.gov.uk/api/download/v1/items/423c8069710c4d488d5ff99475688101/csv?layers=0": "491582d12aec1be0101708247b164c2e885b8a015e15fd47060255679ff41fbd"
    },
@@ -105287,25 +105321,6 @@
    ],
    "note": "csv: no numeric metric columns"
   },
-  "fad-open|search|lsoa-2021-to-electoral-ward-2025-to-lad-2025-best-fit-lookup-in-ew-v2|2021": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "lsoa-2021-to-electoral-ward-2025-to-lad-2025-best-fit-lookup-in-ew-v2",
-   "period": "2021",
-   "status": "empty",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/f29a49574cc84f6d8e6e59ce2d8efb18/csv?layers=0": "b7e64ea2872f229241293efa9fc4425a6636f8636cce0604d4db14718a019e4c"
-   },
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/f29a49574cc84f6d8e6e59ce2d8efb18/csv?layers=0"
-   ],
-   "file_sha256": [
-    "b7e64ea2872f229241293efa9fc4425a6636f8636cce0604d4db14718a019e4c"
-   ],
-   "note": "csv: no numeric metric columns"
-  },
   "fad-open|search|lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en|2024-04": {
    "source": "fad-open",
    "area": "search",
@@ -105341,25 +105356,6 @@
    ],
    "file_sha256": [
     "88e861083d2daab661ca2a8ce01a55e4a15db1efb1e93e9d6664ec557600958e"
-   ],
-   "note": ""
-  },
-  "fad-open|search|lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en|2026-04": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
-   "period": "2026-04",
-   "status": "ok",
-   "rows": 33754,
-   "rows_in": 33754,
-   "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/2088c47331d3416e8048a6bf43bf0df9/csv?layers=0": "d1ba6826b0f79b87ae4ab4959edb9c0ef7dae86890c59a117ad817d76c9520a0"
-   },
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/2088c47331d3416e8048a6bf43bf0df9/csv?layers=0"
-   ],
-   "file_sha256": [
-    "d1ba6826b0f79b87ae4ab4959edb9c0ef7dae86890c59a117ad817d76c9520a0"
    ],
    "note": ""
   },
@@ -105827,19 +105823,15 @@
    "area": "search",
    "dataset": "sustainability-and-transformation-partnerships-april-2021-boundaries-en-bfc",
    "period": "2021-04",
-   "status": "ok",
-   "rows": 252,
-   "rows_in": 42,
-   "files": {
-    "https://hub.arcgis.com/api/download/v1/items/d7c1bdb82ac2462a8bb7d922c59955fd/csv?layers=0": "167e50a94643ae2176195bd3aca85c849bfc8de8a01ad8016a4a5afd05a516b4"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://hub.arcgis.com/api/download/v1/items/d7c1bdb82ac2462a8bb7d922c59955fd/csv?layers=0"
    ],
-   "file_sha256": [
-    "167e50a94643ae2176195bd3aca85c849bfc8de8a01ad8016a4a5afd05a516b4"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "HTTP 202: browser challenge (WAF), not the page, for https://hub.arcgis.com/api/download/v1/items/d7c1bdb82ac2462a8bb7d922c59955fd/csv?layers=0"
   },
   "fad-open|search|sustainability-and-transformation-partnerships-april-2021-boundaries-en-bfe|2021-04": {
    "source": "fad-open",

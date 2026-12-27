@@ -4,17 +4,18 @@
   "active_entries": 6475,
   "discontinued_entries": 2018,
   "england_health_entries": 3359,
-  "covered_entries": 2240,
-  "covered_active": 2240,
+  "covered_entries": 2239,
+  "covered_active": 2239,
   "collected_now": 3,
-  "already_held": 2237,
+  "already_held": 2236,
   "no_data_found": 876,
-  "too_big": 0,
+  "too_big": 1,
   "open": 0,
   "cannot_collect": 3359,
   "out_of_scope_reasons": {
    "NHS Data Dictionary entry (definition, not data)": 2909,
    "NHS Digital terminology/standards release (TRUD), not a statistical dataset": 191,
+   "data files queued for the scheduled big-file workflow; see gap_files": 1,
    "definition or vendor internal table, no public dataset": 41,
    "discontinued table": 2018,
    "legacy HSCIC URL (now NHS Digital); no live source page": 5,
@@ -49,13 +50,13 @@
    "source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2001-population-weighted-centroids": 1,
    "source page fetch failed: FetchError: HTTP 404 for https://geoportal.statistics.gov.uk/datasets/output-areas-december-2011-boundaries-ew-bfe": 2,
    "source page fetch failed: TypeError: '<' not supported between instances of 'datetime.date' and 'int'": 1,
-   "source page fetch failed: unknown error": 18,
-   "source page visited; no downloadable data file or numeric table found": 826
+   "source page fetch failed: unknown error": 19,
+   "source page visited; no downloadable data file or numeric table found": 825
   },
   "covered_by": {
    "source_url": 2202,
    "name": 25,
-   "bigfile": 13
+   "bigfile": 12
   },
   "gap_files": [
    {
@@ -64,6 +65,62 @@
     "size": "326654991",
     "reason": "queued for the scheduled big-file workflow",
     "source": "fad-england"
+   },
+   {
+    "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-27.zip",
+    "file_name": "BasicCompanyDataAsOneFile-2026-12-27.zip",
+    "size": "492734656",
+    "reason": "queued for the scheduled big-file workflow",
+    "source": "fad-open"
+   },
+   {
+    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part7_7.zip",
+    "file_name": "BasicCompanyData-2026-12-27-part7_7.zip",
+    "size": "51426133",
+    "reason": "queued for the scheduled big-file workflow",
+    "source": "fad-open"
+   },
+   {
+    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part6_7.zip",
+    "file_name": "BasicCompanyData-2026-12-27-part6_7.zip",
+    "size": "73580373",
+    "reason": "queued for the scheduled big-file workflow",
+    "source": "fad-open"
+   },
+   {
+    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part5_7.zip",
+    "file_name": "BasicCompanyData-2026-12-27-part5_7.zip",
+    "size": "73499063",
+    "reason": "queued for the scheduled big-file workflow",
+    "source": "fad-open"
+   },
+   {
+    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part4_7.zip",
+    "file_name": "BasicCompanyData-2026-12-27-part4_7.zip",
+    "size": "73766304",
+    "reason": "queued for the scheduled big-file workflow",
+    "source": "fad-open"
+   },
+   {
+    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part3_7.zip",
+    "file_name": "BasicCompanyData-2026-12-27-part3_7.zip",
+    "size": "73602377",
+    "reason": "queued for the scheduled big-file workflow",
+    "source": "fad-open"
+   },
+   {
+    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part2_7.zip",
+    "file_name": "BasicCompanyData-2026-12-27-part2_7.zip",
+    "size": "73723425",
+    "reason": "queued for the scheduled big-file workflow",
+    "source": "fad-open"
+   },
+   {
+    "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-27-part1_7.zip",
+    "file_name": "BasicCompanyData-2026-12-27-part1_7.zip",
+    "size": "73147830",
+    "reason": "queued for the scheduled big-file workflow",
+    "source": "fad-open"
    }
   ],
   "rows_added_new_datasets": 404160
@@ -4932,7 +4989,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -4946,7 +5002,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "captured_columns",
@@ -9572,9 +9628,9 @@
    "source_url": "https://download.companieshouse.gov.uk/en_output.html",
    "domain": "download.companieshouse.gov.uk",
    "discontinued": false,
-   "status": "already_held",
-   "reason": "",
-   "matched_by": "bigfile",
+   "status": "too_big",
+   "reason": "data files queued for the scheduled big-file workflow; see gap_files",
+   "matched_by": "",
    "datasets_added": [],
    "rows_added": 0,
    "datasets_held": [],
@@ -81391,7 +81447,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81405,7 +81460,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -81422,7 +81477,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81436,7 +81490,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -81453,7 +81507,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81467,7 +81520,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -81497,7 +81550,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81511,7 +81563,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -81528,7 +81580,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81542,7 +81593,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -81559,7 +81610,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81573,7 +81623,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -81590,7 +81640,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81604,7 +81653,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -81634,7 +81683,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81648,7 +81696,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -81665,7 +81713,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -81679,7 +81726,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Rate_Of_Delays_To_Induction_Of_Labour",
@@ -91659,7 +91706,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -91673,7 +91719,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Trainee_Response_Trust_Board",
@@ -104979,7 +105025,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -104993,7 +105038,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Postcode_Grid_Refs_GOR_Old_To_New_Lookup_SCD",
@@ -110161,7 +110206,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -110175,7 +110219,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Map_SCD",
@@ -110677,7 +110721,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -110691,7 +110734,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "DerivedByFAD_Change_History",
@@ -110721,7 +110764,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -110735,7 +110777,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Geographic_Entity_Breakdown_SCD",
@@ -110752,7 +110794,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -110766,7 +110807,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Register_Of_Geographic_Entity_Codes_SCD",
@@ -110783,7 +110824,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -110797,7 +110837,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Number_Of_Conceptions",
@@ -110892,7 +110932,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -110906,7 +110945,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "LSOA_2011_Population_Weighted_Centroids_Lookup_SCD",
@@ -111995,7 +112034,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -112009,7 +112047,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "LAD_UK_BFC_V2",
@@ -112039,7 +112077,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -112053,7 +112090,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "LSOA_2011",
@@ -112135,7 +112172,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -112149,7 +112185,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "MSOA_2011",
@@ -112231,7 +112267,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -112245,7 +112280,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "NHS_Area_Team_Map",
@@ -112353,7 +112388,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -112367,7 +112401,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Parish_Region",
@@ -112518,7 +112552,7 @@
    "domain": "opendata.arcgis.com",
    "discontinued": false,
    "status": "no_data_found",
-   "reason": "source page visited; no downloadable data file or numeric table found",
+   "reason": "source page fetch failed: unknown error",
    "matched_by": "",
    "datasets_added": [],
    "rows_added": 0,
@@ -112721,10 +112755,9 @@
     "sustainability-and-transformation-partnerships-april-2021-boundaries-en-bgc",
     "sustainability-and-transformation-partnerships-april-2021-boundaries-en-buc-v2",
     "sustainability-and-transformation-partnerships-april-2021-boundaries-en-bfe",
-    "sustainability-and-transformation-partnerships-april-2021-boundaries-en-bfc",
     "sustainability-and-transformation-partnerships-april-2018-boundaries-en-bfe"
    ],
-   "total_rows": 1260
+   "total_rows": 1008
   },
   {
    "name": "Unified_Code_For_Units_Of_Measure_SCD",
@@ -116853,7 +116886,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -116867,7 +116899,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Lookup_SCD",
@@ -116884,7 +116916,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -116898,7 +116929,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "By_Commissioner",
@@ -123898,7 +123929,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -123912,7 +123942,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "LSOAs_2021_Map_SCD",
@@ -123929,7 +123959,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -123943,7 +123972,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Underlying_Data",
@@ -130608,7 +130637,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -130622,7 +130650,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Household_UC_Breakdown",
@@ -132352,7 +132380,6 @@
     "lsoa-2021-to-sicbl-to-icb-to-nhser-to-lad-april-2026-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2025-lookup-in-en",
     "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
-    "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
     "lsoa-2011-to-sicbl-to-integrated-care-boards-to-lad-july-2022-lookup-in-en",
     "local-authority-district-to-county-and-unitary-authority-december-2018-lookup-in-ew-v2",
     "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
@@ -132366,7 +132393,7 @@
     "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
     "unitary-authority-to-local-health-board-december-2025-lookup-in-wa"
    ],
-   "total_rows": 168770
+   "total_rows": 167859
   },
   {
    "name": "Subnational_Population",
