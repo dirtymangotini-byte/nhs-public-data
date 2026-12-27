@@ -102,7 +102,7 @@ Useful manifest fields:
 - `dataset_sha256` - fingerprint over all part checksums; changes when any published value changes.
 - `dataset_bytes`, `rows`.
 - `schema` - column names in order, with `schema_types`.
-- `datasets` - per dataset: `source`, `area`, `dataset`, `status`, `rows`, `tables`, `files`, `periods`, `source_urls`, `source_files`, `file_sha256`, `license`, `update_rhythm`, `notes`.
+- `datasets` - current per dataset: `source`, `area`, `dataset`, `status`, `rows`, `tables`, `files`, `periods`, `source_urls`, `source_files`, `file_sha256`, `license`, `update_rhythm`, `notes`, `current`. Their `rows` sum to the file-backed `rows`. Superseded history is kept in `superseded_datasets` (`current: false`, `superseded: true`) and is not part of that total.
 - `sources` - per source summary (`areas_total`, `areas_ok`, `areas_empty`, `areas_failed`, `rows`, ...).
 - `periods` - sorted distinct period labels in the snapshot.
 - `unsourceable` - sources that cannot be reached unattended, with reason and probe URL.

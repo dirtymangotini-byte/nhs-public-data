@@ -8986,7 +8986,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/dental-official-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9005,7 +9006,8 @@
    "status": "ok",
    "note": "2023-11-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2023-11-warwickshire-stop-and-search.csv: no numeric metric columns; 2023-12-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2023-12-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-01-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-01-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-02-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-02-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-03-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-03-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-04-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-04-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-05-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-05-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-06-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-06-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-07-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-07-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-08-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-08-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-09-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-09-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-10-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-10-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-11-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-11-warwickshire-stop-and-search.csv: no numeric metric columns; 2024-12-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2024-12-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-01-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-01-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-02-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-02-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-03-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-03-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-04-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-04-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-05-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-05-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-06-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-06-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-07-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-07-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-08-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-08-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-09-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-09-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-10-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-10-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-11-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-11-warwickshire-stop-and-search.csv: no numeric metric columns; 2025-12-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2025-12-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-01-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-01-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-02-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-02-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-03-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-03-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-04-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-04-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-05-lancashire-stop-and-search.csv: no numeric metric columns; 2026-05-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-05-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-06-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-06-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-07-lancashire-stop-and-search.csv: no numeric metric columns; 2026-07-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-07-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-08-lancashire-stop-and-search.csv: no numeric metric columns; 2026-08-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-08-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-09-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-09-warwickshire-stop-and-search.csv: no numeric metric columns; 2026-10-south-yorkshire-stop-and-search.csv: no numeric metric columns; 2026-10-warwickshire-stop-and-search.csv: no numeric metric columns",
    "area_url": "https://data.police.uk/data/archive/latest.zip",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9024,7 +9026,8 @@
    "status": "ok",
    "note": "Metadata: no header row found",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9043,14 +9046,15 @@
    "status": "ok",
    "note": "Metadata: no header row found",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "dataset": "BasicCompanyData-2026-12-18-part4_7",
    "period": "2026-12-18",
-   "rows": 7524246,
+   "rows": 0,
    "rows_in": 850000,
    "metrics": 9,
    "source_urls": [
@@ -9060,9 +9064,12 @@
     "eef958386c552465fcd26280a4a44be7ea22895ac4390d89e086f2d2be7aaa3c"
    ],
    "status": "ok",
-   "note": "",
+   "note": "partially held: 0 of 7,524,246 rows in current dataset_files",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true,
+   "historical_rows": 7524246,
+   "partially_held": true
   },
   {
    "source": "fad-bigfiles",
@@ -9081,7 +9088,8 @@
    "status": "ok",
    "note": "Intro: no header row found; List of Providers: no numeric metric columns",
    "area_url": "https://www.england.nhs.uk/financial-accounting-and-reporting/nhs-providers-tac-data-publications/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9100,7 +9108,8 @@
    "status": "ok",
    "note": "Intro: no header row found; List of providers: no numeric metric columns",
    "area_url": "https://www.england.nhs.uk/financial-accounting-and-reporting/nhs-providers-tac-data-publications/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9119,7 +9128,8 @@
    "status": "ok",
    "note": "Introduction: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/collections/cancer-survival-for-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9138,7 +9148,8 @@
    "status": "empty",
    "note": "Metadata: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9157,7 +9168,8 @@
    "status": "empty",
    "note": "Metadata: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9176,7 +9188,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9195,7 +9208,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9214,7 +9228,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9233,7 +9248,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9252,7 +9268,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9271,7 +9288,8 @@
    "status": "ok",
    "note": " : no numeric metric columns; Information: no numeric metric columns; Glossary: no numeric metric columns",
    "area_url": "https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/About-our-data/Data-downloads.aspx",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9290,7 +9308,8 @@
    "status": "ok",
    "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9309,7 +9328,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/dental-official-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9328,7 +9348,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9347,7 +9368,8 @@
    "status": "ok",
    "note": "Intro: no header row found; List of Providers: no numeric metric columns",
    "area_url": "https://www.england.nhs.uk/financial-accounting-and-reporting/nhs-providers-tac-data-publications/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9366,7 +9388,8 @@
    "status": "empty",
    "note": "Contents: no header row found; Notes: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9385,7 +9408,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://www.england.nhs.uk/national-cost-collection",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9404,7 +9428,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9423,7 +9448,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9442,7 +9468,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9461,7 +9488,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsstaffsurveys.com/results/interactive-results/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9480,7 +9508,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9499,7 +9528,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9518,7 +9548,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9537,7 +9568,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9556,7 +9588,8 @@
    "status": "ok",
    "note": "Metadata: no header row found",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9575,7 +9608,8 @@
    "status": "ok",
    "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9594,7 +9628,8 @@
    "status": "ok",
    "note": "Metadata: no header row found; contents: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9613,14 +9648,15 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/dental-official-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
    "area": "en-output-html",
    "dataset": "BasicCompanyDataAsOneFile-2026-12-18",
    "period": "2026-12-18",
-   "rows": 50342064,
+   "rows": 8000000,
    "rows_in": 5693359,
    "metrics": 9,
    "source_urls": [
@@ -9630,9 +9666,12 @@
     "51fb5b9dd99c89a046c177042a8218e6e3494fbb88b5ab2b001e8ef4d13e7e59"
    ],
    "status": "ok",
-   "note": "",
+   "note": "partially held: 8,000,000 of 50,342,064 rows in current dataset_files",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true,
+   "historical_rows": 50342064,
+   "partially_held": true
   },
   {
    "source": "fad-bigfiles",
@@ -9651,7 +9690,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9670,7 +9710,8 @@
    "status": "ok",
    "note": "April to June 2009.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2009.xlsx: Codes2: no numeric metric columns; April to June 2009.xlsx: Contents: no numeric metric columns; April to June 2009.xlsx: P1E_form_with_codes: no numeric metric columns; April to June 2009.xlsx: LA List: no numeric metric columns; April to June 2009.xlsx: Sheet1: no numeric metric columns; April to June 2010.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2010.xlsx: Codes2: no numeric metric columns; April to June 2010.xlsx: Contents: no numeric metric columns; April to June 2010.xlsx: P1E_form_with_codes: no numeric metric columns; April to June 2010.xlsx: LA List: no numeric metric columns; April to June 2010.xlsx: Sheet1: no numeric metric columns; April to June 2011.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2011.xlsx: Codes2: no numeric metric columns; April to June 2011.xlsx: Contents: no numeric metric columns; April to June 2011.xlsx: P1E_form_with_codes: no numeric metric columns; April to June 2011.xlsx: LA List: no numeric metric columns; April to June 2011.xlsx: Sheet1: no numeric metric columns; April to June 2014.xlsx: Contents: no numeric metric columns; April to June 2014.xlsx: LA List: no numeric metric columns; April to June 2014.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2015.xlsx: Contents: no numeric metric columns; April to June 2015.xlsx: LA List: no numeric metric columns; April to June 2015.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2016.xlsx: Contents: no numeric metric columns; April to June 2016.xlsx: LA List: no numeric metric columns; April to June 2016.xlsx: P1E_codes_lookup: no numeric metric columns; April to June 2016.xlsx: Codes2: no numeric metric columns; January to March 2010.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2010.xlsx: Codes2: no numeric metric columns; January to March 2010.xlsx: Contents: no numeric metric columns; January to March 2010.xlsx: P1E_form_with_codes: no numeric metric columns; January to March 2010.xlsx: LA List: no numeric metric columns; January to March 2010.xlsx: Sheet1: no numeric metric columns; January to March 2011.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2011.xlsx: Codes2: no numeric metric columns; January to March 2011.xlsx: Contents: no numeric metric columns; January to March 2011.xlsx: P1E_form_with_codes: no numeric metric columns; January to March 2011.xlsx: LA List: no numeric metric columns; January to March 2011.xlsx: Sheet1: no numeric metric columns; January to March 2012.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2012.xlsx: Codes2: no numeric metric columns; January to March 2012.xlsx: Contents: no numeric metric columns; January to March 2012.xlsx: P1E_form_with_codes: no numeric metric columns; January to March 2012.xlsx: LA List: no numeric metric columns; January to March 2012.xlsx: Sheet1: no numeric metric columns; January to March 2014.xlsx: Contents: no numeric metric columns; January to March 2014.xlsx: LA List: no numeric metric columns; January to March 2014.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2015.xlsx: Contents: no numeric metric columns; January to March 2015.xlsx: LA List: no numeric metric columns; January to March 2015.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2016.xlsx: Contents: no numeric metric columns; January to March 2016.xlsx: LA List: no numeric metric columns; January to March 2016.xlsx: P1E_codes_lookup: no numeric metric columns; January to March 2016.xlsx: Codes2: no numeric metric columns; July to September 2009.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2009.xlsx: Codes2: no numeric metric columns; July to September 2009.xlsx: Contents: no numeric metric columns; July to September 2009.xlsx: P1E_form_with_codes: no numeric metric columns; July to September 2009.xlsx: LA List: no numeric metric columns; July to September 2009.xlsx: Sheet1: no numeric metric columns; July to September 2010.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2010.xlsx: Codes2: no numeric metric columns; July to September 2010.xlsx: Contents: no numeric metric columns; July to September 2010.xlsx: P1E_form_with_codes: no numeric metric columns; July to September 2010.xlsx: LA List: no numeric metric columns; July to September 2010.xlsx: Sheet1: no numeric metric columns; July to September 2011.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2011.xlsx: Codes2: no numeric metric columns; July to September 2011.xlsx: Contents: no numeric metric columns; July to September 2011.xlsx: P1E_form_with_codes: no numeric metric columns; July to September 2011.xlsx: LA List: no numeric metric columns; July to September 2011.xlsx: Sheet1: no numeric metric columns; July to September 2014.xlsx: Contents: no numeric metric columns; July to September 2014.xlsx: LA List: no numeric metric columns; July to September 2014.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2015.xlsx: Contents: no numeric metric columns; July to September 2015.xlsx: LA List: no numeric metric columns; July to September 2015.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2016.xlsx: Contents: no numeric metric columns; July to September 2016.xlsx: LA List: no numeric metric columns; July to September 2016.xlsx: P1E_codes_lookup: no numeric metric columns; July to September 2016.xlsx: Codes2: no numeric metric columns; October to December 2009.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2009.xlsx: Codes2: no numeric metric columns; October to December 2009.xlsx: Contents: no numeric metric columns; October to December 2009.xlsx: P1E_form_with_codes: no numeric metric columns; October to December 2009.xlsx: LA List: no numeric metric columns; October to December 2009.xlsx: Sheet1: no numeric metric columns; October to December 2010.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2010.xlsx: Codes2: no numeric metric columns; October to December 2010.xlsx: Contents: no numeric metric columns; October to December 2010.xlsx: P1E_form_with_codes: no numeric metric columns; October to December 2010.xlsx: LA List: no numeric metric columns; October to December 2010.xlsx: Sheet1: no numeric metric columns; October to December 2011.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2011.xlsx: Codes2: no numeric metric columns; October to December 2011.xlsx: Contents: no numeric metric columns; October to December 2011.xlsx: P1E_form_with_codes: no numeric metric columns; October to December 2011.xlsx: LA List: no numeric metric columns; October to December 2011.xlsx: Sheet1: no numeric metric columns; October to December 2014.xlsx: Contents: no numeric metric columns; October to December 2014.xlsx: LA List: no numeric metric columns; October to December 2014.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2015.xlsx: Contents: no numeric metric columns; October to December 2015.xlsx: LA List: no numeric metric columns; October to December 2015.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2015.xlsx: Codes2: no numeric metric columns; October to December 2016.xlsx: Contents: no numeric metric columns; October to December 2016.xlsx: LA List: no numeric metric columns; October to December 2016.xlsx: P1E_codes_lookup: no numeric metric columns; October to December 2016.xlsx: Codes2: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/collections/homelessness-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9689,7 +9730,8 @@
    "status": "empty",
    "note": "Metadata: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9708,7 +9750,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://www.england.nhs.uk/national-cost-collection",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9727,7 +9770,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9746,7 +9790,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9765,7 +9810,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9784,7 +9830,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsstaffsurveys.com/results/interactive-results/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9803,7 +9850,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9822,7 +9870,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9841,7 +9890,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd-with-snomed-code",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9860,7 +9910,8 @@
    "status": "ok",
    "note": "Metadata: no header row found",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9879,7 +9930,8 @@
    "status": "ok",
    "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9898,7 +9950,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9917,7 +9970,8 @@
    "status": "ok",
    "note": "Intro: no header row found; List of Providers: no numeric metric columns; Number of FTs check: no numeric metric columns",
    "area_url": "https://www.england.nhs.uk/financial-accounting-and-reporting/nhs-providers-tac-data-publications/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9936,7 +9990,8 @@
    "status": "ok",
    "note": "Intro: no header row found; List of Providers: no numeric metric columns",
    "area_url": "https://www.england.nhs.uk/financial-accounting-and-reporting/nhs-providers-tac-data-publications/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9955,7 +10010,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://explore-education-statistics.service.gov.uk/find-statistics/special-educational-needs-in-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9974,7 +10030,8 @@
    "status": "empty",
    "note": "Contents: no header row found; Notes: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -9993,7 +10050,8 @@
    "status": "empty",
    "note": "Metadata: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10012,7 +10070,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10031,7 +10090,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10050,7 +10110,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10067,7 +10128,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10086,7 +10148,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10105,7 +10168,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10124,7 +10188,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10143,7 +10208,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10162,7 +10228,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10181,7 +10248,8 @@
    "status": "ok",
    "note": "Metadata: no header row found; contents: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10200,7 +10268,8 @@
    "status": "ok",
    "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10219,7 +10288,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/dental-official-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10238,7 +10308,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10257,7 +10328,8 @@
    "status": "ok",
    "note": "Intro: no header row found; List of Providers: no numeric metric columns",
    "area_url": "https://www.england.nhs.uk/financial-accounting-and-reporting/nhs-providers-tac-data-publications/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10276,7 +10348,8 @@
    "status": "ok",
    "note": "Contents: no header row found; Notes: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10295,7 +10368,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10314,7 +10388,8 @@
    "status": "ok",
    "note": "Contents: no header row found; Notes: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10333,7 +10408,8 @@
    "status": "ok",
    "note": "Cover_Sheet: no header row found; Contents: no numeric metric columns; List_of_Fields: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10352,7 +10428,8 @@
    "status": "empty",
    "note": "Metadata: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10371,7 +10448,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10390,7 +10468,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10409,7 +10488,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10428,7 +10508,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10447,7 +10528,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10466,7 +10548,8 @@
    "status": "ok",
    "note": "Metadata: no header row found",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10485,7 +10568,8 @@
    "status": "ok",
    "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10504,7 +10588,8 @@
    "status": "ok",
    "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10523,7 +10608,8 @@
    "status": "ok",
    "note": "Metadata: no header row found; contents: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10542,7 +10628,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10561,7 +10648,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10580,7 +10668,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10599,7 +10688,8 @@
    "status": "empty",
    "note": "Contents: no header row found; Notes: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10618,7 +10708,8 @@
    "status": "empty",
    "note": "Metadata: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10637,7 +10728,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10656,7 +10748,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10675,7 +10768,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10694,7 +10788,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10713,7 +10808,8 @@
    "status": "empty",
    "note": "no numeric metric rows",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10732,7 +10828,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10751,7 +10848,8 @@
    "status": "ok",
    "note": "Metadata: no header row found",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10770,7 +10868,8 @@
    "status": "ok",
    "note": "geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns; geography_lookup.csv: no numeric metric columns",
    "area_url": "https://data.london.gov.uk/dataset/housing-led-population-projections",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10789,7 +10888,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/dental-official-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10808,7 +10908,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/dental-official-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10827,7 +10928,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10846,7 +10948,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10865,7 +10968,8 @@
    "status": "ok",
    "note": "Intro: no header row found; List of providers: no numeric metric columns",
    "area_url": "https://www.england.nhs.uk/financial-accounting-and-reporting/nhs-providers-tac-data-publications/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10884,7 +10988,8 @@
    "status": "empty",
    "note": "Metadata: no numeric metric columns",
    "area_url": "https://www.gov.uk/government/statistical-data-sets/journey-time-statistics-data-tables-jts",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10903,7 +11008,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10922,7 +11028,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10941,7 +11048,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10960,7 +11068,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nlg.nhs.uk/resources/spend-over-25k/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10979,7 +11088,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsstaffsurveys.com/results/interactive-results/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -10998,7 +11108,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11017,7 +11128,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://www.nhsbsa.nhs.uk/statistical-collections/dental-england",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11036,7 +11148,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11053,26 +11166,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyDataAsOneFile-2026-12-20",
-   "period": "2026-12-20",
-   "rows": 50361710,
-   "rows_in": 5695567,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-20.zip"
-   ],
-   "file_sha256": [
-    "9dde9b58e5f91cf4a9135777450f4b0ff4a63c728a6fa2301f179b752d57c132"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11091,102 +11186,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-20-part4_7",
-   "period": "2026-12-20",
-   "rows": 7524232,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part4_7.zip"
-   ],
-   "file_sha256": [
-    "b4c8ad045b99ac756b85523b4549dabcfb0dee38c057ba1d6d9dfa7884a88ca3"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-20-part2_7",
-   "period": "2026-12-20",
-   "rows": 7510779,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part2_7.zip"
-   ],
-   "file_sha256": [
-    "49e89b0bbde0a56ec9ffa6e7ee9530594d6ee395c3d8c9c8cbf6cdc0337c83ac"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-20-part3_7",
-   "period": "2026-12-20",
-   "rows": 7511057,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part3_7.zip"
-   ],
-   "file_sha256": [
-    "d6b270bfd1390a19e3859305372de789dc539a0e03f43cdb2a1c7b387988316b"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-20-part6_7",
-   "period": "2026-12-20",
-   "rows": 7504565,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part6_7.zip"
-   ],
-   "file_sha256": [
-    "258444e186b8e0cfb01f1601c8356ddf210e149846c1208aace1334de50cdc40"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-20-part5_7",
-   "period": "2026-12-20",
-   "rows": 7522204,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part5_7.zip"
-   ],
-   "file_sha256": [
-    "4ab567dee7c0c596bf5a23e7f79b72f1795fc893a60aff9c3a2154971d0cc966"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11203,64 +11204,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-20-part1_7",
-   "period": "2026-12-20",
-   "rows": 7519106,
-   "rows_in": 849998,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part1_7.zip"
-   ],
-   "file_sha256": [
-    "d382023667605abff00bed8ca9546e94b1c63cb2e6c1b651446e1fdab10978e7"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-20-part7_7",
-   "period": "2026-12-20",
-   "rows": 5269767,
-   "rows_in": 595569,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part7_7.zip"
-   ],
-   "file_sha256": [
-    "e3a13a519428b8b2cc828df22ce586d4c18c654df210be310c6d3508f964219c"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyDataAsOneFile-2026-12-21",
-   "period": "2026-12-21",
-   "rows": 50364600,
-   "rows_in": 5695890,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-21.zip"
-   ],
-   "file_sha256": [
-    "bae11c4d07e10662798a91c9a345317426531d59c3c8246b94d5cc0af5c9bcd9"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11277,7 +11222,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11296,159 +11242,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-21-part4_7",
-   "period": "2026-12-21",
-   "rows": 7524238,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part4_7.zip"
-   ],
-   "file_sha256": [
-    "f646b68a75aa2615916d621dcee0086a7847a531c5162a1385dc5176add08bb5"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-21-part2_7",
-   "period": "2026-12-21",
-   "rows": 7510777,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part2_7.zip"
-   ],
-   "file_sha256": [
-    "06c11f342488b49515753b7345c4af15918923b1e15533aeda3ffdafa34ee21d"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-21-part3_7",
-   "period": "2026-12-21",
-   "rows": 7511056,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part3_7.zip"
-   ],
-   "file_sha256": [
-    "6386988cff2f94f01659c88dbb6a1f8e321e7587143f54fe952e50282d9ea450"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-21-part6_7",
-   "period": "2026-12-21",
-   "rows": 7504605,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part6_7.zip"
-   ],
-   "file_sha256": [
-    "5cc37b7f0a8640a6e35420167cd036d785d3ef835e3abfb55c0f57a80b10ee9c"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-21-part7_7",
-   "period": "2026-12-21",
-   "rows": 5272579,
-   "rows_in": 595892,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part7_7.zip"
-   ],
-   "file_sha256": [
-    "46db1ed4011c94dd680255fb10679e4bbd58554189133af9a8adbaf5b8c5c706"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-21-part1_7",
-   "period": "2026-12-21",
-   "rows": 7519114,
-   "rows_in": 849998,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part1_7.zip"
-   ],
-   "file_sha256": [
-    "f4c13c9fb7191c9e7fece5a80913e5f224fedfe0f3fe8c9ae01283e00e91938a"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-21-part5_7",
-   "period": "2026-12-21",
-   "rows": 7522231,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part5_7.zip"
-   ],
-   "file_sha256": [
-    "764986fb7d4369dda2fd09436368ca11f2c1b4c7ec9f7faddeb8d1b08e273717"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyDataAsOneFile-2026-12-22",
-   "period": "2026-12-22",
-   "rows": 50390086,
-   "rows_in": 5698751,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-22.zip"
-   ],
-   "file_sha256": [
-    "f668dac36be61a1c6d54ae968721c008bfa4f2d115f89a62cdef948fab24b643"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11465,7 +11260,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11484,159 +11280,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-22-part4_7",
-   "period": "2026-12-22",
-   "rows": 7524426,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part4_7.zip"
-   ],
-   "file_sha256": [
-    "3591b2b7c002a2bfd46125b3b8e4588d86adbf60b8512f3c8b446264f07038a5"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-22-part2_7",
-   "period": "2026-12-22",
-   "rows": 7510881,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part2_7.zip"
-   ],
-   "file_sha256": [
-    "1168e15ff78ca23047ff45377f5a6d09bdc1febe2467b17d09e65246564f883f"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-22-part3_7",
-   "period": "2026-12-22",
-   "rows": 7510932,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part3_7.zip"
-   ],
-   "file_sha256": [
-    "09cdcfd4677266d34386c20f76c1b442afae0621674d6f7811e29bcc858c3fa3"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-22-part6_7",
-   "period": "2026-12-22",
-   "rows": 7505281,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part6_7.zip"
-   ],
-   "file_sha256": [
-    "9972ac425deff1e769302ac913a830825fe91f1a733e3534c7ed7b734548d8c2"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-22-part7_7",
-   "period": "2026-12-22",
-   "rows": 5297329,
-   "rows_in": 598753,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part7_7.zip"
-   ],
-   "file_sha256": [
-    "40b09a1434aa64d00bfede13f05ff5ec2070bdd427faf677235236908ce8a0d3"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-22-part1_7",
-   "period": "2026-12-22",
-   "rows": 7519148,
-   "rows_in": 849998,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part1_7.zip"
-   ],
-   "file_sha256": [
-    "2d06b994d1f9b3362212470442ece1da9de8615233d916510680496331e7beb9"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-22-part5_7",
-   "period": "2026-12-22",
-   "rows": 7522089,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part5_7.zip"
-   ],
-   "file_sha256": [
-    "90e1c34a0106faad06ff612a3f024f827603f43ee75b58968355842a127b5751"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyDataAsOneFile-2026-12-23",
-   "period": "2026-12-23",
-   "rows": 50410161,
-   "rows_in": 5701005,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-23.zip"
-   ],
-   "file_sha256": [
-    "eb06f01ef5a065cf376ced62395dd2368d3e54ebfb733586ebf1c2725e91f581"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11655,102 +11300,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-23-part4_7",
-   "period": "2026-12-23",
-   "rows": 7524434,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part4_7.zip"
-   ],
-   "file_sha256": [
-    "cf0e3f16fc9f4caf3e36c24d4c972a4f74391917c06cf789fe85f5960f74bcbb"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-23-part2_7",
-   "period": "2026-12-23",
-   "rows": 7510822,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part2_7.zip"
-   ],
-   "file_sha256": [
-    "3c60cdbf6c5a1302793b02c9b3eada1ce5c956265b23c9c00e3720e39a753992"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-23-part3_7",
-   "period": "2026-12-23",
-   "rows": 7510924,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part3_7.zip"
-   ],
-   "file_sha256": [
-    "e08e14d54c5d893d6be835876d07787fac2a0639a8e3bdbe5aa05ef7bd04320b"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-23-part6_7",
-   "period": "2026-12-23",
-   "rows": 7505511,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part6_7.zip"
-   ],
-   "file_sha256": [
-    "a880b2feab4cf65b8eea8f5ef20cd511a828d3c256555254c8f9a2f88718f5de"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-23-part5_7",
-   "period": "2026-12-23",
-   "rows": 7522116,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part5_7.zip"
-   ],
-   "file_sha256": [
-    "0348883cfbb6cba021ae2addfcd9447356a8adbce27c6f077fefe3aa0bc6e44f"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11767,64 +11318,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-23-part1_7",
-   "period": "2026-12-23",
-   "rows": 7519214,
-   "rows_in": 849998,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part1_7.zip"
-   ],
-   "file_sha256": [
-    "537cc06511632f3172468c0ea2203848a6cd4c6655233f51fccfc94136426cc3"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-23-part7_7",
-   "period": "2026-12-23",
-   "rows": 5317140,
-   "rows_in": 601007,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part7_7.zip"
-   ],
-   "file_sha256": [
-    "1106de93263e62f7096d9ea95db239e2a51856ac451651126a3475ae306ee6b5"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyDataAsOneFile-2026-12-24",
-   "period": "2026-12-24",
-   "rows": 50321776,
-   "rows_in": 5691195,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-24.zip"
-   ],
-   "file_sha256": [
-    "d240797b9f7c713f85df18e766fd4563e2b2dea7c6030bf5f9948a22bc1e2871"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11843,102 +11338,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-24-part4_7",
-   "period": "2026-12-24",
-   "rows": 7524024,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part4_7.zip"
-   ],
-   "file_sha256": [
-    "f5a7b052d1be4a399fe4c93425a4f42ba59b02f9de712f7d7f5aa2b988b07e15"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-24-part2_7",
-   "period": "2026-12-24",
-   "rows": 7510547,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part2_7.zip"
-   ],
-   "file_sha256": [
-    "f145d3e932e503a6725b0f3cb8153e13f11d0dd2d04f22e5b4fb76e0f65bd6eb"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-24-part3_7",
-   "period": "2026-12-24",
-   "rows": 7511001,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part3_7.zip"
-   ],
-   "file_sha256": [
-    "19eb3ccfa73d48fb85c830d2e8f7e9e0cc579f70e0777be337586a68e5aee4ba"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-24-part6_7",
-   "period": "2026-12-24",
-   "rows": 7503526,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part6_7.zip"
-   ],
-   "file_sha256": [
-    "808cda6428b4e8887e8b0710879cd053a217e34c8503b25a5ea49130ee156d63"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-24-part5_7",
-   "period": "2026-12-24",
-   "rows": 7521993,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part5_7.zip"
-   ],
-   "file_sha256": [
-    "768a8a5b7ca2093b017c28b271ad423ead129cb9e6a5abc127248104516bd779"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -11955,64 +11356,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-24-part1_7",
-   "period": "2026-12-24",
-   "rows": 7518904,
-   "rows_in": 849998,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part1_7.zip"
-   ],
-   "file_sha256": [
-    "b6dce2520b2872ad2c5b3560a0e8a15b1baed2a964eae15ebf969917b76e3f1a"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-24-part7_7",
-   "period": "2026-12-24",
-   "rows": 5231781,
-   "rows_in": 591197,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part7_7.zip"
-   ],
-   "file_sha256": [
-    "c18087ac100a0ef89fb8328efabee58861bf08814963fc3077090156f8a9b502"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyDataAsOneFile-2026-12-25",
-   "period": "2026-12-25",
-   "rows": 50325510,
-   "rows_in": 5691553,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-25.zip"
-   ],
-   "file_sha256": [
-    "20f7624aa7fee99002a4f3f95db4c1200cb496dcb26c462bd215d8143159bdc2"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12031,102 +11376,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-25-part4_7",
-   "period": "2026-12-25",
-   "rows": 7524129,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part4_7.zip"
-   ],
-   "file_sha256": [
-    "2ac1b20c891f6380e9352638c41aab5832f9d59cc02b81faf2a11273f916d8d3"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-25-part2_7",
-   "period": "2026-12-25",
-   "rows": 7510606,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part2_7.zip"
-   ],
-   "file_sha256": [
-    "31e468a9c55c308116d50b5a6aaba65bfd9d1a8273a5439ecab2fafd4cc20d22"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-25-part3_7",
-   "period": "2026-12-25",
-   "rows": 7511083,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part3_7.zip"
-   ],
-   "file_sha256": [
-    "d70c2c40946cf3700cdcf4f6a3afa209fa2392950062721effa3059a8f7bffb9"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-25-part6_7",
-   "period": "2026-12-25",
-   "rows": 7503689,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part6_7.zip"
-   ],
-   "file_sha256": [
-    "b8064d32388a3c61499847484761769c8d31338687fde3d0b93959f3865ab7e1"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-25-part5_7",
-   "period": "2026-12-25",
-   "rows": 7522064,
-   "rows_in": 850000,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part5_7.zip"
-   ],
-   "file_sha256": [
-    "23aa91c6d0fef25ed319176b3d451d097b08d5e275fa2b69c67ab2da75568fcf"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12143,45 +11394,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-25-part1_7",
-   "period": "2026-12-25",
-   "rows": 7518975,
-   "rows_in": 849998,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part1_7.zip"
-   ],
-   "file_sha256": [
-    "e74dcff8e137675a763cfe394299c2eece0983b0332d01510275b47f785558df"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
-  },
-  {
-   "source": "fad-bigfiles",
-   "area": "en-output-html",
-   "dataset": "BasicCompanyData-2026-12-25-part7_7",
-   "period": "2026-12-25",
-   "rows": 5234964,
-   "rows_in": 591555,
-   "metrics": 9,
-   "source_urls": [
-    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part7_7.zip"
-   ],
-   "file_sha256": [
-    "bb6686ae864cd9e608716b862b7ae8aadf6d56d23a71a7d1735ce9d0d735520e"
-   ],
-   "status": "ok",
-   "note": "",
-   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12200,7 +11414,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12219,7 +11434,8 @@
    "status": "failed",
    "note": "NotImplementedError: That compression method is not supported",
    "area_url": "https://www.gov.uk/government/collections/criminal-court-statistics",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12238,7 +11454,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12257,7 +11474,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12276,7 +11494,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12295,7 +11514,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12314,7 +11534,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12331,7 +11552,8 @@
    "status": "failed",
    "note": "HTTP 202: browser challenge (WAF), not the page, for https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv",
    "area_url": "https://nhsd-ndrs.shinyapps.io/rcrd/",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12350,7 +11572,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   },
   {
    "source": "fad-bigfiles",
@@ -12369,7 +11592,8 @@
    "status": "ok",
    "note": "",
    "area_url": "https://download.companieshouse.gov.uk/en_output.html",
-   "license": "Open Government Licence v3.0 (OGL)"
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": true
   }
  ],
  "state": {
@@ -90637,5 +89861,1063 @@
   "raw_committed_bytes": 5603328,
   "raw_sha256": "01f4e05bd34e53f0a01f63e07700cccee0e691b1625daa369ab3e9650fdaa2b2"
  },
- "rows": 4436082946
+ "rows": 4436082946,
+ "superseded_datasets": [
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-20",
+   "period": "2026-12-20",
+   "rows": 50361710,
+   "rows_in": 5695567,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-20.zip"
+   ],
+   "file_sha256": [
+    "9dde9b58e5f91cf4a9135777450f4b0ff4a63c728a6fa2301f179b752d57c132"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-20-part4_7",
+   "period": "2026-12-20",
+   "rows": 7524232,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part4_7.zip"
+   ],
+   "file_sha256": [
+    "b4c8ad045b99ac756b85523b4549dabcfb0dee38c057ba1d6d9dfa7884a88ca3"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-20-part2_7",
+   "period": "2026-12-20",
+   "rows": 7510779,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part2_7.zip"
+   ],
+   "file_sha256": [
+    "49e89b0bbde0a56ec9ffa6e7ee9530594d6ee395c3d8c9c8cbf6cdc0337c83ac"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-20-part3_7",
+   "period": "2026-12-20",
+   "rows": 7511057,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part3_7.zip"
+   ],
+   "file_sha256": [
+    "d6b270bfd1390a19e3859305372de789dc539a0e03f43cdb2a1c7b387988316b"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-20-part6_7",
+   "period": "2026-12-20",
+   "rows": 7504565,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part6_7.zip"
+   ],
+   "file_sha256": [
+    "258444e186b8e0cfb01f1601c8356ddf210e149846c1208aace1334de50cdc40"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-20-part5_7",
+   "period": "2026-12-20",
+   "rows": 7522204,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part5_7.zip"
+   ],
+   "file_sha256": [
+    "4ab567dee7c0c596bf5a23e7f79b72f1795fc893a60aff9c3a2154971d0cc966"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-20-part1_7",
+   "period": "2026-12-20",
+   "rows": 7519106,
+   "rows_in": 849998,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part1_7.zip"
+   ],
+   "file_sha256": [
+    "d382023667605abff00bed8ca9546e94b1c63cb2e6c1b651446e1fdab10978e7"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-20-part7_7",
+   "period": "2026-12-20",
+   "rows": 5269767,
+   "rows_in": 595569,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-20-part7_7.zip"
+   ],
+   "file_sha256": [
+    "e3a13a519428b8b2cc828df22ce586d4c18c654df210be310c6d3508f964219c"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-21",
+   "period": "2026-12-21",
+   "rows": 50364600,
+   "rows_in": 5695890,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-21.zip"
+   ],
+   "file_sha256": [
+    "bae11c4d07e10662798a91c9a345317426531d59c3c8246b94d5cc0af5c9bcd9"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-21-part4_7",
+   "period": "2026-12-21",
+   "rows": 7524238,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part4_7.zip"
+   ],
+   "file_sha256": [
+    "f646b68a75aa2615916d621dcee0086a7847a531c5162a1385dc5176add08bb5"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-21-part2_7",
+   "period": "2026-12-21",
+   "rows": 7510777,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part2_7.zip"
+   ],
+   "file_sha256": [
+    "06c11f342488b49515753b7345c4af15918923b1e15533aeda3ffdafa34ee21d"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-21-part3_7",
+   "period": "2026-12-21",
+   "rows": 7511056,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part3_7.zip"
+   ],
+   "file_sha256": [
+    "6386988cff2f94f01659c88dbb6a1f8e321e7587143f54fe952e50282d9ea450"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-21-part6_7",
+   "period": "2026-12-21",
+   "rows": 7504605,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part6_7.zip"
+   ],
+   "file_sha256": [
+    "5cc37b7f0a8640a6e35420167cd036d785d3ef835e3abfb55c0f57a80b10ee9c"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-21-part7_7",
+   "period": "2026-12-21",
+   "rows": 5272579,
+   "rows_in": 595892,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part7_7.zip"
+   ],
+   "file_sha256": [
+    "46db1ed4011c94dd680255fb10679e4bbd58554189133af9a8adbaf5b8c5c706"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-21-part1_7",
+   "period": "2026-12-21",
+   "rows": 7519114,
+   "rows_in": 849998,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part1_7.zip"
+   ],
+   "file_sha256": [
+    "f4c13c9fb7191c9e7fece5a80913e5f224fedfe0f3fe8c9ae01283e00e91938a"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-21-part5_7",
+   "period": "2026-12-21",
+   "rows": 7522231,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-21-part5_7.zip"
+   ],
+   "file_sha256": [
+    "764986fb7d4369dda2fd09436368ca11f2c1b4c7ec9f7faddeb8d1b08e273717"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-22",
+   "period": "2026-12-22",
+   "rows": 50390086,
+   "rows_in": 5698751,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-22.zip"
+   ],
+   "file_sha256": [
+    "f668dac36be61a1c6d54ae968721c008bfa4f2d115f89a62cdef948fab24b643"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-22-part4_7",
+   "period": "2026-12-22",
+   "rows": 7524426,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part4_7.zip"
+   ],
+   "file_sha256": [
+    "3591b2b7c002a2bfd46125b3b8e4588d86adbf60b8512f3c8b446264f07038a5"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-22-part2_7",
+   "period": "2026-12-22",
+   "rows": 7510881,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part2_7.zip"
+   ],
+   "file_sha256": [
+    "1168e15ff78ca23047ff45377f5a6d09bdc1febe2467b17d09e65246564f883f"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-22-part3_7",
+   "period": "2026-12-22",
+   "rows": 7510932,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part3_7.zip"
+   ],
+   "file_sha256": [
+    "09cdcfd4677266d34386c20f76c1b442afae0621674d6f7811e29bcc858c3fa3"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-22-part6_7",
+   "period": "2026-12-22",
+   "rows": 7505281,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part6_7.zip"
+   ],
+   "file_sha256": [
+    "9972ac425deff1e769302ac913a830825fe91f1a733e3534c7ed7b734548d8c2"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-22-part7_7",
+   "period": "2026-12-22",
+   "rows": 5297329,
+   "rows_in": 598753,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part7_7.zip"
+   ],
+   "file_sha256": [
+    "40b09a1434aa64d00bfede13f05ff5ec2070bdd427faf677235236908ce8a0d3"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-22-part1_7",
+   "period": "2026-12-22",
+   "rows": 7519148,
+   "rows_in": 849998,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part1_7.zip"
+   ],
+   "file_sha256": [
+    "2d06b994d1f9b3362212470442ece1da9de8615233d916510680496331e7beb9"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-22-part5_7",
+   "period": "2026-12-22",
+   "rows": 7522089,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-22-part5_7.zip"
+   ],
+   "file_sha256": [
+    "90e1c34a0106faad06ff612a3f024f827603f43ee75b58968355842a127b5751"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-23",
+   "period": "2026-12-23",
+   "rows": 50410161,
+   "rows_in": 5701005,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-23.zip"
+   ],
+   "file_sha256": [
+    "eb06f01ef5a065cf376ced62395dd2368d3e54ebfb733586ebf1c2725e91f581"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-23-part4_7",
+   "period": "2026-12-23",
+   "rows": 7524434,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part4_7.zip"
+   ],
+   "file_sha256": [
+    "cf0e3f16fc9f4caf3e36c24d4c972a4f74391917c06cf789fe85f5960f74bcbb"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-23-part2_7",
+   "period": "2026-12-23",
+   "rows": 7510822,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part2_7.zip"
+   ],
+   "file_sha256": [
+    "3c60cdbf6c5a1302793b02c9b3eada1ce5c956265b23c9c00e3720e39a753992"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-23-part3_7",
+   "period": "2026-12-23",
+   "rows": 7510924,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part3_7.zip"
+   ],
+   "file_sha256": [
+    "e08e14d54c5d893d6be835876d07787fac2a0639a8e3bdbe5aa05ef7bd04320b"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-23-part6_7",
+   "period": "2026-12-23",
+   "rows": 7505511,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part6_7.zip"
+   ],
+   "file_sha256": [
+    "a880b2feab4cf65b8eea8f5ef20cd511a828d3c256555254c8f9a2f88718f5de"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-23-part5_7",
+   "period": "2026-12-23",
+   "rows": 7522116,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part5_7.zip"
+   ],
+   "file_sha256": [
+    "0348883cfbb6cba021ae2addfcd9447356a8adbce27c6f077fefe3aa0bc6e44f"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-23-part1_7",
+   "period": "2026-12-23",
+   "rows": 7519214,
+   "rows_in": 849998,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part1_7.zip"
+   ],
+   "file_sha256": [
+    "537cc06511632f3172468c0ea2203848a6cd4c6655233f51fccfc94136426cc3"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-23-part7_7",
+   "period": "2026-12-23",
+   "rows": 5317140,
+   "rows_in": 601007,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-23-part7_7.zip"
+   ],
+   "file_sha256": [
+    "1106de93263e62f7096d9ea95db239e2a51856ac451651126a3475ae306ee6b5"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-24",
+   "period": "2026-12-24",
+   "rows": 50321776,
+   "rows_in": 5691195,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-24.zip"
+   ],
+   "file_sha256": [
+    "d240797b9f7c713f85df18e766fd4563e2b2dea7c6030bf5f9948a22bc1e2871"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-24-part4_7",
+   "period": "2026-12-24",
+   "rows": 7524024,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part4_7.zip"
+   ],
+   "file_sha256": [
+    "f5a7b052d1be4a399fe4c93425a4f42ba59b02f9de712f7d7f5aa2b988b07e15"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-24-part2_7",
+   "period": "2026-12-24",
+   "rows": 7510547,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part2_7.zip"
+   ],
+   "file_sha256": [
+    "f145d3e932e503a6725b0f3cb8153e13f11d0dd2d04f22e5b4fb76e0f65bd6eb"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-24-part3_7",
+   "period": "2026-12-24",
+   "rows": 7511001,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part3_7.zip"
+   ],
+   "file_sha256": [
+    "19eb3ccfa73d48fb85c830d2e8f7e9e0cc579f70e0777be337586a68e5aee4ba"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-24-part6_7",
+   "period": "2026-12-24",
+   "rows": 7503526,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part6_7.zip"
+   ],
+   "file_sha256": [
+    "808cda6428b4e8887e8b0710879cd053a217e34c8503b25a5ea49130ee156d63"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-24-part5_7",
+   "period": "2026-12-24",
+   "rows": 7521993,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part5_7.zip"
+   ],
+   "file_sha256": [
+    "768a8a5b7ca2093b017c28b271ad423ead129cb9e6a5abc127248104516bd779"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-24-part1_7",
+   "period": "2026-12-24",
+   "rows": 7518904,
+   "rows_in": 849998,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part1_7.zip"
+   ],
+   "file_sha256": [
+    "b6dce2520b2872ad2c5b3560a0e8a15b1baed2a964eae15ebf969917b76e3f1a"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-24-part7_7",
+   "period": "2026-12-24",
+   "rows": 5231781,
+   "rows_in": 591197,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part7_7.zip"
+   ],
+   "file_sha256": [
+    "c18087ac100a0ef89fb8328efabee58861bf08814963fc3077090156f8a9b502"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyDataAsOneFile-2026-12-25",
+   "period": "2026-12-25",
+   "rows": 50325510,
+   "rows_in": 5691553,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-25.zip"
+   ],
+   "file_sha256": [
+    "20f7624aa7fee99002a4f3f95db4c1200cb496dcb26c462bd215d8143159bdc2"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-25-part4_7",
+   "period": "2026-12-25",
+   "rows": 7524129,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part4_7.zip"
+   ],
+   "file_sha256": [
+    "2ac1b20c891f6380e9352638c41aab5832f9d59cc02b81faf2a11273f916d8d3"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-25-part2_7",
+   "period": "2026-12-25",
+   "rows": 7510606,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part2_7.zip"
+   ],
+   "file_sha256": [
+    "31e468a9c55c308116d50b5a6aaba65bfd9d1a8273a5439ecab2fafd4cc20d22"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-25-part3_7",
+   "period": "2026-12-25",
+   "rows": 7511083,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part3_7.zip"
+   ],
+   "file_sha256": [
+    "d70c2c40946cf3700cdcf4f6a3afa209fa2392950062721effa3059a8f7bffb9"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-25-part6_7",
+   "period": "2026-12-25",
+   "rows": 7503689,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part6_7.zip"
+   ],
+   "file_sha256": [
+    "b8064d32388a3c61499847484761769c8d31338687fde3d0b93959f3865ab7e1"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-25-part5_7",
+   "period": "2026-12-25",
+   "rows": 7522064,
+   "rows_in": 850000,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part5_7.zip"
+   ],
+   "file_sha256": [
+    "23aa91c6d0fef25ed319176b3d451d097b08d5e275fa2b69c67ab2da75568fcf"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-25-part1_7",
+   "period": "2026-12-25",
+   "rows": 7518975,
+   "rows_in": 849998,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part1_7.zip"
+   ],
+   "file_sha256": [
+    "e74dcff8e137675a763cfe394299c2eece0983b0332d01510275b47f785558df"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  },
+  {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2026-12-25-part7_7",
+   "period": "2026-12-25",
+   "rows": 5234964,
+   "rows_in": 591555,
+   "metrics": 9,
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-25-part7_7.zip"
+   ],
+   "file_sha256": [
+    "bb6686ae864cd9e608716b862b7ae8aadf6d56d23a71a7d1735ce9d0d735520e"
+   ],
+   "status": "ok",
+   "note": "superseded historical dataset; rows are not in current dataset_files",
+   "area_url": "https://download.companieshouse.gov.uk/en_output.html",
+   "license": "Open Government Licence v3.0 (OGL)",
+   "current": false,
+   "superseded": true,
+   "superseded_by_period": "2026-12-26"
+  }
+ ]
 }

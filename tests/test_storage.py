@@ -7,7 +7,8 @@ from pathlib import Path
 
 import pytest
 
-from nhs_public_data import publish, storage, storage_cli
+from nhs_public_data import month_snapshot, publish, storage, storage_cli
+from nhs_public_data.storage_core import StorageError
 from nhs_public_data.http import sha256_file
 
 
@@ -565,3 +566,184 @@ def test_rebuild_outputs_applies_storage_metadata(tmp_path):
     assert manifest["bigfile_storage"]["tidy_files"] == 1
     assert report["raw"]["stored_originals"] == 1
     assert manifest["rows"] == 10
+
+
+def test_month_validation_rejects_duplicate_archive_members_and_bad_counts():
+    index = storage.default_storage_index("owner/repo")
+    index["assets"] = [
+        {
+            "name": "tidy-a.tar",
+            "kind": "tidy_archive",
+            "url": "https://example.test/tidy-a.tar",
+            "size": 10,
+            "sha256": "a",
+            "members_count": 2,
+            "bytes": 4,
+            "rows": 2,
+        },
+        {
+            "name": "tidy-b.tar",
+            "kind": "tidy_archive",
+            "url": "https://example.test/tidy-b.tar",
+            "size": 10,
+            "sha256": "b",
+            "members_count": 1,
+            "bytes": 2,
+            "rows": 1,
+        },
+    ]
+    entry_a = {
+        "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+        "source": "fad-bigfiles",
+        "area": "a",
+        "rows": 1,
+        "bytes": 2,
+        "sha256": "1",
+        "storage": {
+            "asset": "tidy-a.tar",
+            "member": "tidy/source=fad-bigfiles/area=a/part-000.parquet",
+        },
+    }
+    entry_b = {
+        "path": "data/tidy/source=fad-bigfiles/area=a/part-001.parquet",
+        "source": "fad-bigfiles",
+        "area": "a",
+        "rows": 1,
+        "bytes": 2,
+        "sha256": "2",
+        "storage": {
+            "asset": "tidy-a.tar",
+            "member": "tidy/source=fad-bigfiles/area=a/part-000.parquet",
+        },
+    }
+    index["dataset_files"] = [entry_a, entry_b]
+    index["assets"] = [index["assets"][0]]
+    with pytest.raises(StorageError, match="duplicate archive member"):
+        month_snapshot._validate_storage_index_for_month(index)
+
+    entry_b["storage"] = {
+        "asset": "tidy-b.tar",
+        "member": "tidy/source=fad-bigfiles/area=a/part-001.parquet",
+    }
+    index["dataset_files"] = [entry_a, entry_b]
+    index["assets"] = [
+        {
+            "name": "tidy-a.tar",
+            "kind": "tidy_archive",
+            "url": "https://example.test/tidy-a.tar",
+            "size": 10,
+            "sha256": "a",
+            "members_count": 2,
+            "bytes": 4,
+            "rows": 2,
+        },
+        {
+            "name": "tidy-b.tar",
+            "kind": "tidy_archive",
+            "url": "https://example.test/tidy-b.tar",
+            "size": 10,
+            "sha256": "b",
+            "members_count": 1,
+            "bytes": 2,
+            "rows": 1,
+        },
+    ]
+    with pytest.raises(StorageError, match="does not match its 1 index entries"):
+        month_snapshot._validate_storage_index_for_month(index)
+
+    index["assets"][0]["members_count"] = 1
+    index["assets"][0]["bytes"] = 2
+    index["assets"][0]["rows"] = 1
+    index["dataset_files"] = [entry_a, entry_b]
+    index["assets"] = [index["assets"][0], index["assets"][1]]
+    month_snapshot._validate_storage_index_for_month(index)
+
+
+def test_rebuild_combined_keeps_superseded_datasets_separate(tmp_path):
+    out_dir = tmp_path / "data"
+    base_dir = out_dir / "base"
+    base_dir.mkdir(parents=True)
+    base_manifest = {
+        "run_date": "2026-12-26",
+        "datasets": [
+            {
+                "source": "fad-bigfiles",
+                "area": "a",
+                "dataset": "current",
+                "period": "2026-12-26",
+                "rows": 10,
+                "status": "ok",
+            }
+        ],
+        "dataset_files": [],
+        "raw_files": [],
+        "rows": 10,
+    }
+    base_report = {
+        "rows": 10,
+        "sources": [],
+        "files": [],
+        "gaps": [],
+        "raw_files": [],
+        "raw": {},
+        "changes": {},
+        "summary": {},
+        "dataset_files": [],
+    }
+    base_state = {"updated_at": "2026-12-26T00:00:00Z", "datasets": {}, "sources": {}}
+    for name, payload in (("report.json", base_report), ("manifest.json", base_manifest), ("state.json", base_state)):
+        (base_dir / name).write_text(json.dumps(payload), encoding="utf-8")
+    bundle = {
+        "report": {
+            "source_reports": [
+                {"source": "fad-bigfiles", "status": "ok", "rows": 5}
+            ],
+            "files": [],
+            "gaps": [],
+        },
+        "datasets": [
+            {
+                "source": "fad-bigfiles",
+                "area": "a",
+                "dataset": "older",
+                "period": "2026-12-20",
+                "rows": 5,
+                "status": "ok",
+            }
+        ],
+        "superseded_datasets": [
+            {
+                "source": "fad-bigfiles",
+                "area": "b",
+                "dataset": "old",
+                "period": "2026-12-18",
+                "rows": 7,
+                "status": "ok",
+                "current": False,
+                "superseded": True,
+            }
+        ],
+        "state": {"datasets": {}, "sources": {}},
+        "dataset_files": [
+            {
+                "path": "data/tidy/source=fad-bigfiles/area=a/part-000.parquet",
+                "source": "fad-bigfiles",
+                "area": "a",
+                "rows": 5,
+                "bytes": 1,
+                "sha256": "x",
+            }
+        ],
+        "raw_files": [],
+        "rows": 5,
+    }
+    (out_dir / "bigfiles_bundle.json").write_text(json.dumps(bundle), encoding="utf-8")
+    publish.rebuild_combined(out_dir)
+    manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
+    assert [item["dataset"] for item in manifest["datasets"]] == ["current", "older"]
+    assert [item["dataset"] for item in manifest["superseded_datasets"]] == ["old"]
+    assert manifest["superseded_dataset_count"] == 1
+    assert manifest["superseded_dataset_rows"] == 7
+    assert manifest["sources"]["fad-bigfiles"]["superseded_datasets"] == 1
+    assert sum(int(item["rows"]) for item in manifest["datasets"]) == 15
+    assert manifest["rows"] == 15

@@ -367,6 +367,7 @@ def _combine_with_bundle(
     gaps = list(report.get("gaps") or [])
     raw_files = list(report.get("raw_files") or [])
     datasets = list(manifest.get("datasets") or [])
+    superseded_datasets = list(manifest.get("superseded_datasets") or [])
     dataset_files = list(manifest.get("dataset_files") or [])
     state_datasets = dict(state.get("datasets") or {})
     rows = int(report.get("rows") or 0)
@@ -377,6 +378,7 @@ def _combine_with_bundle(
         gaps.extend(bundle_report.get("gaps") or [])
         raw_files.extend(bundle.get("raw_files") or [])
         datasets.extend(bundle.get("datasets") or [])
+        superseded_datasets.extend(bundle.get("superseded_datasets") or [])
         dataset_files.extend(bundle.get("dataset_files") or [])
         state_datasets.update(((bundle.get("state") or {}).get("datasets")) or {})
         rows += int(bundle.get("rows") or 0)
@@ -408,7 +410,29 @@ def _combine_with_bundle(
     manifest["rows"] = rows
     manifest["sources"] = _manifest_sources(sources, datasets)
     manifest["source_count"] = len(sources)
-    manifest["periods"] = sorted({str(item.get("period") or "") for item in datasets if item.get("period")})
+    manifest["periods"] = sorted(
+        {str(item.get("period") or "") for item in [*datasets, *superseded_datasets] if item.get("period")}
+    )
+    if superseded_datasets:
+        manifest["superseded_datasets"] = superseded_datasets
+        manifest["superseded_dataset_count"] = len(superseded_datasets)
+        manifest["superseded_dataset_rows"] = sum(
+            int(item.get("rows") or 0) for item in superseded_datasets
+        )
+        by_source: dict[str, list[int]] = {}
+        for item in superseded_datasets:
+            source = str(item.get("source") or "")
+            rec = by_source.setdefault(source, [0, 0])
+            rec[0] += 1
+            rec[1] += int(item.get("rows") or 0)
+        for source, rec in (manifest.get("sources") or {}).items():
+            if isinstance(rec, dict) and source in by_source:
+                rec["superseded_datasets"] = by_source[source][0]
+                rec["superseded_rows"] = by_source[source][1]
+    else:
+        manifest.pop("superseded_datasets", None)
+        manifest.pop("superseded_dataset_count", None)
+        manifest.pop("superseded_dataset_rows", None)
     manifest["unsourceable"] = [
         {
             "source": item.get("source"),

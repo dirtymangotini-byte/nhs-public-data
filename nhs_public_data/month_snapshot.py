@@ -294,6 +294,46 @@ def _validate_storage_index_for_month(index: dict[str, Any]) -> None:
             "storage index lists assets that are not referenced by tidy/raw entries "
             f"(cannot restore them into a layout): {unreferenced[:5]}"
         )
+    # Every stored tidy file must have its own tar member path, and every tidy
+    # archive must match the entries that point at it. Outside verifiers read
+    # the published archives by member path, so duplicate member names would
+    # hide files even when the storage index lists them.
+    seen_members: dict[str, str] = {}
+    duplicate_members: list[str] = []
+    member_path_mismatch: list[str] = []
+    tidy_refs: dict[str, list[int]] = {}
+    for entry in index.get("dataset_files") or []:
+        if not isinstance(entry, dict):
+            continue
+        storage = entry.get("storage") or {}
+        if not isinstance(storage, dict):
+            continue
+        asset = str(storage.get("asset") or "")
+        if not asset:
+            continue
+        member = str(storage.get("member") or "")
+        path = str(entry.get("path") or "")
+        if member:
+            if member in seen_members:
+                duplicate_members.append(member)
+            else:
+                seen_members[member] = asset
+            if path and member != member_name(path):
+                member_path_mismatch.append(f"{path} -> {member}")
+        ref = tidy_refs.setdefault(asset, [0, 0, 0])
+        ref[0] += 1
+        ref[1] += int(entry.get("bytes") or 0)
+        ref[2] += int(entry.get("rows") or 0)
+    if duplicate_members:
+        raise StorageError(
+            "storage index has duplicate archive member paths: "
+            + ", ".join(sorted(set(duplicate_members))[:5])
+        )
+    if member_path_mismatch:
+        raise StorageError(
+            "storage index archive member does not match its dataset path: "
+            + "; ".join(member_path_mismatch[:5])
+        )
     for item in assets:
         name = str(item.get("name") or "")
         if not name or "/" in name or name in (MONTH_INDEX_NAME, *SNAPSHOT_MEMBER_EXCLUDES):
@@ -306,6 +346,18 @@ def _validate_storage_index_for_month(index: dict[str, Any]) -> None:
             )
         if not item.get("sha256"):
             raise StorageError(f"big asset {name} has no sha256 in the storage index")
+        if str(item.get("kind") or "") == "tidy_archive":
+            ref = tidy_refs.get(name) or [0, 0, 0]
+            expected = (
+                int(item.get("members_count") or 0),
+                int(item.get("bytes") or 0),
+                int(item.get("rows") or 0),
+            )
+            if expected != tuple(ref):
+                raise StorageError(
+                    f"tidy archive {name} metadata {expected} does not match its "
+                    f"{ref[0]} index entries ({ref[1]} bytes, {ref[2]} rows)"
+                )
 
 
 def _staged_snapshot_files(out_dir: Path, storage_index: dict[str, Any]) -> list[dict[str, Any]]:
