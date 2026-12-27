@@ -1,12 +1,12 @@
 {
  "version": 1,
- "checked_at": "2026-12-25T04:40:23Z",
+ "checked_at": "2026-12-27T04:16:17Z",
  "month": "2026-12",
  "release_tag": "month-2026-12",
- "snapshot_fingerprint": "380fb3c18bb2b525bad3d0e3d7690beed8ef7d819c5a9cbfccae7bbdb86aca54",
+ "snapshot_fingerprint": "5445e49050e8ec117e14492c3114fd61b36fac6787e07e671567ca0f860f3e19",
  "release": {
   "tag": "month-2026-12",
-  "updated_at": ""
+  "updated_at": "2026-12-27T04:16:19Z"
  },
  "sources": {
   "nhs-england": {
@@ -1321,7 +1321,7 @@
     "proms: no data file links",
     "screening: no data file links"
    ],
-   "probed_at": "2026-12-25T03:12:32Z",
+   "probed_at": "2026-12-27T02:38:41Z",
    "fingerprint": "d41ea0061a4e3076e20e8bd839465ffa43e1fa205d4c446fa6970e00e50f02b7"
   },
   "cqc": {
@@ -1344,7 +1344,7 @@
    "incomplete": false,
    "errors": [],
    "notes": [],
-   "probed_at": "2026-12-25T03:15:51Z",
+   "probed_at": "2026-12-27T02:42:01Z",
    "fingerprint": "b4c5fa9cd79967bcaa6895b6a98cbb14a49b64eb01b5734d24759bc02a14666d"
   },
   "nhsbsa": {
@@ -2000,7 +2000,7 @@
    "incomplete": false,
    "errors": [],
    "notes": [],
-   "probed_at": "2026-12-25T03:15:53Z",
+   "probed_at": "2026-12-27T02:42:03Z",
    "fingerprint": "1b270bec8fde4b990ee74e3549e594d8f4bca59a1c5162e40ae30f7a4df1bafc"
   },
   "ons": {
@@ -2101,14 +2101,14 @@
      "area": "ons",
      "dataset": "healthy-life-expectancy-female",
      "size": 153020,
-     "last_modified": "Tue, 22 Dec 2026 13:20:39 GMT"
+     "last_modified": "Sun, 27 Dec 2026 02:42:31 GMT"
     },
     {
      "url": "https://ons.gov.uk/explore-local-statistics/api/v1/data/healthy-life-expectancy-male.csv?time=all",
      "area": "ons",
      "dataset": "healthy-life-expectancy-male",
      "size": 152920,
-     "last_modified": "Tue, 22 Dec 2026 13:20:38 GMT"
+     "last_modified": "Sun, 27 Dec 2026 02:42:31 GMT"
     },
     {
      "url": "https://ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityintheuk/2025/avoidablemortality2025.xlsx",
@@ -2121,15 +2121,14 @@
      "url": "https://ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatestimeseriesdataset/current/pop.csv",
      "area": "ons",
      "dataset": "population-estimates-timeseries",
-     "size": 2125,
      "etag": "\"5affa0b7908f3a0adcf83f87e5c899a20a885485--gzip\""
     }
    ],
    "incomplete": false,
    "errors": [],
    "notes": [],
-   "probed_at": "2026-12-25T03:16:04Z",
-   "fingerprint": "4bf8701cc5f93690a1d31d23cef65a07e63e3da5297c0c7849c53a9cbc52fccb"
+   "probed_at": "2026-12-27T02:42:15Z",
+   "fingerprint": "0079ea1f9e7707081f55aaa6c6f595b7563892c404a20f4e12d4d7560a8a94b0"
   },
   "ukhsa": {
    "files": [
@@ -2298,7 +2297,7 @@
    "incomplete": false,
    "errors": [],
    "notes": [],
-   "probed_at": "2026-12-25T03:16:22Z",
+   "probed_at": "2026-12-27T02:42:33Z",
    "fingerprint": "5c7d8a9d0137cea900787e76ecd96c65a1976ff19895ebf514bc8fc9b9a0aa42"
   },
   "ohid-fingertips": {
@@ -12093,18 +12092,11 @@
    "incomplete": false,
    "errors": [],
    "notes": [],
-   "probed_at": "2026-12-25T03:16:31Z",
+   "probed_at": "2026-12-27T02:42:43Z",
    "fingerprint": "ffb96996757416ae118aa4d6e539c3488da8e255c56b9e48d566b01f60fdcb1d"
   },
   "nhs-digital": {
    "files": [
-    {
-     "url": "https://files.digital.nhs.uk/01/60DDE5/MHSDS%20ASCOF_OctPerf_2026.zip",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-ascof-octperf-2026",
-     "period": "2026-10",
-     "size": 670720
-    },
     {
      "url": "https://files.digital.nhs.uk/03/3E72A7/nhs-out-fram-feb-25-xlsx.zip",
      "area": "nhs-outcomes-framework",
@@ -12187,13 +12179,6 @@
      "dataset": "qof-2526-prac-prev-ach-pca-gyn",
      "period": "2025-26",
      "size": 1048576
-    },
-    {
-     "url": "https://files.digital.nhs.uk/1A/24B355/DQ_vodim_OctPerf_2026.csv",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "dq-vodim-octperf-2026",
-     "period": "2026-10",
-     "size": 13631488
     },
     {
      "url": "https://files.digital.nhs.uk/1C/30DF26/Corrected%20contractor%20V%20code%20mapping.csv",
@@ -12298,13 +12283,6 @@
      "dataset": "ae2526-ecds-summary-report-tables",
      "period": "2025-26",
      "size": 95232
-    },
-    {
-     "url": "https://files.digital.nhs.uk/37/5966F4/MHSDS%20Data_4WW_OctPerf_2026.zip",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-data-4ww-octperf-2026",
-     "period": "2026-10",
-     "size": 823296
     },
     {
      "url": "https://files.digital.nhs.uk/37/882F48/dental_workforce_201819_202223.zip",
@@ -12446,13 +12424,6 @@
      "size": 56320
     },
     {
-     "url": "https://files.digital.nhs.uk/56/B5F2EE/MHSDS%20Time_Series_data_April_2016_Mar_Final_2026_Apr_Oct_26_Perf.zip",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-time-series-data-april-2016-mar-final-2026-apr-oct-26-perf",
-     "period": "2026-10",
-     "size": 34603008
-    },
-    {
      "url": "https://files.digital.nhs.uk/59/6F78FA/hosp-epis-stat-admi-pla-2025-26.csv",
      "area": "hospital-admitted-patient-care-activity",
      "dataset": "hosp-epis-stat-admi-pla-2025-26",
@@ -12508,20 +12479,6 @@
      "size": 248832
     },
     {
-     "url": "https://files.digital.nhs.uk/65/822A18/MHSDS%20Data_OAPs_OctPerf_2026.zip",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-data-oaps-octperf-2026",
-     "period": "2026-10",
-     "size": 6291456
-    },
-    {
-     "url": "https://files.digital.nhs.uk/68/5BC959/MHSDS%20Data_OctPerf_2026.zip",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-data-octperf-2026",
-     "period": "2026-10",
-     "size": 4194304
-    },
-    {
      "url": "https://files.digital.nhs.uk/6E/50246C/NHS%20HCHS%20Workforce%20Statistics%2C%20Support%20organisations%20and%20central%20bodies%20-%20data%20tables%2C%20September%202026.xlsx",
      "area": "nhs-workforce-statistics",
      "dataset": "nhs-hchs-workforce-statistics-support-organisations-and-central-bodies-data-tables-september-2026",
@@ -12548,13 +12505,6 @@
      "dataset": "qof-2526-prac-dom-pca-v2",
      "period": "2025-26",
      "size": 4194304
-    },
-    {
-     "url": "https://files.digital.nhs.uk/71/B10594/MHSDS_DQ_prov_comms_Oct26.csv",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-dq-prov-comms-oct26",
-     "period": "2026-10",
-     "size": 1024
     },
     {
      "url": "https://files.digital.nhs.uk/75/F4E659/hosp-epis-stat-admi-metadata-2025-26.xlsx",
@@ -12703,25 +12653,11 @@
      "size": 2097152
     },
     {
-     "url": "https://files.digital.nhs.uk/99/E7935A/DQ_coverage_OctPerf_2026.csv",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "dq-coverage-octperf-2026",
-     "period": "2026-10",
-     "size": 2097152
-    },
-    {
      "url": "https://files.digital.nhs.uk/9A/7B417A/ASCFR%20%28NCE%29%20Data%20Tables%202023-24.xlsx",
      "area": "adult-social-care-activity-and-finance-report",
      "dataset": "ascfr-nce-data-tables-2023-24",
      "period": "2023-24",
      "size": 384000
-    },
-    {
-     "url": "https://files.digital.nhs.uk/9C/9B3D5C/MHSDS%20Combined_Backlog_metrics_Perf_Oct_2026.zip",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-combined-backlog-metrics-perf-oct-2026",
-     "period": "2026-10",
-     "size": 5120
     },
     {
      "url": "https://files.digital.nhs.uk/9E/27E72D/T201912ADDR%20BNFT.csv",
@@ -12764,13 +12700,6 @@
      "dataset": "qof-2526-nat-reg-prev-ach-pca-v2",
      "period": "2025-26",
      "size": 320512
-    },
-    {
-     "url": "https://files.digital.nhs.uk/B5/8379EB/MHSDS%20OAPs_Time_Series_Apr_23_Mar_Final_2026_April_Oct_26_Perf.zip",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-oaps-time-series-apr-23-mar-final-2026-april-oct-26-perf",
-     "period": "2026-10",
-     "size": 6291456
     },
     {
      "url": "https://files.digital.nhs.uk/B7/0D0AA5/AE_2526%20acci-emer-workforce-data.xlsx",
@@ -13011,13 +12940,6 @@
      "size": 279552
     },
     {
-     "url": "https://files.digital.nhs.uk/F3/D3C1D6/MHSDS%20Data_Rstr_Oct2026_Prf.zip",
-     "area": "mental-health-services-monthly-statistics",
-     "dataset": "mhsds-data-rstr-oct2026-prf",
-     "period": "2026-10",
-     "size": 2097152
-    },
-    {
      "url": "https://files.digital.nhs.uk/F6/E2DEA4/hosp-epis-stat-admi-icb-2025-26-tab.xlsx",
      "area": "hospital-admitted-patient-care-activity",
      "dataset": "hosp-epis-stat-admi-icb-2025-26-tab",
@@ -13053,11 +12975,13 @@
      "size": 104448
     }
    ],
-   "incomplete": false,
-   "errors": [],
+   "incomplete": true,
+   "errors": [
+    "blocked mental-health-services-monthly-statistics: plain HTTP mirror failed: plain HTTP page failed for https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/mental-health-services-monthly-statistics: HTTPSConnectionPool(host='nhsd-proxy.openprescribing.net', port=443): Read timed out. (read timeout=20.0); browser mirror failed: browser navigation failed for https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/mental-health-services-monthly-statistics: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://nhsd-proxy.openprescribing.net/data-and-information/publications/statistical/mental-health-services-monthly-statistics\", waiting until \"domcontentloaded\"\n"
+   ],
    "notes": [],
-   "probed_at": "2026-12-25T03:16:41Z",
-   "fingerprint": "dee047d8ecbdad7fa8f8dde065c10351969b696d437a9adb0e78577ecc37d1b6"
+   "probed_at": "2026-12-27T02:42:54Z",
+   "fingerprint": "13003571120c5c6c2604789fbe71a6dfd18894929769b2fea976d00365cee15f"
   },
   "nhs-oversight-framework": {
    "files": [
@@ -13391,7 +13315,7 @@
     "page: acute-trust-league-table-q2-2025-26: no long-read or page returned"
    ],
    "notes": [],
-   "probed_at": "2026-12-25T03:17:44Z",
+   "probed_at": "2026-12-27T02:50:22Z",
    "fingerprint": "0452540aafb4d68d0a973486a47c22757409f0ae82015f2638d4aa9ab00af08d"
   },
   "nof-inputs": {
@@ -13678,7 +13602,7 @@
    "incomplete": false,
    "errors": [],
    "notes": [],
-   "probed_at": "2026-12-25T03:18:15Z",
+   "probed_at": "2026-12-27T02:50:55Z",
    "fingerprint": "f5ea4fe9beda6b7a92fa583e3d545e9bd2fc045d18f98c01feedaf6933c57427"
   },
   "fad-england": {
@@ -17316,13 +17240,6 @@
      "last_modified": "Fri, 06 Dec 2019 09:17:01 GMT"
     },
     {
-     "url": "https://assets.publishing.service.gov.uk/media/5dea815b40f0b60880ff9146/CSP_quarterly_data_Dec_2016.xlsx",
-     "dataset": "CSP_quarterly_data_Dec_2016",
-     "size": 2408793,
-     "etag": "\"5dea815b-24c159\"",
-     "last_modified": "Fri, 06 Dec 2019 16:27:07 GMT"
-    },
-    {
      "url": "https://assets.publishing.service.gov.uk/media/5dfa06a7ed915d093f742876/Disaggregated_tax_and_NICs_receipts_-_statistics_table.ods",
      "dataset": "Disaggregated_tax_and_NICs_receipts_-_statistics_table",
      "size": 101037,
@@ -17552,6 +17469,20 @@
      "size": 38870,
      "etag": "\"5ee9e776-97d6\"",
      "last_modified": "Wed, 17 Jun 2020 09:50:46 GMT"
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/5f15527f3a6f405c00b44548/OPENCervical_coverage_CCG_GPpracticeV2b_Mar2020.ods",
+     "dataset": "OPENCervical_coverage_CCG_GPpracticeV2b_Mar2020",
+     "size": 2796009,
+     "etag": "\"5f155280-2aa9e9\"",
+     "last_modified": "Mon, 20 Jul 2020 08:14:56 GMT"
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/5f15528dd3bf7f5badfe3d95/Cervical_coverage_CCG_GPpracticeV2b_Mar2020.xlsx",
+     "dataset": "Cervical_coverage_CCG_GPpracticeV2b_Mar2020",
+     "size": 2758810,
+     "etag": "\"5f15528d-2a189a\"",
+     "last_modified": "Mon, 20 Jul 2020 08:15:09 GMT"
     },
     {
      "url": "https://assets.publishing.service.gov.uk/media/5f1a9300e90e074565a7adc0/population-bulletin-240720.ods",
@@ -19071,6 +19002,13 @@
      "size": 1341081,
      "etag": "\"63d12c9d-147699\"",
      "last_modified": "Wed, 25 Jan 2023 13:20:29 GMT"
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/63d3b60dd3bf7f25251182b1/dhsc-common-core-tables-2021-2022.ods",
+     "dataset": "dhsc-common-core-tables-2021-2022",
+     "size": 12780,
+     "etag": "\"63d3b60d-31ec\"",
+     "last_modified": "Fri, 27 Jan 2023 11:31:25 GMT"
     },
     {
      "url": "https://assets.publishing.service.gov.uk/media/63d7d13cd3bf7f252987fab2/hpr0223-shngls-vc-data-Q1.ods",
@@ -21822,13 +21760,6 @@
      "size": 55805,
      "etag": "\"6936e314-d9fd\"",
      "last_modified": "Mon, 08 Dec 2025 14:39:16 GMT"
-    },
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/693845f67a605b2d61cd8fa9/DHSC-common-core-tables-2024-to-2025.ods",
-     "dataset": "DHSC-common-core-tables-2024-to-2025",
-     "size": 13486,
-     "etag": "\"693845f6-34ae\"",
-     "last_modified": "Tue, 09 Dec 2025 15:53:26 GMT"
     },
     {
      "url": "https://assets.publishing.service.gov.uk/media/693994c8cfacd5e888491d5b/Employment_and_EAT_2024_25.ods",
@@ -26734,7 +26665,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/economy/environmentalaccounts/datasets/greenjobsestimatesfromtheopinionsandlifestylesurveygreatbritain/2024/greenjobsopn.xlsx",
-     "dataset": "greenjobsopn"
+     "dataset": "greenjobsopn",
+     "etag": "\"ab4e96c1662485418d0b7bedebf71e29e214a6ff--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/economy/environmentalaccounts/datasets/greenjobsestimatesfromtheopinionsandlifestylesurveygreatbritain/2026/greenjobsestimatesfromtheopinionsandlifestylesurveygreatbritain.xlsx",
@@ -26839,16 +26771,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/economy/environmentalaccounts/datasets/ukenvironmentalgoodsandservicessectoregssestimates/current/egssfinaltables.xlsx",
-     "dataset": "egssfinaltables"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/bluebook/current/bb.csv",
-     "dataset": "bb",
-     "etag": "\"afa0ea97ca954f35a1942096e27c291b1a38ebb3--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/bluebook/current/bb.xlsx",
-     "dataset": "bb"
+     "dataset": "egssfinaltables",
+     "etag": "\"ba9d9a0397b55742d174c469bdb7bac3bfe58216--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceindices/current/mm23.csv",
@@ -27042,7 +26966,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/workplacepensions/datasets/annualsurveyofhoursandearningspensiontablesemployercontributionbandsbyindustryandbypensiontypep10/2014/2014revisedtablep10.zip",
-     "dataset": "2014revisedtablep10"
+     "dataset": "2014revisedtablep10",
+     "etag": "\"778a2460e378d013f65b62850a76cb34319d6fc2\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/workplacepensions/datasets/annualsurveyofhoursandearningspensiontablesemployercontributionbandsbyindustryandbypensiontypep10/2015/2015revisedtablep10.zip",
@@ -27106,7 +27031,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v10/inac01nsajun2016.xls",
-     "dataset": "inac01nsajun2016"
+     "dataset": "inac01nsajun2016",
+     "etag": "\"faaaaa9a6359d0203307c9ec9597323dc583ce2e--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v100/inac01nsamay2024.xls",
@@ -27135,7 +27061,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v106/inac01nsanov2024.xls",
-     "dataset": "inac01nsanov2024"
+     "dataset": "inac01nsanov2024",
+     "etag": "\"a03d99dfa0b4bee12422201f0bdabeaceb57e470--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v107/inac01nsadec2024.xls",
@@ -27201,7 +27128,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v120/inac01nsajan2026.xls",
-     "dataset": "inac01nsajan2026"
+     "dataset": "inac01nsajan2026",
+     "etag": "\"7cdda54d7828889087cc6fdab25fb6f959226aba--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v121/inac01nsafeb2026.xls",
@@ -27255,7 +27183,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v15/inac01nsadec2016.xls",
-     "dataset": "inac01nsadec2016"
+     "dataset": "inac01nsadec2016",
+     "etag": "\"a35c1603d21008a2e9cb22cb2e987ff94ecbb321--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v16/inac01nsajan2017.xls",
@@ -27272,7 +27201,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v19/inac01nsaapr2017.xls",
-     "dataset": "inac01nsaapr2017"
+     "dataset": "inac01nsaapr2017",
+     "etag": "\"d3ba0e0f1d654934b710eae19e11a868609aab2b--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v2/inac01nsanov2015_tcm77-420900.xls",
@@ -27309,7 +27239,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v27/inac01nsadec2017.xls",
-     "dataset": "inac01nsadec2017"
+     "dataset": "inac01nsadec2017",
+     "etag": "\"fd44a9f602b5cdb579a8f79555fb65427f7f11bd--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v28/inac01nsajan2018.xls",
@@ -27364,7 +27295,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v39/inac01nsadec2018.xls",
-     "dataset": "inac01nsadec2018"
+     "dataset": "inac01nsadec2018",
+     "etag": "\"2d5fa5e62e475f8ee47b7affeff7ea6b66af3bbe--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v4/inac01nsajan2016_tcm77-429634.xls",
@@ -27380,7 +27312,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v42/inac01nsamar2019.xls",
-     "dataset": "inac01nsamar2019"
+     "dataset": "inac01nsamar2019",
+     "etag": "\"a3dbf227c826f801de155e0bf13acd2563042e99--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v43/inac01nsaapr2019.xls",
@@ -27393,7 +27326,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v45/fa19inac01economicinactivitynotseasonallyadjusted.xls",
-     "dataset": "fa19inac01economicinactivitynotseasonallyadjusted"
+     "dataset": "fa19inac01economicinactivitynotseasonallyadjusted",
+     "etag": "\"35dffec70bb2a621d33f29394063b35b1c9cc067--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v46/inac01nsajul2019.xls",
@@ -27484,7 +27418,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v64/inac01nsajan2021.xls",
-     "dataset": "inac01nsajan2021"
+     "dataset": "inac01nsajan2021",
+     "etag": "\"f84477feee03ba2d7d59faf9388cb90c74809f9b--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v65/inac01nsafeb2021.xls",
@@ -27509,7 +27444,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v7/inac01nsaapr2016.xls",
-     "dataset": "inac01nsaapr2016"
+     "dataset": "inac01nsaapr2016",
+     "etag": "\"09f985c7ddd28690482f09f09e5936fe8f14055a--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v70/inac01nsajul2021.xls",
@@ -27556,7 +27492,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v8/hour01nsamay2016.xls",
-     "dataset": "hour01nsamay2016"
+     "dataset": "hour01nsamay2016",
+     "etag": "\"f4e7369381ad46d594300d4936ee06eb13230047--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v80/inac01nsamay2022.xls",
@@ -27584,7 +27521,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v86/inac01nsanov2022.xls",
-     "dataset": "inac01nsanov2022"
+     "dataset": "inac01nsanov2022",
+     "etag": "\"76729af9904dc4feb83e72abb239bd9776406fd5--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v87/inac01nsadec2022.xls",
@@ -27593,7 +27531,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v88/inac01nsajan2023.xls",
-     "dataset": "inac01nsajan2023"
+     "dataset": "inac01nsajan2023",
+     "etag": "\"68e84371e2f0aae96a44c011577beaf89ff7d572--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/datasets/economicinactivitybyreasonnotseasonallyadjustedinac01nsa/current/previous/v89/inac01nsafeb2023.xls",
@@ -27770,7 +27709,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/childmortalitystatisticschildhoodinfantandperinatalchildhoodinfantandperinatalmortalityinenglandandwales/2013/cmstables2013correction.xls",
-     "dataset": "cmstables2013correction"
+     "dataset": "cmstables2013correction",
+     "etag": "\"c68b0f1a5ff9e8546644aa9b8a25ab9dd4f0aceb--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/childmortalitystatisticschildhoodinfantandperinatalchildhoodinfantandperinatalmortalityinenglandandwales/2014/cmstables2014correction.xls",
@@ -27951,6 +27891,95 @@
      "dataset": "cimbirthcohort2023"
     },
     {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2006/publishedoutput200tcm772274163.xls",
+     "dataset": "publishedoutput200tcm772274163"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2007/publishedoutput200tcm772274233.xls",
+     "dataset": "publishedoutput200tcm772274233"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2008/publishedoutput200tcm772274292.xls",
+     "dataset": "publishedoutput200tcm772274292"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2009/publishedoutput200tcm772274362.xls",
+     "dataset": "publishedoutput200tcm772274362"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2010/publishedoutputfeb021tcm772274383.xls",
+     "dataset": "publishedoutputfeb021tcm772274383"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2011/publishedoutput2011finaltcm772738151.xls",
+     "dataset": "publishedoutput2011finaltcm772738151"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2012/publishedoutput2012finaltcm773197501.xls",
+     "dataset": "publishedoutput2012finaltcm773197501"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2013/publishedoutput2013finaltcm773717241.xls",
+     "dataset": "publishedoutput2013finaltcm773717241",
+     "etag": "\"bc43477a88d8ecf4032c0df77acf3dcafa866e8c--gzip\""
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2014/publishedoutput2014finaltcm774115982.xls",
+     "dataset": "publishedoutput2014finaltcm774115982",
+     "etag": "\"7164bef7676e055b024cd79809b35bb6b930d517--gzip\""
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2015/publishedoutput2015final.xls",
+     "dataset": "publishedoutput2015final",
+     "etag": "\"0d94596a1366b94ba63f3276cc3ab8b8b7bc6872--gzip\""
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2016/publishedoutput2016final.xls",
+     "dataset": "publishedoutput2016final",
+     "etag": "\"529043bf212e979a42954811be992d5ce61f60f9--gzip\""
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2017/publishedoutputannual2017final.xls",
+     "dataset": "publishedoutputannual2017final",
+     "etag": "\"9fbe0f2411cb317790bf0e61fd6752a209fb18bb--gzip\""
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2018/publishedannual2018.xls",
+     "dataset": "publishedannual2018"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2019/annual2019publishedoutputrefresh.xls",
+     "dataset": "annual2019publishedoutputrefresh"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2020/annual2020publishedoutputrefresh.xls",
+     "dataset": "annual2020publishedoutputrefresh"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2021/deathsregisteredmonthly2021finalised.xlsx",
+     "dataset": "deathsregisteredmonthly2021finalised"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2022/processorannualdeaths2022.xlsx",
+     "dataset": "processorannualdeaths2022"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2023/monthlydeathsfinalised2023.xlsx",
+     "dataset": "monthlydeathsfinalised2023"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2024/monthlydeaths2024final1.xlsx",
+     "dataset": "monthlydeaths2024final1"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2025/monthlydeathsdecember2025finalv2.xlsx",
+     "dataset": "monthlydeathsdecember2025finalv2"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2026/monthlydeathsnovember2026.xlsx",
+     "dataset": "monthlydeathsnovember2026"
+    },
+    {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/suicidesintheunitedkingdomreferencetables/current/suicide2025.xlsx",
      "dataset": "suicide2025",
      "etag": "\"2e82be237559174653253bd12b7b62b34e0c9800--gzip\""
@@ -28037,7 +28066,7 @@
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwalesbirthregistrations/2025/2025birthregistrations.xlsx",
      "dataset": "2025birthregistrations",
-     "etag": "\"181be8f19178816ef5331db5d586b20bbcc84744--gzip\""
+     "etag": "\"181be8f19178816ef5331db5d586b20bbcc84744\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsinenglandandwaleslinkedbirths/2023/2023linkedbirths.xlsx",
@@ -28117,53 +28146,6 @@
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/birthsummarytables/2022/birthssummary2022refreshedpopulations.xlsx",
      "dataset": "birthssummary2022refreshedpopulations"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2016/datatooldomesticabuseinenglandandwalesyearendingmarch2016.xls",
-     "dataset": "datatooldomesticabuseinenglandandwalesyearendingmarch2016",
-     "etag": "\"079f825b3eda923dce6da673ea21165902dc5adb--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2017/datatooldomesticabuseinenglandandwalesyearendingmarch2017.xls",
-     "dataset": "datatooldomesticabuseinenglandandwalesyearendingmarch2017",
-     "etag": "\"fd759f028cac97e8a7ccd931c43c02ee41ba344f--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2018/datatool1718final.xls",
-     "dataset": "datatool1718final"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2019/datatool1819final.xlsx",
-     "dataset": "datatool1819final"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2020/datatool.xlsx",
-     "dataset": "datatool"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2021/datatool2021correction.xlsx",
-     "dataset": "datatool2021correction"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2022/datatool2022.xlsx",
-     "dataset": "datatool2022"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2023/datatool2023.xlsx",
-     "dataset": "datatool2023"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2024/datatool2024.xlsx",
-     "dataset": "datatool2024"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2025/datatool2025corrected.xlsx",
-     "dataset": "datatool2025corrected"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool/yearendingmarch2026/datatool2026.xlsx",
-     "dataset": "datatool2026",
-     "etag": "\"be3cc6ceb5f8ab5033a9c2c1ab7fb0e8062f528c--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/policeforceareadatatables/yearendingdecember2015/policeforceareatablesyearendingdec15.xls",
@@ -28249,7 +28231,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/policeforceareadatatables/yearendingjune2024/policeforceareatablesfinal.xlsx",
-     "dataset": "policeforceareatablesfinal"
+     "dataset": "policeforceareatablesfinal",
+     "etag": "\"1f7f2d24461f51ba0c5b40378d9ca5b46da79e8f--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/policeforceareadatatables/yearendingjune2025/policeforceareatablesyejune25final.xlsx",
@@ -28353,6 +28336,61 @@
      "etag": "\"df0050fc07cddc3f83f4814264dae93401c0f0a5--gzip\""
     },
     {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingdecember2021/csptablesdec21final.xlsx",
+     "dataset": "csptablesdec21final"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingdecember2022/csptablesyedec22.xlsx",
+     "dataset": "csptablesyedec22"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingdecember2023/csptablesyedec23.xlsx",
+     "dataset": "csptablesyedec23"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingjune2021/csptablejune21final.xlsx",
+     "dataset": "csptablejune21final"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingjune2022/cspyejun22.xlsx",
+     "dataset": "cspyejun22",
+     "etag": "\"526c6093b679cb23dcae1ec93977beb9832359e1--gzip\""
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingjune2023/cspyejune23correction.xlsx",
+     "dataset": "cspyejune23correction",
+     "etag": "\"eee2863755ba28f2f64b0b01e303774a1345e02b--gzip\""
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingmarch2021/csptablemar21.xlsx",
+     "dataset": "csptablemar21"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingmarch2022/cspyemar22final.xlsx",
+     "dataset": "cspyemar22final",
+     "etag": "\"43787ee0f33f5e42dfb6aeeccc420a2fc0513620--gzip\""
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingmarch2023/csptablesyemar231.xlsx",
+     "dataset": "csptablesyemar231"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingmarch2024/csptablesyemar24correction.xlsx",
+     "dataset": "csptablesyemar24correction"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingseptember2021/csptablessep21final.xlsx",
+     "dataset": "csptablessep21final"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingseptember2022/csptablesyesept22.xlsx",
+     "dataset": "csptablesyesept22"
+    },
+    {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea/yearendingseptember2023/csptablesyesep23.xlsx",
+     "dataset": "csptablesyesep23"
+    },
+    {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/sexualoffencesprevalenceandvictimcharacteristicsenglandandwales/yearendingmarch2020/sexualoffencesprevalenceandvictimcharacteristicsappendixtables3.xlsx",
      "dataset": "sexualoffencesprevalenceandvictimcharacteristicsappendixtables3",
      "etag": "\"c372d686b41a8bcc1d03dabf790d530d1b5e238a--gzip\""
@@ -28366,11 +28404,6 @@
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/sexualoffencesprevalenceandvictimcharacteristicsenglandandwales/yearendingmarch2025/sexualoffencestablesyemarch2025.xlsx",
      "dataset": "sexualoffencestablesyemarch2025",
      "etag": "\"cb18233e960017a3c428678a9f9673b56289f313--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/crimeandjustice/datasets/violenceagainstwomenandgirlsdatalandscape/current/vawgdatalandscape2023nov29.xlsx",
-     "dataset": "vawgdatalandscape2023nov29",
-     "etag": "\"df58183364aee00d294153927bfdbcb1442b77ae--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/avoidablemortalityintheuk/2016/avoidablemortalityintheuk.xls",
@@ -28423,6 +28456,11 @@
      "etag": "\"6e6670d71f1d61aa2c8695fefd0ee5adffc844f6--gzip\""
     },
     {
+     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/lifeexpectancyleandhealthylifeexpectancyhleatbirthbysexformiddlelayersuperoutputareasmsoasinengland/current/hlereferencetable2_tcm77-417533.xls",
+     "dataset": "hlereferencetable2_tcm77-417533",
+     "etag": "\"7eee8b95d6418d3a24b9db682ea94e73cb65c8e0--gzip\""
+    },
+    {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/current/hisreferencetableswave6.xlsx",
      "dataset": "hisreferencetableswave6"
     },
@@ -28436,7 +28474,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/wave10/hisreferencetableswave10.xlsx",
-     "dataset": "hisreferencetableswave10"
+     "dataset": "hisreferencetableswave10",
+     "etag": "\"0bc5f8edaa2df2eed105ec86034e24eeec9ec365--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/wave10/hisreferencetableswave10long.xlsx",
@@ -28541,15 +28580,18 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/wave22/hisreferencetableswave22icbfootprintsfrom1april2026.xlsx",
-     "dataset": "hisreferencetableswave22icbfootprintsfrom1april2026"
+     "dataset": "hisreferencetableswave22icbfootprintsfrom1april2026",
+     "etag": "\"e0c68fce4d41ec1b15b017a1112a74048fa451e1--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/wave23/hisreferencetableswave23.xlsx",
-     "dataset": "hisreferencetableswave23"
+     "dataset": "hisreferencetableswave23",
+     "etag": "\"529098fa8ec7d1a641654a1957b01b738e6743ce--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/wave23/hisreferencetableswave23icbfootprintspre1april2026.xlsx",
-     "dataset": "hisreferencetableswave23icbfootprintspre1april2026"
+     "dataset": "hisreferencetableswave23icbfootprintspre1april2026",
+     "etag": "\"36502c5a0f70e0a0771ee34d0911ef914b3aa7d5--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/wave24/hisreferencetableswave24.xlsx",
@@ -28635,12 +28677,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/datasets/experiencesofnhshealthcareservicesinengland/wave9/hisreferencetableswave9long.xlsx",
-     "dataset": "hisreferencetableswave9long"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/mappingdetailedsnomedethnicitycodestoharmonisedcensus2021ethniccategoriesengland/november2023/mostcommonlyselectedcensusethnicitycategoriesforeachsnomedcode.xlsx",
-     "dataset": "mostcommonlyselectedcensusethnicitycategoriesforeachsnomedcode",
-     "etag": "\"e34dc6ed068e8e072589e84fc4a1cc6b82d89cee--gzip\""
+     "dataset": "hisreferencetableswave9long",
+     "etag": "\"df59bdff13220a903932c18b599aa88bc97b36c9--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/adhocs/13773populationsbyindexofmultipledeprivationimddecileenglandandwales2020/populationbyimdenglandandwales2020.xlsx",
@@ -28718,19 +28756,23 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales/rft-table-pp04-2011-in-the-south-east.zip",
-     "dataset": "rft-table-pp04-2011-in-the-south-east"
+     "dataset": "rft-table-pp04-2011-in-the-south-east",
+     "etag": "\"98c06ae42759f4364006ffa964686f73b84cfc8b\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales/rft-table-pp04-2011-in-the-south-west.zip",
-     "dataset": "rft-table-pp04-2011-in-the-south-west"
+     "dataset": "rft-table-pp04-2011-in-the-south-west",
+     "etag": "\"44d8e9b5602f1f823b38f0bbe203a03273046969\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales/rft-table-pp04-2011-in-the-the-west-midlands.zip",
-     "dataset": "rft-table-pp04-2011-in-the-the-west-midlands"
+     "dataset": "rft-table-pp04-2011-in-the-the-west-midlands",
+     "etag": "\"71854bb2f2c38b90df090baa76ffe802446a755b\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales/rft-table-pp04-2011-in-wales.zip",
-     "dataset": "rft-table-pp04-2011-in-wales"
+     "dataset": "rft-table-pp04-2011-in-wales",
+     "etag": "\"00673ef6651f2a31c614e00ae3c97af1b70b30fe\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/2011censuspopulationandhouseholdestimatesforwardsandoutputareasinenglandandwales/rft-table-pp04-2011-in-yorkshire-and-the-humber.zip",
@@ -28887,7 +28929,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2017/sape20dt10fmid2017coaunformattedsyoaestimateseastmidlands.zip",
-     "dataset": "sape20dt10fmid2017coaunformattedsyoaestimateseastmidlands"
+     "dataset": "sape20dt10fmid2017coaunformattedsyoaestimateseastmidlands",
+     "etag": "\"321c436e320a40e02d3f564e8032e8a7f5682148\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2018sape21dt10f/sape21dt10fmid2018eastmidlands.zip",
@@ -28895,7 +28938,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2019sape22dt10f/sape22dt10fmid2019eastmidlands.zip",
-     "dataset": "sape22dt10fmid2019eastmidlands"
+     "dataset": "sape22dt10fmid2019eastmidlands",
+     "etag": "\"d8fcf098bee42de3321bf4405766da1903d4adb0\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2020sape23dt10f/sape23dt10fmid2020coaunformattedsyoaestimateseastmidlands.xlsx",
@@ -29027,7 +29071,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2015sape18dt10b/sape18dt10bmid2015coaunformattedsyoaestimatesnorthwest.zip",
-     "dataset": "sape18dt10bmid2015coaunformattedsyoaestimatesnorthwest"
+     "dataset": "sape18dt10bmid2015coaunformattedsyoaestimatesnorthwest",
+     "etag": "\"b35d17aca5a10ccdf737e94516f4ab3b8af1576c\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2016/sape20dt10bmid2016coaunformattedsyoaestimatesnorthwest.zip",
@@ -29182,7 +29227,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates/mid2014/sape20dt5mid2014ccgsyoaestimatesformatted.zip",
-     "dataset": "sape20dt5mid2014ccgsyoaestimatesformatted"
+     "dataset": "sape20dt5mid2014ccgsyoaestimatesformatted",
+     "etag": "\"7f0ecbae9038f2eb67595aa1c786bac59f224da1\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates/mid2014/sape20dt6mid2014ccgsyoaestimatesunformatted.zip",
@@ -29190,7 +29236,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates/mid2015/sape20dt5mid2015ccgsyoaestimatesformatted.zip",
-     "dataset": "sape20dt5mid2015ccgsyoaestimatesformatted"
+     "dataset": "sape20dt5mid2015ccgsyoaestimatesformatted",
+     "etag": "\"55029a7168e0a353a927b45e8366a0b4bb29bcd4\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates/mid2015/sape20dt6mid2015ccgsyoaestimatesunformatted.zip",
@@ -29340,7 +29387,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/internalmigrationinenglandandwales/detailedinternalmigrationestimates20122021and2023localauthorities/detailedestimates2012on2021and2023las.xlsx",
-     "dataset": "detailedestimates2012on2021and2023las"
+     "dataset": "detailedestimates2012on2021and2023las",
+     "etag": "\"886eeb771de101086e225edad48dc86fa6bc7ef9--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/internalmigrationinenglandandwales/detailedinternalmigrationestimates20132021and2023localauthorities/detailedestimates2013on2021and2023las.xlsx",
@@ -29451,7 +29499,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2012/sape20dt1mid2012lsoasyoaestimatesformatted.zip",
-     "dataset": "sape20dt1mid2012lsoasyoaestimatesformatted"
+     "dataset": "sape20dt1mid2012lsoasyoaestimatesformatted",
+     "etag": "\"56e52a6a7ce3845f0a6bb686a6bb7c565b08081f\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2012/sape20dt2mid2012lsoasyoaestimatesunformatted.zip",
@@ -29464,7 +29513,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2013/sape20dt1mid2013lsoasyoaestimatesformatted.zip",
-     "dataset": "sape20dt1mid2013lsoasyoaestimatesformatted"
+     "dataset": "sape20dt1mid2013lsoasyoaestimatesformatted",
+     "etag": "\"a071e2b8a11450c18f3eafbca1be97263a1237e9\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2013/sape20dt2mid2013lsoasyoaestimatesunformatted.zip",
@@ -29520,7 +29570,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2016sape19dt1/sape19dt2mid2016lsoasyoaestimatesunformatted.zip",
-     "dataset": "sape19dt2mid2016lsoasyoaestimatesunformatted"
+     "dataset": "sape19dt2mid2016lsoasyoaestimatesunformatted",
+     "etag": "\"bc691ea9e2ad08cf0bd5357a57d5f1a752fcf8c8\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2017/sape20dt1mid2017lsoasyoaestimatesformatted.zip",
@@ -29563,131 +29614,6 @@
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareamidyearpopulationestimates/mid2025includingrevisedmid2022tomid2024dec2026/sapelsoasyoa20222025.xlsx",
      "dataset": "sapelsoasyoa20222025",
      "etag": "\"1535ec2aed4f05144cc95c1a7f405d9a0e95fd30--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2002tomid2010/sape8dtmsoasyoaunformattedmid2002tomid2010.zip",
-     "dataset": "sape8dtmsoasyoaunformattedmid2002tomid2010"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2011/mid2011msoaquinaryageestimates.xls",
-     "dataset": "mid2011msoaquinaryageestimates"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2011/mid2011msoaunformattedfile.xls",
-     "dataset": "mid2011msoaunformattedfile"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2011tomid2022/sapemsoasyoa20112022.xlsx",
-     "dataset": "sapemsoasyoa20112022"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2012/mid2012msoasyoaunformattedfile.xls",
-     "dataset": "mid2012msoasyoaunformattedfile"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2012/sape20dt3mid2012msoasyoaestimatesformatted.zip",
-     "dataset": "sape20dt3mid2012msoasyoaestimatesformatted",
-     "etag": "\"2b22d4a1aa88e1762c0ad8b4ffea990ee3e318a7\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2013/rft-msoa-unformatted-table-2013.zip",
-     "dataset": "rft-msoa-unformatted-table-2013"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2013/sape20dt3mid2013msoasyoaestimatesformatted.zip",
-     "dataset": "sape20dt3mid2013msoasyoaestimatesformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2013/sape20dt4mid2013msoasyoaestimatesunformatted.zip",
-     "dataset": "sape20dt4mid2013msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2014/rft-msoa-unformatted-table-2014.zip",
-     "dataset": "rft-msoa-unformatted-table-2014",
-     "etag": "\"e332ef31966e02586335abb1d2623e22e8807d13\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2014/sape20dt3mid2014msoasyoaestimatesformatted.zip",
-     "dataset": "sape20dt3mid2014msoasyoaestimatesformatted",
-     "etag": "\"ea0b09fe44a33f0f0d0310b90a36d9e7c8b19934\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2014/sape20dt4mid2014msoasyoaestimatesunformatted.zip",
-     "dataset": "sape20dt4mid2014msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2015/sape20dt3mid2015msoasyoaestimatesformatted.zip",
-     "dataset": "sape20dt3mid2015msoasyoaestimatesformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2015/sape20dt4mid2015msoasyoaestimatesunformatted.zip",
-     "dataset": "sape20dt4mid2015msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2015sape18dt3/sape18dt3mid2015msoasyoaestimates.zip",
-     "dataset": "sape18dt3mid2015msoasyoaestimates"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2015sape18dt3/sape18dt4mid2015msoasyoaestimatesunformatted.zip",
-     "dataset": "sape18dt4mid2015msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2016/sape20dt3mid2016msoasyoaestimatesformatted.zip",
-     "dataset": "sape20dt3mid2016msoasyoaestimatesformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2016/sape20dt4mid2016msoasyoaestimatesunformatted.zip",
-     "dataset": "sape20dt4mid2016msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2016sape19dt3/sape19dt3mid2016msoasyoaestimatesformatted.zip",
-     "dataset": "sape19dt3mid2016msoasyoaestimatesformatted",
-     "etag": "\"7a514541c3dafe9ee10fa112a60431faeb17daf8\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2016sape19dt3/sape19dt4mid2016msoasyoaestimatesunformatted.zip",
-     "dataset": "sape19dt4mid2016msoasyoaestimatesunformatted",
-     "etag": "\"832448bb82312eaf5ad6bcf47a6a4452850bfba8\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2017/sape20dt3mid2017msoasyoaestimatesformatted.zip",
-     "dataset": "sape20dt3mid2017msoasyoaestimatesformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2017/sape20dt4mid2017msoasyoaestimatesunformatted.zip",
-     "dataset": "sape20dt4mid2017msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2018sape21dt3a/sape21dt3amid2018msoaon2019lasyoaestimatesformatted.zip",
-     "dataset": "sape21dt3amid2018msoaon2019lasyoaestimatesformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2018sape21dt3a/sape21dt3bmid2018msoaon2018lasyoaestimatesformatted.zip",
-     "dataset": "sape21dt3bmid2018msoaon2018lasyoaestimatesformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2018sape21dt3a/sape21dt4mid2018msoasyoaestimatesunformatted.zip",
-     "dataset": "sape21dt4mid2018msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2019sape22dt4/sape22dt4mid2019msoasyoaestimatesunformatted.zip",
-     "dataset": "sape22dt4mid2019msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2020sape23dt4/sape23dt4mid2020msoasyoaestimatesunformatted.xlsx",
-     "dataset": "sape23dt4mid2020msoasyoaestimatesunformatted"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2021andmid2022/sapemsoasyoatablefinal.xlsx",
-     "dataset": "sapemsoasyoatablefinal"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2022revisednov2025tomid2024/sapemsoasyoa20222024.xlsx",
-     "dataset": "sapemsoasyoa20222024"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates/mid2025includingrevisedmid2022tomid2024dec2026/sapemsoasyoa20222025.xlsx",
-     "dataset": "sapemsoasyoa20222025"
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationandhouseholdestimatesenglandandwalescensus2021/census2021/census2021firstresultsenglandwales1.xlsx",
@@ -29920,7 +29846,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/ukpopulationestimates1838to2024/ukpopulationestimates18382024.xlsx",
-     "dataset": "ukpopulationestimates18382024"
+     "dataset": "ukpopulationestimates18382024",
+     "etag": "\"84e46d02ca47df35221110db6e2c2543545a6aa2--gzip\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/ukpopulationestimates1838to2025/ukpopulationestimates18382025.xlsx",
@@ -29981,7 +29908,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandz1/2012based/rftopenpopulationlas.zip",
-     "dataset": "rftopenpopulationlas"
+     "dataset": "rftopenpopulationlas",
+     "etag": "\"164abc57b42a3e1d2002aab5c52f85e45e9071c4\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandz1/2014based/snppz1population.zip",
@@ -30043,7 +29971,8 @@
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandz1/2022basedzeronetmigrationvariant/2022snpppopulationsyoazeronet.zip",
-     "dataset": "2022snpppopulationsyoazeronet"
+     "dataset": "2022snpppopulationsyoazeronet",
+     "etag": "\"cbbb7c7680dd4dbb960cd0a7aff801fe7eff45ba\""
     },
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandz1/highinternationalmigrationvariant/2016snpppopulation.zip",
@@ -30052,86 +29981,6 @@
     {
      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandz1/lowinternationalmigrationvariant/2016snpppopulation.zip",
      "dataset": "2016snpppopulation"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/10yearmigrationvariant/table1.xls",
-     "dataset": "table1"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2012based/table1tcm77364148.xls",
-     "dataset": "table1tcm77364148",
-     "etag": "\"68fcb8edbd7a06da19bdbc38485038888e504aa6--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2014based/table1.xls",
-     "dataset": "table1"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2016based/table1.xls",
-     "dataset": "table1"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2018based/table1.xls",
-     "dataset": "table1"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2018based10yearmigrationvariant/table117032020155418.xls",
-     "dataset": "table117032020155418"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2018basedalternativeinternalmigrationvariant/table13.xls",
-     "dataset": "table13",
-     "etag": "\"6d85d301eeadc3178a15bb159e9fbc2b93ad0a77--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2018basedhighinternationalmigrationvariant/table11.xls",
-     "dataset": "table11"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2018basedlowinternationalmigrationvariant/table12.xls",
-     "dataset": "table12",
-     "etag": "\"668ca817046abceeca59c6fbdf8f9e4ba300007b--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2018basedprincipal2019geographies/table14.xls",
-     "dataset": "table14",
-     "etag": "\"1abed5ff3ea105f9efc9fe7666b468f5edb1c222--gzip\""
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2022based10yearmigrationvariant/popprojreg5yr10year22based.xls",
-     "dataset": "popprojreg5yr10year22based"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2022basedfiveyearmigrationvariantprojection/popprojreg5yr5year22based.xls",
-     "dataset": "popprojreg5yr5year22based"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2022basedhighinternationalmigrationvariant/popprojreg5yrhigh22based.xls",
-     "dataset": "popprojreg5yrhigh22based"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2022basedlowinternationalmigrationvariant/popprojreg5yrlow22based.xls",
-     "dataset": "popprojreg5yrlow22based"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2022basedmigrationcategoryvariant/popprojreg5yrmigcat22based.xls",
-     "dataset": "popprojreg5yrmigcat22based"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2022basedmigrationcategoryvarianton2023localauthoritygeographies/popprojreg5yrmigcat202322based.xls",
-     "dataset": "popprojreg5yrmigcat202322based"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/2022basedzeronetmigrationvariant/popprojreg5yrzeronet22based.xls",
-     "dataset": "popprojreg5yrzeronet22based"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/highinternationalmigrationvariant/table1.xls",
-     "dataset": "table1"
-    },
-    {
-     "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1/lowinternationalmigrationvariant/table1.xls",
-     "dataset": "table1"
     },
     {
      "url": "https://www.plymouthhospitals.nhs.uk/download/expenditure-over-25000-april-2025xlsx.xlsx?ver=31797&doc=docm93jijm4n20074.xlsx",
@@ -30335,17 +30184,20 @@
    "errors": [
     "page https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/excesswintermortalityinenglandandwalesreferencetables: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/excesswintermortalityinenglandandwalesreferencetables",
     "page https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/suicideinenglandandwales: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/suicideinenglandandwales",
-    "page https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/lifeexpectancyleandhealthylifeexpectancyhleatbirthbysexformiddlelayersuperoutputareasmsoasinengland: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/lifeexpectancyleandhealthylifeexpectancyhleatbirthbysexformiddlelayersuperoutputareasmsoasinengland",
+    "page https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/violenceagainstwomenandgirlsdatalandscape: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/violenceagainstwomenandgirlsdatalandscape",
+    "page https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/mappingdetailedsnomedethnicitycodestoharmonisedcensus2021ethniccategoriesengland: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/mappingdetailedsnomedethnicitycodestoharmonisedcensus2021ethniccategoriesengland",
+    "page https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/bluebook: FetchError: HTTP 429 for https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/bluebook",
     "page http://www.ons.gov.uk/ons/rel/ness/local-enterprise-partnership-profiles/index.html: FetchError: HTTP 404 for http://www.ons.gov.uk/ons/rel/ness/local-enterprise-partnership-profiles/index.html",
-    "page https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence",
-    "page https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/recordedcrimedatabycommunitysafetypartnershiparea",
-    "page https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandtable2: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandtable2"
+    "page https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesdatatool",
+    "page https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimates",
+    "page https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandtable2: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/localauthoritiesinenglandtable2",
+    "page https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1: FetchError: HTTP 429 for https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/datasets/regionsinenglandtable1"
    ],
    "notes": [
-    "199 page(s), 7 failed"
+    "199 page(s), 10 failed"
    ],
-   "probed_at": "2026-12-25T03:18:36Z",
-   "fingerprint": "37c2c972038fceb20b289d0a32cfa59c96f5cc9a790acc5e08ff8a1e560fbdb0"
+   "probed_at": "2026-12-27T02:51:22Z",
+   "fingerprint": "d99a586f810042ddafd12b2e620532728950018b5d2a779cbc3aee84dcf9ab77"
   },
   "fad-open": {
    "files": [
@@ -31440,60 +31292,60 @@
      "dataset": "September2026"
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part1_7.zip",
-     "dataset": "BasicCompanyData-2026-12-24-part1_7",
-     "size": 73153976,
-     "etag": "\"9bb0dbc0806344fae79b89f1180b9499-9\"",
-     "last_modified": "Thu, 24 Dec 2026 06:03:20 GMT"
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part1_7.zip",
+     "dataset": "BasicCompanyData-2026-12-26-part1_7",
+     "size": 73148605,
+     "etag": "\"067b2b8cf5899177c9174c07113d08da-9\"",
+     "last_modified": "Sat, 26 Dec 2026 06:03:23 GMT"
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part2_7.zip",
-     "dataset": "BasicCompanyData-2026-12-24-part2_7",
-     "size": 73728658,
-     "etag": "\"0ea14a31a14dd83d547c53ef1c215368-9\"",
-     "last_modified": "Thu, 24 Dec 2026 06:03:41 GMT"
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part2_7.zip",
+     "dataset": "BasicCompanyData-2026-12-26-part2_7",
+     "size": 73723952,
+     "etag": "\"ceca53718975f5aad406bfab512a2583-9\"",
+     "last_modified": "Sat, 26 Dec 2026 06:03:44 GMT"
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part3_7.zip",
-     "dataset": "BasicCompanyData-2026-12-24-part3_7",
-     "size": 73607021,
-     "etag": "\"446e9a975cd7204fd98aa0916b5d3bb6-9\"",
-     "last_modified": "Thu, 24 Dec 2026 06:04:03 GMT"
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part3_7.zip",
+     "dataset": "BasicCompanyData-2026-12-26-part3_7",
+     "size": 73602078,
+     "etag": "\"dc690250d1e2eedb752c6f5a95ce7fe2-9\"",
+     "last_modified": "Sat, 26 Dec 2026 06:04:05 GMT"
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part4_7.zip",
-     "dataset": "BasicCompanyData-2026-12-24-part4_7",
-     "size": 73771583,
-     "etag": "\"41d8a824dc5df80fdacc4ac6218a59eb-9\"",
-     "last_modified": "Thu, 24 Dec 2026 06:04:24 GMT"
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part4_7.zip",
+     "dataset": "BasicCompanyData-2026-12-26-part4_7",
+     "size": 73766821,
+     "etag": "\"4927e7b40adec602822f965c6e374e62-9\"",
+     "last_modified": "Sat, 26 Dec 2026 06:04:27 GMT"
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part5_7.zip",
-     "dataset": "BasicCompanyData-2026-12-24-part5_7",
-     "size": 73505142,
-     "etag": "\"f8251e6b248b295880bb0af84f7dd9b5-9\"",
-     "last_modified": "Thu, 24 Dec 2026 06:04:45 GMT"
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part5_7.zip",
+     "dataset": "BasicCompanyData-2026-12-26-part5_7",
+     "size": 73499616,
+     "etag": "\"828d6c4f734ba7af488e50e99e6c0853-9\"",
+     "last_modified": "Sat, 26 Dec 2026 06:04:47 GMT"
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part6_7.zip",
-     "dataset": "BasicCompanyData-2026-12-24-part6_7",
-     "size": 73581679,
-     "etag": "\"2205838ed33bfedaab37ec3a29a50689-9\"",
-     "last_modified": "Thu, 24 Dec 2026 06:05:06 GMT"
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part6_7.zip",
+     "dataset": "BasicCompanyData-2026-12-26-part6_7",
+     "size": 73580486,
+     "etag": "\"6f6e03e4e461343d812fd852245658ac-9\"",
+     "last_modified": "Sat, 26 Dec 2026 06:05:09 GMT"
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part7_7.zip",
-     "dataset": "BasicCompanyData-2026-12-24-part7_7",
-     "size": 51364726,
-     "etag": "\"5b72575781197578c29cfb6bdf563036-7\"",
-     "last_modified": "Thu, 24 Dec 2026 06:05:22 GMT"
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part7_7.zip",
+     "dataset": "BasicCompanyData-2026-12-26-part7_7",
+     "size": 51403062,
+     "etag": "\"ab9eb8938e68610522ed8a7af59f8a1e-7\"",
+     "last_modified": "Sat, 26 Dec 2026 06:05:24 GMT"
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-24.zip",
-     "dataset": "BasicCompanyDataAsOneFile-2026-12-24",
-     "size": 492702414,
-     "etag": "\"bf038d7d00b7c97d32144caf73e80c59-59\"",
-     "last_modified": "Thu, 24 Dec 2026 06:02:19 GMT"
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-26.zip",
+     "dataset": "BasicCompanyDataAsOneFile-2026-12-26",
+     "size": 492715488,
+     "etag": "\"c6e7381a7955197751443948830adfe5-59\"",
+     "last_modified": "Sat, 26 Dec 2026 06:02:23 GMT"
     },
     {
      "url": "https://files.digital.nhs.uk/00/F05411/SHMI%20data%2C%20Jul25-Jun26.zip",
@@ -31629,10 +31481,6 @@
      "last_modified": "Tue, 24 Jun 2025 16:57:02 GMT"
     },
     {
-     "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/087ba801e346404a9c9acaba4e8657dd/csv?layers=0",
-     "dataset": "code-history-database-january-2017-for-the-uk"
-    },
-    {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/0ae8c56d3fd34d8a96cb94e6df7a5d1e/csv?layers=0",
      "dataset": "local-authority-district-to-county-and-unitary-authority-april-2021-lookup-in-ew",
      "size": 16001,
@@ -31691,6 +31539,13 @@
      "dataset": "code-history-database-september-2017-for-the-uk"
     },
     {
+     "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/2088c47331d3416e8048a6bf43bf0df9/csv?layers=0",
+     "dataset": "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2026-lookup-in-en",
+     "size": 343512,
+     "etag": "\"2bdb9a45a563b74c4d0e086f38005149\"",
+     "last_modified": "Wed, 13 May 2026 07:29:18 GMT"
+    },
+    {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/27d32e68e05a4c848276330903bb18fc/csv?layers=0",
      "dataset": "lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en",
      "size": 344810,
@@ -31700,6 +31555,10 @@
     {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/2c2481bbe4d84ac59930113c7b6aa2d6/csv?layers=0",
      "dataset": "register-of-geographic-codes-december-2019-for-the-uk"
+    },
+    {
+     "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/313771f3d393438eb3b9cacc9acb4a16/csv?layers=0",
+     "dataset": "code-history-database-december-2018-for-the-uk"
     },
     {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/31dfd51115194a6bbe0bf4a26019f884/csv?layers=0",
@@ -31777,9 +31636,8 @@
     {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/56ea2366d7274cefb33dd2d83e9f6a10/csv?layers=0",
      "dataset": "integrated-care-boards-april-2026-boundaries-en-bfc",
-     "size": 6045,
-     "etag": "\"0x8DED38C6BD5E2D8\"",
-     "last_modified": "Fri, 26 Jun 2026 14:08:39 GMT"
+     "size": 183,
+     "etag": "W/\"b7-N0BTiLjxnm7TH4WAgMLrKa9gvo4\""
     },
     {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/5b4a8646a3ad4bb6b1078e6b2a355601/csv?layers=0",
@@ -31789,17 +31647,11 @@
      "last_modified": "Tue, 24 Jun 2025 17:25:04 GMT"
     },
     {
-     "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/619b7833579147228d5d24f2f9803c44/csv?layers=0",
-     "dataset": "oa-2011-to-lad-to-lsoa-to-msoa-to-lepop-april-2021-best-fit-lookup-in-en",
-     "size": 360688,
-     "etag": "\"0x8DED3016A9F1159\"",
-     "last_modified": "Thu, 25 Jun 2026 21:33:37 GMT"
-    },
-    {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/66de583e9f7f42d1a32a633b4df6db12/csv?layers=0",
      "dataset": "integrated-care-boards-april-2026-boundaries-en-bfe",
-     "size": 183,
-     "etag": "W/\"b7-7WRWlgcVQDbeXvYl5qgQ4AXT+Pg\""
+     "size": 6035,
+     "etag": "\"0x8DED3113EB00564\"",
+     "last_modified": "Thu, 25 Jun 2026 23:26:55 GMT"
     },
     {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/674cb56dd05d442a9ffab195349a1e36/csv?layers=0",
@@ -31859,6 +31711,13 @@
      "size": 336627,
      "etag": "\"444a567e86c466b496ddd840be2a2bda\"",
      "last_modified": "Tue, 24 Jun 2025 16:32:36 GMT"
+    },
+    {
+     "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/890ac1f8171a445c91020060a7666c45/csv?layers=0",
+     "dataset": "oa-2011-to-lsoa-to-msoa-2011-to-lad-to-lep-december-2014-best-fit-lookup-in-en",
+     "size": 1499653,
+     "etag": "\"ca8c15ac52aaf3149938242a8fd6f386\"",
+     "last_modified": "Tue, 24 Jun 2025 16:32:39 GMT"
     },
     {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/8a9061d5698944f4bffa9592d58ca4e6/csv?layers=0",
@@ -32005,7 +31864,10 @@
     },
     {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/d02e4a70dc594ffc9438b2f3d73988a2/csv?layers=0",
-     "dataset": "lsoa-2011-to-ccg-to-stp-to-cal-and-ncv-april-2017-lookup-in-en-v4"
+     "dataset": "lsoa-2011-to-ccg-to-stp-to-cal-and-ncv-april-2017-lookup-in-en-v4",
+     "size": 333384,
+     "etag": "\"c7ac70b337b7dc37e3903cf354c4be6c\"",
+     "last_modified": "Tue, 24 Jun 2025 17:43:05 GMT"
     },
     {
      "url": "https://geoportal.statistics.gov.uk/api/download/v1/items/d3822450044541edbcb4369d6e83948a/csv?layers=0",
@@ -32405,8 +32267,9 @@
     {
      "url": "https://hub.arcgis.com/api/download/v1/items/39da2928c1b7447a90a43b2363adff8d/csv?layers=0",
      "dataset": "sustainability-and-transformation-partnerships-april-2018-boundaries-en-bfe",
-     "size": 183,
-     "etag": "W/\"b7-OTPJV0hz6vlIftrkZDMNDB2qFvk\""
+     "size": 5984,
+     "etag": "\"0x8DED2D6C61D2DB2\"",
+     "last_modified": "Thu, 25 Jun 2026 16:28:22 GMT"
     },
     {
      "url": "https://hub.arcgis.com/api/download/v1/items/9134d284ea5e45ca9571d266d35060f9/csv?layers=0",
@@ -32454,7 +32317,7 @@
      "url": "https://hub.arcgis.com/api/download/v1/items/fc5d07874dad4d6897caa7948b1b89f1/csv?layers=0",
      "dataset": "sustainability-and-transformation-partnerships-april-2021-boundaries-en-buc-v2",
      "size": 183,
-     "etag": "W/\"b7-EaTugDxtkgehWO+tO74cxgvTmvc\""
+     "etag": "W/\"b7-VUV+jCr0JtnW/wlvwWo8yqNMiIQ\""
     },
     {
      "url": "https://humberandnorthyorkshire.icb.nhs.uk/wp-content/uploads/2022/12/HNY-ICB-Transaction-Report-August-2022.xlsx",
@@ -34150,7 +34013,10 @@
     },
     {
      "url": "https://www.ashfordstpeters.info/images/expenditure/201011AP06.csv",
-     "dataset": "201011AP06"
+     "dataset": "201011AP06",
+     "size": 12019,
+     "etag": "\"2ef3-4f2984971fb00\"",
+     "last_modified": "Mon, 17 Feb 2014 11:16:28 GMT"
     },
     {
      "url": "https://www.ashfordstpeters.info/images/expenditure/201011AP07.csv",
@@ -37364,15 +37230,15 @@
      "url": "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv",
      "dataset": "premises-licence-register",
      "size": 1310158,
-     "etag": "W/\"13fdce-1a2a687ab3d\"",
-     "last_modified": "Thu, 24 Dec 2026 05:30:38 GMT"
+     "etag": "W/\"13fdce-1a2b0d48eb8\"",
+     "last_modified": "Sat, 26 Dec 2026 05:30:49 GMT"
     },
     {
      "url": "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx",
      "dataset": "premises-licence-register",
      "size": 474910,
-     "etag": "W/\"73f1e-1a2a687971f\"",
-     "last_modified": "Thu, 24 Dec 2026 05:30:33 GMT"
+     "etag": "W/\"73f1e-1a2b0d482f1\"",
+     "last_modified": "Sat, 26 Dec 2026 05:30:46 GMT"
     },
     {
      "url": "https://www.gloshospitals.nhs.uk/documents/15087/HM_Treasury_Report_Invoices_over_25k_April_22.csv",
@@ -37846,13 +37712,15 @@
     {
      "url": "https://www.gosh.nhs.uk/documents/11804/Publication_Of_Spend_Over_25000_October_2020.xlsx",
      "dataset": "Publication_Of_Spend_Over_25000_October_2020",
-     "etag": "W/\"4e38c63841583ce1b2ec1fad3458df40\"",
+     "size": 28281,
+     "etag": "\"4e38c63841583ce1b2ec1fad3458df40\"",
      "last_modified": "Mon, 25 Jan 2021 19:21:28 GMT"
     },
     {
      "url": "https://www.gosh.nhs.uk/documents/11805/Publication_Of_Spend_Over_25000_Sept_2020.xlsx",
      "dataset": "Publication_Of_Spend_Over_25000_Sept_2020",
-     "etag": "W/\"ade6744fecb715c6a3b35e455cbf2f0b\"",
+     "size": 26529,
+     "etag": "\"ade6744fecb715c6a3b35e455cbf2f0b\"",
      "last_modified": "Mon, 25 Jan 2021 19:21:28 GMT"
     },
     {
@@ -39069,25 +38937,29 @@
     {
      "url": "https://www.gosh.nhs.uk/documents/6767/Copy_of_download_transactions_month_12_2012.xlsx",
      "dataset": "Copy_of_download_transactions_month_12_2012",
-     "etag": "W/\"b3d52947bd1754c89b5420cccf7c91f0\"",
+     "size": 24095,
+     "etag": "\"b3d52947bd1754c89b5420cccf7c91f0\"",
      "last_modified": "Mon, 25 Jan 2021 18:45:31 GMT"
     },
     {
      "url": "https://www.gosh.nhs.uk/documents/7160/download_transaction_month_12.xlsx",
      "dataset": "download_transaction_month_12",
-     "etag": "W/\"62b56774b1c50513009b6d73b3111cdf\"",
+     "size": 27025,
+     "etag": "\"62b56774b1c50513009b6d73b3111cdf\"",
      "last_modified": "Mon, 25 Jan 2021 18:48:06 GMT"
     },
     {
      "url": "https://www.gosh.nhs.uk/documents/7692/download_transactions_month_12.xlsx",
      "dataset": "download_transactions_month_12",
-     "etag": "W/\"7ab9416e416d6702e80fa337489df7b1\"",
+     "size": 24946,
+     "etag": "\"7ab9416e416d6702e80fa337489df7b1\"",
      "last_modified": "Mon, 25 Jan 2021 18:51:38 GMT"
     },
     {
      "url": "https://www.gosh.nhs.uk/documents/8626/Transactions_Mth_12_2015.xlsx",
      "dataset": "Transactions_Mth_12_2015",
-     "etag": "W/\"ff167957dc6e055a51d23d079e6a49e2\"",
+     "size": 21019,
+     "etag": "\"ff167957dc6e055a51d23d079e6a49e2\"",
      "last_modified": "Mon, 25 Jan 2021 18:58:40 GMT"
     },
     {
@@ -39107,7 +38979,8 @@
     {
      "url": "https://www.gosh.nhs.uk/documents/9902/Publication_Of_Spend_Over_25000_December_18.xlsx",
      "dataset": "Publication_Of_Spend_Over_25000_December_18",
-     "etag": "W/\"792d12166f606ea1b3b956f055eb18a7\"",
+     "size": 23558,
+     "etag": "\"792d12166f606ea1b3b956f055eb18a7\"",
      "last_modified": "Mon, 25 Jan 2021 19:08:22 GMT"
     },
     {
@@ -42822,7 +42695,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/April%202010.csv",
      "dataset": "April%202010",
      "size": 8715,
-     "etag": "\"220b-4939c72ea94c0\"",
+     "etag": "W/\"220b-4939c72ea94c0\"",
      "last_modified": "Wed, 27 Oct 2010 17:20:59 GMT"
     },
     {
@@ -42857,7 +42730,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/August%202010.csv",
      "dataset": "August%202010",
      "size": 10715,
-     "etag": "W/\"29db-4939c765f9740\"",
+     "etag": "\"29db-4939c765f9740\"",
      "last_modified": "Wed, 27 Oct 2010 17:21:57 GMT"
     },
     {
@@ -42889,7 +42762,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Feb_2013.csv",
      "dataset": "Feb_2013",
      "size": 15022,
-     "etag": "W/\"3aae-4d8fea19482c0\"",
+     "etag": "\"3aae-4d8fea19482c0\"",
      "last_modified": "Thu, 28 Mar 2013 16:27:31 GMT"
     },
     {
@@ -42903,14 +42776,14 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/February%202011.csv",
      "dataset": "February%202011",
      "size": 12968,
-     "etag": "W/\"32a8-4a03f96aac380\"",
+     "etag": "\"32a8-4a03f96aac380\"",
      "last_modified": "Wed, 06 Apr 2011 13:01:18 GMT"
     },
     {
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/February%202012.csv",
      "dataset": "February%202012",
      "size": 11547,
-     "etag": "W/\"2d1b-4ba3ebb7b47c0\"",
+     "etag": "\"2d1b-4ba3ebb7b47c0\"",
      "last_modified": "Fri, 02 Mar 2012 08:55:03 GMT"
     },
     {
@@ -42924,7 +42797,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Finance/2017-07%20Government%20Transparency%20Data.csv",
      "dataset": "2017-07%20Government%20Transparency%20Data",
      "size": 24193,
-     "etag": "W/\"5e81-5593ba1bcc9c0\"",
+     "etag": "\"5e81-5593ba1bcc9c0\"",
      "last_modified": "Fri, 15 Sep 2017 14:58:55 GMT"
     },
     {
@@ -43043,7 +42916,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Government%20Transparency%20Data%20Jan%202017.csv",
      "dataset": "Government%20Transparency%20Data%20Jan%202017",
      "size": 41493,
-     "etag": "W/\"a215-54997bdc13b00\"",
+     "etag": "\"a215-54997bdc13b00\"",
      "last_modified": "Tue, 28 Feb 2017 14:09:16 GMT"
     },
     {
@@ -43064,7 +42937,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Government%20Transparency%20Data%20Jul%202016.csv",
      "dataset": "Government%20Transparency%20Data%20Jul%202016",
      "size": 24519,
-     "etag": "W/\"5fc7-53d1459ee8f40\"",
+     "etag": "\"5fc7-53d1459ee8f40\"",
      "last_modified": "Thu, 22 Sep 2016 08:21:41 GMT"
     },
     {
@@ -43113,7 +42986,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Government%20Transparency%20Data%20May%202017.csv",
      "dataset": "Government%20Transparency%20Data%20May%202017",
      "size": 37654,
-     "etag": "W/\"9316-552f25c521600\"",
+     "etag": "\"9316-552f25c521600\"",
      "last_modified": "Tue, 27 Jun 2017 15:02:48 GMT"
     },
     {
@@ -43162,7 +43035,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Government%20Transparency%20Data%20Oct%202016.csv",
      "dataset": "Government%20Transparency%20Data%20Oct%202016",
      "size": 26831,
-     "etag": "W/\"68cf-5416c41564700\"",
+     "etag": "\"68cf-5416c41564700\"",
      "last_modified": "Wed, 16 Nov 2016 14:54:52 GMT"
     },
     {
@@ -43190,7 +43063,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Government%20Transparency%20Data%20Sep%202016.csv",
      "dataset": "Government%20Transparency%20Data%20Sep%202016",
      "size": 20587,
-     "etag": "W/\"506b-53f34387b3080\"",
+     "etag": "\"506b-53f34387b3080\"",
      "last_modified": "Wed, 19 Oct 2016 09:13:22 GMT"
     },
     {
@@ -43204,7 +43077,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Jan_2013.csv",
      "dataset": "Jan_2013",
      "size": 19568,
-     "etag": "\"4c70-4d715ec06db40\"",
+     "etag": "W/\"4c70-4d715ec06db40\"",
      "last_modified": "Mon, 04 Mar 2013 09:24:21 GMT"
     },
     {
@@ -43218,14 +43091,14 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/January%202011.csv",
      "dataset": "January%202011",
      "size": 21793,
-     "etag": "\"5521-49bc36b999d40\"",
+     "etag": "W/\"5521-49bc36b999d40\"",
      "last_modified": "Tue, 08 Feb 2011 11:12:13 GMT"
     },
     {
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/January%202012.csv",
      "dataset": "January%202012",
      "size": 18993,
-     "etag": "W/\"4a31-4ba3ebaa5a840\"",
+     "etag": "\"4a31-4ba3ebaa5a840\"",
      "last_modified": "Fri, 02 Mar 2012 08:54:49 GMT"
     },
     {
@@ -43267,7 +43140,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Jun_2014.csv",
      "dataset": "Jun_2014",
      "size": 11183,
-     "etag": "W/\"2baf-4ff5756f55940\"",
+     "etag": "\"2baf-4ff5756f55940\"",
      "last_modified": "Tue, 29 Jul 2014 16:14:53 GMT"
     },
     {
@@ -43281,7 +43154,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/June%202011.csv",
      "dataset": "June%202011",
      "size": 10175,
-     "etag": "W/\"27bf-4a7dbade53a00\"",
+     "etag": "\"27bf-4a7dbade53a00\"",
      "last_modified": "Tue, 12 Jul 2011 09:11:04 GMT"
     },
     {
@@ -43316,21 +43189,21 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/March_2014.csv",
      "dataset": "March_2014",
      "size": 18508,
-     "etag": "W/\"484c-4ffe2ca813600\"",
+     "etag": "\"484c-4ffe2ca813600\"",
      "last_modified": "Tue, 05 Aug 2014 14:37:12 GMT"
     },
     {
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/May%202010.csv",
      "dataset": "May%202010",
      "size": 7517,
-     "etag": "W/\"1d5d-4939c73deb8c0\"",
+     "etag": "\"1d5d-4939c73deb8c0\"",
      "last_modified": "Wed, 27 Oct 2010 17:21:15 GMT"
     },
     {
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/May%202011.csv",
      "dataset": "May%202011",
      "size": 9271,
-     "etag": "W/\"2437-4a7dbacc34f40\"",
+     "etag": "\"2437-4a7dbacc34f40\"",
      "last_modified": "Tue, 12 Jul 2011 09:10:45 GMT"
     },
     {
@@ -43365,7 +43238,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/November%202010.csv",
      "dataset": "November%202010",
      "size": 18614,
-     "etag": "W/\"48b6-496e2ec4bab80\"",
+     "etag": "\"48b6-496e2ec4bab80\"",
      "last_modified": "Wed, 08 Dec 2010 09:41:18 GMT"
     },
     {
@@ -43379,7 +43252,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/Oct_2012.csv",
      "dataset": "Oct_2012",
      "size": 28363,
-     "etag": "W/\"6ecb-4cf799608e380\"",
+     "etag": "\"6ecb-4cf799608e380\"",
      "last_modified": "Tue, 27 Nov 2012 12:57:02 GMT"
     },
     {
@@ -43400,7 +43273,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/October%202011.csv",
      "dataset": "October%202011",
      "size": 15209,
-     "etag": "W/\"3b69-4b250c4ef7d80\"",
+     "etag": "\"3b69-4b250c4ef7d80\"",
      "last_modified": "Tue, 22 Nov 2011 11:04:38 GMT"
     },
     {
@@ -43428,7 +43301,7 @@
      "url": "https://www.uhcw.nhs.uk/clientfiles/files/September%202011%20excel.csv",
      "dataset": "September%202011%20excel",
      "size": 10625,
-     "etag": "W/\"2981-4afa5c1479080\"",
+     "etag": "\"2981-4afa5c1479080\"",
      "last_modified": "Wed, 19 Oct 2011 12:12:34 GMT"
     },
     {
@@ -43446,7 +43319,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Finance/Government%20Transparency%20Data%20April%202018.csv",
      "dataset": "Government%20Transparency%20Data%20April%202018",
-     "size": 2787,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43487,7 +43359,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20April%202020.csv",
      "dataset": "Government%20Transparency%20Data%20April%202020",
-     "size": 3372,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43508,7 +43379,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20April%202025.csv",
      "dataset": "Government%20Transparency%20Data%20April%202025",
-     "size": 6123,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43534,7 +43404,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20August%202022.csv",
      "dataset": "Government%20Transparency%20Data%20August%202022",
-     "size": 3437,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43575,7 +43444,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20December%202019.csv",
      "dataset": "Government%20Transparency%20Data%20December%202019",
-     "size": 3257,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43596,7 +43464,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20December%202025(1).csv",
      "dataset": "Government%20Transparency%20Data%20December%202025(1)",
-     "size": 5538,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43617,6 +43484,7 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20February%202020.csv",
      "dataset": "Government%20Transparency%20Data%20February%202020",
+     "size": 3211,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43707,7 +43575,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20July%202023.csv",
      "dataset": "Government%20Transparency%20Data%20July%202023",
-     "size": 4391,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43718,12 +43585,12 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20July%202026.csv",
      "dataset": "Government%20Transparency%20Data%20July%202026",
-     "size": 6528,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20June%202018(1).csv",
      "dataset": "Government%20Transparency%20Data%20June%202018(1)",
+     "size": 3539,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43840,12 +43707,12 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20May%202026.csv",
      "dataset": "Government%20Transparency%20Data%20May%202026",
+     "size": 3885,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20Nov%202024.csv",
      "dataset": "Government%20Transparency%20Data%20Nov%202024",
-     "size": 4383,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43856,7 +43723,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20November%202018.csv",
      "dataset": "Government%20Transparency%20Data%20November%202018",
-     "size": 2980,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43922,6 +43788,7 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20October%202025.csv",
      "dataset": "Government%20Transparency%20Data%20October%202025",
+     "size": 7093,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43932,6 +43799,7 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20Sep%202024.csv",
      "dataset": "Government%20Transparency%20Data%20Sep%202024",
+     "size": 3491,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43942,7 +43810,6 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Government%20Transparency%20Data%20September%202018(1).csv",
      "dataset": "Government%20Transparency%20Data%20September%202018(1)",
-     "size": 3316,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -43983,6 +43850,7 @@
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/July%202019.csv",
      "dataset": "July%202019",
+     "size": 3239,
      "last_modified": "Wed, 24 Jul 2024 15:57:56 GMT"
     },
     {
@@ -44347,8 +44215,8 @@
    "notes": [
     "192 page(s), 24 failed"
    ],
-   "probed_at": "2026-12-25T04:06:24Z",
-   "fingerprint": "758e4bd5efdb80fe453cfcf24958e48f9d155099c3abc137d56c7be72cfe1173"
+   "probed_at": "2026-12-27T03:42:04Z",
+   "fingerprint": "da34b2e066cdff865e05622b67ad3ae2e92a5516d47be4e83e7fcd541f1cd739"
   },
   "fad-bigfiles": {
    "files": [
@@ -44396,60 +44264,60 @@
      "size": 862723322
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part1_7.zip",
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part1_7.zip",
      "area": "en-output-html",
-     "dataset": "BasicCompanyData-2026-12-24-part1_7",
-     "period": "2026-12-24",
-     "size": 73153976
+     "dataset": "BasicCompanyData-2026-12-26-part1_7",
+     "period": "2026-12-26",
+     "size": 73148605
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part2_7.zip",
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part2_7.zip",
      "area": "en-output-html",
-     "dataset": "BasicCompanyData-2026-12-24-part2_7",
-     "period": "2026-12-24",
-     "size": 73728658
+     "dataset": "BasicCompanyData-2026-12-26-part2_7",
+     "period": "2026-12-26",
+     "size": 73723952
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part3_7.zip",
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part3_7.zip",
      "area": "en-output-html",
-     "dataset": "BasicCompanyData-2026-12-24-part3_7",
-     "period": "2026-12-24",
-     "size": 73607021
+     "dataset": "BasicCompanyData-2026-12-26-part3_7",
+     "period": "2026-12-26",
+     "size": 73602078
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part4_7.zip",
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part4_7.zip",
      "area": "en-output-html",
-     "dataset": "BasicCompanyData-2026-12-24-part4_7",
-     "period": "2026-12-24",
-     "size": 73771583
+     "dataset": "BasicCompanyData-2026-12-26-part4_7",
+     "period": "2026-12-26",
+     "size": 73766821
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part5_7.zip",
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part5_7.zip",
      "area": "en-output-html",
-     "dataset": "BasicCompanyData-2026-12-24-part5_7",
-     "period": "2026-12-24",
-     "size": 73505142
+     "dataset": "BasicCompanyData-2026-12-26-part5_7",
+     "period": "2026-12-26",
+     "size": 73499616
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part6_7.zip",
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part6_7.zip",
      "area": "en-output-html",
-     "dataset": "BasicCompanyData-2026-12-24-part6_7",
-     "period": "2026-12-24",
-     "size": 73581679
+     "dataset": "BasicCompanyData-2026-12-26-part6_7",
+     "period": "2026-12-26",
+     "size": 73580486
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-24-part7_7.zip",
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-26-part7_7.zip",
      "area": "en-output-html",
-     "dataset": "BasicCompanyData-2026-12-24-part7_7",
-     "period": "2026-12-24",
-     "size": 51364726
+     "dataset": "BasicCompanyData-2026-12-26-part7_7",
+     "period": "2026-12-26",
+     "size": 51403062
     },
     {
-     "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-24.zip",
+     "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-26.zip",
      "area": "en-output-html",
-     "dataset": "BasicCompanyDataAsOneFile-2026-12-24",
-     "period": "2026-12-24",
-     "size": 492702414
+     "dataset": "BasicCompanyDataAsOneFile-2026-12-26",
+     "period": "2026-12-26",
+     "size": 492715488
     },
     {
      "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/geo_contract_location_dental_clinical_treatment_201920_202526.zip",
@@ -44702,8 +44570,8 @@
    "incomplete": false,
    "errors": [],
    "notes": [],
-   "probed_at": "2026-12-25T04:37:28Z",
-   "fingerprint": "eeca421b519065cab86a076e4b974c2a0363d62c19eee68f909d73b062c67ffe"
+   "probed_at": "2026-12-27T04:14:34Z",
+   "fingerprint": "a51940155373092eb0e9d8c3c0f58ad1bff0484e4bce95d7ae926040747ada13"
   }
  }
 }
