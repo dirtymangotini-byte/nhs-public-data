@@ -146,7 +146,7 @@ What is stored in Releases:
 - **Big tidy Parquet parts** (`fad-bigfiles`, and any future tidy part at or above 50 MB), packed into uncompressed tar archives per source and area, each below 1.5 GB. `data/bigfiles_storage.json` records each archive URL, size, SHA-256 and the member path of every Parquet file, with its rows and file SHA-256.
 - **Full raw originals** for `fad-bigfiles` (all 107 cached originals, about 40.6 GB: NHSBSA CSV resources, ONS/GLA ZIPs and F&D workbooks), split into parts below 1.8 GB. Each part has its own SHA-256, and the index records the SHA-256 of the whole original, its dataset and rows, and the path where it is restored under `data/raw/fad-bigfiles/full/`.
 
-Small files stay in git as before. Workflows upload new big files to Releases and commit only metadata, indexes and small samples (`collect-big.yml`, `collect.yml`, `publish-big.yml`, `publish-snapshot.yml`). Existing big files already in git history are not rewritten (see the size note below).
+Small files stay in git as before. Workflows upload new big files to Releases and commit only metadata, indexes and small samples (`collect-big.yml`, `collect.yml`, `publish-big.yml`, `publish-snapshot.yml`). Old big files that were in git history were removed by a history rewrite (see the size note below).
 
 ### Download the big files
 
@@ -166,7 +166,7 @@ It is safe to run again: files that are already present and match their SHA-256 
 
 ### Repository size and git history
 
-Earlier big-file runs (commits `8555cd7`..`29aa37b`) committed about 13.2 GB of big Parquet to git history. Moving the files out of the current tree stops the repository from growing further, but old git objects stay in history because this change does **not** rewrite history. GitHub reported the repository at about **13.8 GB** before this migration (GitHub recommends repositories stay under 5 GB; the hard limit is 100 GB). A shallow clone (`git clone --depth 1`) downloads only the current tree and stays small; a full clone still downloads the old history. Getting the full repository under 5 GB would need a history rewrite (`git filter-repo` to remove `data/tidy/source=fad-bigfiles` from all commits), a force push, and coordination with any clones or pins. That was not done here.
+Earlier big-file runs (commits `8555cd7`..`29aa37b`) committed about 13.2 GB of big Parquet to git history. On 27 December 2026 the repository history was rewritten with `git filter-repo` to remove historical payloads (`data/tidy/source=fad-bigfiles/**` and older versions of data files) from all commits while keeping the current tree unchanged. A fresh full clone went from about **18.15 GB** to **4.45 GB** (GitHub recommends repositories stay under 5 GB; the hard limit is 100 GB). The rewrite replaced `main` with `47ec89a60e8097b8d1bd048009a3564fe0db8fda` and rewrote all 11 release tags to new SHAs; the old commit and tag objects are gone. Existing clones and pins to old commits or tags no longer match the remote: **reclone the repository**, or rebase local work onto the rewritten `main`, before you pull or push. All GitHub Releases and their assets are unchanged.
 
 ## Monthly download snapshots (GitHub Releases)
 
