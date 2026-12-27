@@ -4,8 +4,8 @@
 - Active entries: 6,475
 - England health-related active entries: 3,359
 - Covered England health entries: 2,240
-  - Collected now: 4
-  - Already held: 2,236
+  - Collected now: 3
+  - Already held: 2,237
 - Still open: 0
 - No data found: 876
 - Too big: 0

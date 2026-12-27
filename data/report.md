@@ -4,7 +4,7 @@
 - Run finished: 2026-12-26T13:34:19Z
 - Duration: 6283.2 seconds
 - Mode: collection
-- Rows in tidy dataset: 6,015,552,257
+- Rows in tidy dataset: 5,361,338,261
 - Raw files recorded: 5,605 (2,529 full, 1,946 samples, 1,130 metadata only)
 - Raw committed bytes: 275,441,847
 
@@ -23,7 +23,7 @@
 | nof-inputs | ok | 30 | 32 | 9,411,329 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.; data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped. |
 | fad-england | ok | 229 | 3,028 | 525,731,445 |  |
 | fad-open | ok | 2222 | 2,329 | 150,916,834 |  |
-| fad-bigfiles | ok |  | 180 | 5,090,296,942 |  |
+| fad-bigfiles | ok |  | 180 | 4,436,082,946 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
@@ -207,7 +207,7 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 6,015,552,257
+- Tidy rows: 5,361,338,261
 
 ## Facts and Dimensions coverage checklist
 
@@ -215,8 +215,8 @@
 - Active entries: 6,475
 - England health-related active entries: 3,359
 - Covered England health entries: 2,240
-  - Collected now: 4
-  - Already held: 2,236
+  - Collected now: 3
+  - Already held: 2,237
 - Still open: 0
 - No data found: 876
 - Too big: 0

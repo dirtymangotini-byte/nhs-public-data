@@ -20,12 +20,15 @@ import os
 import re
 import time
 from dataclasses import dataclass
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Callable
 from urllib.parse import unquote, urljoin, urlparse
 
+import requests
+
 from ..core import Collector
-from ..http import FetchError, FileTooLarge, url_filename
+from ..http import USER_AGENT, FetchError, FileTooLarge, url_filename
 from ..normalize import RowContext, process_file
 from ..periods import Period, parse_period
 
@@ -402,6 +405,153 @@ def _challenge_page(data: dict, status: int) -> bool:
     return False
 
 
+class _PageHTMLParser(HTMLParser):
+    """Extract title, h1, text and heading-scoped anchors from static HTML."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.title_parts: list[str] = []
+        self.in_title = False
+        self.heading_tag = ""
+        self.heading_parts: list[str] = []
+        self.h1 = ""
+        self.section = ""
+        self.anchor_href: str | None = None
+        self.anchor_parts: list[str] = []
+        self.anchors: list[dict[str, str]] = []
+        self.text_parts: list[str] = []
+        self.skip_depth = 0
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        tag = tag.lower()
+        if tag in ("script", "style", "noscript", "svg"):
+            self.skip_depth += 1
+            return
+        if self.skip_depth:
+            return
+        attributes = dict(attrs)
+        if tag == "title":
+            self.in_title = True
+        if tag in ("h1", "h2", "h3", "h4"):
+            self.heading_tag = tag
+            self.heading_parts = []
+        if tag == "a" and attributes.get("href") is not None:
+            self.anchor_href = attributes.get("href") or ""
+            self.anchor_parts = []
+
+    def handle_startendtag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        self.handle_starttag(tag, attrs)
+        if tag.lower() in ("script", "style", "noscript", "svg"):
+            self.handle_endtag(tag)
+
+    def handle_endtag(self, tag: str) -> None:
+        tag = tag.lower()
+        if tag in ("script", "style", "noscript", "svg"):
+            self.skip_depth = max(0, self.skip_depth - 1)
+            return
+        if self.skip_depth:
+            return
+        if tag == "title":
+            self.in_title = False
+        if tag in ("h1", "h2", "h3", "h4") and self.heading_tag == tag:
+            self.section = clean_text(" ".join(self.heading_parts))
+            if tag == "h1" and not self.h1:
+                self.h1 = self.section
+            self.heading_tag = ""
+            self.heading_parts = []
+        if tag == "a" and self.anchor_href is not None:
+            text = clean_text(" ".join(self.anchor_parts))
+            self.anchors.append(
+                {"href": self.anchor_href, "text": text, "section": self.section}
+            )
+            self.anchor_href = None
+            self.anchor_parts = []
+
+    def handle_data(self, data: str) -> None:
+        if self.skip_depth:
+            return
+        if self.in_title:
+            self.title_parts.append(data)
+        if self.heading_tag:
+            self.heading_parts.append(data)
+        if self.anchor_href is not None:
+            self.anchor_parts.append(data)
+        self.text_parts.append(data)
+
+
+def parse_page_html(html_text: str, page_url: str) -> dict:
+    """Parse a static page into the same shape as the Playwright evaluator."""
+    parser = _PageHTMLParser()
+    try:
+        parser.feed(html_text or "")
+        parser.close()
+    except Exception:  # noqa: BLE001 - keep whatever was parsed from a damaged page
+        pass
+    anchors: list[dict] = []
+    for anchor in parser.anchors:
+        href = str(anchor.get("href") or "").strip()
+        if href:
+            anchor = {**anchor, "href": urljoin(page_url, href)}
+        anchors.append(anchor)
+    lower = (html_text or "").lower()
+    return {
+        "title": clean_text(" ".join(parser.title_parts)),
+        "h1": parser.h1,
+        "text": clean_text(" ".join(parser.text_parts))[:200000],
+        "anchors": anchors,
+        "cf": "cf-chl" in lower or "_cf_chl_opt" in lower,
+    }
+
+
+def load_page_http(
+    url: str,
+    *,
+    timeout: float = 30.0,
+    proxy_base: str | None = None,
+    log: Callable[[str], None] | None = None,
+) -> dict:
+    """Load a discovery page with plain HTTP (used for the static NHSD mirror)."""
+    last_error = ""
+    for attempt in range(1, 3):
+        try:
+            response = requests.get(
+                url,
+                headers={
+                    "User-Agent": USER_AGENT,
+                    "Accept": "text/html,application/xhtml+xml",
+                },
+                timeout=timeout,
+            )
+        except requests.RequestException as error:
+            last_error = str(error)
+            if attempt < 2:
+                time.sleep(1.0)
+                continue
+            raise BrowserError(f"plain HTTP page failed for {url}: {last_error}") from error
+        status = int(getattr(response, "status_code", 0) or 0)
+        if status in BLOCKED_STATUS:
+            raise BrowserBlocked(f"HTTP {status} for {url}")
+        if status != 200:
+            last_error = f"HTTP {status}"
+            if attempt < 2 and status in (429, 500, 502, 503, 504):
+                time.sleep(1.0)
+                continue
+            raise BrowserError(f"HTTP {status} for {url}")
+        data = parse_page_html(str(getattr(response, "text", "") or ""), url)
+        if _challenge_page(data, status):
+            title = clean_text(data.get("title"))
+            raise BrowserBlocked(
+                f"Cloudflare/WAF challenge page for {url} (HTTP {status}, title {title!r})"
+            )
+        data["status"] = status
+        if proxy_base:
+            data["anchors"] = canonicalise_anchors(data.get("anchors") or [], proxy_base)
+        if log:
+            log(f"nhs-digital: loaded {url} over plain HTTP")
+        return data
+    raise BrowserError(f"plain HTTP page failed for {url}: {last_error or 'no response'}")
+
+
 _PAGE_JS = """
 () => {
   const out = [];
@@ -454,6 +604,7 @@ class PlaywrightBrowser:
         self.proxy_base = DISCOVERY_PROXY_BASE
         self.use_proxy = False
         self.proxy_pages = 0
+        self.proxy_http_pages = 0
         self._last_request = 0.0
         self._playwright = None
         self.browser = None
@@ -502,11 +653,33 @@ class PlaywrightBrowser:
             self.sleep(wait)
         self._last_request = time.monotonic()
 
+    def _mirror_page(self, url: str, *, direct_error: BrowserBlocked | None = None) -> dict:
+        mirror_url = proxy_page_url(url, self.proxy_base)
+        errors: list[str] = []
+        try:
+            data = load_page_http(
+                mirror_url,
+                timeout=max(10.0, min(30.0, self.timeout_ms / 1000.0)),
+                proxy_base=self.proxy_base,
+                log=self.log,
+            )
+            self.proxy_http_pages += 1
+            return data
+        except BrowserError as http_error:
+            errors.append(f"plain HTTP mirror failed: {http_error}")
+        try:
+            data = self._load_page(mirror_url, proxy_base=self.proxy_base)
+            return data
+        except BrowserError as mirror_error:
+            errors.append(f"browser mirror failed: {mirror_error}")
+            prefix = f"{direct_error}; " if direct_error is not None else ""
+            raise BrowserBlocked(prefix + "; ".join(errors)) from mirror_error
+
     def get_page(self, url: str) -> dict:
         """Load a page, falling back to the public NHSD mirror if challenged."""
         direct_digital = urlparse(url).hostname == "digital.nhs.uk"
         if self.use_proxy and self.proxy_base and direct_digital:
-            data = self._load_page(proxy_page_url(url, self.proxy_base), proxy_base=self.proxy_base)
+            data = self._mirror_page(url)
             self.proxy_pages += 1
             return data
         try:
@@ -514,17 +687,11 @@ class PlaywrightBrowser:
         except BrowserBlocked as error:
             if not self.proxy_base or not direct_digital:
                 raise
-            mirror_url = proxy_page_url(url, self.proxy_base)
             self.log(
                 "nhs-digital: direct challenge did not clear; reading "
                 f"{url} through NHSD mirror {self.proxy_base}"
             )
-            try:
-                data = self._load_page(mirror_url, proxy_base=self.proxy_base)
-            except BrowserError as mirror_error:
-                raise BrowserBlocked(
-                    f"{error}; mirror fallback failed: {mirror_error}"
-                ) from mirror_error
+            data = self._mirror_page(url, direct_error=error)
             self.use_proxy = True
             self.proxy_pages += 1
             return data

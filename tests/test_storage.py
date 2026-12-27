@@ -85,10 +85,24 @@ def test_store_chunk_outputs_uses_unique_archive_names(tmp_path, monkeypatch):
     )
     assert len(uploaded) == 1
     assert uploaded[0][0] == "tidy-fad-bigfiles--a-000-chunk-3.tar"
+    token = hashlib.sha1(b"bigfiles-test").hexdigest()[:8]
+    expected_path = f"data/tidy/source=fad-bigfiles/area=a/part-000-chunk-3-{token}.parquet"
     rewritten = json.loads((out_dir / "chunk.json").read_text(encoding="utf-8"))
+    assert rewritten["dataset_files"][0]["path"] == expected_path
     assert rewritten["dataset_files"][0]["storage"]["asset"] == uploaded[0][0]
+    assert rewritten["dataset_files"][0]["storage"]["member"] == (
+        f"tidy/source=fad-bigfiles/area=a/part-000-chunk-3-{token}.parquet"
+    )
     partial = json.loads((out_dir / "storage_chunk.json").read_text(encoding="utf-8"))
     assert partial["assets"][0]["name"] == uploaded[0][0]
+    assert partial["dataset_files"][0]["path"] == expected_path
+    import io
+    import tarfile
+
+    with tarfile.open(fileobj=io.BytesIO(uploaded[0][1]), mode="r") as tar:
+        assert tar.getnames() == [
+            f"tidy/source=fad-bigfiles/area=a/part-000-chunk-3-{token}.parquet"
+        ]
 
 
 def test_write_and_read_tidy_tar_local(tmp_path):
@@ -218,6 +232,135 @@ def test_merge_storage_index_and_apply_metadata(tmp_path):
     assert manifest["raw_files"][0]["dataset"] == "raw-data"
     assert manifest["bigfile_storage"]["asset_count"] == 1
     assert report["raw"]["stored_originals"] == 1
+
+
+def test_apply_storage_metadata_dedupes_and_uses_storage_index_rows(tmp_path):
+    archive_sha = hashlib.sha256(b"archive").hexdigest()
+    path_a = "data/tidy/source=fad-bigfiles/area=a/part-000.parquet"
+    path_b = "data/tidy/source=fad-bigfiles/area=a/part-001.parquet"
+    path_c = "data/tidy/source=fad-bigfiles/area=a/part-002.parquet"
+    base_path = "data/tidy/source=other/area=z/part-000.parquet"
+
+    def stored(path: str, member: str, rows: int) -> dict:
+        return {
+            "path": path,
+            "source": "fad-bigfiles",
+            "area": "a",
+            "rows": rows,
+            "bytes": 10,
+            "sha256": member,
+            "storage": {
+                "release_tag": "bigfiles-test",
+                "asset": "tidy.tar",
+                "member": member,
+                "url": "https://example.test/tidy.tar",
+                "archive_sha256": archive_sha,
+            },
+        }
+
+    index = storage.default_storage_index("owner/repo")
+    index["assets"] = [
+        {
+            "name": "tidy.tar",
+            "release_tag": "bigfiles-test",
+            "url": "https://example.test/tidy.tar",
+            "size": 10,
+            "sha256": archive_sha,
+        }
+    ]
+    index["dataset_files"] = [
+        stored(path_a, "tidy/source=fad-bigfiles/area=a/part-000.parquet", 500000),
+        stored(path_b, "tidy/source=fad-bigfiles/area=a/part-001.parquet", 42),
+        stored(path_c, "tidy/source=fad-bigfiles/area=a/part-002.parquet", 7),
+    ]
+    manifest = {
+        "dataset_files": [
+            {"path": base_path, "source": "other", "area": "z", "rows": 3, "bytes": 1, "sha256": "base"},
+            {"path": path_a, "source": "fad-bigfiles", "area": "a", "rows": 24246, "bytes": 1, "sha256": "old"},
+            {"path": path_a, "source": "fad-bigfiles", "area": "a", "rows": 500000, "bytes": 10, "sha256": "old2"},
+            {"path": path_b, "source": "fad-bigfiles", "area": "a", "rows": 42, "bytes": 10, "sha256": "b"},
+        ],
+        "rows": 999999,
+        "sources": {"fad-bigfiles": {"rows": 999999, "status": "ok"}},
+    }
+    report = {
+        "dataset_files": manifest["dataset_files"],
+        "rows": 999999,
+        "sources": [{"source": "fad-bigfiles", "rows": 999999, "status": "ok"}],
+    }
+    storage.apply_storage_metadata(report, manifest, index)
+    assert len(manifest["dataset_files"]) == 4
+    by_path = {item["path"]: item for item in manifest["dataset_files"]}
+    assert by_path[path_a]["rows"] == 500000
+    assert by_path[path_a]["storage"]["url"] == "https://example.test/tidy.tar"
+    assert path_c in by_path
+    assert manifest["dataset_file_count"] == 4
+    assert manifest["rows"] == 3 + 500000 + 42 + 7
+    assert report["rows"] == manifest["rows"]
+    assert report["dataset_files"] == manifest["dataset_files"]
+    assert report["sources"][0]["rows"] == 500000 + 42 + 7
+    assert manifest["sources"]["fad-bigfiles"]["rows"] == 500000 + 42 + 7
+    assert manifest["dataset_bytes"] == 31
+
+
+def test_merge_bigfiles_chunks_dedupes_and_renames_without_tidy(tmp_path):
+    out_dir = tmp_path / "data"
+    base_dir = out_dir / "base"
+    base_dir.mkdir(parents=True)
+    base_report = {
+        "rows": 0,
+        "sources": [],
+        "files": [],
+        "gaps": [],
+        "raw_files": [],
+        "raw": {},
+        "changes": {},
+        "summary": {},
+        "dataset_files": [],
+    }
+    base_manifest = {"run_date": "2026-12-26", "datasets": [], "dataset_files": [], "raw_files": [], "rows": 0}
+    base_state = {"updated_at": "2026-12-26T00:00:00Z", "datasets": {}, "sources": {}}
+    for name, payload in (("report.json", base_report), ("manifest.json", base_manifest), ("state.json", base_state)):
+        (base_dir / name).write_text(json.dumps(payload), encoding="utf-8")
+    old_path = "data/tidy/source=fad-bigfiles/area=en-output-html/part-000.parquet"
+    old_other = "data/tidy/source=fad-bigfiles/area=en-output-html/part-001.parquet"
+    bundle = {
+        "report": {"source_reports": [], "files": [], "gaps": []},
+        "datasets": [],
+        "state": {"datasets": {}, "sources": {}},
+        "dataset_files": [
+            {"path": old_path, "source": "fad-bigfiles", "area": "en-output-html", "rows": 5, "bytes": 1, "sha256": "a"},
+            {"path": old_path, "source": "fad-bigfiles", "area": "en-output-html", "rows": 5, "bytes": 1, "sha256": "a2"},
+            {"path": old_other, "source": "fad-bigfiles", "area": "en-output-html", "rows": 3, "bytes": 1, "sha256": "b"},
+        ],
+        "raw_files": [],
+        "rows": 13,
+    }
+    (out_dir / "bigfiles_bundle.json").write_text(json.dumps(bundle), encoding="utf-8")
+    chunk_dir = tmp_path / "chunk"
+    chunk_dir.mkdir()
+    chunk = {
+        "dataset_files": [
+            {"path": old_path, "source": "fad-bigfiles", "area": "en-output-html", "rows": 10, "bytes": 2, "sha256": "c"}
+        ],
+        "datasets": [],
+        "gaps": [],
+        "source_report": {"source": "fad-bigfiles", "status": "ok", "files": []},
+        "state": {"datasets": {}},
+        "raw_files": [],
+        "rows": 10,
+    }
+    (chunk_dir / "chunk.json").write_text(json.dumps(chunk), encoding="utf-8")
+    publish.merge_bigfiles_chunks(out_dir, [chunk_dir])
+    merged = json.loads((out_dir / "bigfiles_bundle.json").read_text(encoding="utf-8"))
+    paths = [item["path"] for item in merged["dataset_files"]]
+    assert len(paths) == len(set(paths)) == 3
+    assert old_path in paths
+    assert any(path.endswith("part-000-n1.parquet") for path in paths)
+    assert merged["rows"] == 18
+    manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
+    assert manifest["rows"] == 18
+    assert {item["path"] for item in manifest["dataset_files"]} == set(paths)
 
 
 def test_fetch_bigfiles_downloads_verifies_and_rebuilds_layout(tmp_path):

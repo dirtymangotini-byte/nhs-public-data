@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 import os
 import re
@@ -241,12 +242,59 @@ def apply_storage_metadata(
         for item in dataset_files
         if isinstance(item, dict) and item.get("path")
     }
+    deduped: list[dict[str, object]] = []
+    seen_paths: set[str] = set()
     for entry in manifest.get("dataset_files") or []:
         if not isinstance(entry, dict):
             continue
-        stored = by_path.get(str(entry.get("path") or ""))
-        if stored and isinstance(stored.get("storage"), dict):
-            entry["storage"] = copy.deepcopy(stored["storage"])
+        path = str(entry.get("path") or "")
+        key = path or f"__entry_{len(deduped)}"
+        if key in seen_paths:
+            continue
+        seen_paths.add(key)
+        clone = dict(entry)
+        stored = by_path.get(path)
+        if stored:
+            for field in ("source", "area", "rows", "bytes", "sha256"):
+                if field in stored:
+                    clone[field] = copy.deepcopy(stored[field])
+            if isinstance(stored.get("storage"), dict):
+                clone["storage"] = copy.deepcopy(stored["storage"])
+        deduped.append(clone)
+    # Keep stored files that exist in the storage index even if an older
+    # manifest or bundle dropped them during a merge.
+    for path, stored in by_path.items():
+        if path in seen_paths:
+            continue
+        seen_paths.add(path)
+        clone = {key: copy.deepcopy(value) for key, value in stored.items()}
+        deduped.append(clone)
+    manifest["dataset_files"] = deduped
+    if "dataset_files" in report:
+        report["dataset_files"] = deduped
+    total_rows = sum(int(item.get("rows") or 0) for item in deduped)
+    total_bytes = sum(int(item.get("bytes") or 0) for item in deduped)
+    fingerprint = "\n".join(
+        f"{item.get('path')}:{item.get('sha256')}"
+        for item in sorted(deduped, key=lambda item: str(item.get("path") or ""))
+    )
+    digest = hashlib.sha256(fingerprint.encode("utf-8")).hexdigest() if deduped else ""
+    for target in (manifest, report):
+        target["dataset_bytes"] = total_bytes
+        target["dataset_sha256"] = digest
+        target["rows"] = total_rows
+    manifest["dataset_file_count"] = len(deduped)
+    big_rows = sum(
+        int(item.get("rows") or 0)
+        for item in deduped
+        if str(item.get("source") or "") == BIG_SOURCE
+    )
+    for item in report.get("sources") or []:
+        if isinstance(item, dict) and str(item.get("source") or "") == BIG_SOURCE:
+            item["rows"] = big_rows
+    manifest_sources = manifest.get("sources")
+    if isinstance(manifest_sources, dict) and isinstance(manifest_sources.get(BIG_SOURCE), dict):
+        manifest_sources[BIG_SOURCE]["rows"] = big_rows
     by_sha = {
         str(item.get("sha256")): item
         for item in raw_originals

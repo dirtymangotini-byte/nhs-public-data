@@ -597,6 +597,66 @@ def test_nhs_digital_selects_edition_and_filters_data_links():
     assert rewritten[1]["href"] == "https://files.digital.nhs.uk/C6/20B72B/National_Overview.csv"
 
 
+def test_nhs_digital_mirror_plain_http_fallback(monkeypatch):
+    canonical = (
+        "https://digital.nhs.uk/data-and-information/publications/statistical/"
+        "hospital-admitted-patient-care-activity"
+    )
+    edition = canonical + "/2025-26"
+    mirror = (
+        "https://nhsd-proxy.openprescribing.net/data-and-information/publications/"
+        "statistical/hospital-admitted-patient-care-activity"
+    )
+    html = f"""
+    <html><head><title>Hospital Admitted Patient Care Activity</title></head>
+    <body>
+      <h1>Hospital Admitted Patient Care Activity</h1>
+      <p>Official statistics</p>
+      <h2>Latest statistics</h2>
+      <a href="{edition.replace('https://digital.nhs.uk', '')}">2025-26</a>
+      <h2>Resources</h2>
+      <a href="https://files.digital.nhs.uk/AA/BB/admi.csv">Data CSV <span>1 MB</span></a>
+    </body></html>
+    """
+    calls = []
+
+    class FakeResponse:
+        status_code = 200
+        text = html
+
+    def fake_get(url, **kwargs):
+        calls.append(url)
+        return FakeResponse()
+
+    monkeypatch.setattr(nhs_digital.requests, "get", fake_get)
+    browser = object.__new__(nhs_digital.PlaywrightBrowser)
+    browser.proxy_base = nhs_digital.DISCOVERY_PROXY_BASE
+    browser.use_proxy = False
+    browser.proxy_pages = 0
+    browser.proxy_http_pages = 0
+    browser.timeout_ms = 60000
+    browser.log = lambda message: None
+
+    def blocked_load(url, **kwargs):
+        raise nhs_digital.BrowserBlocked(
+            "Cloudflare/WAF browser challenge did not clear (HTTP 403, title 'Just a moment...')"
+        )
+
+    browser._load_page = blocked_load
+    data = browser.get_page(canonical)
+    assert calls == [mirror]
+    assert browser.use_proxy is True
+    assert browser.proxy_pages == 1
+    assert browser.proxy_http_pages == 1
+    assert data["h1"] == "Hospital Admitted Patient Care Activity"
+    latest = next(anchor for anchor in data["anchors"] if anchor["text"] == "2025-26")
+    assert latest["section"] == "Latest statistics"
+    assert latest["href"] == edition
+    resource = next(anchor for anchor in data["anchors"] if anchor["text"].startswith("Data CSV"))
+    assert resource["section"] == "Resources"
+    assert resource["href"] == "https://files.digital.nhs.uk/AA/BB/admi.csv"
+
+
 def _fake_nhs_digital_browser(series_slug, edition_slug, edition_anchors, payloads):
     series_url = f"{nhs_digital.BASE_URL}/{series_slug}"
     edition_url = f"{series_url}/{edition_slug}"

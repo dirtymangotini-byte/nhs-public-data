@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
+import re
 import shutil
 import tempfile
 from pathlib import Path
@@ -90,6 +92,32 @@ def store_chunk_outputs(
             and entry.get("path")
             and local_path_for(out_dir, str(entry["path"])).exists()
         ]
+        match = re.search(r"(\d+)$", release_tag or "")
+        token = match.group(1)[-12:] if match else hashlib.sha1((release_tag or "").encode("utf-8")).hexdigest()[:8]
+        member_suffix = (
+            f"-chunk-{chunk_index}-{token}" if chunk_index is not None else f"-run-{token}"
+        )
+        used_new_paths: set[str] = set()
+        for entry in candidates:
+            old_path = str(entry.get("path") or "")
+            old_local = local_path_for(out_dir, old_path)
+            path_obj = Path(old_path)
+            candidate_name = f"{path_obj.stem}{member_suffix}{path_obj.suffix}"
+            new_path = str(path_obj.with_name(candidate_name))
+            n = 1
+            while new_path in used_new_paths or (
+                local_path_for(out_dir, new_path) != old_local
+                and local_path_for(out_dir, new_path).exists()
+            ):
+                candidate_name = f"{path_obj.stem}{member_suffix}-{n}{path_obj.suffix}"
+                new_path = str(path_obj.with_name(candidate_name))
+                n += 1
+            used_new_paths.add(new_path)
+            if new_path != old_path:
+                target_local = local_path_for(out_dir, new_path)
+                target_local.parent.mkdir(parents=True, exist_ok=True)
+                old_local.replace(target_local)
+                entry["path"] = new_path
         specs = tidy_archive_specs(candidates)
         if chunk_index is not None:
             if chunk_index < 0:

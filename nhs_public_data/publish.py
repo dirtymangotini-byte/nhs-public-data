@@ -598,10 +598,17 @@ def merge_bigfiles_chunks(out_dir: Path, chunk_dirs: list[Path]) -> None:
     files: list[dict[str, object]] = list(old_report.get("files") or [])
     gaps: list[dict[str, object]] = list(old_report.get("gaps") or [])
     datasets: list[dict[str, object]] = list(old.get("datasets") or []) if isinstance(old, dict) else []
-    dataset_files: list[dict[str, object]] = list(old.get("dataset_files") or []) if isinstance(old, dict) else []
+    old_dataset_files = list(old.get("dataset_files") or []) if isinstance(old, dict) else []
+    dataset_files_by_path: dict[str, dict[str, object]] = {}
+    for position, item in enumerate(old_dataset_files):
+        if not isinstance(item, dict):
+            continue
+        path = str(item.get("path") or "") or f"__entry_{position}"
+        dataset_files_by_path[path] = dict(item)
+    dataset_files: list[dict[str, object]] = list(dataset_files_by_path.values())
     raw_files: list[dict[str, object]] = list(old.get("raw_files") or []) if isinstance(old, dict) else []
     state_datasets: dict[str, object] = dict(((old.get("state") or {}).get("datasets")) or {}) if isinstance(old, dict) else {}
-    rows = int(old.get("rows") or 0) if isinstance(old, dict) else 0
+    rows = sum(int(item.get("rows") or 0) for item in dataset_files)
     old_chunks: list[dict[str, object]] = list(old_report.get("chunks") or [])
     used_paths: set[str] = set()
     inner_prefix = f"data/tidy/source={BIG_SOURCE}/"
@@ -636,7 +643,6 @@ def merge_bigfiles_chunks(out_dir: Path, chunk_dirs: list[Path]) -> None:
         datasets.extend(payload.get("datasets") or [])
         gaps.extend(payload.get("gaps") or [])
         state_datasets.update((payload.get("state") or {}).get("datasets") or {})
-        rows += int(payload.get("rows") or 0)
         new_chunks.append(
             {
                 "chunk": chunk_index,
@@ -645,8 +651,19 @@ def merge_bigfiles_chunks(out_dir: Path, chunk_dirs: list[Path]) -> None:
                 "status": report.get("status") if isinstance(report, dict) else "",
             }
         )
-        # Copy tidy parts, renaming collisions across runs.
+        # Map every payload path to a unique relative path, even when the
+        # uploaded chunk artifact no longer contains local tidy files.
         mapping: dict[str, str] = {}
+        payload_files = [item for item in payload.get("dataset_files") or [] if isinstance(item, dict)]
+        for item in payload_files:
+            old_path = str(item.get("path") or "")
+            prefix = "data/tidy/"
+            relative_text = old_path[len(prefix):] if old_path.startswith(prefix) else old_path
+            inner_text = relative_text
+            if inner_text.startswith(f"source={BIG_SOURCE}/"):
+                inner_text = inner_text[len(f"source={BIG_SOURCE}/"):]
+            if inner_text and inner_text not in mapping:
+                mapping[inner_text] = unique_relative(Path(inner_text))
         chunk_tidy = chunk_dir / "tidy"
         if chunk_tidy.exists():
             for part in sorted(chunk_tidy.rglob("*.parquet")):
@@ -654,13 +671,15 @@ def merge_bigfiles_chunks(out_dir: Path, chunk_dirs: list[Path]) -> None:
                 if relative.parts and relative.parts[0].startswith("source="):
                     relative = Path(*relative.parts[1:])
                 original_text = relative.as_posix()
-                relative_text = unique_relative(relative)
-                mapping[original_text] = relative_text
+                relative_text = mapping.get(original_text)
+                if relative_text is None:
+                    relative_text = unique_relative(relative)
+                    mapping[original_text] = relative_text
                 target = tidy_big / Path(relative_text)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(part, target)
         # Update dataset_files paths from chunk payload.
-        for item in payload.get("dataset_files") or []:
+        for item in payload_files:
             entry = dict(item)
             old_path = str(entry.get("path") or "")
             prefix = "data/tidy/"
@@ -699,6 +718,14 @@ def merge_bigfiles_chunks(out_dir: Path, chunk_dirs: list[Path]) -> None:
                 entry["metadata_path"] = f"data/raw/{BIG_SOURCE}/{folder_name}/{tail}"
             raw_files.append(entry)
 
+    deduped_files: dict[str, dict[str, object]] = {}
+    for position, item in enumerate(dataset_files):
+        if not isinstance(item, dict):
+            continue
+        path = str(item.get("path") or "") or f"__entry_{position}"
+        deduped_files[path] = dict(item)
+    dataset_files = list(deduped_files.values())
+    rows = sum(int(item.get("rows") or 0) for item in dataset_files)
     merged_status = "empty"
     if files:
         if any(item.get("status") in ("ok", "partial") for item in files if isinstance(item, dict)):
