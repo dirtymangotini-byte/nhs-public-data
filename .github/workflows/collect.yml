@@ -53,6 +53,10 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    env:
+      # Manual subset and dry-run tests are not committed. Keep them out of the
+      # repository data folder so the committed NOF fixtures stay intact for tests.
+      OUT_DIR: ${{ github.event_name == 'workflow_dispatch' && (inputs.sources != '' || inputs.dry_run == true) && 'data-test' || 'data' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -94,7 +98,7 @@ jobs:
           FAD_PAGE_EXCLUDE: govuk
         run: |
           main_sources="nhs-england,cqc,nhsbsa,ons,ukhsa,ohid-fingertips,nhs-digital,nhs-oversight-framework,nof-inputs"
-          args=(--out-dir data --cache-dir .cache/downloads --max-file-mb "$MAX_FILE_MB")
+          args=(--out-dir "$OUT_DIR" --cache-dir .cache/downloads --max-file-mb "$MAX_FILE_MB")
           if [ -n "$SOURCES" ]; then
             args+=(--sources "$SOURCES")
           else
@@ -122,12 +126,12 @@ jobs:
         with:
           name: run-main
           path: |
-            data/report.json
-            data/report.md
-            data/manifest.json
-            data/state.json
-            data/tidy
-            data/raw
+            ${{ env.OUT_DIR }}/report.json
+            ${{ env.OUT_DIR }}/report.md
+            ${{ env.OUT_DIR }}/manifest.json
+            ${{ env.OUT_DIR }}/state.json
+            ${{ env.OUT_DIR }}/tidy
+            ${{ env.OUT_DIR }}/raw
           if-no-files-found: ignore
           retention-days: 3
 
@@ -309,6 +313,8 @@ jobs:
       (needs.open.result == 'success' || needs.open.result == 'skipped') &&
       (needs.govuk.result == 'success' || needs.govuk.result == 'skipped') &&
       (needs.fad_shards.result == 'success' || needs.fad_shards.result == 'skipped') &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_call' ||
+       (inputs.sources == '' && inputs.dry_run != true)) &&
       !cancelled()
     runs-on: ubuntu-latest
     timeout-minutes: 180
