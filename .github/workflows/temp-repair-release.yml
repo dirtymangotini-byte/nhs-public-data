@@ -54,8 +54,7 @@ jobs:
           cat .repair-payload.part* | base64 -d > /tmp/payload.tar.gz
           mkdir -p /tmp/payload
           tar -xzf /tmp/payload.tar.gz -C /tmp/payload
-          git apply /tmp/payload/code2.patch
-          rm -f .github/workflows/temp-repair-release.yml .repair-payload.part*
+          git apply --exclude=.github/workflows/collect.yml /tmp/payload/code2.patch
 
       - name: Repack archives and repair data
         env:
@@ -73,7 +72,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git status --short
-          git add -A nhs_public_data tests README.md data .github/workflows/collect.yml .github/workflows/temp-repair-release.yml .repair-payload.part*
+          git add nhs_public_data tests README.md data
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
           git commit -m "Repack en-output-html archives and reconcile dataset history"
           pushed=0
           for attempt in 1 2 3; do
