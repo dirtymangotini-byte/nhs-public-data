@@ -382,6 +382,9 @@ def _combine_with_bundle(
         dataset_files.extend(bundle.get("dataset_files") or [])
         state_datasets.update(((bundle.get("state") or {}).get("datasets")) or {})
         rows += int(bundle.get("rows") or 0)
+    for item in datasets:
+        if int(item.get("rows") or 0) == 0 and item.get("status") == "ok":
+            item["status"] = "empty"
     policy = None
     raw_obj = report.get("raw")
     if isinstance(raw_obj, dict):

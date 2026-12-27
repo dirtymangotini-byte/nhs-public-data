@@ -709,7 +709,15 @@ def test_rebuild_combined_keeps_superseded_datasets_separate(tmp_path):
                 "period": "2026-12-20",
                 "rows": 5,
                 "status": "ok",
-            }
+            },
+            {
+                "source": "fad-bigfiles",
+                "area": "a",
+                "dataset": "zero",
+                "period": "2026-12-18",
+                "rows": 0,
+                "status": "ok",
+            },
         ],
         "superseded_datasets": [
             {
@@ -740,7 +748,13 @@ def test_rebuild_combined_keeps_superseded_datasets_separate(tmp_path):
     (out_dir / "bigfiles_bundle.json").write_text(json.dumps(bundle), encoding="utf-8")
     publish.rebuild_combined(out_dir)
     manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
-    assert [item["dataset"] for item in manifest["datasets"]] == ["current", "older"]
+    assert [item["dataset"] for item in manifest["datasets"]] == ["current", "older", "zero"]
+    assert manifest["datasets"][2]["status"] == "empty"
+    assert manifest["sources"]["fad-bigfiles"]["datasets"] == 3
+    report = json.loads((out_dir / "report.json").read_text(encoding="utf-8"))
+    assert report["summary"]["datasets_total"] == 3
+    assert report["summary"]["datasets_ok"] == 2
+    assert report["summary"]["datasets_not_ok"] == 1
     assert [item["dataset"] for item in manifest["superseded_datasets"]] == ["old"]
     assert manifest["superseded_dataset_count"] == 1
     assert manifest["superseded_dataset_rows"] == 7
