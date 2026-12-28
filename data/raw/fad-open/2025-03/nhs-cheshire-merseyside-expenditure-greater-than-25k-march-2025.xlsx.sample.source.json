@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "latest-publications-reports-spending-reports",
+  "period": "2025-03",
+  "url": "https://www.cheshireandmerseyside.nhs.uk/media/wvwhekch/nhs-cheshire-merseyside-expenditure-greater-than-25k-march-2025.xlsx",
+  "fetched_at": "2026-12-28T15:04:23Z",
+  "sha256": "5ae522881c9e73c4127f5f149f7683621f6ec0ea0709d7998e364586816a1e1b",
+  "bytes": 150907,
+  "published_sha256": "2857b4e15d7b9da0b0c7e285f846362b8e183c333c8ca9a2e3dec05208721078",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 150907 bytes and stays in the run cache"
+}

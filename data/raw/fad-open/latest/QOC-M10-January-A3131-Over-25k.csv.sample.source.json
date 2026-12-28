@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-us-how-we-are-run-publications-2",
+  "period": "latest",
+  "url": "https://www.shropshiretelfordandwrekin.nhs.uk/wp-content/uploads/QOC-M10-January-A3131-Over-25k.csv",
+  "fetched_at": "2026-12-28T15:15:19Z",
+  "sha256": "6a6a1839e78303563afad12698cba6f006d5738ad4af9c8f08514dc5c7310f3d",
+  "bytes": 175421,
+  "published_sha256": "eee4739d33d8728b29e20ccbab4181c83c5463e161135a67d2cba727c5de7819",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 175421 bytes and stays in the run cache"
+}

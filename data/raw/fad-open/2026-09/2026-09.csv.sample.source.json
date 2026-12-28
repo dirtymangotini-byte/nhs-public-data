@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "about-us-how-we-meet-our-duties-our-payments",
+  "period": "2026-09",
+  "url": "https://www.nhsglos.nhs.uk/wp-content/uploads/2026/10/2026-09.csv",
+  "fetched_at": "2026-12-28T15:07:54Z",
+  "sha256": "9b13e2049f4644997102f60117e44e265a9ce984494d6670b1d8d3da0e84ab78",
+  "bytes": 174161,
+  "published_sha256": "1903bf0fee564bbfd89c8718831431df2c85abd28a5a338a55b046be7eff02e1",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 174161 bytes and stays in the run cache"
+}

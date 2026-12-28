@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "data-and-information-data-collections-and-data-sets-data-sets-maternity-services-data-set-tools-and-guidance",
+  "period": "latest",
+  "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/datasets/maternity-services/msds-v2.0-snomed-ct-mapping.xlsx",
+  "fetched_at": "2026-12-28T15:00:58Z",
+  "sha256": "0589af9cfb74d5b431c17b9d5a1e8a68861c506bec20751da4d62bd735711377",
+  "bytes": 161090,
+  "published_sha256": "abc1a5ce69166c17d8ddcaca635f5b4675a8b6d35846e905caa41c98965710ba",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 161090 bytes and stays in the run cache"
+}

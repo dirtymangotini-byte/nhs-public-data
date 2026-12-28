@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "publications-expenditure-over-25000",
+  "period": "2025-07",
+  "url": "https://www.southwestlondon.icb.nhs.uk/wp-content/uploads/2022/07/M04-Jul-25-A3131.-Expenditure-Over-Threshold-AP.xlsx",
+  "fetched_at": "2026-12-28T15:17:43Z",
+  "sha256": "2b91ebca59c750d9be5f25bdf9d72aea86209aaee6aec0fe8c39027e25fa6328",
+  "bytes": 176929,
+  "published_sha256": "6bff03497f0e13a02900db6ce4132cdf69186ccb100823ebff5ab012a655dd2f",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 176929 bytes and stays in the run cache"
+}

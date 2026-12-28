@@ -1,0 +1,13 @@
+{
+  "source": "fad-open",
+  "area": "latest-publications-reports-spending-reports",
+  "period": "2026-08",
+  "url": "https://www.cheshireandmerseyside.nhs.uk/media/egmf1ixm/nhs-cheshire-merseyside-expenditure-greater-than-25k-august-2026.xlsx",
+  "fetched_at": "2026-12-28T15:03:49Z",
+  "sha256": "3d50ced73cc3649e628f4f37d21be1f9ab752185afdd3a95d4a455d0e037f999",
+  "bytes": 174612,
+  "published_sha256": "baa4fedb061bfbfab8b99ece446606555470a459a2ee8c15399eb2e1035bcedb",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 174612 bytes and stays in the run cache"
+}
