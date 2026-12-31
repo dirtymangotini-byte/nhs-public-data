@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "uec-sitrep",
+  "period": "2026-27",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-Ambulance-collection-lfg92.xlsx",
+  "fetched_at": "2026-12-31T13:24:10Z",
+  "sha256": "3f51a91a11e23ae91a2ee73b2cb7696f6f3c10c183c5802f2401b92966ccffb3",
+  "bytes": 621685,
+  "published_sha256": "2106dc659aa2bb48d0409cae50757abbdc99754bf35efa41595e1a4b9b4b0a07",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 621685 bytes and stays in the run cache"
+}

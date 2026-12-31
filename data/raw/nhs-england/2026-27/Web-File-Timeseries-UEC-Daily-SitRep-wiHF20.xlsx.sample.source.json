@@ -1,0 +1,13 @@
+{
+  "source": "nhs-england",
+  "area": "uec-sitrep",
+  "period": "2026-27",
+  "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-File-Timeseries-UEC-Daily-SitRep-wiHF20.xlsx",
+  "fetched_at": "2026-12-31T13:24:13Z",
+  "sha256": "8890d2c19aae154abad7452f3c192a4854ad91d8f785d8a7e27108c9204a4a7a",
+  "bytes": 816078,
+  "published_sha256": "3aabc2503a550b7fc1a965d45928bda7fce8390608c83daeac1ce869d1500982",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 816078 bytes and stays in the run cache"
+}
