@@ -4,9 +4,9 @@
 - Run finished: 2026-12-31T14:54:36Z
 - Duration: 6253.9 seconds
 - Mode: collection
-- Rows in tidy dataset: 5,770,513,982
-- Raw files recorded: 5,428 (2,421 full, 1,983 samples, 1,024 metadata only)
-- Raw committed bytes: 276,699,399
+- Rows in tidy dataset: 5,871,030,294
+- Raw files recorded: 5,437 (2,421 full, 1,992 samples, 1,024 metadata only)
+- Raw committed bytes: 276,994,311
 
 ## Sources
 
@@ -23,7 +23,7 @@
 | nof-inputs | ok | 30 | 32 | 9,411,329 | Curated high-priority NOF gap inputs from original public publishers. This is not a full collection of the Facts and Dimensions catalogue.; data-quality-maturity-index-april-2026: browser-only download recorded; plain HTTP skipped. |
 | fad-england | ok | 229 | 3,029 | 525,940,787 |  |
 | fad-open | ok | 1969 | 2,077 | 150,726,428 |  |
-| fad-bigfiles | ok |  | 219 | 4,845,210,222 |  |
+| fad-bigfiles | ok |  | 228 | 4,945,726,534 |  |
 
 - `nhs-digital`: Discovery and downloads use one headless Chromium session (Playwright); other sources keep the plain HTTP fetcher.
 - `nhs-digital`: Data is published under the Open Government Licence v3.0 (OGL).
@@ -150,19 +150,19 @@
 
 ## What was empty, skipped or failed
 
-- Empty or skipped datasets: 1,692
-- Failed files: 117
+- Empty or skipped datasets: 1,693
+- Failed files: 118
 - Blocked files: 0
 - Files with no numeric values: 7
 - Files over the size guard: 0
 - Files without a published period: 276
-- Reported gaps (cells left out, not zero): 286,517,793
+- Reported gaps (cells left out, not zero): 288,315,209
 
 | Gap reason | Count |
 | --- | ---: |
 | no period for row | 129,181,232 |
-| blank cell | 86,951,944 |
-| not a number | 31,190,112 |
+| blank cell | 87,580,496 |
+| not a number | 32,358,976 |
 | marker '*' in the source | 16,291,856 |
 | marker 'NA' in the source | 8,712,500 |
 | marker 'NaN' in the source | 6,585,454 |
@@ -207,26 +207,25 @@
 - Tidy: `data/tidy/` (Parquet zstd parts, partitioned by source and area).
 - Index: `data/manifest.json` (`raw_files`, `dataset_files`, rows, periods, source URLs, checksums, run date).
 - Raw index: `data/raw/index.json`. State: `data/state.json`. Report: `data/report.json` and `data/report.md`.
-- Tidy rows: 5,770,513,982
+- Tidy rows: 5,871,030,294
 
 ## Facts and Dimensions coverage checklist
 
 - Catalogue entries: 8,493
 - Active entries: 6,475
 - England health-related active entries: 3,359
-- Covered England health entries: 2,240
+- Covered England health entries: 2,241
   - Collected now: 4
-  - Already held: 2,236
+  - Already held: 2,237
 - Still open: 0
 - No data found: 875
-- Too big: 1
+- Too big: 0
 - Cannot collect: 3,359
 - Discontinued entries: 2,018
 
 Out-of-scope reasons:
 - NHS Data Dictionary entry (definition, not data): 2,909
 - NHS Digital terminology/standards release (TRUD), not a statistical dataset: 191
-- data files queued for the scheduled big-file workflow; see gap_files: 1
 - definition or vendor internal table, no public dataset: 41
 - discontinued table: 2,018
 - legacy HSCIC URL (now NHS Digital); no live source page: 5
@@ -266,13 +265,5 @@ Out-of-scope reasons:
 - source page fetch failed: unknown error: 17
 - source page visited; no downloadable data file or numeric table found: 825
 
-Oversized files listed as gaps: 9
+Oversized files listed as gaps: 1
 - `https://assets.publishing.service.gov.uk/media/6b23b9e5963d6bb841d0c9df/Transparency_files.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-12-31.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-31-part7_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-31-part6_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-31-part5_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-31-part4_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-31-part3_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-31-part2_7.zip` (queued for the scheduled big-file workflow)
-- `https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-31-part1_7.zip` (queued for the scheduled big-file workflow)
