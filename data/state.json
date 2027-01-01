@@ -59,8 +59,8 @@
   },
   "fad-bigfiles": {
    "status": "ok",
-   "rows": 4945726534,
-   "datasets": 204
+   "rows": 5046258394,
+   "datasets": 212
   }
  },
  "datasets": {
@@ -113024,6 +113024,158 @@
    ],
    "file_sha256": [
     "ef80a498fc5c00b9fce2bcfde3bc2578392cb0966fb45d3ffb31e061d1a35fbb"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyDataAsOneFile-2027-01-01|2027-01-01": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyDataAsOneFile-2027-01-01",
+   "period": "2027-01-01",
+   "status": "ok",
+   "rows": 50265930,
+   "rows_in": 5684885,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2027-01-01.zip": "6545ec6f15d24f1c2df162f8ebd1cd4f10c85e137d86805f57df0b5fa6528c45"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2027-01-01.zip"
+   ],
+   "file_sha256": [
+    "6545ec6f15d24f1c2df162f8ebd1cd4f10c85e137d86805f57df0b5fa6528c45"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2027-01-01-part4_7|2027-01-01": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2027-01-01-part4_7",
+   "period": "2027-01-01",
+   "status": "ok",
+   "rows": 7523952,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part4_7.zip": "867d6d6f82574002c1524bfbdc95ea440b447f0b3af280362eca3de58031b6c4"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part4_7.zip"
+   ],
+   "file_sha256": [
+    "867d6d6f82574002c1524bfbdc95ea440b447f0b3af280362eca3de58031b6c4"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2027-01-01-part2_7|2027-01-01": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2027-01-01-part2_7",
+   "period": "2027-01-01",
+   "status": "ok",
+   "rows": 7510138,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part2_7.zip": "15d5b42b9680f59d765a439fadc79003c8bf4f80ef6c6cabffc37ac112d2b4f0"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part2_7.zip"
+   ],
+   "file_sha256": [
+    "15d5b42b9680f59d765a439fadc79003c8bf4f80ef6c6cabffc37ac112d2b4f0"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2027-01-01-part3_7|2027-01-01": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2027-01-01-part3_7",
+   "period": "2027-01-01",
+   "status": "ok",
+   "rows": 7511499,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part3_7.zip": "7716d28da2d238409b46a6ec826a7a3b3b0d7279839034f6dbf5e74a043a88f2"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part3_7.zip"
+   ],
+   "file_sha256": [
+    "7716d28da2d238409b46a6ec826a7a3b3b0d7279839034f6dbf5e74a043a88f2"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2027-01-01-part6_7|2027-01-01": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2027-01-01-part6_7",
+   "period": "2027-01-01",
+   "status": "ok",
+   "rows": 7503065,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part6_7.zip": "70af6005b1119a229f229f14b106d2a72c6965db673178f670d8226b62321ce7"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part6_7.zip"
+   ],
+   "file_sha256": [
+    "70af6005b1119a229f229f14b106d2a72c6965db673178f670d8226b62321ce7"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2027-01-01-part5_7|2027-01-01": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2027-01-01-part5_7",
+   "period": "2027-01-01",
+   "status": "ok",
+   "rows": 7521766,
+   "rows_in": 850000,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part5_7.zip": "af25034eb9237ac6ef199146908b9dfeb49171c7ad7e19bab9b24f8561e84978"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part5_7.zip"
+   ],
+   "file_sha256": [
+    "af25034eb9237ac6ef199146908b9dfeb49171c7ad7e19bab9b24f8561e84978"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2027-01-01-part1_7|2027-01-01": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2027-01-01-part1_7",
+   "period": "2027-01-01",
+   "status": "ok",
+   "rows": 7518931,
+   "rows_in": 849998,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part1_7.zip": "4ad315ffa3fe114f643336614e50de80eeba6b2024e97055771d5edfbcea0893"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part1_7.zip"
+   ],
+   "file_sha256": [
+    "4ad315ffa3fe114f643336614e50de80eeba6b2024e97055771d5edfbcea0893"
+   ],
+   "note": ""
+  },
+  "fad-bigfiles|en-output-html|BasicCompanyData-2027-01-01-part7_7|2027-01-01": {
+   "source": "fad-bigfiles",
+   "area": "en-output-html",
+   "dataset": "BasicCompanyData-2027-01-01-part7_7",
+   "period": "2027-01-01",
+   "status": "ok",
+   "rows": 5176579,
+   "rows_in": 584887,
+   "files": {
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part7_7.zip": "ac96526c73003508d66a90c5392b50b7f31868f82ce29dcb1cf931f2f4f82083"
+   },
+   "source_urls": [
+    "https://download.companieshouse.gov.uk/BasicCompanyData-2027-01-01-part7_7.zip"
+   ],
+   "file_sha256": [
+    "ac96526c73003508d66a90c5392b50b7f31868f82ce29dcb1cf931f2f4f82083"
    ],
    "note": ""
   }
