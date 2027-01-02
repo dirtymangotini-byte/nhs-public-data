@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "search",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2015sape18dt10c/sape18dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber.zip",
+  "fetched_at": "2027-01-02T12:57:32Z",
+  "sha256": "29df5619ff92d3f9d080a6cb3106a3ef66018f3528c2dfec65478f225ae08923",
+  "bytes": 4089613,
+  "published_sha256": "aabc6669dbe83a4ec7b54220b676d9f4cf78c3ad27757a998579a332bf93dca3",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 4089613 bytes and stays in the run cache"
+}

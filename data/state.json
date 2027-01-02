@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T15:02:40Z",
+ "updated_at": "2027-01-02T14:27:58Z",
  "sources": {
   "nhs-england": {
    "status": "ok",
@@ -50,12 +50,12 @@
   "fad-england": {
    "status": "ok",
    "rows": 525940787,
-   "datasets": 2701
+   "datasets": 2700
   },
   "fad-open": {
    "status": "ok",
-   "rows": 155995768,
-   "datasets": 2236
+   "rows": 150931846,
+   "datasets": 2226
   },
   "fad-bigfiles": {
    "status": "ok",
@@ -21577,41 +21577,41 @@
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
-  "fad-england|search|sape10dt2oasyoasexunformattednorthwestmid2002mid2012|latest": {
+  "fad-england|search|sape10dt3oasyoasexunformattedyorksandhmid2002mid2012|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape10dt2oasyoasexunformattednorthwestmid2002mid2012",
+   "dataset": "sape10dt3oasyoasexunformattedyorksandhmid2002mid2012",
    "period": "latest",
    "status": "empty",
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2002tomid2012sape10dt10b/sape10dt2oasyoasexunformattednorthwestmid2002mid2012.zip": "e5eb5b2b99aa18867877f44c2eb8758f17d2fcf1e3b8022d590577d2bbefde00"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2002tomid2012sape10dt10c/sape10dt3oasyoasexunformattedyorksandhmid2002mid2012.zip": "cb452d1570076d1671cdfd3c18df751048f7e0d26407d50b168cbe07bd581821"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2002tomid2012sape10dt10b/sape10dt2oasyoasexunformattednorthwestmid2002mid2012.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2002tomid2012sape10dt10c/sape10dt3oasyoasexunformattedyorksandhmid2002mid2012.zip"
    ],
    "file_sha256": [
-    "e5eb5b2b99aa18867877f44c2eb8758f17d2fcf1e3b8022d590577d2bbefde00"
+    "cb452d1570076d1671cdfd3c18df751048f7e0d26407d50b168cbe07bd581821"
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
-  "fad-england|search|sape10dt6oasyoasexunformattedeastmidsmid2002mid2012|latest": {
+  "fad-england|search|sape10dt5oasyoasexunformattedwestmidsmid2002mid2012|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape10dt6oasyoasexunformattedeastmidsmid2002mid2012",
+   "dataset": "sape10dt5oasyoasexunformattedwestmidsmid2002mid2012",
    "period": "latest",
    "status": "empty",
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2002tomid2012sape10dt10f/sape10dt6oasyoasexunformattedeastmidsmid2002mid2012.zip": "d6537fecba81237a8456703ff96ab637ec0ff8cdb21521a5d4f6c15654098b83"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2002tomid2012sape10dt10e/sape10dt5oasyoasexunformattedwestmidsmid2002mid2012.zip": "51f693ccef47c0e79e03cdd41b772bf297d585faf432644b3dcc5dfaa941015f"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2002tomid2012sape10dt10f/sape10dt6oasyoasexunformattedeastmidsmid2002mid2012.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2002tomid2012sape10dt10e/sape10dt5oasyoasexunformattedwestmidsmid2002mid2012.zip"
    ],
    "file_sha256": [
-    "d6537fecba81237a8456703ff96ab637ec0ff8cdb21521a5d4f6c15654098b83"
+    "51f693ccef47c0e79e03cdd41b772bf297d585faf432644b3dcc5dfaa941015f"
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
@@ -21653,41 +21653,41 @@
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
-  "fad-england|search|sape18dt10bmid2015coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape18dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape18dt10bmid2015coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape18dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2015sape18dt10b/sape18dt10bmid2015coaunformattedsyoaestimatesnorthwest.zip": "5edd271d30497847d8029e6f8bbc38ef7a5526f258011e19e972a95f45237cbf"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2015sape18dt10c/sape18dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber.zip": "29df5619ff92d3f9d080a6cb3106a3ef66018f3528c2dfec65478f225ae08923"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2015sape18dt10b/sape18dt10bmid2015coaunformattedsyoaestimatesnorthwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2015sape18dt10c/sape18dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "5edd271d30497847d8029e6f8bbc38ef7a5526f258011e19e972a95f45237cbf"
+    "29df5619ff92d3f9d080a6cb3106a3ef66018f3528c2dfec65478f225ae08923"
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
-  "fad-england|search|sape18dt10fmid2015coaunformattedsyoaestimateseastmidlands|latest": {
+  "fad-england|search|sape18dt10emid2015coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape18dt10fmid2015coaunformattedsyoaestimateseastmidlands",
+   "dataset": "sape18dt10emid2015coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2015sape18dt10f/sape18dt10fmid2015coaunformattedsyoaestimateseastmidlands.zip": "1c1e511c901b78d5a735bd079e623d8bde95bfce1a1c0bd43970677cfc0bc6d5"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2015sape18dt10e/sape18dt10emid2015coaunformattedsyoaestimateswestmidlands.zip": "b48bde5f808be6b88377231374c8208cce1f6ad3ee61bbb41250a76caf027243"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2015sape18dt10f/sape18dt10fmid2015coaunformattedsyoaestimateseastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2015sape18dt10e/sape18dt10emid2015coaunformattedsyoaestimateswestmidlands.zip"
    ],
    "file_sha256": [
-    "1c1e511c901b78d5a735bd079e623d8bde95bfce1a1c0bd43970677cfc0bc6d5"
+    "b48bde5f808be6b88377231374c8208cce1f6ad3ee61bbb41250a76caf027243"
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
@@ -21748,41 +21748,41 @@
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
-  "fad-england|search|sape19dt10bmid2016coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape19dt10cmid2016coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape19dt10bmid2016coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape19dt10cmid2016coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2016sape19dt10b/sape19dt10bmid2016coaunformattedsyoaestimatesnorthwest.zip": "48db75954c3a114aa42efaca9ff8b5884fe92ac5c83dd80bb57626df5192a1c9"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2016sape19dt10c/sape19dt10cmid2016coaunformattedsyoaestimatesyorkshireandthehumber.zip": "d04002450a580001ac1eeb92c603b11cf67278779b1707e3ab6645aab3ef2700"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2016sape19dt10b/sape19dt10bmid2016coaunformattedsyoaestimatesnorthwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2016sape19dt10c/sape19dt10cmid2016coaunformattedsyoaestimatesyorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "48db75954c3a114aa42efaca9ff8b5884fe92ac5c83dd80bb57626df5192a1c9"
+    "d04002450a580001ac1eeb92c603b11cf67278779b1707e3ab6645aab3ef2700"
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
-  "fad-england|search|sape19dt10fmid2016coaunformattedsyoaestimateseastmidlands1|latest": {
+  "fad-england|search|sape19dt10emid2016coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape19dt10fmid2016coaunformattedsyoaestimateseastmidlands1",
+   "dataset": "sape19dt10emid2016coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2016sape19dt10f/sape19dt10fmid2016coaunformattedsyoaestimateseastmidlands1.zip": "72326c9d2f3e2f77d2f141df1fdd9c5db47c185a8a4ba062c28f019e52ef30cd"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2016sape19dt10e/sape19dt10emid2016coaunformattedsyoaestimateswestmidlands.zip": "4aaacec99eef471c541d21b120de73c4c378e656e795205acf08bc98b54ad53f"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2016sape19dt10f/sape19dt10fmid2016coaunformattedsyoaestimateseastmidlands1.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2016sape19dt10e/sape19dt10emid2016coaunformattedsyoaestimateswestmidlands.zip"
    ],
    "file_sha256": [
-    "72326c9d2f3e2f77d2f141df1fdd9c5db47c185a8a4ba062c28f019e52ef30cd"
+    "4aaacec99eef471c541d21b120de73c4c378e656e795205acf08bc98b54ad53f"
    ],
    "note": "zip file holds no CSV or XLSX member; not parsed"
   },
@@ -21938,233 +21938,233 @@
    ],
    "note": "SAPE20DT10a-mid-2017-coa-unformatted-syoa-estimates-london.xlsx: Contents: no numeric metric columns; SAPE20DT10a-mid-2017-coa-unformatted-syoa-estimates-london.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10a-mid-2017-coa-unformatted-syoa-estimates-london.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10a-mid-2017-coa-unformatted-syoa-estimates-london.xlsx: Contents: no numeric metric columns; SAPE20DT10a-mid-2017-coa-unformatted-syoa-estimates-london.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10a-mid-2017-coa-unformatted-syoa-estimates-london.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10a-mid-2017-coa-unformatted-syoa-estimates-london.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10bmid2012coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape20dt10cmid2012coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10bmid2012coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape20dt10cmid2012coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2012sape20dt10b/sape20dt10bmid2012coaunformattedsyoaestimatesnorthwest.zip": "a7726b39967cc702a54141a2e939d476386784dd8a7e23bdbec7d5644062c54f"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2012/sape20dt10cmid2012coaunformattedsyoaestimatesyorkshireandthehumber.zip": "4733b8f2929cfc4e8c76e0bdbc7e86582e52976ed88c9851c05b6cfb54ce1803"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2012sape20dt10b/sape20dt10bmid2012coaunformattedsyoaestimatesnorthwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2012/sape20dt10cmid2012coaunformattedsyoaestimatesyorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "a7726b39967cc702a54141a2e939d476386784dd8a7e23bdbec7d5644062c54f"
+    "4733b8f2929cfc4e8c76e0bdbc7e86582e52976ed88c9851c05b6cfb54ce1803"
    ],
-   "note": "SAPE20DT10b-mid-2012-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2012-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2012-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2012-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2012-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2012-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2012-coa-unformatted-syoa-estimates-north-west.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10c-mid-2012-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2012-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2012-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2012-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2012-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2012-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2012-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10bmid2013coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape20dt10cmid2013coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10bmid2013coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape20dt10cmid2013coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2013/sape20dt10bmid2013coaunformattedsyoaestimatesnorthwest.zip": "bd49e4516022f58800822f556f2e813f193a5c08330abf5bceb0370ff37f69e0"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2013/sape20dt10cmid2013coaunformattedsyoaestimatesyorkshireandthehumber.zip": "ddcfb913be3afcc3af623a18e8081f3503d23ef77da50c2438781e7efbc26c93"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2013/sape20dt10bmid2013coaunformattedsyoaestimatesnorthwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2013/sape20dt10cmid2013coaunformattedsyoaestimatesyorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "bd49e4516022f58800822f556f2e813f193a5c08330abf5bceb0370ff37f69e0"
+    "ddcfb913be3afcc3af623a18e8081f3503d23ef77da50c2438781e7efbc26c93"
    ],
-   "note": "SAPE20DT10b-mid-2013-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2013-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2013-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2013-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2013-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2013-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2013-coa-unformatted-syoa-estimates-north-west.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10c-mid-2013-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2013-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2013-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2013-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2013-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2013-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2013-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10bmid2014coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape20dt10cmid2014coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10bmid2014coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape20dt10cmid2014coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2014/sape20dt10bmid2014coaunformattedsyoaestimatesnorthwest.zip": "9a89285ce598cf29cf69bfa4df4f61811449739d42afc8d6e50c2cf729615fa3"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2014/sape20dt10cmid2014coaunformattedsyoaestimatesyorkshireandthehumber.zip": "34700d103910149d11fb771d0d3730b4c0d44b1d0c6a6c9abc1d4c0f72ebf1f8"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2014/sape20dt10bmid2014coaunformattedsyoaestimatesnorthwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2014/sape20dt10cmid2014coaunformattedsyoaestimatesyorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "9a89285ce598cf29cf69bfa4df4f61811449739d42afc8d6e50c2cf729615fa3"
+    "34700d103910149d11fb771d0d3730b4c0d44b1d0c6a6c9abc1d4c0f72ebf1f8"
    ],
-   "note": "SAPE20DT10b-mid-2014-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2014-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2014-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2014-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2014-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2014-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2014-coa-unformatted-syoa-estimates-north-west.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10c-mid-2014-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2014-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2014-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2014-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2014-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2014-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2014-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10bmid2015coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape20dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10bmid2015coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape20dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2015/sape20dt10bmid2015coaunformattedsyoaestimatesnorthwest.zip": "a8e40a3a08fbefab24984a87834c84f3ab43e6966e8b145484edcc8245b5d353"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2015/sape20dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber.zip": "0a71250362023039e3903e1ed093926014a99f80a8f72f7de4b5486c1746ecfa"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2015/sape20dt10bmid2015coaunformattedsyoaestimatesnorthwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2015/sape20dt10cmid2015coaunformattedsyoaestimatesyorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "a8e40a3a08fbefab24984a87834c84f3ab43e6966e8b145484edcc8245b5d353"
+    "0a71250362023039e3903e1ed093926014a99f80a8f72f7de4b5486c1746ecfa"
    ],
-   "note": "SAPE20DT10b-mid-2015-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2015-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2015-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2015-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2015-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2015-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2015-coa-unformatted-syoa-estimates-north-west.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10c-mid-2015-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2015-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2015-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2015-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2015-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2015-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2015-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10bmid2016coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape20dt10cmid2016coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10bmid2016coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape20dt10cmid2016coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2016/sape20dt10bmid2016coaunformattedsyoaestimatesnorthwest.zip": "9c1ee278a255ab43ca270cdd7cea881651c14d842f91bc8ae5d8bc4718458834"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2016/sape20dt10cmid2016coaunformattedsyoaestimatesyorkshireandthehumber.zip": "d2b6b29c131caca6767f2a11f4dfcd3b3d72dab284f64379f615fbf82a0beba5"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2016/sape20dt10bmid2016coaunformattedsyoaestimatesnorthwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2016/sape20dt10cmid2016coaunformattedsyoaestimatesyorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "9c1ee278a255ab43ca270cdd7cea881651c14d842f91bc8ae5d8bc4718458834"
+    "d2b6b29c131caca6767f2a11f4dfcd3b3d72dab284f64379f615fbf82a0beba5"
    ],
-   "note": "SAPE20DT10b-mid-2016-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2016-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2016-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2016-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE20DT10b-mid-2016-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2016-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2016-coa-unformatted-syoa-estimates-north-west.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10c-mid-2016-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2016-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2016-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2016-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE20DT10c-mid-2016-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2016-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2016-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10bmid2017coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape20dt10cmid2017coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10bmid2017coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape20dt10cmid2017coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2017/sape20dt10bmid2017coaunformattedsyoaestimatesnorthwest.zip": "57041563e3f8754ccbf9f685176e1ebf468a4706b1b0b37b0b6989060067ebcc"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2017/sape20dt10cmid2017coaunformattedsyoaestimatesyorkshireandthehumber.zip": "6cd74625a46b9205ab042030dd2fdb4f8a5418b179cafbb5e94811eaeb381bce"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2017/sape20dt10bmid2017coaunformattedsyoaestimatesnorthwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2017/sape20dt10cmid2017coaunformattedsyoaestimatesyorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "57041563e3f8754ccbf9f685176e1ebf468a4706b1b0b37b0b6989060067ebcc"
+    "6cd74625a46b9205ab042030dd2fdb4f8a5418b179cafbb5e94811eaeb381bce"
    ],
-   "note": "SAPE20DT10b-mid-2017-coa-unformatted-syoa-estimates-north-west.XLSx: Contents: no numeric metric columns; SAPE20DT10b-mid-2017-coa-unformatted-syoa-estimates-north-west.XLSx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2017-coa-unformatted-syoa-estimates-north-west.XLSx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2017-coa-unformatted-syoa-estimates-north-west.XLSx: Contents: no numeric metric columns; SAPE20DT10b-mid-2017-coa-unformatted-syoa-estimates-north-west.XLSx: Terms and conditions: no numeric metric columns; SAPE20DT10b-mid-2017-coa-unformatted-syoa-estimates-north-west.XLSx: Notes and definitions: no numeric metric columns; SAPE20DT10b-mid-2017-coa-unformatted-syoa-estimates-north-west.XLSx: Related publications: no header row found"
+   "note": "SAPE20DT10c-mid-2017-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.XLSx: Contents: no numeric metric columns; SAPE20DT10c-mid-2017-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.XLSx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2017-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.XLSx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2017-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.XLSx: Contents: no numeric metric columns; SAPE20DT10c-mid-2017-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.XLSx: Terms and conditions: no numeric metric columns; SAPE20DT10c-mid-2017-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.XLSx: Notes and definitions: no numeric metric columns; SAPE20DT10c-mid-2017-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.XLSx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10fmid2012coaunformattedsyoaestimateseastmidlands|latest": {
+  "fad-england|search|sape20dt10emid2012coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10fmid2012coaunformattedsyoaestimateseastmidlands",
+   "dataset": "sape20dt10emid2012coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2012/sape20dt10fmid2012coaunformattedsyoaestimateseastmidlands.zip": "3f86e87a7ab46297710d50a1e5478d1c2707c64bafd3269418bea755b9016943"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2012/sape20dt10emid2012coaunformattedsyoaestimateswestmidlands.zip": "854642e0e364303dbb0dfa7cf72b132d5bb84004790baebbf4340649c3f19984"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2012/sape20dt10fmid2012coaunformattedsyoaestimateseastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2012/sape20dt10emid2012coaunformattedsyoaestimateswestmidlands.zip"
    ],
    "file_sha256": [
-    "3f86e87a7ab46297710d50a1e5478d1c2707c64bafd3269418bea755b9016943"
+    "854642e0e364303dbb0dfa7cf72b132d5bb84004790baebbf4340649c3f19984"
    ],
-   "note": "SAPE20DT10f-mid-2012-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2012-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2012-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2012-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2012-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2012-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2012-coa-unformatted-syoa-estimates-east-midlands.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10e-mid-2012-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2012-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2012-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2012-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2012-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2012-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2012-coa-unformatted-syoa-estimates-west-midlands.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10fmid2013coaunformattedsyoaestimateseastmidlands|latest": {
+  "fad-england|search|sape20dt10emid2013coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10fmid2013coaunformattedsyoaestimateseastmidlands",
+   "dataset": "sape20dt10emid2013coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2013/sape20dt10fmid2013coaunformattedsyoaestimateseastmidlands.zip": "cf549af27d9eb231836bd1ff425fd324601034768e4a0988041dd3045c80461b"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2013/sape20dt10emid2013coaunformattedsyoaestimateswestmidlands.zip": "9af8dc6dad4160f69e5d12772198231ff4b6023f12eaa27c18746d2dece4f901"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2013/sape20dt10fmid2013coaunformattedsyoaestimateseastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2013/sape20dt10emid2013coaunformattedsyoaestimateswestmidlands.zip"
    ],
    "file_sha256": [
-    "cf549af27d9eb231836bd1ff425fd324601034768e4a0988041dd3045c80461b"
+    "9af8dc6dad4160f69e5d12772198231ff4b6023f12eaa27c18746d2dece4f901"
    ],
-   "note": "SAPE20DT10f-mid-2013-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2013-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2013-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2013-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2013-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2013-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2013-coa-unformatted-syoa-estimates-east-midlands.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10e-mid-2013-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2013-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2013-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2013-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2013-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2013-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2013-coa-unformatted-syoa-estimates-west-midlands.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10fmid2014coaunformattedsyoaestimateseastmidlands|latest": {
+  "fad-england|search|sape20dt10emid2014coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10fmid2014coaunformattedsyoaestimateseastmidlands",
+   "dataset": "sape20dt10emid2014coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2014/sape20dt10fmid2014coaunformattedsyoaestimateseastmidlands.zip": "11369d9dcb8f638b52d614391593e1ae5cdace4b5d097e2e8f357c3386af48b0"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2014/sape20dt10emid2014coaunformattedsyoaestimateswestmidlands.zip": "a8047ea1274c71871aab899af2cb327d113ec0bb3c08535ec8c8e259526500e1"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2014/sape20dt10fmid2014coaunformattedsyoaestimateseastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2014/sape20dt10emid2014coaunformattedsyoaestimateswestmidlands.zip"
    ],
    "file_sha256": [
-    "11369d9dcb8f638b52d614391593e1ae5cdace4b5d097e2e8f357c3386af48b0"
+    "a8047ea1274c71871aab899af2cb327d113ec0bb3c08535ec8c8e259526500e1"
    ],
-   "note": "SAPE20DT10f-mid-2014-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2014-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2014-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2014-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2014-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2014-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2014-coa-unformatted-syoa-estimates-east-midlands.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10e-mid-2014-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2014-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2014-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2014-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2014-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2014-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2014-coa-unformatted-syoa-estimates-west-midlands.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10fmid2015coaunformattedsyoaestimateseastmidlands|latest": {
+  "fad-england|search|sape20dt10emid2015coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10fmid2015coaunformattedsyoaestimateseastmidlands",
+   "dataset": "sape20dt10emid2015coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2015/sape20dt10fmid2015coaunformattedsyoaestimateseastmidlands.zip": "6e28cf916aafad2eec3232033adb89d910165e3330dfa4ba394f364cb760fadb"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2015/sape20dt10emid2015coaunformattedsyoaestimateswestmidlands.zip": "15af9162c28a206dbbcf8ca4c6101adb53e6c3c56098dc93472f5498e60adff7"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2015/sape20dt10fmid2015coaunformattedsyoaestimateseastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2015/sape20dt10emid2015coaunformattedsyoaestimateswestmidlands.zip"
    ],
    "file_sha256": [
-    "6e28cf916aafad2eec3232033adb89d910165e3330dfa4ba394f364cb760fadb"
+    "15af9162c28a206dbbcf8ca4c6101adb53e6c3c56098dc93472f5498e60adff7"
    ],
-   "note": "SAPE20DT10f-mid-2015-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2015-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2015-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2015-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2015-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2015-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2015-coa-unformatted-syoa-estimates-east-midlands.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10e-mid-2015-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2015-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2015-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2015-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2015-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2015-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2015-coa-unformatted-syoa-estimates-west-midlands.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10fmid2016coaunformattedsyoaestimateseastmidlands|latest": {
+  "fad-england|search|sape20dt10emid2016coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10fmid2016coaunformattedsyoaestimateseastmidlands",
+   "dataset": "sape20dt10emid2016coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2016/sape20dt10fmid2016coaunformattedsyoaestimateseastmidlands.zip": "659c42e2ff73e6c87b606116dea995357676de9f6c45a4d08a18f69e582645b7"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2016/sape20dt10emid2016coaunformattedsyoaestimateswestmidlands.zip": "80ce1a48d308e233a8f6754a0b135a4f39fe7cf4e142daf26d20c98d9c22513a"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2016/sape20dt10fmid2016coaunformattedsyoaestimateseastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2016/sape20dt10emid2016coaunformattedsyoaestimateswestmidlands.zip"
    ],
    "file_sha256": [
-    "659c42e2ff73e6c87b606116dea995357676de9f6c45a4d08a18f69e582645b7"
+    "80ce1a48d308e233a8f6754a0b135a4f39fe7cf4e142daf26d20c98d9c22513a"
    ],
-   "note": "SAPE20DT10f-mid-2016-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2016-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2016-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2016-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10f-mid-2016-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2016-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2016-coa-unformatted-syoa-estimates-east-midlands.xlsx: Related publications: no header row found"
+   "note": "SAPE20DT10e-mid-2016-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2016-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2016-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2016-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE20DT10e-mid-2016-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2016-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2016-coa-unformatted-syoa-estimates-west-midlands.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape20dt10fmid2017coaunformattedsyoaestimateseastmidlands|latest": {
+  "fad-england|search|sape20dt10emid2017coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape20dt10fmid2017coaunformattedsyoaestimateseastmidlands",
+   "dataset": "sape20dt10emid2017coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2017/sape20dt10fmid2017coaunformattedsyoaestimateseastmidlands.zip": "5da052019a11b4300777626ffbfc2161744aee79cd96a1c21db0b994760dfc00"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2017/sape20dt10emid2017coaunformattedsyoaestimateswestmidlands.zip": "8a5851bc6ecde6c2790a8b7a1551c10c5ab23e1d8861e5c491c4d03562c5274f"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2017/sape20dt10fmid2017coaunformattedsyoaestimateseastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2017/sape20dt10emid2017coaunformattedsyoaestimateswestmidlands.zip"
    ],
    "file_sha256": [
-    "5da052019a11b4300777626ffbfc2161744aee79cd96a1c21db0b994760dfc00"
+    "8a5851bc6ecde6c2790a8b7a1551c10c5ab23e1d8861e5c491c4d03562c5274f"
    ],
-   "note": "SAPE20DT10f-mid-2017-coa-unformatted-syoa-estimates-east-midlands.XLSx: Contents: no numeric metric columns; SAPE20DT10f-mid-2017-coa-unformatted-syoa-estimates-east-midlands.XLSx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2017-coa-unformatted-syoa-estimates-east-midlands.XLSx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2017-coa-unformatted-syoa-estimates-east-midlands.XLSx: Contents: no numeric metric columns; SAPE20DT10f-mid-2017-coa-unformatted-syoa-estimates-east-midlands.XLSx: Terms and conditions: no numeric metric columns; SAPE20DT10f-mid-2017-coa-unformatted-syoa-estimates-east-midlands.XLSx: Notes and definitions: no numeric metric columns; SAPE20DT10f-mid-2017-coa-unformatted-syoa-estimates-east-midlands.XLSx: Related publications: no header row found"
+   "note": "SAPE20DT10e-mid-2017-coa-unformatted-syoa-estimates-west-midlands.XLSx: Contents: no numeric metric columns; SAPE20DT10e-mid-2017-coa-unformatted-syoa-estimates-west-midlands.XLSx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2017-coa-unformatted-syoa-estimates-west-midlands.XLSx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2017-coa-unformatted-syoa-estimates-west-midlands.XLSx: Contents: no numeric metric columns; SAPE20DT10e-mid-2017-coa-unformatted-syoa-estimates-west-midlands.XLSx: Terms and conditions: no numeric metric columns; SAPE20DT10e-mid-2017-coa-unformatted-syoa-estimates-west-midlands.XLSx: Notes and definitions: no numeric metric columns; SAPE20DT10e-mid-2017-coa-unformatted-syoa-estimates-west-midlands.XLSx: Related publications: no header row found"
   },
   "fad-england|search|sape20dt10hmid2012coaunformattedsyoaestimateseast|latest": {
    "source": "fad-england",
@@ -22413,43 +22413,43 @@
    ],
    "note": "SAPE21DT10a-mid-2018-coa-unformatted-syoa-estimates-london.xlsx: Contents: no numeric metric columns; SAPE21DT10a-mid-2018-coa-unformatted-syoa-estimates-london.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10a-mid-2018-coa-unformatted-syoa-estimates-london.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10a-mid-2018-coa-unformatted-syoa-estimates-london.xlsx: Contents: no numeric metric columns; SAPE21DT10a-mid-2018-coa-unformatted-syoa-estimates-london.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10a-mid-2018-coa-unformatted-syoa-estimates-london.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10a-mid-2018-coa-unformatted-syoa-estimates-london.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape21dt10bmid2018northwest|latest": {
+  "fad-england|search|sape21dt10cmid2018yorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape21dt10bmid2018northwest",
+   "dataset": "sape21dt10cmid2018yorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2018sape21dt10b/sape21dt10bmid2018northwest.zip": "6f0e8f2797680512310f7268843763f520279e08df194755e5155d4cf7a448ca"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2018sape21dt10c/sape21dt10cmid2018yorkshireandthehumber.zip": "c700761c219e9464d20b6b576d03177767f1feeaa0e693e310d0e2fafcb2f5ff"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2018sape21dt10b/sape21dt10bmid2018northwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2018sape21dt10c/sape21dt10cmid2018yorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "6f0e8f2797680512310f7268843763f520279e08df194755e5155d4cf7a448ca"
+    "c700761c219e9464d20b6b576d03177767f1feeaa0e693e310d0e2fafcb2f5ff"
    ],
-   "note": "SAPE21DT10b-mid-2018-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE21DT10b-mid-2018-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10b-mid-2018-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10b-mid-2018-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE21DT10b-mid-2018-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10b-mid-2018-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10b-mid-2018-coa-unformatted-syoa-estimates-north-west.xlsx: Related publications: no header row found"
+   "note": "SAPE21DT10c-mid-2018-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE21DT10c-mid-2018-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10c-mid-2018-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10c-mid-2018-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE21DT10c-mid-2018-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10c-mid-2018-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10c-mid-2018-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape21dt10fmid2018eastmidlands|latest": {
+  "fad-england|search|sape21dt10emid2018westmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape21dt10fmid2018eastmidlands",
+   "dataset": "sape21dt10emid2018westmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2018sape21dt10f/sape21dt10fmid2018eastmidlands.zip": "4593eee3f1baad0370ec6b6e61bf442dbc05433e7013c564432b74e72e2e6624"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2018sape21dt10e/sape21dt10emid2018westmidlands.zip": "506999282de30952911e5b9d6ce59a17034bbbf435158c8ba93f320da677c3fd"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2018sape21dt10f/sape21dt10fmid2018eastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2018sape21dt10e/sape21dt10emid2018westmidlands.zip"
    ],
    "file_sha256": [
-    "4593eee3f1baad0370ec6b6e61bf442dbc05433e7013c564432b74e72e2e6624"
+    "506999282de30952911e5b9d6ce59a17034bbbf435158c8ba93f320da677c3fd"
    ],
-   "note": "SAPE21DT10f-mid-2018-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE21DT10f-mid-2018-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10f-mid-2018-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10f-mid-2018-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE21DT10f-mid-2018-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10f-mid-2018-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10f-mid-2018-coa-unformatted-syoa-estimates-east-midlands.xlsx: Related publications: no header row found"
+   "note": "SAPE21DT10e-mid-2018-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE21DT10e-mid-2018-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10e-mid-2018-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10e-mid-2018-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE21DT10e-mid-2018-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE21DT10e-mid-2018-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE21DT10e-mid-2018-coa-unformatted-syoa-estimates-west-midlands.xlsx: Related publications: no header row found"
   },
   "fad-england|search|sape21dt10hmid2018east|latest": {
    "source": "fad-england",
@@ -22508,43 +22508,43 @@
    ],
    "note": "SAPE22DT10a-mid-2019-coa-unformatted-syoa-estimates-london.xlsx: Contents: no numeric metric columns; SAPE22DT10a-mid-2019-coa-unformatted-syoa-estimates-london.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10a-mid-2019-coa-unformatted-syoa-estimates-london.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10a-mid-2019-coa-unformatted-syoa-estimates-london.xlsx: Contents: no numeric metric columns; SAPE22DT10a-mid-2019-coa-unformatted-syoa-estimates-london.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10a-mid-2019-coa-unformatted-syoa-estimates-london.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10a-mid-2019-coa-unformatted-syoa-estimates-london.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape22dt10bmid2019northwest|latest": {
+  "fad-england|search|sape22dt10cmid2019yorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape22dt10bmid2019northwest",
+   "dataset": "sape22dt10cmid2019yorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2019sape22dt10b/sape22dt10bmid2019northwest.zip": "0ea038ed65d3e3da111b89dcd641ee7337d96856e85675d69e4ec09cf3c7ef87"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2019sape22dt10c/sape22dt10cmid2019yorkshireandthehumber.zip": "2b92b2532b557dca33d9b4eeb4aca2d042898c4ab59f2e28b55f0f1508605e6f"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2019sape22dt10b/sape22dt10bmid2019northwest.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2019sape22dt10c/sape22dt10cmid2019yorkshireandthehumber.zip"
    ],
    "file_sha256": [
-    "0ea038ed65d3e3da111b89dcd641ee7337d96856e85675d69e4ec09cf3c7ef87"
+    "2b92b2532b557dca33d9b4eeb4aca2d042898c4ab59f2e28b55f0f1508605e6f"
    ],
-   "note": "SAPE22DT10b-mid-2019-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE22DT10b-mid-2019-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10b-mid-2019-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10b-mid-2019-coa-unformatted-syoa-estimates-north-west.xlsx: Contents: no numeric metric columns; SAPE22DT10b-mid-2019-coa-unformatted-syoa-estimates-north-west.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10b-mid-2019-coa-unformatted-syoa-estimates-north-west.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10b-mid-2019-coa-unformatted-syoa-estimates-north-west.xlsx: Related publications: no header row found"
+   "note": "SAPE22DT10c-mid-2019-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE22DT10c-mid-2019-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10c-mid-2019-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10c-mid-2019-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Contents: no numeric metric columns; SAPE22DT10c-mid-2019-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10c-mid-2019-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10c-mid-2019-coa-unformatted-syoa-estimates-yorkshire-and-the-humber.xlsx: Related publications: no header row found"
   },
-  "fad-england|search|sape22dt10fmid2019eastmidlands|latest": {
+  "fad-england|search|sape22dt10emid2019westmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape22dt10fmid2019eastmidlands",
+   "dataset": "sape22dt10emid2019westmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2019sape22dt10f/sape22dt10fmid2019eastmidlands.zip": "7a92ac1ffaf7532db99c870b68b5246a3b2a66dbdcccbcb78b81d4f6c28d3986"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2019sape22dt10e/sape22dt10emid2019westmidlands.zip": "cbfad6e64bb0e5555d09464844b0c2157610324444a5dc66cf9f8b89335957d9"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2019sape22dt10f/sape22dt10fmid2019eastmidlands.zip"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2019sape22dt10e/sape22dt10emid2019westmidlands.zip"
    ],
    "file_sha256": [
-    "7a92ac1ffaf7532db99c870b68b5246a3b2a66dbdcccbcb78b81d4f6c28d3986"
+    "cbfad6e64bb0e5555d09464844b0c2157610324444a5dc66cf9f8b89335957d9"
    ],
-   "note": "SAPE22DT10f-mid-2019-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE22DT10f-mid-2019-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10f-mid-2019-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10f-mid-2019-coa-unformatted-syoa-estimates-east-midlands.xlsx: Contents: no numeric metric columns; SAPE22DT10f-mid-2019-coa-unformatted-syoa-estimates-east-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10f-mid-2019-coa-unformatted-syoa-estimates-east-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10f-mid-2019-coa-unformatted-syoa-estimates-east-midlands.xlsx: Related publications: no header row found"
+   "note": "SAPE22DT10e-mid-2019-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE22DT10e-mid-2019-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10e-mid-2019-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10e-mid-2019-coa-unformatted-syoa-estimates-west-midlands.xlsx: Contents: no numeric metric columns; SAPE22DT10e-mid-2019-coa-unformatted-syoa-estimates-west-midlands.xlsx: Terms and conditions: no numeric metric columns; SAPE22DT10e-mid-2019-coa-unformatted-syoa-estimates-west-midlands.xlsx: Notes and definitions: no numeric metric columns; SAPE22DT10e-mid-2019-coa-unformatted-syoa-estimates-west-midlands.xlsx: Related publications: no header row found"
   },
   "fad-england|search|sape22dt10hmid2019east|latest": {
    "source": "fad-england",
@@ -22603,41 +22603,41 @@
    ],
    "note": "Contents: no numeric metric columns; Terms and conditions: no numeric metric columns; Notes and definitions: no numeric metric columns; Contents: no numeric metric columns; Terms and conditions: no numeric metric columns; Notes and definitions: no numeric metric columns; Related publications: no header row found"
   },
-  "fad-england|search|sape23dt10bmid2020coaunformattedsyoaestimatesnorthwest|latest": {
+  "fad-england|search|sape23dt10cmid2020coaunformattedsyoaestimatesyorkshireandthehumber|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape23dt10bmid2020coaunformattedsyoaestimatesnorthwest",
+   "dataset": "sape23dt10cmid2020coaunformattedsyoaestimatesyorkshireandthehumber",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 70029,
+   "rows_in": 51825,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2020sape23dt10b/sape23dt10bmid2020coaunformattedsyoaestimatesnorthwest.xlsx": "c001dcbe801f16ba370154392c7c4e51acde31f067645962f51a5115f9e1dd10"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2020sape23dt10c/sape23dt10cmid2020coaunformattedsyoaestimatesyorkshireandthehumber.xlsx": "217aa8ccddf8c605870d5cda0bab0b3b2296bc852d561eb10a30b7b9b7a121f8"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthenorthwestregionofengland/mid2020sape23dt10b/sape23dt10bmid2020coaunformattedsyoaestimatesnorthwest.xlsx"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheyorkshireandthehumberregionofengland/mid2020sape23dt10c/sape23dt10cmid2020coaunformattedsyoaestimatesyorkshireandthehumber.xlsx"
    ],
    "file_sha256": [
-    "c001dcbe801f16ba370154392c7c4e51acde31f067645962f51a5115f9e1dd10"
+    "217aa8ccddf8c605870d5cda0bab0b3b2296bc852d561eb10a30b7b9b7a121f8"
    ],
    "note": "Contents: no numeric metric columns; Terms and conditions: no numeric metric columns; Notes and definitions: no numeric metric columns; Contents: no numeric metric columns; Terms and conditions: no numeric metric columns; Notes and definitions: no numeric metric columns; Related publications: no header row found"
   },
-  "fad-england|search|sape23dt10fmid2020coaunformattedsyoaestimateseastmidlands|latest": {
+  "fad-england|search|sape23dt10emid2020coaunformattedsyoaestimateswestmidlands|latest": {
    "source": "fad-england",
    "area": "search",
-   "dataset": "sape23dt10fmid2020coaunformattedsyoaestimateseastmidlands",
+   "dataset": "sape23dt10emid2020coaunformattedsyoaestimateswestmidlands",
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 44118,
+   "rows_in": 53748,
    "files": {
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2020sape23dt10f/sape23dt10fmid2020coaunformattedsyoaestimateseastmidlands.xlsx": "aa951136c909c062ed5e49c2469ef26394e30f6d96db8192b03d49f65d6b4b55"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2020sape23dt10e/sape23dt10emid2020coaunformattedsyoaestimateswestmidlands.xlsx": "99ffbdc8538b7ca71fef5004bf8e82c3a5406a7af2e3b618b0aa8e91ba80b71c"
    },
    "source_urls": [
-    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesintheeastmidlandsregionofengland/mid2020sape23dt10f/sape23dt10fmid2020coaunformattedsyoaestimateseastmidlands.xlsx"
+    "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2020sape23dt10e/sape23dt10emid2020coaunformattedsyoaestimateswestmidlands.xlsx"
    ],
    "file_sha256": [
-    "aa951136c909c062ed5e49c2469ef26394e30f6d96db8192b03d49f65d6b4b55"
+    "99ffbdc8538b7ca71fef5004bf8e82c3a5406a7af2e3b618b0aa8e91ba80b71c"
    ],
    "note": "Contents: no numeric metric columns; Terms and conditions: no numeric metric columns; Notes and definitions: no numeric metric columns; Contents: no numeric metric columns; Terms and conditions: no numeric metric columns; Notes and definitions: no numeric metric columns; Related publications: no header row found"
   },
@@ -29193,25 +29193,6 @@
    ],
    "note": "no numeric metric rows"
   },
-  "fad-england|statistical-collections-dental-england|dental_pat_seen_pat_201920_202526|latest": {
-   "source": "fad-england",
-   "area": "statistical-collections-dental-england",
-   "dataset": "dental_pat_seen_pat_201920_202526",
-   "period": "latest",
-   "status": "empty",
-   "rows": 0,
-   "rows_in": 11678773,
-   "files": {
-    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_pat_seen_pat_201920_202526.zip": "65be931c8f4bdf26387ac3c2e6276181c1691eabce651529d1d16a3e631a0121"
-   },
-   "source_urls": [
-    "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/dental/dental_pat_seen_pat_201920_202526.zip"
-   ],
-   "file_sha256": [
-    "65be931c8f4bdf26387ac3c2e6276181c1691eabce651529d1d16a3e631a0121"
-   ],
-   "note": "no numeric metric rows"
-  },
   "fad-england|statistical-collections-dental-england|dental_patient_geo_breakdown_24_25_v001|latest": {
    "source": "fad-england",
    "area": "statistical-collections-dental-england",
@@ -30432,15 +30413,15 @@
    "period": "latest",
    "status": "empty",
    "rows": 0,
-   "rows_in": 170,
+   "rows_in": 163,
    "files": {
-    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/palliative-and-end-of-life-care/exports/csv?delimiter=%2C": "a5990677c35ed44a6a0983f4b807ef97048ea61cadabbe98374a503e0ea3a6c2"
+    "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/palliative-and-end-of-life-care/exports/csv?delimiter=%2C": "8ee1aaaa32b344e7871e24ebcccfeca2c304e2b9eefc5ead39b56d9b5239cf27"
    },
    "source_urls": [
     "https://nihr.opendatasoft.com/api/explore/v2.1/catalog/datasets/palliative-and-end-of-life-care/exports/csv?delimiter=%2C"
    ],
    "file_sha256": [
-    "a5990677c35ed44a6a0983f4b807ef97048ea61cadabbe98374a503e0ea3a6c2"
+    "8ee1aaaa32b344e7871e24ebcccfeca2c304e2b9eefc5ead39b56d9b5239cf27"
    ],
    "note": "no numeric metric rows"
   },
@@ -99276,7 +99257,7 @@
    "rows": 0,
    "rows_in": 17774,
    "files": {
-    "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx": "6af096318adf8926b1637b5d4d7e9a1f9095d85119f4ec75ce438c8a413a7347",
+    "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.xlsx": "6234da49415ad3e238d01451d8e27b8ac2be3d2f9bc34a9e7ccbf0710b7404d7",
     "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv": "da0d6798821e48ad9803c4ee42a5cc5076de3ddef6964e301aaa3a212e84fc15"
    },
    "source_urls": [
@@ -99284,7 +99265,7 @@
     "https://www.gamblingcommission.gov.uk/downloads/premises-licence-register.csv"
    ],
    "file_sha256": [
-    "6af096318adf8926b1637b5d4d7e9a1f9095d85119f4ec75ce438c8a413a7347",
+    "6234da49415ad3e238d01451d8e27b8ac2be3d2f9bc34a9e7ccbf0710b7404d7",
     "da0d6798821e48ad9803c4ee42a5cc5076de3ddef6964e301aaa3a212e84fc15"
    ],
    "note": "no numeric metric rows"
@@ -103507,192 +103488,6 @@
    ],
    "note": ""
   },
-  "fad-open|rcrd|Early_stage_statistics_England|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Early_stage_statistics_England",
-   "period": "latest",
-   "status": "ok",
-   "rows": 176919,
-   "rows_in": 95960,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Early_stage_statistics_England.csv": "49d1713bd9b8715d048aed8446ce40fe88c52b92f7b8c0052381f5ba26a588aa"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Early_stage_statistics_England.csv"
-   ],
-   "file_sha256": [
-    "49d1713bd9b8715d048aed8446ce40fe88c52b92f7b8c0052381f5ba26a588aa"
-   ],
-   "note": ""
-  },
-  "fad-open|rcrd|Incidence_annual_data_All_geographies|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Incidence_annual_data_All_geographies",
-   "period": "latest",
-   "status": "ok",
-   "rows": 867856,
-   "rows_in": 868049,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Incidence_annual_data_All_geographies.csv": "03282e766c6dba4a463cd9412e50aef16d733a93fb83759e6115ac9c4f4a0b09"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Incidence_annual_data_All_geographies.csv"
-   ],
-   "file_sha256": [
-    "03282e766c6dba4a463cd9412e50aef16d733a93fb83759e6115ac9c4f4a0b09"
-   ],
-   "note": ""
-  },
-  "fad-open|rcrd|Incidence_annual_data_England|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Incidence_annual_data_England",
-   "period": "latest",
-   "status": "ok",
-   "rows": 434247,
-   "rows_in": 434342,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Incidence_annual_data_England.csv": "8376f9c92e27a12164ecb2cc765a001f26ee16f0fc63b31e8749a4de16019bd5"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Incidence_annual_data_England.csv"
-   ],
-   "file_sha256": [
-    "8376f9c92e27a12164ecb2cc765a001f26ee16f0fc63b31e8749a4de16019bd5"
-   ],
-   "note": ""
-  },
-  "fad-open|rcrd|Incidence_statistics_All_geographies|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Incidence_statistics_All_geographies",
-   "period": "latest",
-   "status": "ok",
-   "rows": 492719,
-   "rows_in": 543816,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Incidence_statistics_All_geographies.csv": "4d03fb997e23d85a60846afa316c5aeecf38faae87d78a9546ff5e4137a3d9f3"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Incidence_statistics_All_geographies.csv"
-   ],
-   "file_sha256": [
-    "4d03fb997e23d85a60846afa316c5aeecf38faae87d78a9546ff5e4137a3d9f3"
-   ],
-   "note": ""
-  },
-  "fad-open|rcrd|Incidence_statistics_England|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Incidence_statistics_England",
-   "period": "latest",
-   "status": "ok",
-   "rows": 191920,
-   "rows_in": 191920,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Incidence_statistics_England.csv": "d88247304c3236d8e4be73d096446b354dec70af2d1a0958d89561a93bfbe6d5"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Incidence_statistics_England.csv"
-   ],
-   "file_sha256": [
-    "d88247304c3236d8e4be73d096446b354dec70af2d1a0958d89561a93bfbe6d5"
-   ],
-   "note": ""
-  },
-  "fad-open|rcrd|Treatment_combinations_All_geographies|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Treatment_combinations_All_geographies",
-   "period": "latest",
-   "status": "skipped_oversize",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_combinations_All_geographies.csv"
-   ],
-   "file_sha256": [],
-   "note": "over the 300 MB file guard; listed as a gap"
-  },
-  "fad-open|rcrd|Treatment_statistics_All_geographies|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Treatment_statistics_All_geographies",
-   "period": "latest",
-   "status": "ok",
-   "rows": 1599665,
-   "rows_in": 543816,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_statistics_All_geographies.csv": "b5aa415e30bf369ddeb964b7cbe8bc00d9a9d09b5802555a63f100dc5ad5e04d"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_statistics_All_geographies.csv"
-   ],
-   "file_sha256": [
-    "b5aa415e30bf369ddeb964b7cbe8bc00d9a9d09b5802555a63f100dc5ad5e04d"
-   ],
-   "note": ""
-  },
-  "fad-open|rcrd|Treatment_statistics_England|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Treatment_statistics_England",
-   "period": "latest",
-   "status": "ok",
-   "rows": 848742,
-   "rows_in": 287880,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_statistics_England.csv": "9a0f81b8d16ea4e9fe13fcb73f80be246758b90dfa5283ec4a9f6dad0c6b5a21"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Treatment_statistics_England.csv"
-   ],
-   "file_sha256": [
-    "9a0f81b8d16ea4e9fe13fcb73f80be246758b90dfa5283ec4a9f6dad0c6b5a21"
-   ],
-   "note": ""
-  },
-  "fad-open|rcrd|Tumour_resection_statistics_All_geographies|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Tumour_resection_statistics_All_geographies",
-   "period": "latest",
-   "status": "ok",
-   "rows": 332316,
-   "rows_in": 332316,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Tumour_resection_statistics_All_geographies.csv": "131e32065e45f85622ae6173fadde56fae7b8dad7d7c1c3cd2594a289c995081"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Tumour_resection_statistics_All_geographies.csv"
-   ],
-   "file_sha256": [
-    "131e32065e45f85622ae6173fadde56fae7b8dad7d7c1c3cd2594a289c995081"
-   ],
-   "note": ""
-  },
-  "fad-open|rcrd|Tumour_resection_statistics_England|latest": {
-   "source": "fad-open",
-   "area": "rcrd",
-   "dataset": "Tumour_resection_statistics_England",
-   "period": "latest",
-   "status": "ok",
-   "rows": 119748,
-   "rows_in": 119748,
-   "files": {
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Tumour_resection_statistics_England.csv": "da9a34369e82538e90f03d5d3366c60e067294d1e5fe538a3c24cf7a23690fdf"
-   },
-   "source_urls": [
-    "https://nhsd-ndrs.shinyapps.io/rcrd/Tumour_resection_statistics_England.csv"
-   ],
-   "file_sha256": [
-    "da9a34369e82538e90f03d5d3366c60e067294d1e5fe538a3c24cf7a23690fdf"
-   ],
-   "note": ""
-  },
   "fad-open|resources-national-paediatric-diabetes-audit-data-submission|NPDA%202026%20onwards%20CSV%20Template%20-%20Update|latest": {
    "source": "fad-open",
    "area": "resources-national-paediatric-diabetes-audit-data-submission",
@@ -105038,6 +104833,21 @@
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/ea61b189750f4d0f8fb870e4ad5efe67/csv?layers=0"
   },
+  "fad-open|search|code-history-database-december-2018-for-the-uk|2018-12": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "code-history-database-december-2018-for-the-uk",
+   "period": "2018-12",
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/313771f3d393438eb3b9cacc9acb4a16/csv?layers=0"
+   ],
+   "file_sha256": [],
+   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/313771f3d393438eb3b9cacc9acb4a16/csv?layers=0"
+  },
   "fad-open|search|code-history-database-december-2021-for-the-uk|2021-12": {
    "source": "fad-open",
    "area": "search",
@@ -105052,21 +104862,6 @@
    ],
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/adb8830e23294ecc82a727c6eea330ce/csv?layers=0"
-  },
-  "fad-open|search|code-history-database-january-2017-for-the-uk|2017-01": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "code-history-database-january-2017-for-the-uk",
-   "period": "2017-01",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/087ba801e346404a9c9acaba4e8657dd/csv?layers=0"
-   ],
-   "file_sha256": [],
-   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/087ba801e346404a9c9acaba4e8657dd/csv?layers=0"
   },
   "fad-open|search|code-history-database-june-2019-for-the-uk|2019-06": {
    "source": "fad-open",
@@ -105141,15 +104936,19 @@
    "area": "search",
    "dataset": "integrated-care-boards-april-2026-boundaries-en-bgc",
    "period": "2026",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
+   "status": "ok",
+   "rows": 216,
+   "rows_in": 36,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0": "8ab46a2741f9b1c01572accc172b272d9120e6f79bf1ac4f367539ee1cdd59f8"
+   },
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/a204b5ceb30c478a97400cf7716ea4dc/csv?layers=0"
+   "file_sha256": [
+    "8ab46a2741f9b1c01572accc172b272d9120e6f79bf1ac4f367539ee1cdd59f8"
+   ],
+   "note": ""
   },
   "fad-open|search|integrated-care-boards-april-2026-boundaries-en-bsc|2026": {
    "source": "fad-open",
@@ -105455,20 +105254,43 @@
    ],
    "note": "csv: no numeric metric columns"
   },
+  "fad-open|search|lsoa-2011-to-electoral-ward-2018-to-lad-2018-best-fit-lookup-in-ew-v3|2011": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "lsoa-2011-to-electoral-ward-2018-to-lad-2018-best-fit-lookup-in-ew-v3",
+   "period": "2011",
+   "status": "empty",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/66f13c36580348b3a14f707f2037c351/csv?layers=0": "23369c6aed34c34e0d0d0991a0b44f761d38e9e82be81ff3a54131a3ef114137"
+   },
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/66f13c36580348b3a14f707f2037c351/csv?layers=0"
+   ],
+   "file_sha256": [
+    "23369c6aed34c34e0d0d0991a0b44f761d38e9e82be81ff3a54131a3ef114137"
+   ],
+   "note": "csv: no numeric metric columns"
+  },
   "fad-open|search|lsoa-2011-to-electoral-ward-2019-to-lad-2019-best-fit-lookup-in-ew|2011": {
    "source": "fad-open",
    "area": "search",
    "dataset": "lsoa-2011-to-electoral-ward-2019-to-lad-2019-best-fit-lookup-in-ew",
    "period": "2011",
-   "status": "failed",
+   "status": "empty",
    "rows": 0,
    "rows_in": 0,
-   "files": {},
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/1ecbc02d7e304f4c964c26475c804e1b/csv?layers=0": "fe2b1d2945f080f18701f50e78870017ece572ac2f78f0dc2c323a5f1d6cf523"
+   },
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/1ecbc02d7e304f4c964c26475c804e1b/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/1ecbc02d7e304f4c964c26475c804e1b/csv?layers=0"
+   "file_sha256": [
+    "fe2b1d2945f080f18701f50e78870017ece572ac2f78f0dc2c323a5f1d6cf523"
+   ],
+   "note": "csv: no numeric metric columns"
   },
   "fad-open|search|lsoa-2011-to-electoral-ward-2020-to-lad-2020-best-fit-lookup-in-ew-v2|2011": {
    "source": "fad-open",
@@ -105603,25 +105425,6 @@
    ],
    "note": "csv: no numeric metric columns"
   },
-  "fad-open|search|lsoa-2021-to-electoral-ward-2025-to-lad-2025-best-fit-lookup-in-ew-v2|2021": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "lsoa-2021-to-electoral-ward-2025-to-lad-2025-best-fit-lookup-in-ew-v2",
-   "period": "2021",
-   "status": "empty",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/f29a49574cc84f6d8e6e59ce2d8efb18/csv?layers=0": "b7e64ea2872f229241293efa9fc4425a6636f8636cce0604d4db14718a019e4c"
-   },
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/f29a49574cc84f6d8e6e59ce2d8efb18/csv?layers=0"
-   ],
-   "file_sha256": [
-    "b7e64ea2872f229241293efa9fc4425a6636f8636cce0604d4db14718a019e4c"
-   ],
-   "note": "csv: no numeric metric columns"
-  },
   "fad-open|search|lsoa-2021-to-sicbl-to-icb-to-cancer-alliances-to-lad-april-2024-lookup-in-en|2024-04": {
    "source": "fad-open",
    "area": "search",
@@ -105713,21 +105516,6 @@
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/4e0b4b3fbc2540caae27e7be532e61be/csv?layers=0"
   },
-  "fad-open|search|national-statistics-uprn-lookup-february-2023|2023-02": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "national-statistics-uprn-lookup-february-2023",
-   "period": "2023-02",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/a46903edd1c7435b8fcdca80b0b190db/csv?layers=0"
-   ],
-   "file_sha256": [],
-   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/a46903edd1c7435b8fcdca80b0b190db/csv?layers=0"
-  },
   "fad-open|search|national-statistics-uprn-lookup-july-2023|2023-07": {
    "source": "fad-open",
    "area": "search",
@@ -105757,6 +105545,21 @@
    ],
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/674cb56dd05d442a9ffab195349a1e36/csv?layers=0"
+  },
+  "fad-open|search|national-statistics-uprn-lookup-oa21-version-august-2022|2022-08": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "national-statistics-uprn-lookup-oa21-version-august-2022",
+   "period": "2022-08",
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/e420e2b384d749d795bea8d7be298ba3/csv?layers=0"
+   ],
+   "file_sha256": [],
+   "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/e420e2b384d749d795bea8d7be298ba3/csv?layers=0"
   },
   "fad-open|search|national-statistics-uprn-lookup-september-2024-epoch-112|2024-09": {
    "source": "fad-open",
@@ -105848,22 +105651,22 @@
    "file_sha256": [],
    "note": "HTTP 500 for https://geoportal.statistics.gov.uk/api/download/v1/items/99dfd9bf55b648918047cb12af23a5d7/csv?layers=0"
   },
-  "fad-open|search|oa-2011-to-lad-to-lsoa-to-msoa-to-lepop-april-2020-best-fit-lookup-in-en|2020-04": {
+  "fad-open|search|oa-2011-to-lsoa-to-msoa-2011-to-lad-to-lep-december-2014-best-fit-lookup-in-en|2014-12": {
    "source": "fad-open",
    "area": "search",
-   "dataset": "oa-2011-to-lad-to-lsoa-to-msoa-to-lepop-april-2020-best-fit-lookup-in-en",
-   "period": "2020-04",
+   "dataset": "oa-2011-to-lsoa-to-msoa-2011-to-lad-to-lep-december-2014-best-fit-lookup-in-en",
+   "period": "2014-12",
    "status": "empty",
    "rows": 0,
    "rows_in": 0,
    "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/b24793eea272493b821a17a646ea5e39/csv?layers=0": "d108e2376aed1c69e97a1d35c5107128a70683e8f6b9148ef267fd10eda5e2d2"
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/890ac1f8171a445c91020060a7666c45/csv?layers=0": "60aa5beab1e98cab57e4df9a2379272856a80bbba7ef6c5355b717f6fc22f4f2"
    },
    "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/b24793eea272493b821a17a646ea5e39/csv?layers=0"
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/890ac1f8171a445c91020060a7666c45/csv?layers=0"
    ],
    "file_sha256": [
-    "d108e2376aed1c69e97a1d35c5107128a70683e8f6b9148ef267fd10eda5e2d2"
+    "60aa5beab1e98cab57e4df9a2379272856a80bbba7ef6c5355b717f6fc22f4f2"
    ],
    "note": "csv: no numeric metric columns"
   },
@@ -106200,38 +106003,15 @@
    "area": "search",
    "dataset": "unitary-authority-to-local-health-board-april-2019-lookup-in-wa",
    "period": "2019-04",
-   "status": "ok",
-   "rows": 6,
-   "rows_in": 6,
-   "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/49efe5335e1a4da78a71764d7742a255/csv?layers=0": "744cdfbaf7e4a3e65cb3ff0604c9c676e89ee88a87be2ed06ca1674979f5064b"
-   },
+   "status": "failed",
+   "rows": 0,
+   "rows_in": 0,
+   "files": {},
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/49efe5335e1a4da78a71764d7742a255/csv?layers=0"
    ],
-   "file_sha256": [
-    "744cdfbaf7e4a3e65cb3ff0604c9c676e89ee88a87be2ed06ca1674979f5064b"
-   ],
-   "note": ""
-  },
-  "fad-open|search|unitary-authority-to-local-health-board-august-2016-lookup-in-wa|2016-08": {
-   "source": "fad-open",
-   "area": "search",
-   "dataset": "unitary-authority-to-local-health-board-august-2016-lookup-in-wa",
-   "period": "2016-08",
-   "status": "ok",
-   "rows": 12,
-   "rows_in": 12,
-   "files": {
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/516eca27e5f644a5bd24e64090058003/csv?layers=0": "3c4ff3a4e541e22b02447005f63d0534ad0c01a263fb5d77e90198ff215eed22"
-   },
-   "source_urls": [
-    "https://geoportal.statistics.gov.uk/api/download/v1/items/516eca27e5f644a5bd24e64090058003/csv?layers=0"
-   ],
-   "file_sha256": [
-    "3c4ff3a4e541e22b02447005f63d0534ad0c01a263fb5d77e90198ff215eed22"
-   ],
-   "note": ""
+   "file_sha256": [],
+   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/49efe5335e1a4da78a71764d7742a255/csv?layers=0"
   },
   "fad-open|search|unitary-authority-to-local-health-board-december-2017-lookup-in-wa|2017-12": {
    "source": "fad-open",
@@ -106276,15 +106056,38 @@
    "area": "search",
    "dataset": "unitary-authority-to-local-health-board-december-2020-lookup-in-wa",
    "period": "2020-12",
-   "status": "failed",
-   "rows": 0,
-   "rows_in": 0,
-   "files": {},
+   "status": "ok",
+   "rows": 6,
+   "rows_in": 6,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/152a1f0ae9e544da828824318c916a24/csv?layers=0": "0582ef4755085953d49ca5fcbad6acb10873465b5c2961e2bcc6306077326ddb"
+   },
    "source_urls": [
     "https://geoportal.statistics.gov.uk/api/download/v1/items/152a1f0ae9e544da828824318c916a24/csv?layers=0"
    ],
-   "file_sha256": [],
-   "note": "HTTP 202: browser challenge (WAF), not the page, for https://geoportal.statistics.gov.uk/api/download/v1/items/152a1f0ae9e544da828824318c916a24/csv?layers=0"
+   "file_sha256": [
+    "0582ef4755085953d49ca5fcbad6acb10873465b5c2961e2bcc6306077326ddb"
+   ],
+   "note": ""
+  },
+  "fad-open|search|unitary-authority-to-local-health-board-december-2025-lookup-in-wa|2025-12": {
+   "source": "fad-open",
+   "area": "search",
+   "dataset": "unitary-authority-to-local-health-board-december-2025-lookup-in-wa",
+   "period": "2025-12",
+   "status": "ok",
+   "rows": 6,
+   "rows_in": 6,
+   "files": {
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/a2dec282bc174045a25ba05a29252d7c/csv?layers=0": "87b11bfc8da79643fc55a8542051c37ea7c0fd06f14a40165fb02dd101780d57"
+   },
+   "source_urls": [
+    "https://geoportal.statistics.gov.uk/api/download/v1/items/a2dec282bc174045a25ba05a29252d7c/csv?layers=0"
+   ],
+   "file_sha256": [
+    "87b11bfc8da79643fc55a8542051c37ea7c0fd06f14a40165fb02dd101780d57"
+   ],
+   "note": ""
   },
   "fad-open|search|ward-to-registration-district-to-lad-december-2016-lookup-in-ew|2016-12": {
    "source": "fad-open",

@@ -1,0 +1,13 @@
+{
+  "source": "fad-england",
+  "area": "search",
+  "period": "latest",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/censusoutputareaestimatesinthewestmidlandsregionofengland/mid2012/sape20dt10emid2012coaunformattedsyoaestimateswestmidlands.zip",
+  "fetched_at": "2027-01-02T12:52:37Z",
+  "sha256": "854642e0e364303dbb0dfa7cf72b132d5bb84004790baebbf4340649c3f19984",
+  "bytes": 17554795,
+  "published_sha256": "e40f4b91b1797c282802c0aa09203a550cd4644155fbb4b545d4fe594b738b10",
+  "published_bytes": 32768,
+  "kind": "sample",
+  "note": "size-capped sample of the first 32768 bytes; full original is 17554795 bytes and stays in the run cache"
+}
